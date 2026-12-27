@@ -84,6 +84,159 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 132100007,
+   "registry": null,
+   "name_ja": "山王稲穂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "本町五丁目",
+   "town_en": "Honcho 5",
+   "lat": 35.703725,
+   "lon": 139.503704,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100008,
+   "registry": null,
+   "name_ja": "関野八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "関野町一丁目",
+   "town_en": "Sekinocho 1",
+   "lat": 35.715835,
+   "lon": 139.522102,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100009,
+   "registry": null,
+   "name_ja": "関野天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "東町二丁目",
+   "town_en": "Higashicho 2",
+   "lat": 35.697419,
+   "lon": 139.531443,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100010,
+   "registry": null,
+   "name_ja": "前原神明宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "前原町三丁目",
+   "town_en": "Maeharacho 3",
+   "lat": 35.696164,
+   "lon": 139.502882,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100011,
+   "registry": null,
+   "name_ja": "市杵島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "梶野町四丁目",
+   "town_en": "Kajinocho 4",
+   "lat": 35.706774,
+   "lon": 139.524743,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100012,
+   "registry": null,
+   "name_ja": "是政稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": "桜町三丁目",
+   "town_en": "Sakuracho 3",
+   "lat": 35.714678,
+   "lon": 139.511084,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100013,
+   "registry": null,
+   "name_ja": "新小金井駅 東側ロータリー",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132100014,
+   "registry": null,
+   "name_ja": "貫井けやき公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.694387,
+   "lon": 139.494578,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132100015,
+   "registry": null,
+   "name_ja": "野川緑地公園 三角公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.69125,
+   "lon": 139.506703,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -299,6 +452,375 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/小金井桜まつり",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100006,
+   "place": 132100007,
+   "name_ja": "山王稲穂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100007,
+   "place": 132100008,
+   "name_ja": "関野八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100008,
+   "place": 132100009,
+   "name_ja": "関野天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100009,
+   "place": 132100010,
+   "name_ja": "前原神明宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100010,
+   "place": 132100011,
+   "name_ja": "市杵島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100011,
+   "place": 132100012,
+   "name_ja": "是政稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100012,
+   "place": 132100013,
+   "name_ja": "新こがねい駅前縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koganei",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100013,
+   "place": 132100014,
+   "name_ja": "貫井坂下 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koganei",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132100014,
+   "place": 132100015,
+   "name_ja": "前原盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koganei",
      "checked_on": "2026-12-25"
     }
    ]

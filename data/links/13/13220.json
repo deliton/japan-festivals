@@ -1,6 +1,19 @@
 [
  {
   "id": "13220-001",
+  "url": "https://iine-tachikawa.net/topics/event/160865/",
+  "source": "iine-tachikawa",
+  "events": [
+   132200009
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://iine-tachikawa.net/topics/event/160865/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13220-002",
   "url": "https://ja.wikipedia.org/wiki/慶性院",
   "source": "wikipedia",
   "events": [
@@ -13,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13220-002",
+  "id": "13220-003",
   "url": "https://ja.wikipedia.org/wiki/豊鹿嶋神社",
   "source": "wikipedia",
   "events": [
@@ -23,6 +36,24 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://ja.wikipedia.org/wiki/豊鹿嶋神社",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13220-004",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-tachikawa.htm",
+  "source": "iwanee",
+  "events": [
+   132200003,
+   132200004,
+   132200005,
+   132200006,
+   132200007,
+   132200008
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-tachikawa.htm",
   "checked_on": "2026-12-25"
  }
 ]

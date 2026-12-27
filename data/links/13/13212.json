@@ -1,6 +1,20 @@
 [
  {
   "id": "13212-001",
+  "url": "https://iine-tachikawa.net/topics/event/160865/",
+  "source": "iine-tachikawa",
+  "events": [
+   132120065,
+   132120066
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://iine-tachikawa.net/topics/event/160865/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-002",
   "url": "https://ja.wikipedia.org/wiki/ひの新選組まつり",
   "source": "wikipedia",
   "events": [
@@ -13,7 +27,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-002",
+  "id": "13212-003",
   "url": "https://ja.wikipedia.org/wiki/八幡神社_(日野市百草)",
   "source": "wikipedia",
   "events": [
@@ -26,7 +40,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-003",
+  "id": "13212-004",
   "url": "https://ja.wikipedia.org/wiki/大宮神社_(日野市)",
   "source": "wikipedia",
   "events": [
@@ -39,7 +53,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-004",
+  "id": "13212-005",
   "url": "https://ja.wikipedia.org/wiki/日野宮神社",
   "source": "wikipedia",
   "events": [
@@ -52,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-005",
+  "id": "13212-006",
   "url": "https://shinsenhino.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E6%97%A5%E9%87%8E%E3%81%AE%E7%A7%8B%E7%A5%AD%E3%82%8A.php",
   "source": "hino-tourism",
   "events": [
@@ -71,7 +85,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-006",
+  "id": "13212-007",
   "url": "https://shinsenhino.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E7%AC%AC29%E5%9B%9E%E3%80%8C%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A%E3%80%8D%E9%96%8B%E5%82%AC.php",
   "source": "hino-tourism",
   "events": [
@@ -84,7 +98,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-007",
+  "id": "13212-008",
   "url": "https://shinsenhino.com/tag/%E3%81%B2%E3%81%AE%E6%96%B0%E9%81%B8%E7%B5%84%E3%81%BE%E3%81%A4%E3%82%8A",
   "source": "hino-tourism",
   "events": [],
@@ -95,7 +109,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-008",
+  "id": "13212-009",
   "url": "https://www.city.hino.lg.jp/kurashi/shiminkatsudo/1031074.html",
   "source": "hino-city",
   "events": [
@@ -124,7 +138,15 @@
    132120041,
    132120042,
    132120043,
-   132120044
+   132120044,
+   132120057,
+   132120058,
+   132120059,
+   132120060,
+   132120061,
+   132120062,
+   132120063,
+   132120064
   ],
   "kind": "city_events",
   "dates": "year",
@@ -133,7 +155,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-009",
+  "id": "13212-010",
   "url": "https://www.gotokyo.org/jp/spot/ev177/index.html",
   "source": "go-tokyo",
   "events": [
@@ -146,7 +168,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-010",
+  "id": "13212-011",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
   "events": [],
@@ -157,7 +179,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13212-011",
+  "id": "13212-012",
   "url": "https://www.takahatafudoson.or.jp/?page_id=9",
   "source": "takahata-fudo",
   "events": [
@@ -177,6 +199,32 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.takahatafudoson.or.jp/?page_id=9",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13212-013",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+  "source": "iwanee",
+  "events": [
+   132120001,
+   132120002,
+   132120003,
+   132120004,
+   132120047,
+   132120048,
+   132120049,
+   132120050,
+   132120051,
+   132120052,
+   132120053,
+   132120054,
+   132120055,
+   132120056
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
   "checked_on": "2026-12-25"
  }
 ]

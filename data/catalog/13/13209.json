@@ -111,12 +111,12 @@
    "kind": "venue",
    "municipality": "13209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "原町田六丁目",
+   "town_en": "Haramachida 6",
+   "lat": 35.544021,
+   "lon": 139.447457,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -128,8 +128,8 @@
    "kind": "shrine",
    "municipality": "13209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "小野路町",
+   "town_en": "Onojimachi",
    "lat": 35.598056,
    "lon": 139.438056,
    "precision": "point",
@@ -145,12 +145,12 @@
    "kind": "venue",
    "municipality": "13209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "森野二丁目",
+   "town_en": "Morino 2",
+   "lat": 35.548247,
+   "lon": 139.440264,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -162,12 +162,12 @@
    "kind": "venue",
    "municipality": "13209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "中町一丁目",
+   "town_en": "Nakamachi 1",
+   "lat": 35.548268,
+   "lon": 139.446242,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -281,8 +281,8 @@
    "kind": "temple",
    "municipality": "13209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "原町田六丁目",
+   "town_en": "Haramachida 6",
    "lat": 35.543306,
    "lon": 139.448333,
    "precision": "point",
@@ -417,8 +417,8 @@
    "kind": "shrine",
    "municipality": "13209",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "原町田一丁目",
+   "town_en": "Haramachida 1",
    "lat": 35.538333,
    "lon": 139.451667,
    "precision": "point",
@@ -475,6 +475,1638 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q123118557"
+  },
+  {
+   "id": 132090030,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "森野五丁目",
+   "town_en": "Morino 5",
+   "lat": 35.549288,
+   "lon": 139.434905,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090031,
+   "registry": null,
+   "name_ja": "南大谷天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "南大谷",
+   "town_en": "Minamioya",
+   "lat": 35.552943,
+   "lon": 139.459474,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090032,
+   "registry": null,
+   "name_ja": "能ヶ谷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "能ヶ谷六丁目",
+   "town_en": "Nogaya 6",
+   "lat": 35.589483,
+   "lon": 139.484458,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090033,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "金井町",
+   "town_en": "Kanaimachi",
+   "lat": 35.571801,
+   "lon": 139.461963,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090034,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "大蔵町",
+   "town_en": "Okuramachi",
+   "lat": 35.589,
+   "lon": 139.464543,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090035,
+   "registry": null,
+   "name_ja": "野津田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "野津田町",
+   "town_en": "Nozutamachi",
+   "lat": 35.585111,
+   "lon": 139.445333,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090036,
+   "registry": null,
+   "name_ja": "飯守神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "真光寺町",
+   "town_en": "Shinkojimachi",
+   "lat": 35.602663,
+   "lon": 139.458156,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090037,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "広袴町",
+   "town_en": "Hirobakamamachi",
+   "lat": 35.594521,
+   "lon": 139.476757,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090038,
+   "registry": null,
+   "name_ja": "椙山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "三輪町",
+   "town_en": "Miwamachi",
+   "lat": 35.573175,
+   "lon": 139.500198,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090039,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "三輪町",
+   "town_en": "Miwamachi",
+   "lat": 35.573175,
+   "lon": 139.500198,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090040,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "木曽町",
+   "town_en": "Kisomachi",
+   "lat": 35.561334,
+   "lon": 139.429777,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090041,
+   "registry": null,
+   "name_ja": "札次神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小山ヶ丘三丁目",
+   "town_en": "Oyamagaoka 3",
+   "lat": 35.601541,
+   "lon": 139.373482,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090042,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小山町",
+   "town_en": "Oyamamachi",
+   "lat": 35.595652,
+   "lon": 139.377046,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090043,
+   "registry": null,
+   "name_ja": "高ヶ坂熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.543784,
+   "lon": 139.460313,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090044,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090045,
+   "registry": null,
+   "name_ja": "大六天社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090046,
+   "registry": null,
+   "name_ja": "正八幡社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090047,
+   "registry": null,
+   "name_ja": "山王社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090048,
+   "registry": null,
+   "name_ja": "子ノ神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090049,
+   "registry": null,
+   "name_ja": "江柄八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090050,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090051,
+   "registry": null,
+   "name_ja": "若宮八幡社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090052,
+   "registry": null,
+   "name_ja": "蔵王社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090053,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090054,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090055,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "図師町",
+   "town_en": "Zushimachi",
+   "lat": 35.587612,
+   "lon": 139.422778,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090056,
+   "registry": null,
+   "name_ja": "小山田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "下小山田町",
+   "town_en": "Shimoyamadamachi",
+   "lat": 35.597074,
+   "lon": 139.414532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090057,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "下小山田町",
+   "town_en": "Shimoyamadamachi",
+   "lat": 35.597074,
+   "lon": 139.414532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090058,
+   "registry": null,
+   "name_ja": "上根神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "下小山田町",
+   "town_en": "Shimoyamadamachi",
+   "lat": 35.597074,
+   "lon": 139.414532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090059,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "上小山田町",
+   "town_en": "Kamioyamadamachi",
+   "lat": 35.600225,
+   "lon": 139.396855,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090060,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "常盤町",
+   "town_en": "Tokiwamachi",
+   "lat": 35.58658,
+   "lon": 139.397736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090061,
+   "registry": null,
+   "name_ja": "山崎八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "山崎町",
+   "town_en": "Yamazakimachi",
+   "lat": 35.576189,
+   "lon": 139.435444,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090062,
+   "registry": null,
+   "name_ja": "淡嶋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "根岸二丁目",
+   "town_en": "Negishi 2",
+   "lat": 35.574945,
+   "lon": 139.413538,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090063,
+   "registry": null,
+   "name_ja": "町田市民ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "森野二丁目",
+   "town_en": "Morino 2",
+   "lat": 35.548247,
+   "lon": 139.440264,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090064,
+   "registry": null,
+   "name_ja": "中相原会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090065,
+   "registry": null,
+   "name_ja": "原町田二丁目中央商店街通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "原町田二丁目",
+   "town_en": "Haramachida 2",
+   "lat": 35.539387,
+   "lon": 139.453094,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090066,
+   "registry": null,
+   "name_ja": "芹ヶ谷公園 南入口",
+   "name_reading": null,
+   "name_en": "Serigaya Park",
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "原町田五丁目",
+   "town_en": "Haramachida 5",
+   "lat": 35.546667,
+   "lon": 139.453056,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q21653359"
+  },
+  {
+   "id": 132090067,
+   "registry": null,
+   "name_ja": "16号バイパス下公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090068,
+   "registry": null,
+   "name_ja": "永田屋倉庫前会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090069,
+   "registry": null,
+   "name_ja": "JR相原駅 東口広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090070,
+   "registry": null,
+   "name_ja": "境町会会館 広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090071,
+   "registry": null,
+   "name_ja": "相原中村なかよし公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090072,
+   "registry": null,
+   "name_ja": "武蔵岡グランド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "相原町",
+   "town_en": "Aiharamachi",
+   "lat": 35.612931,
+   "lon": 139.300727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090073,
+   "registry": null,
+   "name_ja": "真光寺スポーツ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "真光寺町",
+   "town_en": "Shinkojimachi",
+   "lat": 35.602663,
+   "lon": 139.458156,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090074,
+   "registry": null,
+   "name_ja": "金井スポーツ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "金井二丁目",
+   "town_en": "Kanai 2",
+   "lat": 35.574276,
+   "lon": 139.457951,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090075,
+   "registry": null,
+   "name_ja": "広袴公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "広袴三丁目",
+   "town_en": "Hirohakama 3",
+   "lat": 35.598007,
+   "lon": 139.473214,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090076,
+   "registry": null,
+   "name_ja": "能ヶ谷空と緑の森公園 ゆうばえ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "能ヶ谷四丁目",
+   "town_en": "Nogaya 4",
+   "lat": 35.586518,
+   "lon": 139.485645,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090077,
+   "registry": null,
+   "name_ja": "四ツ木橋児童公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "三輪町",
+   "town_en": "Miwamachi",
+   "lat": 35.573175,
+   "lon": 139.500198,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090078,
+   "registry": null,
+   "name_ja": "野津田公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "野津田町",
+   "town_en": "Nozutamachi",
+   "lat": 35.585111,
+   "lon": 139.445333,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090079,
+   "registry": null,
+   "name_ja": "町田市立大蔵小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "大蔵町",
+   "town_en": "Okuramachi",
+   "lat": 35.589,
+   "lon": 139.464543,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090080,
+   "registry": null,
+   "name_ja": "鶴川どんぐり児童公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "鶴川五丁目",
+   "town_en": "Tsurukawa 5",
+   "lat": 35.592872,
+   "lon": 139.468027,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090081,
+   "registry": null,
+   "name_ja": "真光寺3丁目会館広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "真光寺三丁目",
+   "town_en": "Shinkoji 3",
+   "lat": 35.598469,
+   "lon": 139.467239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090082,
+   "registry": null,
+   "name_ja": "鶴川中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "鶴川二丁目",
+   "town_en": "Tsurukawa 2",
+   "lat": 35.588185,
+   "lon": 139.473485,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090083,
+   "registry": null,
+   "name_ja": "富士見第2児童公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "鶴川四丁目",
+   "town_en": "Tsurukawa 4",
+   "lat": 35.594918,
+   "lon": 139.460924,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090084,
+   "registry": null,
+   "name_ja": "鶴川団地センター名店街 太陽の広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "鶴川六丁目",
+   "town_en": "Tsurukawa 6",
+   "lat": 35.591305,
+   "lon": 139.473141,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090085,
+   "registry": null,
+   "name_ja": "三輪緑山スポーツ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "三輪緑山三丁目",
+   "town_en": "Miwamidoriyama 3",
+   "lat": 35.574458,
+   "lon": 139.486834,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090086,
+   "registry": null,
+   "name_ja": "なかよし児童公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "鶴川二丁目",
+   "town_en": "Tsurukawa 2",
+   "lat": 35.588185,
+   "lon": 139.473485,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090087,
+   "registry": null,
+   "name_ja": "成瀬コミュニティセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090088,
+   "registry": null,
+   "name_ja": "芹ヶ谷ひだまり荘前 公園広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "高ヶ坂一丁目",
+   "town_en": "Kogasaka 1",
+   "lat": 35.546997,
+   "lon": 139.454584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090089,
+   "registry": null,
+   "name_ja": "鶴間公園 さわやか広場・にぎわい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "鶴間二丁目",
+   "town_en": "Tsuruma 2",
+   "lat": 35.508493,
+   "lon": 139.467527,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090090,
+   "registry": null,
+   "name_ja": "定方寺公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "金森五丁目",
+   "town_en": "Kanamori 5",
+   "lat": 35.520845,
+   "lon": 139.46082,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090091,
+   "registry": null,
+   "name_ja": "柳公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.519257,
+   "lon": 139.477363,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090092,
+   "registry": null,
+   "name_ja": "ガーデンセシア芝生広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "南町田五丁目",
+   "town_en": "Minamimachida 5",
+   "lat": 35.513564,
+   "lon": 139.472343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090093,
+   "registry": null,
+   "name_ja": "原クラブ広場（原スポーツ広場）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "南町田一丁目",
+   "town_en": "Minamimachida 1",
+   "lat": 35.520927,
+   "lon": 139.465207,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090094,
+   "registry": null,
+   "name_ja": "小川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小川三丁目",
+   "town_en": "Ogawa 3",
+   "lat": 35.526662,
+   "lon": 139.470736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090095,
+   "registry": null,
+   "name_ja": "圓成寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090096,
+   "registry": null,
+   "name_ja": "成瀬台公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.554837,
+   "lon": 139.477012,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090097,
+   "registry": null,
+   "name_ja": "高ヶ坂団地 テニスコート",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.543784,
+   "lon": 139.460313,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090098,
+   "registry": null,
+   "name_ja": "森野3丁目児童遊園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "森野三丁目",
+   "town_en": "Morino 3",
+   "lat": 35.552803,
+   "lon": 139.436791,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090099,
+   "registry": null,
+   "name_ja": "中町3丁目団地 中央集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "中町三丁目",
+   "town_en": "Nakamachi 3",
+   "lat": 35.550827,
+   "lon": 139.449682,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090100,
+   "registry": null,
+   "name_ja": "旭町地区会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "中町一丁目",
+   "town_en": "Nakamachi 1",
+   "lat": 35.548268,
+   "lon": 139.446242,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090101,
+   "registry": null,
+   "name_ja": "貝がら公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "本町田",
+   "town_en": "Hommachida",
+   "lat": 35.565707,
+   "lon": 139.443165,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090102,
+   "registry": null,
+   "name_ja": "新中町平和公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "中町三丁目",
+   "town_en": "Nakamachi 3",
+   "lat": 35.550827,
+   "lon": 139.449682,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090103,
+   "registry": null,
+   "name_ja": "金森2丁目児童遊園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "金森二丁目",
+   "town_en": "Kanamori 2",
+   "lat": 35.532836,
+   "lon": 139.458626,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090104,
+   "registry": null,
+   "name_ja": "鶴間熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090105,
+   "registry": null,
+   "name_ja": "3丁目こども広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "玉川学園三丁目",
+   "town_en": "Tamagawagakuen 3",
+   "lat": 35.562199,
+   "lon": 139.455938,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090106,
+   "registry": null,
+   "name_ja": "蜂谷戸公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小川三丁目",
+   "town_en": "Ogawa 3",
+   "lat": 35.526662,
+   "lon": 139.470736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090107,
+   "registry": null,
+   "name_ja": "忠生中央広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "忠生三丁目",
+   "town_en": "Tadao 3",
+   "lat": 35.57746,
+   "lon": 139.416817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090108,
+   "registry": null,
+   "name_ja": "淡嶋神社・根岸あわしま会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "根岸二丁目",
+   "town_en": "Negishi 2",
+   "lat": 35.574945,
+   "lon": 139.413538,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090109,
+   "registry": null,
+   "name_ja": "常盤町内会館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "常盤町",
+   "town_en": "Tokiwamachi",
+   "lat": 35.58658,
+   "lon": 139.397736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090110,
+   "registry": null,
+   "name_ja": "熊野神社・図師町内会館横",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "図師町",
+   "town_en": "Zushimachi",
+   "lat": 35.587612,
+   "lon": 139.422778,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090111,
+   "registry": null,
+   "name_ja": "薬師池公園西園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "本町田",
+   "town_en": "Hommachida",
+   "lat": 35.565707,
+   "lon": 139.443165,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090112,
+   "registry": null,
+   "name_ja": "小山田会館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "下小山田町",
+   "town_en": "Shimoyamadamachi",
+   "lat": 35.597074,
+   "lon": 139.414532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090113,
+   "registry": null,
+   "name_ja": "下小山田山王林公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "下小山田町",
+   "town_en": "Shimoyamadamachi",
+   "lat": 35.597074,
+   "lon": 139.414532,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090114,
+   "registry": null,
+   "name_ja": "かぶと塚公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "忠生三丁目",
+   "town_en": "Tadao 3",
+   "lat": 35.57746,
+   "lon": 139.416817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090115,
+   "registry": null,
+   "name_ja": "小山田桜台団地センター広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.590207,
+   "lon": 139.402822,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090116,
+   "registry": null,
+   "name_ja": "上宿ふれあい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090117,
+   "registry": null,
+   "name_ja": "木曽観音堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090118,
+   "registry": null,
+   "name_ja": "忠生第三小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090119,
+   "registry": null,
+   "name_ja": "木曽富士見公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090120,
+   "registry": null,
+   "name_ja": "木曽団地 グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090121,
+   "registry": null,
+   "name_ja": "JA忠生支店 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 132090122,
+   "registry": null,
+   "name_ja": "小山なかよしスポーツ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小山町",
+   "town_en": "Oyamamachi",
+   "lat": 35.595652,
+   "lon": 139.377046,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090123,
+   "registry": null,
+   "name_ja": "下馬場広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小山町",
+   "town_en": "Oyamamachi",
+   "lat": 35.595652,
+   "lon": 139.377046,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090124,
+   "registry": null,
+   "name_ja": "田端ふれあい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": "小山町",
+   "town_en": "Oyamamachi",
+   "lat": 35.595652,
+   "lon": 139.377046,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132090125,
+   "registry": null,
+   "name_ja": "アパガーデンパレス多摩境",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -658,17 +2290,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SATSUN:7:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -679,6 +2311,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57777",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -699,19 +2341,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "WD:7:4:4:0:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -720,6 +2362,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57777",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tamagawagakuen-minamiotani/2776/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -781,19 +2433,29 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -802,6 +2464,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -822,19 +2494,19 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
      "month": 7,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -843,6 +2515,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57777",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -863,19 +2545,29 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "SAT:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
      "month": 7,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
      "checked_on": "2026-12-25"
     }
    ],
@@ -884,6 +2576,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/3317/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -904,19 +2606,29 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": "M:7",
+   "rule": "SATSUN:7:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-26",
      "month": 7,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -925,6 +2637,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1027,17 +2749,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "WD:8:1:5:-1:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1048,6 +2770,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57878",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tamagawagakuen-minamiotani/2776/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1068,19 +2800,29 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "summer_night",
-   "rule": null,
+   "rule": "SATSUN:8:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
      "checked_on": "2026-12-25"
     }
    ],
@@ -1089,6 +2831,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/takagasaka-naruse/3291/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1150,17 +2902,27 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:8",
+   "rule": "SAT:8:4",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
      "month": 8,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1171,6 +2933,16 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/3306/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/2790/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1673,6 +3445,641 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/八幡神社_(町田市)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090030,
+   "place": 132090030,
+   "name_ja": "住吉神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090031,
+   "place": 132090031,
+   "name_ja": "南大谷天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090032,
+   "place": 132090008,
+   "name_ja": "小野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090033,
+   "place": 132090032,
+   "name_ja": "能ヶ谷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-17",
+     "end": "2027-09-17",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090034,
+   "place": 132090033,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090035,
+   "place": 132090034,
+   "name_ja": "春日神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-01",
+     "end": "2027-09-01",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090036,
+   "place": 132090035,
+   "name_ja": "野津田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:8:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090037,
+   "place": 132090036,
+   "name_ja": "飯守神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090038,
+   "place": 132090037,
+   "name_ja": "神明神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090039,
+   "place": 132090038,
+   "name_ja": "椙山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090040,
+   "place": 132090039,
+   "name_ja": "三輪町熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090041,
+   "place": 132090040,
+   "name_ja": "八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090042,
+   "place": 132090041,
+   "name_ja": "札次神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-27",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090043,
+   "place": 132090042,
+   "name_ja": "日枝神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090044,
+   "place": 132090043,
+   "name_ja": "高ヶ坂熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
    "rule": "F:9:15",
    "every_years": 1,
    "basis": "independent_list",
@@ -1692,8 +4099,4780 @@
    "past": [],
    "sources": [
     {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/八幡神社_(町田市)",
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090045,
+   "place": 132090003,
+   "name_ja": "成瀬杉山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090046,
+   "place": 132090044,
+   "name_ja": "鶴間熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090047,
+   "place": 132090045,
+   "name_ja": "大六天社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-02",
+     "end": "2027-09-02",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090048,
+   "place": 132090046,
+   "name_ja": "正八幡社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-21",
+     "end": "2027-04-21",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090049,
+   "place": 132090047,
+   "name_ja": "山王社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090050,
+   "place": 132090048,
+   "name_ja": "子ノ神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090051,
+   "place": 132090049,
+   "name_ja": "江柄八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090052,
+   "place": 132090050,
+   "name_ja": "相原町熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090053,
+   "place": 132090051,
+   "name_ja": "若宮八幡社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090054,
+   "place": 132090052,
+   "name_ja": "蔵王社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090055,
+   "place": 132090053,
+   "name_ja": "諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090056,
+   "place": 132090054,
+   "name_ja": "八雲神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "WD:8:1:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-08-01",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090057,
+   "place": 132090055,
+   "name_ja": "図師熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090058,
+   "place": 132090056,
+   "name_ja": "小山田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090059,
+   "place": 132090057,
+   "name_ja": "白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090060,
+   "place": 132090058,
+   "name_ja": "上根神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090061,
+   "place": 132090059,
+   "name_ja": "上小山田神明神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-19",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090062,
+   "place": 132090060,
+   "name_ja": "常盤日枝神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090063,
+   "place": 132090061,
+   "name_ja": "山崎八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090064,
+   "place": 132090062,
+   "name_ja": "淡嶋神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090065,
+   "place": 132090063,
+   "name_ja": "町田市郷土芸能まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-machida.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090066,
+   "place": 132090064,
+   "name_ja": "三社神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090067,
+   "place": 132090017,
+   "name_ja": "原町田六丁目 酉の市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-07",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/3306/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/2790/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090068,
+   "place": 132090065,
+   "name_ja": "原町田二丁目町内会 納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/3306/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/2790/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090069,
+   "place": 132090007,
+   "name_ja": "原町田六丁目町内会六生会 納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/3306/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/2790/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090070,
+   "place": 132090025,
+   "name_ja": "原町田一丁目町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/3306/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/2790/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090071,
+   "place": 132090066,
+   "name_ja": "原町田四丁目第二町会 納涼縁日大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-22",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/3306/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaiichi/2790/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090072,
+   "place": 132090053,
+   "name_ja": "丸山町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "S:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090073,
+   "place": 132090067,
+   "name_ja": "相原元橋町会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090074,
+   "place": 132090068,
+   "name_ja": "坂下町会 町内祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090075,
+   "place": 132090069,
+   "name_ja": "相原町陽田町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090076,
+   "place": 132090070,
+   "name_ja": "相原町境町会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090077,
+   "place": 132090071,
+   "name_ja": "相原中村町内会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090078,
+   "place": 132090072,
+   "name_ja": "都営武蔵岡自治会 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-10",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090079,
+   "place": 132090053,
+   "name_ja": "丸山団地自治会 ふれあい団地まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/3319/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/saihara/2770/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090080,
+   "place": 132090073,
+   "name_ja": "真光寺町内会 真光寺盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090081,
+   "place": 132090074,
+   "name_ja": "金井町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090082,
+   "place": 132090075,
+   "name_ja": "広袴町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090083,
+   "place": 132090076,
+   "name_ja": "能ヶ谷町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090084,
+   "place": 132090077,
+   "name_ja": "下三輪睦会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090085,
+   "place": 132090078,
+   "name_ja": "野津田町内会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090086,
+   "place": 132090079,
+   "name_ja": "大蔵町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090087,
+   "place": 132090080,
+   "name_ja": "鶴川5丁目町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090088,
+   "place": 132090081,
+   "name_ja": "真光寺3丁目町内会 夕涼み会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090089,
+   "place": 132090082,
+   "name_ja": "鶴川二丁目町会 花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090090,
+   "place": 132090083,
+   "name_ja": "鶴川四丁目富士見会 ふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090091,
+   "place": 132090084,
+   "name_ja": "鶴川団地秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090092,
+   "place": 132090085,
+   "name_ja": "みどりやま祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090093,
+   "place": 132090086,
+   "name_ja": "鶴川二丁目町会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/3289/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tsurukawa/2803/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090094,
+   "place": 132090043,
+   "name_ja": "高ヶ坂第一町内会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/takagasaka-naruse/3291/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090095,
+   "place": 132090087,
+   "name_ja": "成瀬コミュニティセンターまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/takagasaka-naruse/3291/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090096,
+   "place": 132090088,
+   "name_ja": "芹ヶ谷ひだまり荘 秋の集い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/takagasaka-naruse/3291/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090097,
+   "place": 132090089,
+   "name_ja": "なんまち祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SATSUN:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-07",
+     "alternative_end": "2027-08-08",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090098,
+   "place": 132090090,
+   "name_ja": "西田町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090099,
+   "place": 132090091,
+   "name_ja": "南つくし野自治会 納涼大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090100,
+   "place": 132090092,
+   "name_ja": "ガーデンセシア自治会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090101,
+   "place": 132090093,
+   "name_ja": "原町内会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090102,
+   "place": 132090094,
+   "name_ja": "小川富士見台自治会 お祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090103,
+   "place": 132090095,
+   "name_ja": "鶴間町内会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/machida",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090104,
+   "place": 132090096,
+   "name_ja": "なるせだいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/machida",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090105,
+   "place": 132090097,
+   "name_ja": "高ヶ坂団地まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090106,
+   "place": 132090098,
+   "name_ja": "森野三丁目自治会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "S:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090107,
+   "place": 132090099,
+   "name_ja": "中町3丁目町内会 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57878",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090108,
+   "place": 132090099,
+   "name_ja": "中町3丁目町内会 ご礼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090109,
+   "place": 132090100,
+   "name_ja": "旭町中央町内会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090110,
+   "place": 132090101,
+   "name_ja": "公社本町田住宅自治会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090111,
+   "place": 132090102,
+   "name_ja": "新中町町内会 納涼盆踊大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57777",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/machidadaini/2809/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090112,
+   "place": 132090103,
+   "name_ja": "金森2丁目盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090113,
+   "place": 132090104,
+   "name_ja": "町谷原町内会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090114,
+   "place": 132090105,
+   "name_ja": "玉川学園3丁目 七夕盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090115,
+   "place": 132090106,
+   "name_ja": "小川自治会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/3304/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/minami/2795/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090116,
+   "place": 132090107,
+   "name_ja": "忠生中央町内会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090117,
+   "place": 132090029,
+   "name_ja": "矢部町町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090118,
+   "place": 132090108,
+   "name_ja": "根岸町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090119,
+   "place": 132090109,
+   "name_ja": "常盤町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090120,
+   "place": 132090110,
+   "name_ja": "図師町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090121,
+   "place": 132090111,
+   "name_ja": "七国苑自治会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-24",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090122,
+   "place": 132090112,
+   "name_ja": "下小山田町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090123,
+   "place": 132090113,
+   "name_ja": "清住平自治会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090124,
+   "place": 132090114,
+   "name_ja": "忠生忠霊地区自治会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/2792/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090125,
+   "place": 132090115,
+   "name_ja": "小山田桜台団地祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/tadao/3295/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yoshidaben",
+     "url": "https://yoshidaben.jp/bonodori.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090126,
+   "place": 132090116,
+   "name_ja": "木曽上宿町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090127,
+   "place": 132090117,
+   "name_ja": "木曽中央町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090128,
+   "place": 132090118,
+   "name_ja": "木曽町中原自治会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090129,
+   "place": 132090119,
+   "name_ja": "木曽3町内会・自治会合同 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090130,
+   "place": 132090040,
+   "name_ja": "木曽境川自治会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:12",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-12",
+     "end": "2026-08-12",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-12",
+     "end": "2027-08-12",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090131,
+   "place": 132090120,
+   "name_ja": "木曽団地自治会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090132,
+   "place": 132090121,
+   "name_ja": "JA忠生支店女性部 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-21",
+     "end": "2026-08-21",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/3286/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/kiso/2806/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090133,
+   "place": 132090122,
+   "name_ja": "小山町三町内会合同 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57878",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "machida-shiren",
+     "url": "https://machida-shiren.com/oyama/2774/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090134,
+   "place": 132090123,
+   "name_ja": "下馬場・上馬場町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/machida",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090135,
+   "place": 132090124,
+   "name_ja": "田端町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/machida",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132090136,
+   "place": 132090125,
+   "name_ja": "アパガーデンパレス多摩境自治会 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "自治会 納涼祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "machidalovefami",
+     "url": "https://machidalovefami.jp/archives/57878",
      "checked_on": "2026-12-25"
     }
    ]

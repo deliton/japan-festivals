@@ -76,5 +76,38 @@
   "newest_year": 2026,
   "index": "https://matsuri.koganei-kanko.jp/event/1",
   "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13210-007",
+  "url": "https://odottar.com/area/tokyo/koganei",
+  "source": "odottar",
+  "events": [
+   132100012,
+   132100013,
+   132100014
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://odottar.com/area/tokyo/koganei",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13210-008",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+  "source": "iwanee",
+  "events": [
+   132100006,
+   132100007,
+   132100008,
+   132100009,
+   132100010,
+   132100011
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+  "checked_on": "2026-12-25"
  }
 ]

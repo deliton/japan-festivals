@@ -101,6 +101,159 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q43594496"
+  },
+  {
+   "id": 132110007,
+   "registry": null,
+   "name_ja": "小平駅前稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "美園町一丁目",
+   "town_en": "Misonocho 1",
+   "lat": 35.736051,
+   "lon": 139.488524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110008,
+   "registry": null,
+   "name_ja": "武蔵野神社",
+   "name_reading": "むさしのじんじゃ",
+   "name_en": "Musashino Shrine",
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "花小金井八丁目",
+   "town_en": "Hanakoganei 8",
+   "lat": 35.731556,
+   "lon": 139.505056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q125874183"
+  },
+  {
+   "id": 132110009,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "上水南町一丁目",
+   "town_en": "Josuiminamicho 1",
+   "lat": 35.713715,
+   "lon": 139.482747,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110010,
+   "registry": null,
+   "name_ja": "あかしあ通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "小川東町",
+   "town_en": "Ogawa Higashicho",
+   "lat": 35.734862,
+   "lon": 139.477858,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110011,
+   "registry": null,
+   "name_ja": "小平団地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "喜平町三丁目",
+   "town_en": "Kiheicho 3",
+   "lat": 35.719768,
+   "lon": 139.490209,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110012,
+   "registry": null,
+   "name_ja": "花小金井駅北口ロータリー",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.729468,
+   "lon": 139.51188,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110013,
+   "registry": null,
+   "name_ja": "花小金井南市民広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.722068,
+   "lon": 139.516115,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110014,
+   "registry": null,
+   "name_ja": "陸上自衛隊 小平駐屯地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": "喜平町二丁目",
+   "town_en": "Kiheicho 2",
+   "lat": 35.719315,
+   "lon": 139.484137,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132110015,
+   "registry": null,
+   "name_ja": "小平グリーンロード",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -120,7 +273,7 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:9:19",
+   "rule": "NS:9:19",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -141,6 +294,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/熊野宮_(小平市)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
      "checked_on": "2026-12-25"
     }
    ]
@@ -346,6 +504,421 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/小平神明宮",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110007,
+   "place": 132110006,
+   "name_ja": "小平神明宮 八雲祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八雲祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:4:28:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-28",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110008,
+   "place": 132110007,
+   "name_ja": "小平駅前稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110009,
+   "place": 132110008,
+   "name_ja": "武蔵野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110010,
+   "place": 132110009,
+   "name_ja": "上水南町稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110011,
+   "place": 132110010,
+   "name_ja": "小平市民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/kodaira",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110012,
+   "place": 132110011,
+   "name_ja": "小平団地夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SATSUN:8:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110013,
+   "place": 132110012,
+   "name_ja": "花小金井夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110014,
+   "place": 132110013,
+   "name_ja": "花南地区 納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110015,
+   "place": 132110014,
+   "name_ja": "小平駐屯地 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132110016,
+   "place": 132110015,
+   "name_ja": "小平グリーンロード灯りまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "灯りまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
      "checked_on": "2026-12-25"
     }
    ]

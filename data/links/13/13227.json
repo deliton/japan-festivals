@@ -28,6 +28,21 @@
  },
  {
   "id": "13227-003",
+  "url": "https://local-media.heteml.net/archives/68273",
+  "source": "localog",
+  "events": [
+   132270007,
+   132270015,
+   132270016
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/68273",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13227-004",
   "url": "https://www.city.hamura.tokyo.jp/prsite/0000020180.html",
   "source": "hamura-city",
   "events": [
@@ -40,7 +55,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13227-004",
+  "id": "13227-005",
   "url": "https://www.gotokyo.org/jp/spot/ev116/index.html",
   "source": "go-tokyo",
   "events": [
@@ -53,7 +68,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13227-005",
+  "id": "13227-006",
   "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
   "source": "go-tokyo",
   "events": [
@@ -63,6 +78,27 @@
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13227-007",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+  "source": "iwanee",
+  "events": [
+   132270006,
+   132270007,
+   132270008,
+   132270009,
+   132270010,
+   132270011,
+   132270012,
+   132270013,
+   132270014
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
   "checked_on": "2026-12-25"
  }
 ]

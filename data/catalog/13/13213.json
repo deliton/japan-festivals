@@ -179,11 +179,11 @@
    "kind": "shrine",
    "municipality": "13213",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": 35.763666,
-   "lon": 139.446629,
-   "precision": "town_group",
+   "town_ja": "多摩湖町三丁目",
+   "town_en": "Tamakocho 3",
+   "lat": 35.763822,
+   "lon": 139.443035,
+   "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
   },
@@ -234,6 +234,57 @@
    "town_en": "Meguritacho 3",
    "lat": 35.758191,
    "lon": 139.446056,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132130026,
+   "registry": null,
+   "name_ja": "野際神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13213",
+   "address_ja": null,
+   "town_ja": "久米川町三丁目",
+   "town_en": "Kumegawacho 3",
+   "lat": 35.763904,
+   "lon": 139.475685,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132130027,
+   "registry": null,
+   "name_ja": "東村山市役所 第2駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13213",
+   "address_ja": null,
+   "town_ja": "本町一丁目",
+   "town_en": "Honcho 1",
+   "lat": 35.75492,
+   "lon": 139.467196,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132130028,
+   "registry": null,
+   "name_ja": "久米川駅北口駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13213",
+   "address_ja": null,
+   "town_ja": "栄町二丁目",
+   "town_en": "Sakaecho 2",
+   "lat": 35.74883,
+   "lon": 139.470588,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -595,6 +646,16 @@
      "source": "higashimurayama-city",
      "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/nenkan-event.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -767,7 +828,7 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "M:9",
+   "rule": "SATSUN:9:1",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
@@ -784,10 +845,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
      "month": 9,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -798,6 +859,11 @@
     {
      "source": "higashimurayama-city",
      "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/nenkan-event.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
      "checked_on": "2026-12-25"
     }
    ]
@@ -951,6 +1017,175 @@
     {
      "source": "higashimurayama-city",
      "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/nenkan-event.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132130028,
+   "place": 132130026,
+   "name_ja": "野際神社夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:7:15",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132130029,
+   "place": 132130027,
+   "name_ja": "くめくめ盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132130030,
+   "place": 132130028,
+   "name_ja": "久米川駅前くめらくの夏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "town-t",
+     "url": "https://town-t.com/?p=8905",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132130031,
+   "place": 132130018,
+   "name_ja": "多摩湖町氷川神社 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/higashimurayama",
      "checked_on": "2026-12-25"
     }
    ]

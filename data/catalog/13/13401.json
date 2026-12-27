@@ -118,6 +118,74 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 134010009,
+   "registry": null,
+   "name_ja": "大賀郷小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": "大賀郷",
+   "town_en": "Okago",
+   "lat": 33.120906,
+   "lon": 139.766238,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 134010010,
+   "registry": null,
+   "name_ja": "三根小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": "三根",
+   "town_en": "Mitsune",
+   "lat": 33.125654,
+   "lon": 139.798431,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 134010011,
+   "registry": null,
+   "name_ja": "樫立公民館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": "樫立",
+   "town_en": "Kashitate",
+   "lat": 33.080043,
+   "lon": 139.791536,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 134010012,
+   "registry": null,
+   "name_ja": "中之郷運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13401",
+   "address_ja": null,
+   "town_ja": "中之郷",
+   "town_en": "Nakanogo",
+   "lat": 33.069482,
+   "lon": 139.818506,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -460,6 +528,170 @@
     {
      "source": "hachijo-tourism",
      "url": "https://www.hachijo.gr.jp/blogs/hachijosai2024/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010009,
+   "place": 134010009,
+   "name_ja": "大賀郷盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hachijo-tourism",
+     "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010010,
+   "place": 134010010,
+   "name_ja": "三根盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hachijo-tourism",
+     "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010011,
+   "place": 134010011,
+   "name_ja": "樫立盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hachijo-tourism",
+     "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 134010012,
+   "place": 134010012,
+   "name_ja": "中之郷盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hachijo-tourism",
+     "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026",
      "checked_on": "2026-12-25"
     }
    ]

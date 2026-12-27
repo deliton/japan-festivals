@@ -1,6 +1,48 @@
 [
  {
   "id": "13221-001",
+  "url": "https://odottar.com/area/tokyo/kiyose",
+  "source": "odottar",
+  "events": [
+   132210009
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://odottar.com/area/tokyo/kiyose",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13221-002",
+  "url": "https://tama-date.com/tama-summerfes-2026/",
+  "source": "tama-date",
+  "events": [
+   132210014
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://tama-date.com/tama-summerfes-2026/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13221-003",
+  "url": "https://town-t.com/?p=8905",
+  "source": "town-t",
+  "events": [
+   132210010,
+   132210011,
+   132210012,
+   132210013
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://town-t.com/?p=8905",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13221-004",
   "url": "https://www.city.kiyose.lg.jp/bunkasportskankou/shiminkyoudou/1009418/1016431.html",
   "source": "kiyose-city",
   "events": [
@@ -10,6 +52,26 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13221-005",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+  "source": "iwanee",
+  "events": [
+   132210002,
+   132210003,
+   132210004,
+   132210005,
+   132210006,
+   132210007,
+   132210008,
+   132210010
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
   "checked_on": "2026-12-25"
  }
 ]

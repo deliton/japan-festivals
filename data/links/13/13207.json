@@ -1,6 +1,48 @@
 [
  {
   "id": "13207-001",
+  "url": "https://akishima-kanko.org/spot/%E6%98%AD%E5%B3%B6%E3%81%AE%E5%B9%B4%E9%96%93%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+  "source": "akishima-tourism",
+  "events": [
+   132070007,
+   132070011,
+   132070012,
+   132070013
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://akishima-kanko.org/spot/%E6%98%AD%E5%B3%B6%E3%81%AE%E5%B9%B4%E9%96%93%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13207-002",
+  "url": "https://iine-akishima.net/haitsumatsuri_20260716/",
+  "source": "iine-akishima",
+  "events": [
+   132070014
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://iine-akishima.net/haitsumatsuri_20260716/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13207-003",
+  "url": "https://iine-tachikawa.net/topics/event/160865/",
+  "source": "iine-tachikawa",
+  "events": [
+   132070013
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://iine-tachikawa.net/topics/event/160865/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13207-004",
   "url": "https://ja.wikipedia.org/wiki/拝島大師",
   "source": "wikipedia",
   "events": [
@@ -10,6 +52,48 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://ja.wikipedia.org/wiki/拝島大師",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13207-005",
+  "url": "https://local-media.heteml.net/archives/63611",
+  "source": "localog",
+  "events": [
+   132070003,
+   132070008,
+   132070011,
+   132070012,
+   132070013,
+   132070015,
+   132070016
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://local-media.heteml.net/archives/63611",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13207-006",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-tachikawa.htm",
+  "source": "iwanee",
+  "events": [
+   132070002,
+   132070003,
+   132070004,
+   132070005,
+   132070006,
+   132070007,
+   132070008,
+   132070009,
+   132070010,
+   132070011,
+   132070012
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-tachikawa.htm",
   "checked_on": "2026-12-25"
  }
 ]

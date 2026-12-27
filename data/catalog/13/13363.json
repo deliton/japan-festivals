@@ -50,6 +50,74 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q130689009"
+  },
+  {
+   "id": 133630005,
+   "registry": null,
+   "name_ja": "若郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13363",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133630006,
+   "registry": null,
+   "name_ja": "新島港船客待合所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13363",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133630007,
+   "registry": null,
+   "name_ja": "観音様",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13363",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133630008,
+   "registry": null,
+   "name_ja": "式根島港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13363",
+   "address_ja": null,
+   "town_ja": "式根島",
+   "town_en": "Shikinejima",
+   "lat": 34.326527,
+   "lon": 139.213502,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -182,6 +250,170 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/泊神社_(新島村)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133630004,
+   "place": 133630005,
+   "name_ja": "若郷の大踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133630005,
+   "place": 133630006,
+   "name_ja": "島民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu/event/niijima/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133630006,
+   "place": 133630007,
+   "name_ja": "新島 観音様まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu/event/niijima/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133630007,
+   "place": 133630008,
+   "name_ja": "式根島 花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu/event/shikinejima/",
      "checked_on": "2026-12-25"
     }
    ]

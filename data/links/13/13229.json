@@ -28,6 +28,32 @@
  },
  {
   "id": "13229-003",
+  "url": "https://odottar.com/area/tokyo/nishitokyo",
+  "source": "odottar",
+  "events": [
+   132290015
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://odottar.com/area/tokyo/nishitokyo",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13229-004",
+  "url": "https://splash-go.jp/contents/27832",
+  "source": "splash-go",
+  "events": [
+   132290010
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://splash-go.jp/contents/27832",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13229-005",
   "url": "https://www.city.nishitokyo.lg.jp/enjoy/bunkasai/matsuri/23_nishitokyoshiminmatsuri.html",
   "source": "nishitokyo-city",
   "events": [
@@ -37,6 +63,40 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13229-006",
+  "url": "https://www.city.nishitokyo.lg.jp/kurasi/sangyou/syouten/syotengai_s_ivent/2025natsuibento.html",
+  "source": "nishitokyo-city",
+  "events": [
+   132290011,
+   132290012,
+   132290013,
+   132290014,
+   132290016
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.nishitokyo.lg.jp/kurasi/sangyou/syouten/syotengai_s_ivent/2025natsuibento.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13229-007",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+  "source": "iwanee",
+  "events": [
+   132290005,
+   132290006,
+   132290007,
+   132290008,
+   132290009
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
   "checked_on": "2026-12-25"
  }
 ]

@@ -135,6 +135,142 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q131274505"
+  },
+  {
+   "id": 133610011,
+   "registry": null,
+   "name_ja": "消防クダッチ分団詰所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "波浮港",
+   "town_en": "Habuminato",
+   "lat": 34.698879,
+   "lon": 139.443657,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610012,
+   "registry": null,
+   "name_ja": "波浮港漁協前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "波浮港",
+   "town_en": "Habuminato",
+   "lat": 34.698879,
+   "lon": 139.443657,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610013,
+   "registry": null,
+   "name_ja": "旧泉津公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "泉津",
+   "town_en": "Senzu",
+   "lat": 34.757132,
+   "lon": 139.420008,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610014,
+   "registry": null,
+   "name_ja": "差木地公民館 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "差木地",
+   "town_en": "Sashikiji",
+   "lat": 34.706625,
+   "lon": 139.421194,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610015,
+   "registry": null,
+   "name_ja": "元町港 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "元町",
+   "town_en": "Motomachi",
+   "lat": 34.760865,
+   "lon": 139.372436,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610016,
+   "registry": null,
+   "name_ja": "岡田港 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "岡田",
+   "town_en": "Okata",
+   "lat": 34.778143,
+   "lon": 139.387092,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610017,
+   "registry": null,
+   "name_ja": "野増会館 広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "野増",
+   "town_en": "Nomashi",
+   "lat": 34.716898,
+   "lon": 139.377229,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 133610018,
+   "registry": null,
+   "name_ja": "北の山公民館 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13361",
+   "address_ja": null,
+   "town_ja": "元町",
+   "town_en": "Motomachi",
+   "lat": 34.760865,
+   "lon": 139.372436,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -492,6 +628,334 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/八幡神社_(大島町)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610010,
+   "place": 133610011,
+   "name_ja": "クダッチ 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610011,
+   "place": 133610012,
+   "name_ja": "波浮 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610012,
+   "place": 133610013,
+   "name_ja": "泉津 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610013,
+   "place": 133610014,
+   "name_ja": "差木地 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610014,
+   "place": 133610015,
+   "name_ja": "元町 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610015,
+   "place": 133610016,
+   "name_ja": "岡田 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610016,
+   "place": 133610017,
+   "name_ja": "野増 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133610017,
+   "place": 133610018,
+   "name_ja": "北の山 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu-tour/blog/izu-islands-summer-event/",
      "checked_on": "2026-12-25"
     }
    ]

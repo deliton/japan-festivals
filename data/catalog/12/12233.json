@@ -433,17 +433,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "F:4:5",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"

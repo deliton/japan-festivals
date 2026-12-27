@@ -88,18 +88,18 @@
   {
    "id": 332020007,
    "registry": null,
-   "name_ja": "由加山蓮台寺",
+   "name_ja": "由加神社本宮",
    "name_reading": null,
    "name_en": null,
    "kind": "temple",
    "municipality": "33202",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "児島由加",
+   "town_en": "Kojima Yuga",
+   "lat": 34.505595,
+   "lon": 133.856441,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -1394,24 +1394,24 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.okayama-kanko.jp/event/detail_12818.html",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "setsubun",
-   "rule": "M:2",
+   "rule": "SETSU",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
      "month": 2,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1422,6 +1422,11 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_3_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/detail_12818.html",
      "checked_on": "2026-12-25"
     }
    ]

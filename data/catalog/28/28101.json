@@ -957,20 +957,20 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "danjiri",
-   "rule": "W:5:4",
+   "rule": "F:5:4",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-05-22",
-     "end": "2027-05-23",
+     "start": "2027-05-04",
+     "end": "2027-05-04",
      "month": 5,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -978,12 +978,12 @@
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301003.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-higashinada.htm",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },

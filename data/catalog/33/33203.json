@@ -292,19 +292,19 @@
   {
    "id": 332030020,
    "registry": null,
-   "name_ja": "総社",
+   "name_ja": "美作総社宮",
    "name_reading": null,
-   "name_en": null,
+   "name_en": "Sōja Shrine",
    "kind": "shrine",
    "municipality": "33203",
    "address_ja": null,
    "town_ja": "総社",
    "town_en": "Soja",
-   "lat": 35.076039,
-   "lon": 133.989406,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
+   "lat": 35.074083,
+   "lon": 133.994297,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11608754"
   },
   {
    "id": 332030021,
@@ -1190,7 +1190,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "general",
+   "motif": "mikoshi",
    "rule": "F:10:8",
    "every_years": 1,
    "basis": "independent_list",
@@ -1313,7 +1313,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "general",
+   "motif": "mikoshi",
    "rule": "F:10:16",
    "every_years": 1,
    "basis": "independent_list",
@@ -1395,7 +1395,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "general",
+   "motif": "mikoshi",
    "rule": "F:10:17",
    "every_years": 1,
    "basis": "independent_list",
@@ -1506,7 +1506,7 @@
   {
    "id": 332030024,
    "place": 332030020,
-   "name_ja": "総社 秋季例祭",
+   "name_ja": "美作総社宮 秋季例祭",
    "name_reading": null,
    "name_en": null,
    "title_ja": "秋季例祭",
@@ -1540,6 +1540,11 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2249,7 +2254,7 @@
   {
    "id": 332030042,
    "place": 332030020,
-   "name_ja": "総社 春季例祭",
+   "name_ja": "美作総社宮 春季例祭",
    "name_reading": null,
    "name_en": null,
    "title_ja": "春季例祭",
@@ -2283,6 +2288,11 @@
     {
      "source": "okayama-jinjacho",
      "url": "https://www.okayama-jinjacho.or.jp/life/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2693,88 +2703,6 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/高野神社_(津山市二宮)",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 332030053,
-   "place": 332030032,
-   "name_ja": "美作総社宮 春季例祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "春季例祭",
-   "title_en": "Spring Annual Festival",
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:4:10",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-04-10",
-     "end": "2027-04-10",
-     "month": 4,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
-     "checked_on": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "id": 332030054,
-   "place": 332030032,
-   "name_ja": "美作総社宮 秋季例祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "秋季例祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "S:10:2",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-10",
-     "end": "2027-10-10",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-25"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/美作総社宮",
      "checked_on": "2026-12-25"
     }
    ]

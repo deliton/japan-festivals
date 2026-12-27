@@ -290,16 +290,16 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": null,
+   "rule": "M:11",
    "every_years": 1,
    "basis": "last_known_date",
-   "stability": "single_year",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
      "start": null,
      "end": null,
-     "month": null,
+     "month": 11,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -308,6 +308,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_13323.html",
+     "checked_on": "2026-12-27"
+    },
     {
      "source": "chiba-tourism",
      "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d062_file.pdf",

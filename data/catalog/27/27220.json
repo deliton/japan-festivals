@@ -2676,12 +2676,62 @@
     {
      "year": 2026,
      "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-14",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-21",
+     "end": "2026-11-23",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-28",
      "end": "2026-11-29",
      "month": 11,
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "year": 2027,
@@ -2699,7 +2749,7 @@
     {
      "source": "minoh-city",
      "url": "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/p02-03_momijimaturi.txt",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },

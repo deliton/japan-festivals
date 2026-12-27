@@ -341,7 +341,7 @@
    "category": "community",
    "scale": "regional",
    "motif": "lantern",
-   "rule": "F:7:12:7",
+   "rule": "F:7:12",
    "every_years": 1,
    "basis": "two_sources",
    "stability": "matched_recent_year",
@@ -357,8 +357,28 @@
      "checked_on": "2026-12-26"
     },
     {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
      "year": 2027,
      "start": "2027-07-12",
+     "end": "2027-07-12",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-18",
      "end": "2027-07-18",
      "month": 7,
      "state": "expected",

@@ -1143,17 +1143,17 @@
    "category": "temple",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "F:1:28",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1170,6 +1170,16 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/takeyama-hatufudo.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-kanko",
+     "url": "https://yokosuka-kanko.com/events/events-22700/",
      "checked_on": "2026-12-25"
     },
     {
@@ -1562,7 +1572,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-07-27",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "yokosuka-city",
@@ -1572,6 +1588,16 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/八幡神社_(横須賀市鴨居)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-jinjacho",
+     "url": "https://www.kanagawa-jinja.or.jp/shrine/1205111-000/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://yokosuka-diy.com/2024/08/01/%E9%B4%A8%E5%B1%85%E7%A5%9E%E7%A4%BE%E7%A5%AD%E7%A4%BC/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1591,7 +1617,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "F:9:15",
    "every_years": 1,
    "basis": "ward_office",
@@ -1808,6 +1834,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/叶神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-tourism",
+     "url": "https://www.cocoyoko.net/event/post-282.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3046,12 +3077,12 @@
    "scale": "neighbourhood",
    "motif": "general",
    "rule": "M:11",
-   "every_years": 1,
+   "every_years": 2,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
-     "year": 2027,
+     "year": 2028,
      "start": null,
      "end": null,
      "month": 11,
@@ -3077,6 +3108,11 @@
     {
      "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/09/minzokugeinoujouhou202510-12.pdf",
      "checked_on": "2026-12-25"
     }
    ]

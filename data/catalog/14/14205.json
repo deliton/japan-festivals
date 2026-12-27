@@ -1526,15 +1526,15 @@
    "motif": "fire",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1545,6 +1545,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/12/minzokugeinoujouhou202701-03.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2497,34 +2502,45 @@
    "title_ja": "例大祭",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.kodamajinja.or.jp/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:7:24",
+   "rule": "F:5:2",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-07-24",
-     "end": "2027-07-24",
-     "month": 7,
+     "start": "2027-05-02",
+     "end": "2027-05-02",
+     "month": 5,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": null,
+     "state": "cancelled"
+    }
+   ],
    "sources": [
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/児玉神社_(藤沢市)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kodama-shrine-enoshima",
+     "url": "https://www.kodamajinja.or.jp/",
      "checked_on": "2026-12-25"
     }
    ]

@@ -156,15 +156,15 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-13",
+     "end": "2027-02-14",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -190,6 +190,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/世附の百万遍念仏",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/12/minzokugeinoujouhou202701-03.pdf",
      "checked_on": "2026-12-25"
     }
    ]

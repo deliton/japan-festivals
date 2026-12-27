@@ -326,15 +326,15 @@
    "motif": "kagura",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-16",
+     "end": "2027-01-16",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -345,6 +345,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/12/minzokugeinoujouhou202701-03.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1031,15 +1036,15 @@
    "motif": "mikoshi",
    "rule": "M:4",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 4,
-     "state": "month_only",
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1050,6 +1055,11 @@
     {
      "source": "isehara-city",
      "url": "https://www.city.isehara.kanagawa.jp/kankou_guide/saijiki.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "isehara-tourism",
+     "url": "https://isehara-kanko.com/annual-schedule/",
      "checked_on": "2026-12-25"
     }
    ]

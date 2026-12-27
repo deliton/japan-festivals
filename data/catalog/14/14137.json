@@ -154,10 +154,10 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "MON:1:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -171,16 +171,27 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-01-09",
+     "state": "held"
+    },
+    {
+     "year": 2024,
+     "day": "2024-01-08",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kawasaki-city",
@@ -190,6 +201,16 @@
     {
      "source": "kawasaki-city",
      "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.townnews.co.jp/0205/2024/01/01/713578.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kanaloco.jp/news/life/article-960925.html",
      "checked_on": "2026-12-25"
     }
    ]

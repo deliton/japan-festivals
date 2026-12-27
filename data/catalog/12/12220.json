@@ -894,15 +894,15 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "F:1:8",
+   "rule": "S:1:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "past_dates",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-08",
-     "end": "2027-01-08",
+     "start": "2027-01-10",
+     "end": "2027-01-10",
      "month": 1,
      "state": "uncertain",
      "alternative_start": null,
@@ -912,6 +912,16 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "nagareyama-city",
+     "url": "https://www.city.nagareyama.chiba.jp/tourism/1013087/1013101/1013103.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "nagareyama-city",
+     "url": "https://www.city.nagareyama.chiba.jp/1000009/1010866/1041796/1044973/1044376.html",
+     "checked_on": "2026-12-27"
+    },
     {
      "source": "nagareyama-city",
      "url": "https://www.city.nagareyama.chiba.jp/contents/23140/25340/29078/028815.html",

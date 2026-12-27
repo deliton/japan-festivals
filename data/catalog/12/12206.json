@@ -1611,7 +1611,7 @@
    "motif": "general",
    "rule": "F:1:7",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1619,7 +1619,7 @@
      "start": "2027-01-07",
      "end": "2027-01-07",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
@@ -1628,8 +1628,13 @@
    "past": [],
    "sources": [
     {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/木更津中島の梵天立て",
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/olypara-c/chibabunkashisan11.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "other",
+     "url": "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/kisarazu",
      "checked_on": "2026-12-27"
     }
    ]

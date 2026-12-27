@@ -1518,7 +1518,7 @@
    "motif": "kagura",
    "rule": "F:1:15",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1526,7 +1526,7 @@
      "start": "2027-01-15",
      "end": "2027-01-15",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
@@ -1534,6 +1534,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "yachiyo-city",
+     "url": "https://www.city.yachiyo.lg.jp/uploaded/attachment/17627.pdf",
+     "checked_on": "2026-12-27"
+    },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-katsunan.htm",
@@ -1559,7 +1564,7 @@
    "motif": "kagura",
    "rule": "F:10:9",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1567,7 +1572,7 @@
      "start": "2027-10-09",
      "end": "2027-10-09",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
@@ -1575,6 +1580,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "yachiyo-city",
+     "url": "https://www.city.yachiyo.lg.jp/uploaded/attachment/17627.pdf",
+     "checked_on": "2026-12-27"
+    },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-katsunan.htm",

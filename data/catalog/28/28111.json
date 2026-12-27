@@ -4362,10 +4362,10 @@
      "start": "2027-10-03",
      "end": "2027-10-03",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -4373,12 +4373,12 @@
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301298.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-tarumi.htm",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },
@@ -4406,10 +4406,10 @@
      "start": "2027-10-03",
      "end": "2027-10-03",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -4417,12 +4417,12 @@
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301245.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-tarumi.htm",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },
@@ -4562,20 +4562,20 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "SD:-2:-2",
+   "rule": "SD:0:0",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "registry",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-10-09",
-     "end": "2027-10-09",
+     "start": "2027-10-11",
+     "end": "2027-10-11",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -4583,12 +4583,12 @@
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301216.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-tarumi.htm",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },
@@ -5173,10 +5173,10 @@
      "start": "2027-10-10",
      "end": "2027-10-10",
      "month": 10,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -5184,12 +5184,12 @@
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301293.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe-tarumi.htm",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },

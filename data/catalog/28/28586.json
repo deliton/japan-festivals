@@ -814,20 +814,20 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "lion_dance",
-   "rule": "M:10",
+   "rule": "F:10:9",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
      "month": 10,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -835,27 +835,27 @@
     {
      "source": "tajima-region",
      "url": "https://www.tajima.or.jp/event/212160/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "tajima-region",
      "url": "https://www.tajima.or.jp/event/137339/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "shinonsen-town",
      "url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=ae412e5ea4c1603cf14e98a9ad0d337f",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "shinonsen-town",
      "url": "https://www.town.shinonsen.hyogo.jp/page/b29168ac90b89e192eccd2f58f70c935.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "other",
      "url": "https://www.hyogo-c.ed.jp/~shabun-bo/gyouseisituhp/top/07-3tajima.pdf",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },

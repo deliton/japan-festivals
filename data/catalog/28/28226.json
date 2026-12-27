@@ -1310,20 +1310,20 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "danjiri",
-   "rule": "M:4",
+   "rule": "NEAR:4:15:6:0:0",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
      "month": 4,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -1331,17 +1331,17 @@
     {
      "source": "awaji-danjiri",
      "url": "https://awajidanjiri.jimdofree.com/%E6%B7%A1%E8%B7%AF%E3%81%A0%E3%82%93%E3%81%98%E3%82%8A%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "awaji-danjiri",
      "url": "https://awajidanjiri.jimdofree.com/",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "awajishima-tourism",
      "url": "https://www.awajishima-kanko.jp/manual/detail.html?bid=518",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },

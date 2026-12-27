@@ -936,17 +936,17 @@
    "category": "shrine",
    "scale": "national",
    "motif": "mikoshi",
-   "rule": "F:7:26:2",
+   "rule": "F:7:27",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-07-26",
+     "start": "2027-07-27",
      "end": "2027-07-27",
      "month": 7,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
@@ -967,6 +967,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/太田のエンヤーホー",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p321-065.html",
      "checked_on": "2026-12-27"
     }
    ]

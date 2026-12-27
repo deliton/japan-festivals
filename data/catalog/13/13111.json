@@ -1971,6 +1971,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 131110120,
+   "registry": null,
+   "name_ja": "西六郷諏訪神社",
+   "name_reading": null,
+   "name_en": "Nishirokugo Suwa Shrine",
+   "kind": "shrine",
+   "municipality": "13111",
+   "address_ja": null,
+   "town_ja": "西六郷二丁目",
+   "town_en": "Nishirokugo 2",
+   "lat": 35.549836,
+   "lon": 139.707269,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -8497,11 +8514,11 @@
   },
   {
    "id": 131110147,
-   "place": 131110092,
+   "place": 131110120,
    "name_ja": "西六郷諏訪神社例大祭",
    "name_reading": null,
    "name_en": null,
-   "title_ja": null,
+   "title_ja": "例大祭",
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,

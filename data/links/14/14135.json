@@ -65,6 +65,32 @@
  },
  {
   "id": "14135-006",
+  "url": "https://nagaojinjya.com/sp/news.html",
+  "source": "nagao-shrine",
+  "events": [
+   141350003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14135-007",
+  "url": "https://sites.google.com/site/uruwashikai/news",
+  "source": "other",
+  "events": [
+   141350004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14135-008",
   "url": "https://www.city.kawasaki.jp/250/page/0000001887.html",
   "source": "kawasaki-city",
   "events": [
@@ -78,7 +104,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14135-007",
+  "id": "14135-009",
   "url": "https://www.city.kawasaki.jp/880/category/10-6-2-11-0-0-0-0-0-0.html",
   "source": "kawasaki-city",
   "events": [
@@ -97,7 +123,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14135-008",
+  "id": "14135-010",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=event_begin_at&page=1",
   "source": "kanagawa-tourism",
   "events": [
@@ -110,7 +136,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14135-009",
+  "id": "14135-011",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [],
@@ -121,7 +147,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14135-010",
+  "id": "14135-012",
+  "url": "https://www.nagaojinjya.com/gyouji.html",
+  "source": "nagao-shrine",
+  "events": [
+   141350003
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14135-013",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -134,7 +173,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14135-011",
+  "id": "14135-014",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p590282.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -144,6 +183,19 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p590282.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14135-015",
+  "url": "https://www.townnews.co.jp/0203/2024/01/19/716282.html",
+  "source": "other",
+  "events": [
+   141350004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

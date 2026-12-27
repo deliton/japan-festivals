@@ -902,15 +902,15 @@
    "motif": "general",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-02",
      "end": "2027-01-11",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -926,6 +926,11 @@
     {
      "source": "aichi-now",
      "url": "https://aichinow.pref.aichi.jp/events/detail/2444/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nagoya-city",
+     "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -43,12 +43,12 @@
    "kind": "shrine",
    "municipality": "13106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "浅草二丁目",
+   "town_en": "Asakusa 2",
+   "lat": 35.714944,
+   "lon": 139.795462,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -162,12 +162,12 @@
    "kind": "shrine",
    "municipality": "13106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "松が谷三丁目",
+   "town_en": "Matsugaya 3",
+   "lat": 35.716056,
+   "lon": 139.787213,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -213,12 +213,12 @@
    "kind": "shrine",
    "municipality": "13106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "下谷二丁目",
+   "town_en": "Shitaya 2",
+   "lat": 35.722014,
+   "lon": 139.783884,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -332,12 +332,12 @@
    "kind": "shrine",
    "municipality": "13106",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "清川二丁目",
+   "town_en": "Kiyokawa 2",
+   "lat": 35.727712,
+   "lon": 139.802622,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -526,6 +526,669 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q117411837"
+  },
+  {
+   "id": 131060033,
+   "registry": null,
+   "name_ja": "上野恩賜公園 竹の台広場",
+   "name_reading": null,
+   "name_en": "Ueno Onshi Park",
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "上野公園",
+   "town_en": "Uenokoen",
+   "lat": 35.714167,
+   "lon": 139.7725,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q49573001"
+  },
+  {
+   "id": 131060034,
+   "registry": null,
+   "name_ja": "入谷南公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "松が谷三丁目",
+   "town_en": "Matsugaya 3",
+   "lat": 35.716056,
+   "lon": 139.787213,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060035,
+   "registry": null,
+   "name_ja": "佐竹商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "台東三丁目",
+   "town_en": "Taito 3",
+   "lat": 35.704838,
+   "lon": 139.778737,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060036,
+   "registry": null,
+   "name_ja": "柳橋中央通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "柳橋一丁目",
+   "town_en": "Yanagibashi 1",
+   "lat": 35.696503,
+   "lon": 139.787821,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060037,
+   "registry": null,
+   "name_ja": "御徒町公園",
+   "name_reading": null,
+   "name_en": "Okachimachi park",
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "台東四丁目",
+   "town_en": "Taito 4",
+   "lat": 35.70634,
+   "lon": 139.77746,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q42311721"
+  },
+  {
+   "id": 131060038,
+   "registry": null,
+   "name_ja": "おかちまちパンダ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "上野三丁目",
+   "town_en": "Ueno 3",
+   "lat": 35.705408,
+   "lon": 139.773096,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060039,
+   "registry": null,
+   "name_ja": "上野恩賜公園 袴腰広場",
+   "name_reading": null,
+   "name_en": "Ueno Onshi Park",
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "上野公園",
+   "town_en": "Uenokoen",
+   "lat": 35.714167,
+   "lon": 139.7725,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q49573001"
+  },
+  {
+   "id": 131060040,
+   "registry": null,
+   "name_ja": "黒門小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "上野一丁目",
+   "town_en": "Ueno 1",
+   "lat": 35.706684,
+   "lon": 139.771399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060041,
+   "registry": null,
+   "name_ja": "浅草東本願寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "西浅草一丁目",
+   "town_en": "Nishiasakusa 1",
+   "lat": 35.710962,
+   "lon": 139.790069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060042,
+   "registry": null,
+   "name_ja": "上野小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "東上野六丁目",
+   "town_en": "Higashiueno 6",
+   "lat": 35.713307,
+   "lon": 139.784077,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060043,
+   "registry": null,
+   "name_ja": "さかもと朝顔広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "下谷一丁目",
+   "town_en": "Shitaya 1",
+   "lat": 35.718801,
+   "lon": 139.781518,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060044,
+   "registry": null,
+   "name_ja": "たなかスポーツプラザ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "日本堤二丁目",
+   "town_en": "Nihonzutsumi 2",
+   "lat": 35.727742,
+   "lon": 139.796996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060045,
+   "registry": null,
+   "name_ja": "浅草小学校横 北側広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "花川戸一丁目",
+   "town_en": "Hanakawado 1",
+   "lat": 35.712194,
+   "lon": 139.799416,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060046,
+   "registry": null,
+   "name_ja": "柳北スポーツプラザ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "浅草橋五丁目",
+   "town_en": "Asakusabashi 5",
+   "lat": 35.700562,
+   "lon": 139.782102,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060047,
+   "registry": null,
+   "name_ja": "浅草六区ブロードウェイ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "浅草二丁目",
+   "town_en": "Asakusa 2",
+   "lat": 35.714944,
+   "lon": 139.795462,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060048,
+   "registry": null,
+   "name_ja": "金竜小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131060049,
+   "registry": null,
+   "name_ja": "谷中銀座商店街 夕やけだんだん下",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "谷中三丁目",
+   "town_en": "Yanaka 3",
+   "lat": 35.726912,
+   "lon": 139.765413,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060050,
+   "registry": null,
+   "name_ja": "御行の松不動尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "根岸四丁目",
+   "town_en": "Negishi 4",
+   "lat": 35.725543,
+   "lon": 139.784137,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060051,
+   "registry": null,
+   "name_ja": "並木通り界隈（浅草雷門前）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "雷門二丁目",
+   "town_en": "Kaminarimon 2",
+   "lat": 35.709715,
+   "lon": 139.796552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060052,
+   "registry": null,
+   "name_ja": "千束通り商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131060053,
+   "registry": null,
+   "name_ja": "七倉稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "池之端二丁目",
+   "town_en": "Ikenohata 2",
+   "lat": 35.714989,
+   "lon": 139.766944,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060054,
+   "registry": null,
+   "name_ja": "田原小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "雷門一丁目",
+   "town_en": "Kaminarimon 1",
+   "lat": 35.710324,
+   "lon": 139.793112,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060055,
+   "registry": null,
+   "name_ja": "蔵前通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131060056,
+   "registry": null,
+   "name_ja": "隅田公園 山谷堀広場",
+   "name_reading": null,
+   "name_en": "Sumida Park",
+   "kind": "venue",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "浅草七丁目",
+   "town_en": "Asakusa 7",
+   "lat": 35.715139,
+   "lon": 139.802861,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q6630114"
+  },
+  {
+   "id": 131060057,
+   "registry": null,
+   "name_ja": "今戸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "今戸一丁目",
+   "town_en": "Imado 1",
+   "lat": 35.718406,
+   "lon": 139.804933,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060058,
+   "registry": null,
+   "name_ja": "熱田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "今戸二丁目",
+   "town_en": "Imado 2",
+   "lat": 35.721179,
+   "lon": 139.805182,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060059,
+   "registry": null,
+   "name_ja": "吉原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "千束三丁目",
+   "town_en": "Senzoku 3",
+   "lat": 35.721895,
+   "lon": 139.792402,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060060,
+   "registry": null,
+   "name_ja": "諏訪神社（駒形）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "駒形一丁目",
+   "town_en": "Komagata 1",
+   "lat": 35.70711,
+   "lon": 139.794315,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060061,
+   "registry": null,
+   "name_ja": "矢先稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "松が谷二丁目",
+   "town_en": "Matsugaya 2",
+   "lat": 35.713884,
+   "lon": 139.78662,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060062,
+   "registry": null,
+   "name_ja": "孫三稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "元浅草三丁目",
+   "town_en": "Motoasakusa 3",
+   "lat": 35.707677,
+   "lon": 139.786483,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060063,
+   "registry": null,
+   "name_ja": "西浅草八幡神社",
+   "name_reading": "にしあさくさはちまんじんじゃ",
+   "name_en": "Nishi-Asakusa Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "西浅草二丁目",
+   "town_en": "Nishiasakusa 2",
+   "lat": 35.712786,
+   "lon": 139.791503,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134149661"
+  },
+  {
+   "id": 131060064,
+   "registry": null,
+   "name_ja": "日枝神社（西浅草）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "西浅草三丁目",
+   "town_en": "Nishiasakusa 3",
+   "lat": 35.716008,
+   "lon": 139.790857,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060065,
+   "registry": null,
+   "name_ja": "蔵前神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "蔵前三丁目",
+   "town_en": "Kuramae 3",
+   "lat": 35.704404,
+   "lon": 139.791063,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060066,
+   "registry": null,
+   "name_ja": "銀杏岡八幡神社",
+   "name_reading": "いちょうがおかはちまんじんじゃ",
+   "name_en": "Ichōgaoka Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "浅草橋一丁目",
+   "town_en": "Asakusabashi 1",
+   "lat": 35.698056,
+   "lon": 139.785722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852475"
+  },
+  {
+   "id": 131060067,
+   "registry": null,
+   "name_ja": "須賀神社（浅草橋）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "浅草橋二丁目",
+   "town_en": "Asakusabashi 2",
+   "lat": 35.699627,
+   "lon": 139.785494,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060068,
+   "registry": null,
+   "name_ja": "桜稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "台東二丁目",
+   "town_en": "Taito 2",
+   "lat": 35.703252,
+   "lon": 139.778437,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060069,
+   "registry": null,
+   "name_ja": "境稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "池之端一丁目",
+   "town_en": "Ikenohata 1",
+   "lat": 35.709765,
+   "lon": 139.767847,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060070,
+   "registry": null,
+   "name_ja": "千束稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "竜泉二丁目",
+   "town_en": "Ryusen 2",
+   "lat": 35.726598,
+   "lon": 139.789906,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131060071,
+   "registry": null,
+   "name_ja": "元三島神社",
+   "name_reading": "もとみしまじんじゃ",
+   "name_en": "Motomishima Shrine",
+   "kind": "shrine",
+   "municipality": "13106",
+   "address_ja": null,
+   "town_ja": "根岸一丁目",
+   "town_en": "Negishi 1",
+   "lat": 35.722472,
+   "lon": 139.777944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852471"
   }
  ],
  "events": [
@@ -2960,6 +3623,1991 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/第六天榊神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060050,
+   "place": 131060033,
+   "name_ja": "上野 ビールと浴衣de盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:1:4:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-02",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060051,
+   "place": 131060034,
+   "name_ja": "あさがお祭り盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:7:6:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-06",
+     "end": "2027-07-08",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060052,
+   "place": 131060035,
+   "name_ja": "佐竹ゲバゲバ盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060053,
+   "place": 131060036,
+   "name_ja": "柳橋町会 納涼盆おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060054,
+   "place": 131060037,
+   "name_ja": "御徒町二丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060055,
+   "place": 131060014,
+   "name_ja": "小野照崎神社 納涼踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060056,
+   "place": 131060003,
+   "name_ja": "浅草神社 夏詣盆をどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏詣盆をどり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060057,
+   "place": 131060038,
+   "name_ja": "シタマチ.ふるさと盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-14",
+     "alternative_end": "2027-08-15",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060058,
+   "place": 131060039,
+   "name_ja": "ゐの市盆踊り 不忍夢",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060059,
+   "place": 131060040,
+   "name_ja": "上野地区盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060060,
+   "place": 131060041,
+   "name_ja": "東本願寺盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:3:2:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-19",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060061,
+   "place": 131060042,
+   "name_ja": "上野小学校 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060062,
+   "place": 131060043,
+   "name_ja": "坂本町会 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060063,
+   "place": 131060044,
+   "name_ja": "日本堤一丁目中央町会・日本堤三町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060064,
+   "place": 131060045,
+   "name_ja": "浅草小学校横 北側広場 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060065,
+   "place": 131060046,
+   "name_ja": "柳北スポーツプラザ 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060066,
+   "place": 131060047,
+   "name_ja": "アキバ盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060067,
+   "place": 131060048,
+   "name_ja": "金竜小学校 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060068,
+   "place": 131060049,
+   "name_ja": "谷中ひゃっこい祭り 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060069,
+   "place": 131060050,
+   "name_ja": "お行の松不動尊 納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060070,
+   "place": 131060051,
+   "name_ja": "雷門盆踊り 夢灯篭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060071,
+   "place": 131060052,
+   "name_ja": "千束通り納涼大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060072,
+   "place": 131060053,
+   "name_ja": "池之端七倉稲荷神社大祭 奉納踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060073,
+   "place": 131060054,
+   "name_ja": "田原de盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060074,
+   "place": 131060055,
+   "name_ja": "蔵前盆ダンス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060075,
+   "place": 131060033,
+   "name_ja": "下町盆踊りフェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060076,
+   "place": 131060047,
+   "name_ja": "桐生八木節まつり in 浅草",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060077,
+   "place": 131060056,
+   "name_ja": "TOKYO奥浅草盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/taito",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060078,
+   "place": 131060057,
+   "name_ja": "今戸神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060079,
+   "place": 131060058,
+   "name_ja": "熱田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060080,
+   "place": 131060021,
+   "name_ja": "玉姫稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060081,
+   "place": 131060059,
+   "name_ja": "吉原神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060082,
+   "place": 131060060,
+   "name_ja": "駒形諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060083,
+   "place": 131060061,
+   "name_ja": "矢先稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060084,
+   "place": 131060062,
+   "name_ja": "孫三稲荷神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-08",
+     "end": "2027-03-08",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060085,
+   "place": 131060063,
+   "name_ja": "西浅草八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060086,
+   "place": 131060064,
+   "name_ja": "芝崎日枝神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060087,
+   "place": 131060065,
+   "name_ja": "蔵前神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060088,
+   "place": 131060066,
+   "name_ja": "銀杏岡八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060089,
+   "place": 131060067,
+   "name_ja": "浅草橋須賀神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "WD:6:1:6:-2:0",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-04",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060090,
+   "place": 131060068,
+   "name_ja": "桜稲荷神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060091,
+   "place": 131060069,
+   "name_ja": "境稲荷神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-20",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060092,
+   "place": 131060011,
+   "name_ja": "秋葉神社例祭（松が谷）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭（松が谷）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-18",
+     "end": "2027-05-18",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060093,
+   "place": 131060070,
+   "name_ja": "千束稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-22",
+     "end": "2027-05-23",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131060094,
+   "place": 131060071,
+   "name_ja": "元三島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:5:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-taito.htm",
      "checked_on": "2026-12-25"
     }
    ]

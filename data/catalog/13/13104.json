@@ -43,12 +43,12 @@
    "kind": "shrine",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "新宿五丁目",
+   "town_en": "Shinjuku 5",
+   "lat": 35.693168,
+   "lon": 139.707875,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -77,12 +77,12 @@
    "kind": "temple",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "新宿二丁目",
+   "town_en": "Shinjuku 2",
+   "lat": 35.690064,
+   "lon": 139.708387,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -128,12 +128,12 @@
    "kind": "shrine",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "西早稲田二丁目",
+   "town_en": "Nishiwaseda 2",
+   "lat": 35.708898,
+   "lon": 139.713041,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -162,12 +162,12 @@
    "kind": "venue",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "中落合一丁目",
+   "town_en": "Nakaochiai 1",
+   "lat": 35.717139,
+   "lon": 139.69024,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -315,8 +315,8 @@
    "kind": "shrine",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "高田馬場一丁目",
+   "town_en": "Takadanobaba 1",
    "lat": 35.709139,
    "lon": 139.707667,
    "precision": "point",
@@ -366,12 +366,12 @@
    "kind": "shrine",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "筑土八幡町",
+   "town_en": "Tsukudohachimancho",
+   "lat": 35.704248,
+   "lon": 139.740147,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -434,8 +434,8 @@
    "kind": "shrine",
    "municipality": "13104",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "百人町一丁目",
+   "town_en": "Hyakunincho 1",
    "lat": 35.701111,
    "lon": 139.699444,
    "precision": "point",
@@ -541,6 +541,822 @@
    "lat": 35.703045,
    "lon": 139.705279,
    "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040034,
+   "registry": null,
+   "name_ja": "鶴巻小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "早稲田鶴巻町",
+   "town_en": "Waseda Tsurumakicho",
+   "lat": 35.708002,
+   "lon": 139.724433,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040035,
+   "registry": null,
+   "name_ja": "上落合西公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "上落合三丁目",
+   "town_en": "Kamiochiai 3",
+   "lat": 35.712522,
+   "lon": 139.68372,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040036,
+   "registry": null,
+   "name_ja": "清水川橋公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "下落合一丁目",
+   "town_en": "Shimochiai 1",
+   "lat": 35.715741,
+   "lon": 139.699591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040037,
+   "registry": null,
+   "name_ja": "下落合公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "下落合四丁目",
+   "town_en": "Shimochiai 4",
+   "lat": 35.719392,
+   "lon": 139.696567,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040038,
+   "registry": null,
+   "name_ja": "戸山公園 やくどうの広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "大久保三丁目",
+   "town_en": "Okubo 3",
+   "lat": 35.706817,
+   "lon": 139.70517,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040039,
+   "registry": null,
+   "name_ja": "四谷ひろば グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "四谷四丁目",
+   "town_en": "Yotsuya 4",
+   "lat": 35.688582,
+   "lon": 139.716267,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040040,
+   "registry": null,
+   "name_ja": "新小川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "新小川町",
+   "town_en": "Shinogawamachi",
+   "lat": 35.706239,
+   "lon": 139.742185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040041,
+   "registry": null,
+   "name_ja": "北柏木公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "北新宿四丁目",
+   "town_en": "Kitashinjuku 4",
+   "lat": 35.706768,
+   "lon": 139.691302,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040042,
+   "registry": null,
+   "name_ja": "上落合防災広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "上落合二丁目",
+   "town_en": "Kamiochiai 2",
+   "lat": 35.713504,
+   "lon": 139.688107,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040043,
+   "registry": null,
+   "name_ja": "落合第二小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "上落合二丁目",
+   "town_en": "Kamiochiai 2",
+   "lat": 35.713504,
+   "lon": 139.688107,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040044,
+   "registry": null,
+   "name_ja": "南元町高架下",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "南元町",
+   "town_en": "Minamimotomachi",
+   "lat": 35.68065,
+   "lon": 139.724021,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040045,
+   "registry": null,
+   "name_ja": "歌舞伎町シネシティ広場",
+   "name_reading": null,
+   "name_en": "Cinecity Square",
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "歌舞伎町一丁目",
+   "town_en": "Kabukicho 1",
+   "lat": 35.69554,
+   "lon": 139.701275,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q139925883"
+  },
+  {
+   "id": 131040046,
+   "registry": null,
+   "name_ja": "北新宿公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "北新宿三丁目",
+   "town_en": "Kitashinjuku 3",
+   "lat": 35.703853,
+   "lon": 139.69098,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040047,
+   "registry": null,
+   "name_ja": "西坂公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "中落合二丁目",
+   "town_en": "Nakaochiai 2",
+   "lat": 35.719492,
+   "lon": 139.692223,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040048,
+   "registry": null,
+   "name_ja": "下落合三丁目 目白通り沿い空き地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "下落合三丁目",
+   "town_en": "Shimochiai 3",
+   "lat": 35.721176,
+   "lon": 139.701739,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040049,
+   "registry": null,
+   "name_ja": "江戸川小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "水道町",
+   "town_en": "Suidocho",
+   "lat": 35.708049,
+   "lon": 139.736088,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040050,
+   "registry": null,
+   "name_ja": "新宿中央公園 ファンモアタイム広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "西新宿二丁目",
+   "town_en": "Nishishinjuku  2",
+   "lat": 35.68945,
+   "lon": 139.691774,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040051,
+   "registry": null,
+   "name_ja": "大京公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "大京町",
+   "town_en": "Daikyocho",
+   "lat": 35.683849,
+   "lon": 139.717044,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040052,
+   "registry": null,
+   "name_ja": "東戸山小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "戸山二丁目",
+   "town_en": "Toyama 2",
+   "lat": 35.702734,
+   "lon": 139.712125,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040053,
+   "registry": null,
+   "name_ja": "花園公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "新宿一丁目",
+   "town_en": "Shinjuku 1",
+   "lat": 35.689556,
+   "lon": 139.712248,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040054,
+   "registry": null,
+   "name_ja": "西落合公園 少年野球場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "西落合二丁目",
+   "town_en": "Nishiochiai 2",
+   "lat": 35.720912,
+   "lon": 139.676389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040055,
+   "registry": null,
+   "name_ja": "落合公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131040056,
+   "registry": null,
+   "name_ja": "中町公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "中町",
+   "town_en": "Nakacho",
+   "lat": 35.699231,
+   "lon": 139.735864,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040057,
+   "registry": null,
+   "name_ja": "大久保小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "大久保一丁目",
+   "town_en": "Okubo 1",
+   "lat": 35.699644,
+   "lon": 139.70496,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040058,
+   "registry": null,
+   "name_ja": "高田馬場四丁目",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "高田馬場四丁目",
+   "town_en": "Takadanobaba 4",
+   "lat": 35.710764,
+   "lon": 139.699185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040059,
+   "registry": null,
+   "name_ja": "荒井山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.718609,
+   "lon": 139.700101,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040060,
+   "registry": null,
+   "name_ja": "柏木公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "西新宿七丁目",
+   "town_en": "Nishishinjuku  7",
+   "lat": 35.695578,
+   "lon": 139.697241,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040061,
+   "registry": null,
+   "name_ja": "杉大門通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "舟町",
+   "town_en": "Funamachi",
+   "lat": 35.69007,
+   "lon": 139.721116,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040062,
+   "registry": null,
+   "name_ja": "信濃町21番地 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "信濃町",
+   "town_en": "Shinanomachi",
+   "lat": 35.682271,
+   "lon": 139.719788,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040063,
+   "registry": null,
+   "name_ja": "天祖神社（牛込柳町）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "原町一丁目",
+   "town_en": "Haramachi 1",
+   "lat": 35.700392,
+   "lon": 139.725522,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040064,
+   "registry": null,
+   "name_ja": "若松町大通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "若松町",
+   "town_en": "Wakamatsucho",
+   "lat": 35.700183,
+   "lon": 139.717368,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040065,
+   "registry": null,
+   "name_ja": "まつ川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.71205,
+   "lon": 139.702582,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040066,
+   "registry": null,
+   "name_ja": "若宮公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "若宮町",
+   "town_en": "Wakamiyacho",
+   "lat": 35.699535,
+   "lon": 139.739381,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040067,
+   "registry": null,
+   "name_ja": "下落合四丁目 目白通り・聖母坂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "下落合四丁目",
+   "town_en": "Shimochiai 4",
+   "lat": 35.719392,
+   "lon": 139.696567,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040068,
+   "registry": null,
+   "name_ja": "北四会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "北新宿四丁目",
+   "town_en": "Kitashinjuku 4",
+   "lat": 35.706768,
+   "lon": 139.691302,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040069,
+   "registry": null,
+   "name_ja": "北新宿二丁目 巴講会館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "北新宿二丁目",
+   "town_en": "Kitashinjuku 2",
+   "lat": 35.698586,
+   "lon": 139.689632,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040070,
+   "registry": null,
+   "name_ja": "北新宿一丁目 蜀山町会",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "北新宿一丁目",
+   "town_en": "Kitashinjuku 1",
+   "lat": 35.699484,
+   "lon": 139.693877,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040071,
+   "registry": null,
+   "name_ja": "左官会館1階駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "細工町",
+   "town_en": "Saikumachi",
+   "lat": 35.698992,
+   "lon": 139.732996,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040072,
+   "registry": null,
+   "name_ja": "神楽坂六丁目周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "神楽坂六丁目",
+   "town_en": "Kagurazaka 6",
+   "lat": 35.703039,
+   "lon": 139.737006,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040073,
+   "registry": null,
+   "name_ja": "横寺町 町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "横寺町",
+   "town_en": "Yokoteramachi",
+   "lat": 35.701911,
+   "lon": 139.73523,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040074,
+   "registry": null,
+   "name_ja": "戸塚地域センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "高田馬場二丁目",
+   "town_en": "Takadanobaba 2",
+   "lat": 35.712982,
+   "lon": 139.707511,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040075,
+   "registry": null,
+   "name_ja": "荒木公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "荒木町",
+   "town_en": "Arakicho",
+   "lat": 35.690421,
+   "lon": 139.723123,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040076,
+   "registry": null,
+   "name_ja": "大久保通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.703045,
+   "lon": 139.705279,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040077,
+   "registry": null,
+   "name_ja": "四谷地域センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "内藤町",
+   "town_en": "Naitomachi",
+   "lat": 35.685704,
+   "lon": 139.711617,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040078,
+   "registry": null,
+   "name_ja": "榎町地域センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "早稲田町",
+   "town_en": "Wasedamachi",
+   "lat": 35.706063,
+   "lon": 139.722353,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040079,
+   "registry": null,
+   "name_ja": "若松地域センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "若松町",
+   "town_en": "Wakamatsucho",
+   "lat": 35.700183,
+   "lon": 139.717368,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040080,
+   "registry": null,
+   "name_ja": "甘泉園公園・早稲田停留場周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "西早稲田三丁目",
+   "town_en": "Nishiwaseda 3",
+   "lat": 35.712085,
+   "lon": 139.713796,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131040081,
+   "registry": null,
+   "name_ja": "水稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13104",
+   "address_ja": null,
+   "town_ja": "西早稲田三丁目",
+   "town_en": "Nishiwaseda 3",
+   "lat": 35.712085,
+   "lon": 139.713796,
+   "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
   }
@@ -3233,6 +4049,3094 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/成子天神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040051,
+   "place": 131040005,
+   "name_ja": "太宗寺盆踊り大会（新宿二丁目町会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り大会（新宿二丁目町会）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:7:13:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040052,
+   "place": 131040034,
+   "name_ja": "鶴巻小学校 納涼盆踊り大会と子ども祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼盆踊り大会と子ども祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-11",
+     "end": "2026-07-11",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040053,
+   "place": 131040035,
+   "name_ja": "上落合西町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:3:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040054,
+   "place": 131040036,
+   "name_ja": "下落合町会知久会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040055,
+   "place": 131040037,
+   "name_ja": "下落合四丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040056,
+   "place": 131040038,
+   "name_ja": "東京新宿・大久保盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040057,
+   "place": 131040039,
+   "name_ja": "四谷四丁目商交会 四谷ひろば盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040058,
+   "place": 131040040,
+   "name_ja": "新小川町自治会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040059,
+   "place": 131040041,
+   "name_ja": "北新宿四丁目盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:4:4:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040060,
+   "place": 131040042,
+   "name_ja": "上落合中央町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:4:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040061,
+   "place": 131040043,
+   "name_ja": "上落合東部町会・上落合発展会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-08-01",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00037.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040062,
+   "place": 131040044,
+   "name_ja": "南元町納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040063,
+   "place": 131040003,
+   "name_ja": "花園神社盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:1:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-02",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040064,
+   "place": 131040045,
+   "name_ja": "歌舞伎町BON ODORI",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040065,
+   "place": 131040046,
+   "name_ja": "北新宿公園盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040066,
+   "place": 131040047,
+   "name_ja": "中落合二丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040067,
+   "place": 131040048,
+   "name_ja": "下落合東町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040068,
+   "place": 131040049,
+   "name_ja": "榎町納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:4:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-21",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040069,
+   "place": 131040050,
+   "name_ja": "新宿中央公園夏まつり 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-22",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040070,
+   "place": 131040051,
+   "name_ja": "大京町納涼踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040071,
+   "place": 131040026,
+   "name_ja": "皆中稲荷神社 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040072,
+   "place": 131040052,
+   "name_ja": "東戸山夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040073,
+   "place": 131040053,
+   "name_ja": "花園町町会 納涼踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:4:4:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-27",
+     "end": "2026-08-28",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-26",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040074,
+   "place": 131040054,
+   "name_ja": "西落合納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040075,
+   "place": 131040055,
+   "name_ja": "落合平和盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040076,
+   "place": 131040032,
+   "name_ja": "西早稲田天祖神社ぼんおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ぼんおどり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040077,
+   "place": 131040056,
+   "name_ja": "中町町会 納涼子ども祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040078,
+   "place": 131040057,
+   "name_ja": "いぶき町会 大久保夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040079,
+   "place": 131040058,
+   "name_ja": "戸塚町四丁目南町会 こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040080,
+   "place": 131040059,
+   "name_ja": "ときわ町会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040081,
+   "place": 131040060,
+   "name_ja": "西新宿七丁目子供縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-30",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040082,
+   "place": 131040019,
+   "name_ja": "諏訪町会 夏祭り縁日大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00039.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040083,
+   "place": 131040008,
+   "name_ja": "早稲田駅前商店会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:9:2:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040084,
+   "place": 131040061,
+   "name_ja": "杉大門通り盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040085,
+   "place": 131040062,
+   "name_ja": "信濃町町会 小さな盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:9:3:0:-2:-2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-19",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040086,
+   "place": 131040063,
+   "name_ja": "牛込柳町天祖神社例大祭 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040087,
+   "place": 131040022,
+   "name_ja": "筑土八幡神社大祭 奉納輪踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大祭 奉納輪踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040088,
+   "place": 131040064,
+   "name_ja": "若戸フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040089,
+   "place": 131040065,
+   "name_ja": "高田馬場町会 こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040090,
+   "place": 131040066,
+   "name_ja": "若宮町こども祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040091,
+   "place": 131040067,
+   "name_ja": "下落合四丁目町会 秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040092,
+   "place": 131040068,
+   "name_ja": "北四こどもおまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040093,
+   "place": 131040069,
+   "name_ja": "北新宿二丁目 子どもむかしまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040094,
+   "place": 131040070,
+   "name_ja": "蜀山子どもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040095,
+   "place": 131040071,
+   "name_ja": "納戸町子供祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040096,
+   "place": 131040072,
+   "name_ja": "神楽坂六丁目 子どもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040097,
+   "place": 131040073,
+   "name_ja": "横寺町交友会 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040098,
+   "place": 131040010,
+   "name_ja": "中落合一丁目みどり町会 地域祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040099,
+   "place": 131040074,
+   "name_ja": "戸塚地域センターまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00040.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00025.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040100,
+   "place": 131040075,
+   "name_ja": "踊ろう！in 荒木町の秋",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00041.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040101,
+   "place": 131040045,
+   "name_ja": "歌舞伎町まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040102,
+   "place": 131040076,
+   "name_ja": "大久保まつり・百人町まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-12",
+     "end": "2026-10-12",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00041.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040103,
+   "place": 131040037,
+   "name_ja": "下落合四丁目町会 しーよんフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00041.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040104,
+   "place": 131040077,
+   "name_ja": "四谷文化祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00041.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040105,
+   "place": 131040078,
+   "name_ja": "榎町地域センターまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00041.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040106,
+   "place": 131040079,
+   "name_ja": "若松ふれあいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shinjuku-city",
+     "url": "https://www.city.shinjuku.lg.jp/kusei/kashiwagi01_000001_00041.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040107,
+   "place": 131040080,
+   "name_ja": "早稲田さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/shinjuku",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131040108,
+   "place": 131040081,
+   "name_ja": "水稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:9:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-shinjuku.htm",
      "checked_on": "2026-12-25"
     }
    ]

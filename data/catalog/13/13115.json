@@ -3139,17 +3139,17 @@
    "category": "community",
    "scale": "neighbourhood",
    "motif": "bon_dance",
-   "rule": "M:12",
+   "rule": "SAT:12:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-12-11",
+     "end": "2027-12-11",
      "month": 12,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3160,6 +3160,16 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/area/tokyo/suginami",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://resemom.jp/release/prtimes/20261126/233341.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.timeout.jp/tokyo/ja/news/festival-in-14th-to-15th-december-121124",
      "checked_on": "2026-12-25"
     }
    ]

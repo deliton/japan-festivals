@@ -1,6 +1,142 @@
 [
  {
   "id": "13123-001",
+  "url": "http://bondance.s1002.xrea.com/2025/08/",
+  "source": "bondance-tokyo",
+  "events": [
+   131230009,
+   131230010,
+   131230025,
+   131230043,
+   131230044,
+   131230047,
+   131230061,
+   131230063,
+   131230065,
+   131230066,
+   131230068,
+   131230069,
+   131230092,
+   131230093,
+   131230094,
+   131230105,
+   131230123,
+   131230124,
+   131230125,
+   131230126,
+   131230127,
+   131230128,
+   131230130,
+   131230131,
+   131230132,
+   131230133,
+   131230134,
+   131230135,
+   131230138,
+   131230143
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "http://bondance.s1002.xrea.com/2025/08/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-002",
+  "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+  "source": "bondance-tokyo",
+  "events": [
+   131230004,
+   131230007,
+   131230017,
+   131230020,
+   131230021,
+   131230032,
+   131230033,
+   131230034,
+   131230035,
+   131230036,
+   131230037,
+   131230038,
+   131230039,
+   131230040,
+   131230041,
+   131230051,
+   131230056,
+   131230057,
+   131230058,
+   131230059,
+   131230084,
+   131230085,
+   131230086,
+   131230088,
+   131230115,
+   131230116,
+   131230117,
+   131230118,
+   131230120,
+   131230121,
+   131230122
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-003",
+  "url": "http://bondance.s1002.xrea.com/2026/07/",
+  "source": "bondance-tokyo",
+  "events": [
+   131230007
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-004",
+  "url": "http://bondance.s1002.xrea.com/2026/08/",
+  "source": "bondance-tokyo",
+  "events": [
+   131230095,
+   131230096,
+   131230097,
+   131230098,
+   131230099,
+   131230100,
+   131230101,
+   131230102,
+   131230103,
+   131230104,
+   131230106,
+   131230129,
+   131230143
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "http://bondance.s1002.xrea.com/2026/08/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-005",
+  "url": "http://bondance.s1002.xrea.com/2026/09/",
+  "source": "bondance-tokyo",
+  "events": [
+   131230107
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "http://bondance.s1002.xrea.com/2026/09/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-006",
   "url": "https://ja.wikipedia.org/wiki/江戸川区花火大会",
   "source": "wikipedia",
   "events": [
@@ -13,7 +149,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-002",
+  "id": "13123-007",
   "url": "https://ja.wikipedia.org/wiki/雷の大般若",
   "source": "wikipedia",
   "events": [
@@ -26,10 +162,14 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-003",
+  "id": "13123-008",
   "url": "https://odottar.com/area/tokyo/edogawa",
   "source": "odottar",
-  "events": [],
+  "events": [
+   131230141,
+   131230143,
+   131230144
+  ],
   "kind": "listing",
   "dates": "year",
   "newest_year": 2026,
@@ -37,7 +177,69 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-004",
+  "id": "13123-009",
+  "url": "https://www.city.edogawa.tokyo.jp/documents/1797/bonodori20260717-2.pdf",
+  "source": "edogawa-city",
+  "events": [
+   131230114,
+   131230115,
+   131230116,
+   131230117,
+   131230118,
+   131230119,
+   131230120,
+   131230121,
+   131230122,
+   131230123,
+   131230124,
+   131230125,
+   131230126,
+   131230127,
+   131230128,
+   131230129,
+   131230130,
+   131230131,
+   131230132,
+   131230133,
+   131230134,
+   131230135,
+   131230136,
+   131230137
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/documents/1797/bonodori20260717-2.pdf",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-010",
+  "url": "https://www.city.edogawa.tokyo.jp/e031/kurashi/chiikicommunity/johokyoku/chuo/event/chuouchiiki_fes.html",
+  "source": "edogawa-city",
+  "events": [
+   131230139
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e031/kurashi/chiikicommunity/johokyoku/chuo/event/chuouchiiki_fes.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-011",
+  "url": "https://www.city.edogawa.tokyo.jp/e031/kurashi/chiikicommunity/johokyoku/chuo/event/hurusatomatsuri.html",
+  "source": "edogawa-city",
+  "events": [
+   131230140
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e031/kurashi/chiikicommunity/johokyoku/chuo/event/hurusatomatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-012",
   "url": "https://www.city.edogawa.tokyo.jp/e033/kurashi/chiikicommunity/johokyoku/komatsugawa/event/bonnodorinittei.html",
   "source": "edogawa-city",
   "events": [
@@ -54,7 +256,9 @@
    131230027,
    131230028,
    131230029,
-   131230030
+   131230030,
+   131230141,
+   131230142
   ],
   "kind": "city_events",
   "dates": "year",
@@ -63,7 +267,180 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-005",
+  "id": "13123-013",
+  "url": "https://www.city.edogawa.tokyo.jp/e034/kurashi/chiikicommunity/johokyoku/kasai/event/index.html",
+  "source": "edogawa-city",
+  "events": [
+   131230051,
+   131230052,
+   131230053,
+   131230054,
+   131230055,
+   131230056,
+   131230057,
+   131230058,
+   131230059,
+   131230060,
+   131230061,
+   131230062,
+   131230063,
+   131230064,
+   131230065,
+   131230066,
+   131230067,
+   131230068,
+   131230069,
+   131230070,
+   131230071,
+   131230072,
+   131230073,
+   131230074,
+   131230075,
+   131230076,
+   131230077,
+   131230078,
+   131230079,
+   131230080,
+   131230081,
+   131230082
+  ],
+  "kind": "city_events",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": "https://www.city.edogawa.tokyo.jp/e034/kurashi/chiikicommunity/johokyoku/kasai/event/index.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-014",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/bonnodori.html",
+  "source": "edogawa-city",
+  "events": [
+   131230083,
+   131230084,
+   131230085,
+   131230086,
+   131230088,
+   131230092,
+   131230093,
+   131230094,
+   131230097,
+   131230100,
+   131230101,
+   131230102,
+   131230103,
+   131230104,
+   131230105,
+   131230107,
+   131230108
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/bonnodori.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-015",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/bonodori26.html",
+  "source": "edogawa-city",
+  "events": [
+   131230083,
+   131230086,
+   131230087,
+   131230088,
+   131230089,
+   131230090,
+   131230091,
+   131230092,
+   131230093,
+   131230094,
+   131230095,
+   131230096,
+   131230097,
+   131230098,
+   131230099,
+   131230100,
+   131230101,
+   131230102,
+   131230103,
+   131230104,
+   131230106,
+   131230107,
+   131230108
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/bonodori26.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-016",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/chiiki.html",
+  "source": "edogawa-city",
+  "events": [
+   131230109
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/chiiki.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-017",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/ennichi.html",
+  "source": "edogawa-city",
+  "events": [
+   131230110
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/ennichi.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-018",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/kitakoiwamatsuri.html",
+  "source": "edogawa-city",
+  "events": [
+   131230113
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/kitakoiwamatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-019",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/minamikoiwamatsuri.html",
+  "source": "edogawa-city",
+  "events": [
+   131230111
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/minamikoiwamatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-020",
+  "url": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/nishikoiwamatsuri.html",
+  "source": "edogawa-city",
+  "events": [
+   131230112
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.edogawa.tokyo.jp/e035/kurashi/chiikicommunity/johokyoku/koiwa/omatsuri/nishikoiwamatsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-021",
   "url": "https://www.city.edogawa.tokyo.jp/e036/kurashi/chiikicommunity/johokyoku/tobu/event/toubutikubonnodori.html",
   "source": "edogawa-city",
   "events": [
@@ -91,7 +468,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-006",
+  "id": "13123-022",
   "url": "https://www.city.edogawa.tokyo.jp/e037/kurashi/chiikicommunity/johokyoku/shishibone/event/bonodori.html",
   "source": "edogawa-city",
   "events": [
@@ -119,7 +496,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-007",
+  "id": "13123-023",
   "url": "https://www.gotokyo.org/jp/spot/ev084/index.html",
   "source": "go-tokyo",
   "events": [
@@ -132,7 +509,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13123-008",
+  "id": "13123-024",
   "url": "https://www.town.oshima.tokyo.jp/soshiki/kankou/kankou-event-calendar-reiwa8.html",
   "source": "oshima-town",
   "events": [
@@ -142,6 +519,38 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13123-025",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+  "source": "iwanee",
+  "events": [
+   131230144,
+   131230145,
+   131230146,
+   131230147,
+   131230148,
+   131230149,
+   131230150,
+   131230151,
+   131230152,
+   131230153,
+   131230154,
+   131230155,
+   131230156,
+   131230157,
+   131230158,
+   131230159,
+   131230160,
+   131230161,
+   131230162,
+   131230163
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
   "checked_on": "2026-12-25"
  }
 ]

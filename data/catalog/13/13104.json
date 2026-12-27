@@ -786,10 +786,10 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:7:15:2",
+   "rule": null,
    "every_years": 1,
-   "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2026,

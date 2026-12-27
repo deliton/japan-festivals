@@ -925,10 +925,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "UMA:2",
+   "rule": null,
    "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,

@@ -2843,8 +2843,8 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
@@ -2857,7 +2857,13 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-22",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "taito-city",
@@ -2867,6 +2873,11 @@
     {
      "source": "taito-city",
      "url": "https://www.city.taito.lg.jp/bunka_kanko/anzentaisaku/keikaku/nenchuugyouji/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev146/index.html",
      "checked_on": "2026-12-25"
     }
    ]

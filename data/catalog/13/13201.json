@@ -307,10 +307,10 @@
    "category": "temple",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "S:4:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -324,10 +324,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -348,6 +348,11 @@
     {
      "source": "takaosan-yakuoin",
      "url": "https://www.takaosan.or.jp/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "takaosan-yakuoin",
+     "url": "https://www.takaosan.or.jp/spring_ochigo.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -528,8 +533,8 @@
    "motif": "setsubun",
    "rule": "SETSU",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -546,7 +551,7 @@
      "start": "2027-02-03",
      "end": "2027-02-03",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -557,6 +562,11 @@
     {
      "source": "takaosan-yakuoin",
      "url": "https://www.takaosan.or.jp/calendar/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://hachioji.keizai.biz/headline/3731/",
      "checked_on": "2026-12-25"
     }
    ]

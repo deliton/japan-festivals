@@ -1,6 +1,19 @@
 [
  {
   "id": "13104-001",
+  "url": "https://bunkakanko-annai.city.shinjuku.lg.jp/shosai3/?id=A044",
+  "source": "shinjuku-city",
+  "events": [
+   131040005
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://bunkakanko-annai.city.shinjuku.lg.jp/shosai3/?id=A044",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-002",
   "url": "https://ja.wikipedia.org/wiki/成子天神社",
   "source": "wikipedia",
   "events": [
@@ -13,7 +26,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-002",
+  "id": "13104-003",
   "url": "https://ja.wikipedia.org/wiki/神宮外苑花火大会",
   "source": "wikipedia",
   "events": [
@@ -26,7 +39,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-003",
+  "id": "13104-004",
   "url": "https://ja.wikipedia.org/wiki/西早稲田天祖神社",
   "source": "wikipedia",
   "events": [
@@ -39,7 +52,46 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-004",
+  "id": "13104-005",
+  "url": "https://kabukichojimukyoku.seesaa.net/article/2022-09-19.html",
+  "source": "other",
+  "events": [
+   131040033
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2022,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-006",
+  "url": "https://kitasanchokai.localinfo.jp/posts/57442196?categoryIds=12469870",
+  "source": "other",
+  "events": [
+   131040028
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-007",
+  "url": "https://www.akagi-jinja.jp/info/2023/509reitaisai.html",
+  "source": "akagi-shrine-kagurazaka",
+  "events": [
+   131040032
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-008",
   "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
   "source": "shinjuku-city",
   "events": [
@@ -91,7 +143,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-005",
+  "id": "13104-009",
   "url": "https://www.city.shinjuku.lg.jp/content/000444613.pdf",
   "source": "shinjuku-city",
   "events": [
@@ -149,7 +201,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-006",
+  "id": "13104-010",
   "url": "https://www.city.shinjuku.lg.jp/kanko/shinjuku_festival2026_00001.html",
   "source": "shinjuku-city",
   "events": [
@@ -162,7 +214,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-007",
+  "id": "13104-011",
   "url": "https://www.gotokyo.org/jp/spot/ev087/index.html",
   "source": "go-tokyo",
   "events": [
@@ -175,9 +227,9 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-008",
+  "id": "13104-012",
   "url": "https://www.kanko-shinjuku.jp/event/-/article_4133.html",
-  "source": "other",
+  "source": "shinjuku-tourism",
   "events": [
    131040038
   ],
@@ -188,14 +240,53 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13104-009",
+  "id": "13104-013",
+  "url": "https://www.kanko-shinjuku.jp/event/-/article_5559.html",
+  "source": "shinjuku-tourism",
+  "events": [
+   131040015
+  ],
+  "kind": "tourism_association",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-014",
   "url": "https://www.kanko-shinjuku.jp/spot/-/article_415.html",
-  "source": "other",
+  "source": "shinjuku-tourism",
   "events": [],
   "kind": "other",
   "dates": "none",
   "newest_year": null,
   "index": "https://www.kanko-shinjuku.jp/spot/-/article_415.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-015",
+  "url": "https://www.nishishinjuku7chomechokai.com/post/2025%E6%88%90%E5%AD%90%E5%A4%A9%E7%A5%9E%E7%A5%AD%E7%A4%BC-%E4%BB%B2%E4%B8%8B%E7%9D%A6%E6%B8%A1%E8%A1%8C",
+  "source": "other",
+  "events": [
+   131040034
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13104-016",
+  "url": "https://www.yotsuya3.jp/2025sugajinja-reitaisai/",
+  "source": "other",
+  "events": [
+   131040017
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

@@ -788,7 +788,7 @@
    "motif": "general",
    "rule": "F:7:15:2",
    "every_years": 1,
-   "basis": "past_dates",
+   "basis": "ward_office",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -797,6 +797,16 @@
      "end": "2026-07-16",
      "month": 7,
      "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-16",
+     "month": 1,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -822,6 +832,11 @@
     {
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-city",
+     "url": "https://bunkakanko-annai.city.shinjuku.lg.jp/shosai3/?id=A044",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1353,6 +1368,11 @@
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinjuku-tourism",
+     "url": "https://www.kanko-shinjuku.jp/event/-/article_5559.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1464,6 +1484,11 @@
     {
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.yotsuya3.jp/2025sugajinja-reitaisai/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2006,6 +2031,11 @@
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kitasanchokai.localinfo.jp/posts/57442196?categoryIds=12469870",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2230,6 +2260,11 @@
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "akagi-shrine-kagurazaka",
+     "url": "https://www.akagi-jinja.jp/info/2023/509reitaisai.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2286,6 +2321,11 @@
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://kabukichojimukyoku.seesaa.net/article/2022-09-19.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -2341,6 +2381,11 @@
     {
      "source": "shinjuku-city",
      "url": "https://www.city.shinjuku.lg.jp/content/000414155.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.nishishinjuku7chomechokai.com/post/2025%E6%88%90%E5%AD%90%E5%A4%A9%E7%A5%9E%E7%A5%AD%E7%A4%BC-%E4%BB%B2%E4%B8%8B%E7%9D%A6%E6%B8%A1%E8%A1%8C",
      "checked_on": "2026-12-25"
     }
    ]
@@ -2563,7 +2608,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "shinjuku-tourism",
      "url": "https://www.kanko-shinjuku.jp/event/-/article_4133.html",
      "checked_on": "2026-12-25"
     }

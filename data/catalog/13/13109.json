@@ -786,15 +786,15 @@
    "motif": "general",
    "rule": "SATSUN:4:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-04-17",
      "end": "2027-04-18",
      "month": 4,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -810,6 +810,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/大井蔵王権現神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shinagawa-tourism",
+     "url": "https://shinagawa-kanko.or.jp/event/ooizaougongenjinjya2026/",
      "checked_on": "2026-12-25"
     }
    ]

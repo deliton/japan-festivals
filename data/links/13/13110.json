@@ -1,6 +1,46 @@
 [
  {
   "id": "13110-001",
+  "url": "http://komabaen.org/cafe/html/art/00246.html",
+  "source": "other",
+  "events": [
+   131100010
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-002",
+  "url": "http://rekishi-roman.jp/miya-2/page-24.html",
+  "source": "other",
+  "events": [
+   131100011
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2013,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-003",
+  "url": "http://www5a.biglobe.ne.jp/~iwanee/tokyo-meguro.htm",
+  "source": "iwanee",
+  "events": [
+   131100014,
+   131100016
+  ],
+  "kind": "other",
+  "dates": "none",
+  "newest_year": null,
+  "index": "http://www5a.biglobe.ne.jp/~iwanee/tokyo-meguro.htm",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-004",
   "url": "https://ja.wikipedia.org/wiki/自由が丘女神まつり",
   "source": "wikipedia",
   "events": [
@@ -13,7 +53,59 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13110-002",
+  "id": "13110-005",
+  "url": "https://jiyugaoka-abc.com/event/2024/mikoshi/pdf/information_c.pdf",
+  "source": "other",
+  "events": [
+   131100015
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-006",
+  "url": "https://local-media.heteml.net/?p=27130",
+  "source": "localog",
+  "events": [
+   131100009
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-007",
+  "url": "https://meguromag.jp/matsuri/nakameguro_hachimanjinjya.html",
+  "source": "other",
+  "events": [
+   131100012
+  ],
+  "kind": "other",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://meguromag.jp/matsuri/nakameguro_hachimanjinjya.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-008",
+  "url": "https://note.com/yutenjieki_diary/n/na48a870412be",
+  "source": "other",
+  "events": [
+   131100013
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2023,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-009",
   "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
   "source": "meguro-city",
   "events": [
@@ -39,6 +131,19 @@
   "dates": "rule",
   "newest_year": 2026,
   "index": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13110-010",
+  "url": "https://www.meguro.ac.jp/blog/blog-9168/",
+  "source": "other",
+  "events": [
+   131100012
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2023,
+  "index": null,
   "checked_on": "2026-12-25"
  }
 ]

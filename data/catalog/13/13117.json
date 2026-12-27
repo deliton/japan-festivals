@@ -426,6 +426,11 @@
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://akabane.keizai.biz/headline/632/",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -600,6 +605,11 @@
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://akabane-shinbun.com/archives/167823",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -687,6 +697,11 @@
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://akabane-shinbun.com/archives/118261",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -732,6 +747,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/七社神社_(東京都北区)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nanasha-shrine",
+     "url": "https://nanasha.jp/4789/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -907,21 +927,37 @@
    "motif": "general",
    "rule": "UMA:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-08",
      "end": "2027-02-08",
      "month": 2,
-     "state": "uncertain",
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "month": 2,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-02-01",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "kita-tourism",
@@ -931,6 +967,11 @@
     {
      "source": "kita-tourism",
      "url": "https://kanko.city.kita.lg.jp/event/593-2/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "go-tokyo",
+     "url": "https://www.gotokyo.org/jp/spot/ev166/index.html",
      "checked_on": "2026-12-25"
     }
    ]

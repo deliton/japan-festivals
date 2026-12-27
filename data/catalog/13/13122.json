@@ -222,7 +222,7 @@
    "title_ja": "庚申の日",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.taishakuten.com/en/koushin",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -231,15 +231,65 @@
    "motif": "general",
    "rule": null,
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-02-10",
+     "end": "2027-02-10",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-10",
+     "end": "2027-06-10",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-07",
+     "end": "2027-12-07",
+     "month": 12,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -250,6 +300,11 @@
     {
      "source": "katsushika-tourism",
      "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shibamata-taishakuten",
+     "url": "https://www.taishakuten.com/en/koushin",
      "checked_on": "2026-12-25"
     }
    ]

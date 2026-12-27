@@ -210,7 +210,7 @@
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "https://www.kandamyoujin.or.jp/event/detail/?id=2",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -219,15 +219,15 @@
    "motif": "general",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-15",
+     "end": "2027-01-17",
      "month": 1,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -243,6 +243,11 @@
     {
      "source": "go-tokyo",
      "url": "https://www.gotokyo.org/jp/story/guide/the-best-festivals-in-tokyo-and-japan/index.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kandamyoujin",
+     "url": "https://www.kandamyoujin.or.jp/event/detail/?id=2",
      "checked_on": "2026-12-25"
     }
    ]
@@ -392,27 +397,38 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:5:9",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "rule": "M:5",
+   "every_years": 2,
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
-     "year": 2027,
-     "start": "2027-05-09",
-     "end": "2027-05-09",
+     "year": 2028,
+     "start": null,
+     "end": null,
      "month": 5,
-     "state": "uncertain",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-05-03",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/三崎稲荷神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kyoritsu-wu.ac.jp/collaboration/news/detail.html?id=6072",
      "checked_on": "2026-12-25"
     }
    ]

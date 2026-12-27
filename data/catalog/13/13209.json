@@ -575,7 +575,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
@@ -1313,7 +1313,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "F:8:25",
    "every_years": 1,
    "basis": "two_sources",
@@ -1381,6 +1381,11 @@
     {
      "source": "machida-guide",
      "url": "https://machida-guide.or.jp/omatsuri2026/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://tukusino-sugiyama.fc2.net/blog-date-202508.html",
      "checked_on": "2026-12-25"
     }
    ]

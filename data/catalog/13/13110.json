@@ -331,16 +331,16 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": "F:1:19",
+   "rule": "SATSUN:9:3",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-01-19",
-     "end": "2027-01-19",
-     "month": 1,
+     "start": "2027-09-18",
+     "end": "2027-09-19",
+     "month": 9,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
@@ -640,6 +640,11 @@
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/?p=27130",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -680,6 +685,11 @@
     {
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "http://komabaen.org/cafe/html/art/00246.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -722,6 +732,11 @@
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "http://rekishi-roman.jp/miya-2/page-24.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -741,15 +756,15 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "SATSUN:9:3",
+   "rule": "SATSUN:9:4",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-09-18",
-     "end": "2027-09-19",
+     "start": "2027-09-25",
+     "end": "2027-09-26",
      "month": 9,
      "state": "expected",
      "alternative_start": null,
@@ -757,11 +772,27 @@
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-09-23",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://meguromag.jp/matsuri/nakameguro_hachimanjinjya.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.meguro.ac.jp/blog/blog-9168/",
      "checked_on": "2026-12-25"
     }
    ]
@@ -804,6 +835,11 @@
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://note.com/yutenjieki_diary/n/na48a870412be",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -844,6 +880,11 @@
     {
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/tokyo-meguro.htm",
      "checked_on": "2026-12-25"
     }
    ]
@@ -886,6 +927,11 @@
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://jiyugaoka-abc.com/event/2024/mikoshi/pdf/information_c.pdf",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -927,6 +973,11 @@
      "source": "meguro-city",
      "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/matsuri.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "http://www5a.biglobe.ne.jp/~iwanee/tokyo-meguro.htm",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -945,7 +996,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "M:9",
    "every_years": 1,
    "basis": "ward_office",

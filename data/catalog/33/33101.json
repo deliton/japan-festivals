@@ -1724,17 +1724,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "bon_dance",
-   "rule": "M:7",
+   "rule": "F:7:31",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1975,17 +1975,17 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "tanabata",
-   "rule": "M:7",
+   "rule": "F:7:7",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
      "month": 7,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1996,6 +1996,11 @@
     {
      "source": "okayama-tourism",
      "url": "https://www.okayama-kanko.jp/event/index_4_2__92__0____.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/detail_12543.html",
      "checked_on": "2026-12-25"
     }
    ]

@@ -661,7 +661,7 @@
      "start": "2027-09-12",
      "end": "2027-09-12",
      "month": 9,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -677,6 +677,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/小河内神社_(奥多摩町)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://okutama.gr.jp/site/kisasse/pdf/74.pdf",
      "checked_on": "2026-12-25"
     }
    ]

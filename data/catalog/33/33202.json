@@ -1146,7 +1146,7 @@
   },
   {
    "id": 332020007,
-   "place": 332020007,
+   "place": 332020012,
    "name_ja": "由加山火渡り大祭",
    "name_reading": null,
    "name_en": null,
@@ -1160,17 +1160,17 @@
    "category": "temple",
    "scale": "regional",
    "motif": "fire",
-   "rule": "M:11",
+   "rule": "F:11:3",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1186,6 +1186,11 @@
     {
      "source": "takahashi-river-basin",
      "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/6/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-tourism",
+     "url": "https://www.okayama-kanko.jp/event/12713",
      "checked_on": "2026-12-25"
     }
    ]

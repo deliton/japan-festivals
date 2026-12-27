@@ -555,17 +555,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "lion_dance",
-   "rule": "M:9",
+   "rule": "F:9:15",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
      "month": 9,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

@@ -2901,15 +2901,25 @@
    "motif": "kagura",
    "rule": "F:10:23",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
     {
      "year": 2027,
      "start": "2027-10-23",
      "end": "2027-10-23",
      "month": 10,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
@@ -2930,6 +2940,11 @@
     {
      "source": "funabashi-city",
      "url": "https://www.city.funabashi.lg.jp/gakushu/0005/p000526.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "funabashi-city",
+     "url": "https://www.city.funabashi.lg.jp/gakushu/0005/p008866.html",
      "checked_on": "2026-12-27"
     }
    ]

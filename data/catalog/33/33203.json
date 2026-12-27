@@ -608,19 +608,29 @@
    "category": "shrine",
    "scale": "national",
    "motif": "danjiri",
-   "rule": "WD:10:3:6:-1:7",
+   "rule": "WD:10:3:6:-1:0",
    "every_years": 1,
    "basis": "past_dates",
-   "stability": "unstable",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-23",
      "end": "2027-10-24",
      "month": 10,
      "state": "uncertain",
-     "alternative_start": "2027-10-23",
-     "alternative_end": "2027-10-31",
+     "alternative_start": null,
+     "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
@@ -828,17 +838,17 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:11",
+   "rule": "F:11:3",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
      "month": 11,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

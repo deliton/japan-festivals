@@ -1,0 +1,505 @@
+{
+ "places": [
+  {
+   "id": 124210001,
+   "registry": null,
+   "name_ja": "玉前神社・釣ヶ崎海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "一宮",
+   "town_en": "Ichinomiya",
+   "lat": 35.3694,
+   "lon": 140.380544,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210002,
+   "registry": null,
+   "name_ja": "玉前神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "一宮",
+   "town_en": "Ichinomiya",
+   "lat": 35.3694,
+   "lon": 140.380544,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210003,
+   "registry": null,
+   "name_ja": "新一宮大橋付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "一宮",
+   "town_en": "Ichinomiya",
+   "lat": 35.3694,
+   "lon": 140.380544,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210004,
+   "registry": null,
+   "name_ja": "一宮海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "一宮",
+   "town_en": "Ichinomiya",
+   "lat": 35.3694,
+   "lon": 140.380544,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210005,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "東浪見",
+   "town_en": "Torami",
+   "lat": 35.350772,
+   "lon": 140.379982,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210006,
+   "registry": null,
+   "name_ja": "綱田浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "綱田",
+   "town_en": "Tsunada",
+   "lat": 35.335578,
+   "lon": 140.378831,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210007,
+   "registry": null,
+   "name_ja": "南宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "宮原",
+   "town_en": "Miyabara",
+   "lat": 35.382676,
+   "lon": 140.362141,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 124210008,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12421",
+   "address_ja": null,
+   "town_ja": "船頭給",
+   "town_en": "Sendokyu",
+   "lat": 35.381499,
+   "lon": 140.374422,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 124210001,
+   "place": 124210001,
+   "name_ja": "上総十二社祭り（上総裸祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "F:9:13",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-13",
+     "end": "2027-09-13",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_10861.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chosei.htm",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/玉前神社",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210002,
+   "place": 124210002,
+   "name_ja": "玉前神社 春季大祭（上総神楽）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭（上総神楽）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:4:13",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-13",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d076_file.pdf",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/玉前神社",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210003,
+   "place": 124210003,
+   "name_ja": "一宮川燈籠流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_11993.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210004,
+   "place": 124210004,
+   "name_ja": "一宮町納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_11992.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d054_file.pdf",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/ichinomiya",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210005,
+   "place": 124210005,
+   "name_ja": "東浪見八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chosei.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210006,
+   "place": 124210006,
+   "name_ja": "綱田浅間神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chosei.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210007,
+   "place": 124210007,
+   "name_ja": "南宮神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:9:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-13",
+     "end": "2027-09-13",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chosei.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 124210008,
+   "place": 124210008,
+   "name_ja": "船頭給八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chosei.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

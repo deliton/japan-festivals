@@ -2477,15 +2477,15 @@
    "category": "shrine",
    "scale": "national",
    "motif": "mikoshi",
-   "rule": "WD:7:2:4:0:2",
+   "rule": "NEAR:7:13:4:0:2",
    "every_years": 1,
-   "basis": "past_dates",
+   "basis": "shrine",
    "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-07-09",
-     "end": "2027-07-11",
+     "start": "2027-07-16",
+     "end": "2027-07-18",
      "month": 7,
      "state": "expected",
      "alternative_start": null,
@@ -2519,6 +2519,11 @@
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/佐原の大祭",
      "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/olypara-c/documents/syuuyuuru-to8.pdf",
+     "checked_on": "2026-12-27"
     }
    ]
   },
@@ -2540,7 +2545,7 @@
    "motif": "mikoshi",
    "rule": "WD:10:2:5:-1:1",
    "every_years": 1,
-   "basis": "past_dates",
+   "basis": "shrine",
    "stability": "matched_recent_year",
    "occurrences": [
     {
@@ -2579,6 +2584,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/佐原の大祭",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/olypara-c/documents/syuuyuuru-to8.pdf",
      "checked_on": "2026-12-27"
     }
    ]

@@ -917,6 +917,57 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 131150056,
+   "registry": null,
+   "name_ja": "和泉二丁目",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13115",
+   "address_ja": null,
+   "town_ja": "和泉二丁目",
+   "town_en": "Izumi 2",
+   "lat": 35.674144,
+   "lon": 139.651093,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131150057,
+   "registry": null,
+   "name_ja": "鞍掛けの松",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13115",
+   "address_ja": null,
+   "town_ja": "大宮一丁目",
+   "town_en": "Omiya 1",
+   "lat": 35.685535,
+   "lon": 139.645278,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131150058,
+   "registry": null,
+   "name_ja": "方南一丁目",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13115",
+   "address_ja": null,
+   "town_ja": "方南一丁目",
+   "town_en": "Honan 1",
+   "lat": 35.676313,
+   "lon": 139.661301,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -3779,6 +3830,129 @@
     {
      "source": "other",
      "url": "https://www.suginamigaku.org/2026/08/reitaisai-2026.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131150063,
+   "place": 131150056,
+   "name_ja": "いずみたなばたまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kotokoto-sasazuka",
+     "url": "https://kotokoto-sasazuka.com/festival202607/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131150064,
+   "place": 131150057,
+   "name_ja": "鞍掛けの松祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kotokoto-sasazuka",
+     "url": "https://kotokoto-sasazuka.com/festival202607/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131150065,
+   "place": 131150058,
+   "name_ja": "方南ぼんおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kotokoto-sasazuka",
+     "url": "https://kotokoto-sasazuka.com/festival202608/",
      "checked_on": "2026-12-25"
     }
    ]

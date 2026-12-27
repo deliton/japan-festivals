@@ -2311,6 +2311,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 131120140,
+   "registry": null,
+   "name_ja": "玉川上水第二緑道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13112",
+   "address_ja": null,
+   "town_ja": "北沢五丁目",
+   "town_en": "Kitazawa 5",
+   "lat": 35.670421,
+   "lon": 139.669265,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -10490,6 +10507,47 @@
     {
      "source": "kuhombutsu",
      "url": "https://kuhombutsu.jp/information/2023/10/change/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131120182,
+   "place": 131120140,
+   "name_ja": "玉川上水第二緑道 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kotokoto-sasazuka",
+     "url": "https://kotokoto-sasazuka.com/festival202608/",
      "checked_on": "2026-12-25"
     }
    ]

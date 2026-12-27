@@ -917,6 +917,11 @@
      "source": "shima-city",
      "url": "https://www.city.shima.mie.jp/material/files/group/3/161226kanko2.pdf",
      "checked_on": "2026-12-26"
+    },
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/spot/2955",
+     "checked_on": "2026-12-26"
     }
    ]
   },
@@ -1108,7 +1113,7 @@
    "title_ja": "大祭",
    "title_en": null,
    "highlight_ja": null,
-   "official_url": null,
+   "official_url": "http://tsumekiri-fudouson.com/",
    "wikidata": null,
    "type": "matsuri",
    "has_fireworks": false,
@@ -1117,7 +1122,7 @@
    "motif": "general",
    "rule": "F:1:16",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1136,6 +1141,11 @@
     {
      "source": "shima-city",
      "url": "https://www.city.shima.mie.jp/material/files/group/3/161226kanko2.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "tsumekiri-fudoson",
+     "url": "http://tsumekiri-fudouson.com/",
      "checked_on": "2026-12-26"
     }
    ]

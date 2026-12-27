@@ -103,23 +103,6 @@
    "wikidata": null
   },
   {
-   "id": 242110007,
-   "registry": null,
-   "name_ja": "鳥羽市",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "24211",
-   "address_ja": null,
-   "town_ja": "石鏡町",
-   "town_en": "Ijikacho",
-   "lat": 34.441433,
-   "lon": 136.917741,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 242110008,
    "registry": null,
    "name_ja": "相差町",
@@ -387,6 +370,23 @@
    "town_en": "Toba 1",
    "lat": 34.487879,
    "lon": 136.840414,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 242110026,
+   "registry": null,
+   "name_ja": "満留山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "24211",
+   "address_ja": null,
+   "town_ja": "安楽島町",
+   "town_en": "Arashimacho",
+   "lat": 34.463592,
+   "lon": 136.865802,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -743,7 +743,7 @@
   },
   {
    "id": 242110009,
-   "place": 242110007,
+   "place": 242110026,
    "name_ja": "弓立神事",
    "name_reading": null,
    "name_en": null,

@@ -2046,7 +2046,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "SD:-2:-1",
    "every_years": 1,
    "basis": "ward_office",
@@ -2069,6 +2069,11 @@
      "source": "himeji-city",
      "url": "https://www.city.himeji.lg.jp/shisei/0000007141.html",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "himeji-city",
+     "url": "https://www.city.himeji.lg.jp/kanko/0000002100.html",
+     "checked_on": "2026-12-27"
     }
    ]
   },

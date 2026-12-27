@@ -239,23 +239,6 @@
    "wikidata": null
   },
   {
-   "id": 242040018,
-   "registry": null,
-   "name_ja": "みろく院",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "temple",
-   "municipality": "24204",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 242040019,
    "registry": null,
    "name_ja": "松阪市中心市街地",
@@ -343,14 +326,14 @@
   {
    "id": 242040026,
    "registry": null,
-   "name_ja": "善福寺",
+   "name_ja": "みろく院善福寺",
    "name_reading": null,
    "name_en": null,
    "kind": "temple",
    "municipality": "24204",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
+   "town_ja": "日野町",
+   "town_en": "Hinomachi",
    "lat": 34.575247,
    "lon": 136.534525,
    "precision": "point",
@@ -663,7 +646,7 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "bon_dance",
-   "rule": "M:1",
+   "rule": "NEAR:1:15:5:0:0",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -689,6 +672,16 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/阿射加神社",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "matsusaka-city",
+     "url": "https://www.city.matsusaka.mie.jp/site/culture-info/koazakakankoodori.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "matsusaka-tourism",
+     "url": "https://www.matsusaka-kanko.com/information/information/%E9%98%BF%E5%B0%84%E5%8A%A0%E7%A5%9E%E7%A4%BE%E3%80%80%E5%BE%A1%E7%81%AB%E8%A9%A6%E3%83%BB%E7%B2%A5%E8%A9%A6%E7%A5%9E%E4%BA%8B/",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1121,11 +1114,11 @@
   },
   {
    "id": 242040019,
-   "place": 242040018,
+   "place": 242040026,
    "name_ja": "みろく院 星まつり",
    "name_reading": null,
    "name_en": null,
-   "title_ja": "星まつり",
+   "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
    "official_url": null,
@@ -1156,6 +1149,11 @@
     {
      "source": "mie-tourism",
      "url": "https://www.kankomie.or.jp/event/7172",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/善福寺_(松阪市)",
      "checked_on": "2026-12-26"
     }
    ]
@@ -1320,47 +1318,6 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/神戸神館神明社",
-     "checked_on": "2026-12-26"
-    }
-   ]
-  },
-  {
-   "id": 242040024,
-   "place": 242040026,
-   "name_ja": "善福寺 節分星祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "節分星祭り",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "temple",
-   "scale": "neighbourhood",
-   "motif": "setsubun",
-   "rule": "SETSU",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-02-03",
-     "end": "2027-02-03",
-     "month": 2,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-26"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "wikipedia",
-     "url": "https://ja.wikipedia.org/wiki/善福寺_(松阪市)",
      "checked_on": "2026-12-26"
     }
    ]

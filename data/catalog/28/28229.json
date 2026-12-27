@@ -921,7 +921,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "regional",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "M:7",
    "every_years": 1,
    "basis": "last_known_date",
@@ -954,6 +954,11 @@
      "source": "tsuda-suisan",
      "url": "https://tsudasuisan.com/category/murotsu/",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "nishiharima",
+     "url": "https://nishiharima.jp/spot/4729",
+     "checked_on": "2026-12-27"
     }
    ]
   },

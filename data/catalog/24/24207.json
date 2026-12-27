@@ -373,6 +373,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 242070029,
+   "registry": null,
+   "name_ja": "荒神山観音寺",
+   "name_reading": null,
+   "name_en": "Kannon-ji Temple",
+   "kind": "temple",
+   "municipality": "24207",
+   "address_ja": null,
+   "town_ja": "高塚町",
+   "town_en": "Takatsukacho",
+   "lat": 34.902778,
+   "lon": 136.515556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11630614"
   }
  ],
  "events": [
@@ -1403,7 +1420,7 @@
   },
   {
    "id": 242070025,
-   "place": 242070024,
+   "place": 242070029,
    "name_ja": "観音寺 春季会式（火渡り）",
    "name_reading": null,
    "name_en": null,
@@ -1586,11 +1603,21 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:8:16",
+   "rule": null,
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-16",
+     "end": "2027-02-16",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
     {
      "year": 2027,
      "start": "2027-08-16",
@@ -1607,6 +1634,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/林光寺_(鈴鹿市)",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "ise-saigoku",
+     "url": "https://isekannon.jp/otera_list/rinkoji/",
      "checked_on": "2026-12-26"
     }
    ]

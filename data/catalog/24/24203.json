@@ -2090,7 +2090,7 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "fire",
-   "rule": "M:3",
+   "rule": "M:2",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
@@ -2099,14 +2099,20 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 3,
+     "month": 2,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-03-01",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "ise-city",
@@ -2116,6 +2122,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/太江寺",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "mie-tourism",
+     "url": "https://www.kankomie.or.jp/event/10223",
      "checked_on": "2026-12-26"
     }
    ]

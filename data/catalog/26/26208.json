@@ -242,7 +242,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "regional",
-   "motif": "mikoshi",
+   "motif": "general",
    "rule": "S:5:2",
    "every_years": 1,
    "basis": "independent_list",
@@ -269,6 +269,11 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/向日神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "muko-tourism",
+     "url": "https://www.muko-kankou.jp/map/detail.html?id=387",
      "checked_on": "2026-12-25"
     }
    ]

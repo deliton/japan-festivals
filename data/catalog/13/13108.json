@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "13108",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "富岡一丁目",
+   "town_en": "Tomioka 1",
+   "lat": 35.671463,
+   "lon": 139.798098,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -26,12 +26,12 @@
    "kind": "shrine",
    "municipality": "13108",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "亀戸三丁目",
+   "town_en": "Kameido 3",
+   "lat": 35.704637,
+   "lon": 139.822325,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -101,6 +101,1655 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q11434948"
+  },
+  {
+   "id": 131080008,
+   "registry": null,
+   "name_ja": "木場二丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "木場二丁目",
+   "town_en": "Kiba 2",
+   "lat": 35.67058,
+   "lon": 139.804051,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080009,
+   "registry": null,
+   "name_ja": "深川ギャザリアセンター広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "木場一丁目",
+   "town_en": "Kiba 1",
+   "lat": 35.666717,
+   "lon": 139.803659,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080010,
+   "registry": null,
+   "name_ja": "深川第二中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "冬木",
+   "town_en": "Fuyuki",
+   "lat": 35.674788,
+   "lon": 139.801416,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080011,
+   "registry": null,
+   "name_ja": "臨海小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "門前仲町一丁目",
+   "town_en": "Monzennakacho 1",
+   "lat": 35.673228,
+   "lon": 139.794229,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080012,
+   "registry": null,
+   "name_ja": "森下公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "森下二丁目",
+   "town_en": "Morishita 2",
+   "lat": 35.688004,
+   "lon": 139.799196,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080013,
+   "registry": null,
+   "name_ja": "江東区教育センター コミュニティ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東陽二丁目",
+   "town_en": "Toyo 2",
+   "lat": 35.66714,
+   "lon": 139.816591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080014,
+   "registry": null,
+   "name_ja": "第三砂町小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "南砂六丁目",
+   "town_en": "Minamisuna 6",
+   "lat": 35.671933,
+   "lon": 139.83502,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080015,
+   "registry": null,
+   "name_ja": "文泉公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸二丁目",
+   "town_en": "Kameido 2",
+   "lat": 35.69942,
+   "lon": 139.822419,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080016,
+   "registry": null,
+   "name_ja": "川南公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "千石二丁目",
+   "town_en": "Sengoku 2",
+   "lat": 35.677999,
+   "lon": 139.815824,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080017,
+   "registry": null,
+   "name_ja": "東京パークサイドビル前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "木場五丁目",
+   "town_en": "Kiba 5",
+   "lat": 35.670671,
+   "lon": 139.807544,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080018,
+   "registry": null,
+   "name_ja": "旧子供広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東陽一丁目",
+   "town_en": "Toyo 1",
+   "lat": 35.666833,
+   "lon": 139.81094,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080019,
+   "registry": null,
+   "name_ja": "浅間竪川小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸九丁目",
+   "town_en": "Kameido 9",
+   "lat": 35.698131,
+   "lon": 139.842157,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080020,
+   "registry": null,
+   "name_ja": "深川第一中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "森下四丁目",
+   "town_en": "Morishita 4",
+   "lat": 35.686267,
+   "lon": 139.804854,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080021,
+   "registry": null,
+   "name_ja": "三好三丁目児童遊園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "三好三丁目",
+   "town_en": "Miyoshi 3",
+   "lat": 35.680087,
+   "lon": 139.805166,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080022,
+   "registry": null,
+   "name_ja": "浄心寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "平野二丁目",
+   "town_en": "Hirano 2",
+   "lat": 35.67761,
+   "lon": 139.802589,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080023,
+   "registry": null,
+   "name_ja": "深川第五中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "豊洲四丁目",
+   "town_en": "Toyosu  4",
+   "lat": 35.653798,
+   "lon": 139.800664,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080024,
+   "registry": null,
+   "name_ja": "牡丹町公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "牡丹二丁目",
+   "town_en": "Botan 2",
+   "lat": 35.670123,
+   "lon": 139.796002,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080025,
+   "registry": null,
+   "name_ja": "八名川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "新大橋三丁目",
+   "town_en": "Shinohashi 3",
+   "lat": 35.687895,
+   "lon": 139.795945,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080026,
+   "registry": null,
+   "name_ja": "第一大島小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島二丁目",
+   "town_en": "Ojima 2",
+   "lat": 35.691697,
+   "lon": 139.822377,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080027,
+   "registry": null,
+   "name_ja": "木場三丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "木場三丁目",
+   "town_en": "Kiba 3",
+   "lat": 35.673999,
+   "lon": 139.804936,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080028,
+   "registry": null,
+   "name_ja": "枝川小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "枝川三丁目",
+   "town_en": "Edagawa 3",
+   "lat": 35.658999,
+   "lon": 139.810602,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080029,
+   "registry": null,
+   "name_ja": "深川一丁目児童遊園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "深川一丁目",
+   "town_en": "Fukagawa 1",
+   "lat": 35.676523,
+   "lon": 139.795626,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080030,
+   "registry": null,
+   "name_ja": "江東区文化センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東陽四丁目",
+   "town_en": "Toyo 4",
+   "lat": 35.671936,
+   "lon": 139.817849,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080031,
+   "registry": null,
+   "name_ja": "川南海辺公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "海辺",
+   "town_en": "Umibe",
+   "lat": 35.681075,
+   "lon": 139.818882,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080032,
+   "registry": null,
+   "name_ja": "扇橋小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "石島",
+   "town_en": "Ishijima",
+   "lat": 35.681133,
+   "lon": 139.812106,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080033,
+   "registry": null,
+   "name_ja": "亀戸一丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸一丁目",
+   "town_en": "Kameido 1",
+   "lat": 35.695595,
+   "lon": 139.822688,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080034,
+   "registry": null,
+   "name_ja": "豊洲三丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "豊洲三丁目",
+   "town_en": "Toyosu  3",
+   "lat": 35.658936,
+   "lon": 139.79692,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080035,
+   "registry": null,
+   "name_ja": "塩浜東地区集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080036,
+   "registry": null,
+   "name_ja": "深川神明宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "森下一丁目",
+   "town_en": "Morishita 1",
+   "lat": 35.687516,
+   "lon": 139.797427,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080037,
+   "registry": null,
+   "name_ja": "亀戸二丁目団地 1号棟前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸二丁目",
+   "town_en": "Kameido 2",
+   "lat": 35.69942,
+   "lon": 139.822419,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080038,
+   "registry": null,
+   "name_ja": "南砂一丁目北公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "南砂一丁目",
+   "town_en": "Minamisuna 1",
+   "lat": 35.678826,
+   "lon": 139.822231,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080039,
+   "registry": null,
+   "name_ja": "江東公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "千田",
+   "town_en": "Senda",
+   "lat": 35.681155,
+   "lon": 139.815615,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080040,
+   "registry": null,
+   "name_ja": "亀高公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "北砂六丁目",
+   "town_en": "Kitasuna 6",
+   "lat": 35.683105,
+   "lon": 139.837393,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080041,
+   "registry": null,
+   "name_ja": "砂町銀座商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080042,
+   "registry": null,
+   "name_ja": "亀戸四丁目ふれあい公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸四丁目",
+   "town_en": "Kameido 4",
+   "lat": 35.702829,
+   "lon": 139.829153,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080043,
+   "registry": null,
+   "name_ja": "水神小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸五丁目",
+   "town_en": "Kameido 5",
+   "lat": 35.699212,
+   "lon": 139.829033,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080044,
+   "registry": null,
+   "name_ja": "亀戸平岩公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸六丁目",
+   "town_en": "Kameido 6",
+   "lat": 35.695719,
+   "lon": 139.829343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080045,
+   "registry": null,
+   "name_ja": "亀戸西地区集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸三丁目",
+   "town_en": "Kameido 3",
+   "lat": 35.704637,
+   "lon": 139.822325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080046,
+   "registry": null,
+   "name_ja": "大島三丁目緑道公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島三丁目",
+   "town_en": "Ojima 3",
+   "lat": 35.691658,
+   "lon": 139.828897,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080047,
+   "registry": null,
+   "name_ja": "深川地区集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "深川二丁目",
+   "town_en": "Fukagawa 2",
+   "lat": 35.675651,
+   "lon": 139.797915,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080048,
+   "registry": null,
+   "name_ja": "アーバンドック ららぽーと豊洲",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "豊洲二丁目",
+   "town_en": "Toyosu  2",
+   "lat": 35.655271,
+   "lon": 139.792777,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080049,
+   "registry": null,
+   "name_ja": "つばめ幼稚園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "扇橋三丁目",
+   "town_en": "Ogibashi 3",
+   "lat": 35.683345,
+   "lon": 139.81897,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080050,
+   "registry": null,
+   "name_ja": "猿江二丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "猿江二丁目",
+   "town_en": "Sarue 2",
+   "lat": 35.686117,
+   "lon": 139.817189,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080051,
+   "registry": null,
+   "name_ja": "亀戸東公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸七丁目",
+   "town_en": "Kameido 7",
+   "lat": 35.696879,
+   "lon": 139.836644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080052,
+   "registry": null,
+   "name_ja": "石島町会会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "石島",
+   "town_en": "Ishijima",
+   "lat": 35.681133,
+   "lon": 139.812106,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080053,
+   "registry": null,
+   "name_ja": "牡丹町大通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "牡丹二丁目",
+   "town_en": "Botan 2",
+   "lat": 35.670123,
+   "lon": 139.796002,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080054,
+   "registry": null,
+   "name_ja": "森下三丁目町会会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "森下三丁目",
+   "town_en": "Morishita 3",
+   "lat": 35.686279,
+   "lon": 139.801949,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080055,
+   "registry": null,
+   "name_ja": "旧中川 ふれあい橋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080056,
+   "registry": null,
+   "name_ja": "東砂一丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂一丁目",
+   "town_en": "Higashisuna 1",
+   "lat": 35.683395,
+   "lon": 139.840181,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080057,
+   "registry": null,
+   "name_ja": "東砂第二公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂三丁目",
+   "town_en": "Higashisuna 3",
+   "lat": 35.679897,
+   "lon": 139.843954,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080058,
+   "registry": null,
+   "name_ja": "東京イースト21 プラザ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東陽六丁目",
+   "town_en": "Toyo 6",
+   "lat": 35.674814,
+   "lon": 139.813219,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080059,
+   "registry": null,
+   "name_ja": "深川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "富岡一丁目",
+   "town_en": "Tomioka 1",
+   "lat": 35.671463,
+   "lon": 139.798098,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080060,
+   "registry": null,
+   "name_ja": "大島三丁目団地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島三丁目",
+   "town_en": "Ojima 3",
+   "lat": 35.691658,
+   "lon": 139.828897,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080061,
+   "registry": null,
+   "name_ja": "塩浜一丁目団地 中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "塩浜一丁目",
+   "town_en": "Shiohama 1",
+   "lat": 35.661278,
+   "lon": 139.800011,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080062,
+   "registry": null,
+   "name_ja": "江東公園（北側）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "扇橋二丁目",
+   "town_en": "Ogibashi 2",
+   "lat": 35.683603,
+   "lon": 139.815501,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080063,
+   "registry": null,
+   "name_ja": "東砂八丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂八丁目",
+   "town_en": "Higashisuna 8",
+   "lat": 35.667763,
+   "lon": 139.84213,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080064,
+   "registry": null,
+   "name_ja": "大島五丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島五丁目",
+   "town_en": "Ojima 5",
+   "lat": 35.687986,
+   "lon": 139.835355,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080065,
+   "registry": null,
+   "name_ja": "亀戸中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080066,
+   "registry": null,
+   "name_ja": "毛利小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "毛利二丁目",
+   "town_en": "Mori 2",
+   "lat": 35.690896,
+   "lon": 139.817713,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080067,
+   "registry": null,
+   "name_ja": "猿江一丁目公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "猿江一丁目",
+   "town_en": "Sarue 1",
+   "lat": 35.685939,
+   "lon": 139.811695,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080068,
+   "registry": null,
+   "name_ja": "有明ガーデン スポーツエンターテイメント広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "有明二丁目",
+   "town_en": "Ariake 2",
+   "lat": 35.636322,
+   "lon": 139.789974,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080069,
+   "registry": null,
+   "name_ja": "南砂住宅",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "南砂二丁目",
+   "town_en": "Minamisuna 2",
+   "lat": 35.672862,
+   "lon": 139.822903,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080070,
+   "registry": null,
+   "name_ja": "東砂一丁目団地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂一丁目",
+   "town_en": "Higashisuna 1",
+   "lat": 35.683395,
+   "lon": 139.840181,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080071,
+   "registry": null,
+   "name_ja": "都立木場公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "木場四丁目",
+   "town_en": "Kiba 4",
+   "lat": 35.674272,
+   "lon": 139.808492,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080072,
+   "registry": null,
+   "name_ja": "大横川（黒船橋〜巴橋）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080073,
+   "registry": null,
+   "name_ja": "亀戸文化センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸二丁目",
+   "town_en": "Kameido 2",
+   "lat": 35.69942,
+   "lon": 139.822419,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080074,
+   "registry": null,
+   "name_ja": "五渡亭園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸六丁目",
+   "town_en": "Kameido 6",
+   "lat": 35.695719,
+   "lon": 139.829343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080075,
+   "registry": null,
+   "name_ja": "亀戸みずべ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸六丁目",
+   "town_en": "Kameido 6",
+   "lat": 35.695719,
+   "lon": 139.829343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080076,
+   "registry": null,
+   "name_ja": "まこと地域総合センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "冬木",
+   "town_en": "Fuyuki",
+   "lat": 35.674788,
+   "lon": 139.801416,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080077,
+   "registry": null,
+   "name_ja": "古石場文化センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "古石場二丁目",
+   "town_en": "Furuishiba 2",
+   "lat": 35.66704,
+   "lon": 139.798908,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080078,
+   "registry": null,
+   "name_ja": "油堀川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "門前仲町一丁目",
+   "town_en": "Monzennakacho 1",
+   "lat": 35.673228,
+   "lon": 139.794229,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080079,
+   "registry": null,
+   "name_ja": "白河三丁目水辺公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "白河三丁目",
+   "town_en": "Shirakawa 3",
+   "lat": 35.682633,
+   "lon": 139.805071,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080080,
+   "registry": null,
+   "name_ja": "銀屋前通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "三好二丁目",
+   "town_en": "Miyoshi 2",
+   "lat": 35.679983,
+   "lon": 139.80239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080081,
+   "registry": null,
+   "name_ja": "福住会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "福住一丁目",
+   "town_en": "Fukuzumi 1",
+   "lat": 35.675971,
+   "lon": 139.793388,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080082,
+   "registry": null,
+   "name_ja": "舟入川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂七丁目",
+   "town_en": "Higashisuna 7",
+   "lat": 35.67265,
+   "lon": 139.838844,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080083,
+   "registry": null,
+   "name_ja": "亀守稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "北砂六丁目",
+   "town_en": "Kitasuna 6",
+   "lat": 35.683105,
+   "lon": 139.837393,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080084,
+   "registry": null,
+   "name_ja": "大島六丁目団地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島六丁目",
+   "town_en": "Ojima 6",
+   "lat": 35.691935,
+   "lon": 139.834633,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080085,
+   "registry": null,
+   "name_ja": "東砂二丁目団地 東砂郵便局広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂二丁目",
+   "town_en": "Higashisuna 2",
+   "lat": 35.6841,
+   "lon": 139.843893,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080086,
+   "registry": null,
+   "name_ja": "大島スカイハイツ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂一丁目",
+   "town_en": "Higashisuna 1",
+   "lat": 35.683395,
+   "lon": 139.840181,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080087,
+   "registry": null,
+   "name_ja": "潮見一・二丁目",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131080088,
+   "registry": null,
+   "name_ja": "亀戸天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸三丁目",
+   "town_en": "Kameido 3",
+   "lat": 35.704637,
+   "lon": 139.822325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080089,
+   "registry": null,
+   "name_ja": "亀戸浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸九丁目",
+   "town_en": "Kameido 9",
+   "lat": 35.698131,
+   "lon": 139.842157,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080090,
+   "registry": null,
+   "name_ja": "亀戸香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "亀戸三丁目",
+   "town_en": "Kameido 3",
+   "lat": 35.704637,
+   "lon": 139.822325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080091,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "大島二丁目",
+   "town_en": "Ojima 2",
+   "lat": 35.691697,
+   "lon": 139.822377,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080092,
+   "registry": null,
+   "name_ja": "志演尊空神社",
+   "name_reading": "しのぶそんくうじんじゃ",
+   "name_en": "Shinobusonkū Shrine",
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "北砂二丁目",
+   "town_en": "Kitasuna 2",
+   "lat": 35.677583,
+   "lon": 139.826639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97175873"
+  },
+  {
+   "id": 131080093,
+   "registry": null,
+   "name_ja": "治兵衛稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "北砂三丁目",
+   "town_en": "Kitasuna 3",
+   "lat": 35.682435,
+   "lon": 139.828917,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080094,
+   "registry": null,
+   "name_ja": "亀高神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "北砂四丁目",
+   "town_en": "Kitasuna 4",
+   "lat": 35.678143,
+   "lon": 139.830705,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080095,
+   "registry": null,
+   "name_ja": "富賀岡八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "南砂七丁目",
+   "town_en": "Minamisuna 7",
+   "lat": 35.668823,
+   "lon": 139.835551,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080096,
+   "registry": null,
+   "name_ja": "妙法稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂二丁目",
+   "town_en": "Higashisuna 2",
+   "lat": 35.6841,
+   "lon": 139.843893,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080097,
+   "registry": null,
+   "name_ja": "陶首稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂二丁目",
+   "town_en": "Higashisuna 2",
+   "lat": 35.6841,
+   "lon": 139.843893,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080098,
+   "registry": null,
+   "name_ja": "生田稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂三丁目",
+   "town_en": "Higashisuna 3",
+   "lat": 35.679897,
+   "lon": 139.843954,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080099,
+   "registry": null,
+   "name_ja": "大塚天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂四丁目",
+   "town_en": "Higashisuna 4",
+   "lat": 35.677662,
+   "lon": 139.839452,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080100,
+   "registry": null,
+   "name_ja": "中田稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂五丁目",
+   "town_en": "Higashisuna 5",
+   "lat": 35.676048,
+   "lon": 139.843688,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080101,
+   "registry": null,
+   "name_ja": "天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "東砂六丁目",
+   "town_en": "Higashisuna 6",
+   "lat": 35.672298,
+   "lon": 139.843767,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080102,
+   "registry": null,
+   "name_ja": "猿江神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "猿江二丁目",
+   "town_en": "Sarue 2",
+   "lat": 35.686117,
+   "lon": 139.817189,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080103,
+   "registry": null,
+   "name_ja": "洲崎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "木場六丁目",
+   "town_en": "Kiba 6",
+   "lat": 35.667252,
+   "lon": 139.806803,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131080104,
+   "registry": null,
+   "name_ja": "宇迦八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13108",
+   "address_ja": null,
+   "town_ja": "千田",
+   "town_en": "Senda",
+   "lat": 35.681155,
+   "lon": 139.815615,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -156,6 +1805,16 @@
     {
      "source": "chuo-tourism",
      "url": "https://www.chuo-kanko.or.jp/blogs/event/tagged/2026%E5%B9%B4%E5%A4%8F%E7%89%B9%E9%9B%86",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
      "checked_on": "2026-12-25"
     }
    ]
@@ -654,6 +2313,4703 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/大島稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080014,
+   "place": 131080008,
+   "name_ja": "木場二丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:3:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080015,
+   "place": 131080009,
+   "name_ja": "木場一・六町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080016,
+   "place": 131080010,
+   "name_ja": "冬木町会 冬木盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080017,
+   "place": 131080011,
+   "name_ja": "臨海ぼんおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080018,
+   "place": 131080012,
+   "name_ja": "森下二丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080019,
+   "place": 131080013,
+   "name_ja": "東陽二丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080020,
+   "place": 131080014,
+   "name_ja": "南砂中央町会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080021,
+   "place": 131080015,
+   "name_ja": "亀戸二丁目町会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:4:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080022,
+   "place": 131080016,
+   "name_ja": "千石二・三丁目町会 納涼踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:4:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-30",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080023,
+   "place": 131080017,
+   "name_ja": "木場五丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080024,
+   "place": 131080018,
+   "name_ja": "東陽一丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080025,
+   "place": 131080019,
+   "name_ja": "亀戸九丁目町会合同 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080026,
+   "place": 131080020,
+   "name_ja": "森下四丁目町会 盆おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080027,
+   "place": 131080021,
+   "name_ja": "三好三丁目 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080028,
+   "place": 131080022,
+   "name_ja": "平野二丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080029,
+   "place": 131080023,
+   "name_ja": "豊洲町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080030,
+   "place": 131080024,
+   "name_ja": "牡丹二・三丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080031,
+   "place": 131080025,
+   "name_ja": "八名川地区連合町会 納涼音頭大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:5:3:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-29",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-08-05",
+     "alternative_end": "2027-08-07",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080032,
+   "place": 131080026,
+   "name_ja": "大島一・二丁目町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080033,
+   "place": 131080027,
+   "name_ja": "木場三丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080034,
+   "place": 131080028,
+   "name_ja": "枝川二・三丁目町会 枝川の夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080035,
+   "place": 131080029,
+   "name_ja": "深川一丁目 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080036,
+   "place": 131080030,
+   "name_ja": "東陽四丁目連合 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080037,
+   "place": 131080031,
+   "name_ja": "海辺町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080038,
+   "place": 131080032,
+   "name_ja": "扇橋一丁目・千石一丁目・石島町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080039,
+   "place": 131080006,
+   "name_ja": "東大島神社 納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080040,
+   "place": 131080033,
+   "name_ja": "亀戸一丁目 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080041,
+   "place": 131080034,
+   "name_ja": "豊洲ふれあい納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080042,
+   "place": 131080035,
+   "name_ja": "塩浜東町会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080043,
+   "place": 131080036,
+   "name_ja": "八名川六ヶ町 こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080044,
+   "place": 131080037,
+   "name_ja": "亀戸二丁目団地 ここがふるさと夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:1:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080045,
+   "place": 131080038,
+   "name_ja": "南砂一・二丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080046,
+   "place": 131080039,
+   "name_ja": "千田町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:1:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080047,
+   "place": 131080040,
+   "name_ja": "北砂五・六丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080048,
+   "place": 131080041,
+   "name_ja": "砂町銀座 七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-07",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koto-city",
+     "url": "https://www.city.koto.lg.jp/kuse/koho/houdou/r08/r0808/r0807tanabata.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080049,
+   "place": 131080042,
+   "name_ja": "亀戸四丁目町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-07",
+     "alternative_end": "2027-08-08",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080050,
+   "place": 131080043,
+   "name_ja": "亀戸五丁目町会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080051,
+   "place": 131080044,
+   "name_ja": "亀戸六丁目東町会 ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080052,
+   "place": 131080045,
+   "name_ja": "亀戸三丁目 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080053,
+   "place": 131080046,
+   "name_ja": "大島三丁目町会 お祭り広場",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080054,
+   "place": 131080047,
+   "name_ja": "深川二丁目南町会 ファミリーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080055,
+   "place": 131080048,
+   "name_ja": "とよす夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "WD:8:2:5:0:8",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-07",
+     "alternative_end": "2027-08-15",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080056,
+   "place": 131080049,
+   "name_ja": "扇橋三丁目町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080057,
+   "place": 131080050,
+   "name_ja": "猿江神社・猿江地区連合町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080058,
+   "place": 131080051,
+   "name_ja": "亀戸七丁目南部町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080059,
+   "place": 131080052,
+   "name_ja": "石島町会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080060,
+   "place": 131080053,
+   "name_ja": "牡丹二・三丁目町会 サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080061,
+   "place": 131080054,
+   "name_ja": "森三子ども縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080062,
+   "place": 131080055,
+   "name_ja": "旧中川 東京大空襲犠牲者慰霊灯籠流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080063,
+   "place": 131080002,
+   "name_ja": "亀戸天神社例大祭 奉納盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭 奉納盆踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080064,
+   "place": 131080056,
+   "name_ja": "東砂一・二丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080065,
+   "place": 131080057,
+   "name_ja": "東砂三丁目町会 盆踊大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:4:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080066,
+   "place": 131080058,
+   "name_ja": "東陽六・七丁目町会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080067,
+   "place": 131080059,
+   "name_ja": "富岡地区連合町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080068,
+   "place": 131080060,
+   "name_ja": "大島三丁目団地自治会 夕涼み会・花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "自治会 夕涼み会・花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080069,
+   "place": 131080061,
+   "name_ja": "塩浜一丁目団地自治会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080070,
+   "place": 131080062,
+   "name_ja": "扇橋二丁目町会 納涼大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:-1:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080071,
+   "place": 131080063,
+   "name_ja": "東砂八丁目町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080072,
+   "place": 131080064,
+   "name_ja": "大島五丁目町会 ぼんおどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080073,
+   "place": 131080065,
+   "name_ja": "江東区民まつり 亀戸地区夏まつり大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080074,
+   "place": 131080066,
+   "name_ja": "毛利町会 納涼こども花火まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080075,
+   "place": 131080067,
+   "name_ja": "猿江一丁目町会 納涼まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080076,
+   "place": 131080068,
+   "name_ja": "有明まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080077,
+   "place": 131080069,
+   "name_ja": "南砂住宅 団地祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "団地祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080078,
+   "place": 131080001,
+   "name_ja": "深川十五夜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/koto",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080079,
+   "place": 131080070,
+   "name_ja": "東砂一丁目団地 ふれあい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ふれあい祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080080,
+   "place": 131080071,
+   "name_ja": "江東区民まつり 中央まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://f-kurashi.tokyo/kotokuminmatsuri/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080081,
+   "place": 131080072,
+   "name_ja": "お江戸深川さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://koto-kanko.jp/event/detail.php?eid=2223",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080082,
+   "place": 131080073,
+   "name_ja": "はねかめまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080083,
+   "place": 131080074,
+   "name_ja": "五渡亭まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080084,
+   "place": 131080075,
+   "name_ja": "亀戸みずべ なつまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "なつまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080085,
+   "place": 131080076,
+   "name_ja": "まこと夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080086,
+   "place": 131080077,
+   "name_ja": "古石場こども夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080087,
+   "place": 131080078,
+   "name_ja": "門前仲町一丁目 納涼サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080088,
+   "place": 131080036,
+   "name_ja": "深川森下朝顔市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080089,
+   "place": 131080079,
+   "name_ja": "白三 夏フェス",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080090,
+   "place": 131080080,
+   "name_ja": "三好二丁目町会 お祭り広場",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080091,
+   "place": 131080081,
+   "name_ja": "深川福住町会 納涼会・子どもえんにち",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080092,
+   "place": 131080082,
+   "name_ja": "東砂七丁目町会 こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080093,
+   "place": 131080083,
+   "name_ja": "亀守稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080094,
+   "place": 131080084,
+   "name_ja": "みんなの故郷 大島6丁目団地まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080095,
+   "place": 131080085,
+   "name_ja": "東砂二丁目団地自治会 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080096,
+   "place": 131080086,
+   "name_ja": "大島スカイハイツ 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080097,
+   "place": 131080087,
+   "name_ja": "潮見一・二丁目町会 夏祭り納涼大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "町会 夏祭り納涼大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080098,
+   "place": 131080088,
+   "name_ja": "亀戸天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080099,
+   "place": 131080089,
+   "name_ja": "亀戸浅間神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080100,
+   "place": 131080090,
+   "name_ja": "亀戸香取神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "NW:8:10",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080101,
+   "place": 131080091,
+   "name_ja": "愛宕神社例大祭（大島）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（大島）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080102,
+   "place": 131080092,
+   "name_ja": "志演尊空神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:8:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-22",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080103,
+   "place": 131080093,
+   "name_ja": "治兵衛稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080104,
+   "place": 131080094,
+   "name_ja": "亀高神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080105,
+   "place": 131080095,
+   "name_ja": "富賀岡八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "NW:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080106,
+   "place": 131080096,
+   "name_ja": "妙法稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080107,
+   "place": 131080097,
+   "name_ja": "陶首稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080108,
+   "place": 131080098,
+   "name_ja": "生田稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080109,
+   "place": 131080099,
+   "name_ja": "大塚天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080110,
+   "place": 131080100,
+   "name_ja": "中田稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080111,
+   "place": 131080101,
+   "name_ja": "東砂天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:9:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080112,
+   "place": 131080036,
+   "name_ja": "深川神明宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "NS:8:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080113,
+   "place": 131080102,
+   "name_ja": "猿江神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:8:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080114,
+   "place": 131080103,
+   "name_ja": "洲崎神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "minamisuna1",
+     "url": "https://minamisuna1.com/37573/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131080115,
+   "place": 131080104,
+   "name_ja": "宇迦八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:8:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-koto.htm",
      "checked_on": "2026-12-25"
     }
    ]

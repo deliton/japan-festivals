@@ -1611,7 +1611,7 @@
    "motif": "general",
    "rule": "F:1:7",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
@@ -1657,8 +1657,8 @@
    "motif": "general",
    "rule": "F:2:8",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -1674,8 +1674,8 @@
    "past": [],
    "sources": [
     {
-     "source": "chiba-prefecture",
-     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_11503.html",
      "checked_on": "2026-12-27"
     }
    ]
@@ -1698,8 +1698,8 @@
    "motif": "tanabata",
    "rule": "SETSU",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -1715,8 +1715,8 @@
    "past": [],
    "sources": [
     {
-     "source": "chiba-prefecture",
-     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_10840.html",
      "checked_on": "2026-12-27"
     }
    ]

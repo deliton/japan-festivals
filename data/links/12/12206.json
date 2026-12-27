@@ -1,6 +1,19 @@
 [
  {
   "id": "12206-001",
+  "url": "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/kisarazu",
+  "source": "other",
+  "events": [
+   122060004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-27"
+ },
+ {
+  "id": "12206-002",
   "url": "https://ja.wikipedia.org/wiki/八剱八幡神社",
   "source": "wikipedia",
   "events": [
@@ -14,6 +27,17 @@
  },
  {
   "id": "12206-003",
+  "url": "https://ja.wikipedia.org/wiki/木更津中島の梵天立て",
+  "source": "wikipedia",
+  "events": [],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://ja.wikipedia.org/wiki/木更津中島の梵天立て",
+  "checked_on": "2026-12-27"
+ },
+ {
+  "id": "12206-004",
   "url": "https://ja.wikipedia.org/wiki/木更津港まつり",
   "source": "wikipedia",
   "events": [
@@ -26,7 +50,20 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-004",
+  "id": "12206-005",
+  "url": "https://maruchiba.jp/event/detail_10840.html",
+  "source": "chiba-tourism",
+  "events": [
+   122060006
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-27"
+ },
+ {
+  "id": "12206-006",
   "url": "https://maruchiba.jp/event/detail_11429.html",
   "source": "chiba-tourism",
   "events": [
@@ -39,7 +76,20 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-005",
+  "id": "12206-007",
+  "url": "https://maruchiba.jp/event/detail_11503.html",
+  "source": "chiba-tourism",
+  "events": [
+   122060005
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-27"
+ },
+ {
+  "id": "12206-008",
   "url": "https://maruchiba.jp/event/detail_12983.html",
   "source": "chiba-tourism",
   "events": [
@@ -52,7 +102,7 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-006",
+  "id": "12206-009",
   "url": "https://maruchiba.jp/event/detail_12990.html",
   "source": "chiba-tourism",
   "events": [
@@ -65,7 +115,7 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-007",
+  "id": "12206-010",
   "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d053_file.pdf",
   "source": "chiba-tourism",
   "events": [
@@ -79,7 +129,7 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-008",
+  "id": "12206-011",
   "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d054_file.pdf",
   "source": "chiba-tourism",
   "events": [
@@ -92,13 +142,11 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-009",
+  "id": "12206-012",
   "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
   "source": "chiba-prefecture",
   "events": [
-   122060003,
-   122060005,
-   122060006
+   122060003
   ],
   "kind": "other",
   "dates": "rule",
@@ -107,7 +155,20 @@
   "checked_on": "2026-12-27"
  },
  {
-  "id": "12206-010",
+  "id": "12206-013",
+  "url": "https://www.pref.chiba.lg.jp/kkbunka/olypara-c/chibabunkashisan11.html",
+  "source": "chiba-prefecture",
+  "events": [
+   122060004
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2026,
+  "index": null,
+  "checked_on": "2026-12-27"
+ },
+ {
+  "id": "12206-014",
   "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-kimitsu.htm",
   "source": "iwanee",
   "events": [
@@ -196,32 +257,6 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www5a.biglobe.ne.jp/~iwanee/chiba-kimitsu.htm",
-  "checked_on": "2026-12-27"
- },
- {
-  "id": "12206-011",
-  "url": "https://www.pref.chiba.lg.jp/kkbunka/olypara-c/chibabunkashisan11.html",
-  "source": "chiba-prefecture",
-  "events": [
-   122060004
-  ],
-  "kind": "other",
-  "dates": "rule",
-  "newest_year": null,
-  "index": "https://www.pref.chiba.lg.jp/kkbunka/olypara-c/chibabunkashisan11.html",
-  "checked_on": "2026-12-27"
- },
- {
-  "id": "12206-012",
-  "url": "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/kisarazu",
-  "source": "other",
-  "events": [
-   122060004
-  ],
-  "kind": "other",
-  "dates": "rule",
-  "newest_year": null,
-  "index": "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/kisarazu",
   "checked_on": "2026-12-27"
  }
 ]

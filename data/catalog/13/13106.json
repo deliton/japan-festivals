@@ -2244,10 +2244,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "mikoshi",
-   "rule": "M:5",
+   "rule": "WD:5:3:6:-2:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2261,10 +2261,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-14",
+     "end": "2027-05-16",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3203,17 +3203,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:4",
+   "rule": "WD:4:-1:6:-1:0",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
      "month": 4,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

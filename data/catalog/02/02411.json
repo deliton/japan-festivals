@@ -69,23 +69,29 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "W:5:2",
+   "rule": "M:8",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "unstable",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-05-08",
-     "end": "2027-05-09",
-     "month": 5,
-     "state": "uncertain",
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2023,
+     "day": "2023-08-19",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "other",
@@ -95,6 +101,11 @@
     {
      "source": "aomori-prefecture",
      "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/sh-renkei/files/R7.7.11oominatoibento.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tohokukanko.jp/attractions/detail_1007805.html",
      "checked_on": "2026-12-25"
     }
    ]

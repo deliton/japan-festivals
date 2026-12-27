@@ -629,17 +629,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "mikoshi",
-   "rule": "F:2:11",
+   "rule": "M:2",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-02-11",
-     "end": "2027-02-11",
+     "start": null,
+     "end": null,
      "month": 2,
-     "state": "uncertain",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"

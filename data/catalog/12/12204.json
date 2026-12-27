@@ -1386,15 +1386,15 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "ward_office",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"

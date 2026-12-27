@@ -2261,10 +2261,10 @@
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-05",
+     "end": "2027-02-05",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
@@ -2280,6 +2280,11 @@
     {
      "source": "chiba-tourism",
      "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1088/1088_d079_file.pdf",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_13490.html",
      "checked_on": "2026-12-27"
     }
    ]

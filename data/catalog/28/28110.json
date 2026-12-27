@@ -709,20 +709,20 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:5:4:1",
+   "rule": "F:5:5",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-05-04",
-     "end": "2027-05-04",
+     "start": "2027-05-05",
+     "end": "2027-05-05",
      "month": 5,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ],
    "past": [],
@@ -730,12 +730,12 @@
     {
      "source": "hyogo-jinjacho",
      "url": "https://www.hyogo-jinjacho.com/data/6301043.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     },
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/hyogo-kobe.htm",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-27"
     }
    ]
   },

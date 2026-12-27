@@ -1586,17 +1586,17 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:5",
+   "rule": "S:5:3",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
      "month": 5,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"

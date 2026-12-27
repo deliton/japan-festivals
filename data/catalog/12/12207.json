@@ -1274,6 +1274,23 @@
    "precision": "unknown",
    "position_source": null,
    "wikidata": null
+  },
+  {
+   "id": 122070080,
+   "registry": null,
+   "name_ja": "萬満寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "12207",
+   "address_ja": null,
+   "town_ja": "馬橋",
+   "town_en": "Mabashi",
+   "lat": 35.812417,
+   "lon": 139.92077,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -3268,7 +3285,7 @@
      "checked_on": "2026-12-27"
     },
     {
-     "source": "other",
+     "source": "chiba-prefecture",
      "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/documents/03-ivent.pdf",
      "checked_on": "2026-12-27"
     }
@@ -3319,7 +3336,7 @@
      "checked_on": "2026-12-27"
     },
     {
-     "source": "other",
+     "source": "chiba-prefecture",
      "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/documents/03-ivent.pdf",
      "checked_on": "2026-12-27"
     }
@@ -3406,7 +3423,7 @@
      "checked_on": "2026-12-27"
     },
     {
-     "source": "other",
+     "source": "chiba-prefecture",
      "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/documents/03-ivent.pdf",
      "checked_on": "2026-12-27"
     }
@@ -4540,6 +4557,88 @@
     {
      "source": "matsudo-city",
      "url": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/kouhou/kouhou2026/20260701.files/20260701_web.pdf",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122070082,
+   "place": 122070080,
+   "name_ja": "萬満寺の仁王の股くぐり（春）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "仁王の股くぐり（春）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:3:27:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-27",
+     "end": "2027-03-29",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122070083,
+   "place": 122070080,
+   "name_ja": "萬満寺の仁王の股くぐり（秋）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "仁王の股くぐり（秋）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:10:27:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-27",
+     "end": "2027-10-29",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
      "checked_on": "2026-12-27"
     }
    ]

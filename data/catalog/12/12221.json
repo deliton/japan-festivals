@@ -2215,30 +2215,36 @@
    "motif": "summer_night",
    "rule": "WD:8:4:5:0:0",
    "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-28",
      "end": "2027-08-28",
      "month": 8,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-27"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-08-22",
+     "state": "cancelled"
+    }
+   ],
    "sources": [
     {
      "source": "chiba-tourism",
-     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d083_file.pdf",
+     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d054_file.pdf",
      "checked_on": "2026-12-27"
     },
     {
      "source": "chiba-tourism",
-     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d054_file.pdf",
+     "url": "https://maruchiba.jp/event/detail_13018.html",
      "checked_on": "2026-12-27"
     }
    ]

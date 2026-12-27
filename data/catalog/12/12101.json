@@ -1546,13 +1546,14 @@
      "checked_on": "2026-12-27"
     }
    ],
-   "past": [],
-   "sources": [
+   "past": [
     {
-     "source": "chiba-tourism",
-     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d083_file.pdf",
-     "checked_on": "2026-12-27"
-    },
+     "year": 2026,
+     "day": "2026-08-15",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
     {
      "source": "chiba-tourism",
      "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d054_file.pdf",
@@ -1566,6 +1567,11 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/area/chiba/chiba-shi",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_12979.html",
      "checked_on": "2026-12-27"
     }
    ]

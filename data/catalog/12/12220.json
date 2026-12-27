@@ -2480,7 +2480,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "chiba-prefecture",
      "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/documents/03-ivent.pdf",
      "checked_on": "2026-12-27"
     }
@@ -2687,6 +2687,47 @@
     {
      "source": "odottar",
      "url": "https://odottar.com/area/chiba/nagareyama",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122200048,
+   "place": 122200009,
+   "name_ja": "鰭ヶ崎おびしゃ行事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:20",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-20",
+     "end": "2027-01-20",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-prefecture",
+     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/500sen/minzoku.html",
      "checked_on": "2026-12-27"
     }
    ]

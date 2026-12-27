@@ -4,7 +4,7 @@
   "akashi-ganbaro": {"match": "akashi.ganbaro.org", "name_ja": "さあ明石", "name_en": "Saa Akashi", "terms": "reserved", "use": "facts_only", "attribution": null},
   "akashi-towns": {"match": "akashitowns.com", "name_ja": "明石タウンズ", "name_en": "Akashi Towns", "terms": "reserved", "use": "facts_only", "attribution": null},
   "akashi-journal": {"match": "akashi-journal.com", "name_ja": "明石じゃーなる", "name_en": "Akashi Journal", "terms": "reserved", "use": "facts_only", "attribution": null},
-  "iwanee": {"match": "www5a.biglobe.ne.jp", "name_ja": "兵庫県の祭り一覧（個人サイト）", "name_en": "Hyogo festival list (personal site)", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "iwanee": {"match": "www5a.biglobe.ne.jp", "name_ja": "祭礼一覧（個人サイト）", "name_en": "Festival list (personal site)", "terms": "unstated", "use": "facts_only", "attribution": null},
   "nagata-shrine": {"official": true, "match": "nagatajinja.jp", "name_ja": "長田神社", "name_en": "Nagata Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
   "yanagihara-ebisu": {"official": true, "match": "www.hyogo-ebisu.com", "name_ja": "柳原蛭子神社", "name_en": "Yanagihara Ebisu Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
   "nankinmachi": {"official": true, "match": "www.nankinmachi.or.jp", "name_ja": "南京町商店街振興組合", "name_en": "Nankinmachi", "terms": "unstated", "use": "facts_only", "attribution": null},
@@ -853,5 +853,14 @@
   "otakushoren": {"match": "otakushoren.com", "name_ja": "大田区商店街ナビ", "name_en": "Ota Shopping Streets Guide", "terms": "unstated", "use": "facts_only", "attribution": null},
   "nakanoku2shin": {"match": "nakanoku2shin.com", "name_ja": "なかのく通信", "name_en": "Nakano-ku Tsushin", "terms": "unstated", "use": "facts_only", "attribution": null},
   "numabukuro-hikawa": {"official": true, "match": "hikawa-n.or.jp", "name_ja": "沼袋氷川神社", "name_en": "Numabukuro Hikawa Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "katsushika-tsushin": {"match": "katsushika-tsushin.com", "name_ja": "葛飾つうしん", "name_en": "Katsushika Tsushin", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "minamisuna1": {"match": "minamisuna1.com", "name_ja": "南砂一丁目", "name_en": "Minamisuna 1-chome", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "kitasen": {"match": "kitasen.com", "name_ja": "北千住案内所", "name_en": "Kitasenju Guide", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "suginami-mypl": {"match": "suginami.mypl.net", "name_ja": "まいぷれ 杉並区", "name_en": "Maipre Suginami", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "takenotsuka-topic": {"match": "takenotsuka-topic.com", "name_ja": "竹ノ塚トピック", "name_en": "Takenotsuka Topic", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "shakujiipurari": {"match": "shakujiipurari.blog", "name_ja": "石神井ぷらり", "name_en": "Shakujii Purari", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "kameari-katori": {"official": true, "match": "kameari-katori.or.jp", "name_ja": "亀有香取神社", "name_en": "Kameari Katori Shrine", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "washi-shrine-adachi": {"official": true, "match": "washijinja.jp", "name_ja": "鷲神社（足立区島根）", "name_en": "Washi Shrine, Shimane, Adachi", "terms": "unstated", "use": "facts_only", "attribution": null},
+  "koto-city": {"official": true, "match": "city.koto.lg.jp", "name_ja": "江東区ホームページ", "name_en": "City of Koto website", "terms": "unstated", "use": "facts_only", "attribution": null},
   "other": {"match": "", "name_ja": "その他のウェブページ", "name_en": "Other web page", "terms": "unstated", "use": "facts_only", "attribution": null}
 }

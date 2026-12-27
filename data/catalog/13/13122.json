@@ -9,12 +9,12 @@
    "kind": "temple",
    "municipality": "13122",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "柴又七丁目",
+   "town_en": "Shibamata 7",
+   "lat": 35.759287,
+   "lon": 139.879658,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -169,6 +169,1638 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q97206557"
+  },
+  {
+   "id": 131220012,
+   "registry": null,
+   "name_ja": "亀有リリオパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "亀有三丁目",
+   "town_en": "Kameari 3",
+   "lat": 35.765188,
+   "lon": 139.850309,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220013,
+   "registry": null,
+   "name_ja": "飯塚なかよし公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西水元一丁目",
+   "town_en": "Nishimizumoto 1",
+   "lat": 35.78154,
+   "lon": 139.850646,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220014,
+   "registry": null,
+   "name_ja": "白ゆり公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "水元五丁目",
+   "town_en": "Mizumoto 5",
+   "lat": 35.790214,
+   "lon": 139.860256,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220015,
+   "registry": null,
+   "name_ja": "東水元公園",
+   "name_reading": null,
+   "name_en": "Higashi-Mizumoto Park",
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元二丁目",
+   "town_en": "Higashimizumoto 2",
+   "lat": 35.77766,
+   "lon": 139.87036,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q42311883"
+  },
+  {
+   "id": 131220016,
+   "registry": null,
+   "name_ja": "南水元中の橋公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "南水元四丁目",
+   "town_en": "Minamimizumoto 4",
+   "lat": 35.77857,
+   "lon": 139.863479,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220017,
+   "registry": null,
+   "name_ja": "ひまわり広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西水元五丁目",
+   "town_en": "Nishimizumoto 5",
+   "lat": 35.786321,
+   "lon": 139.854239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220018,
+   "registry": null,
+   "name_ja": "西小菅小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220019,
+   "registry": null,
+   "name_ja": "亀有一丁目 第2集会所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "亀有一丁目",
+   "town_en": "Kameari 1",
+   "lat": 35.758422,
+   "lon": 139.846323,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220020,
+   "registry": null,
+   "name_ja": "若宮八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "四つ木三丁目",
+   "town_en": "Yotsugi 3",
+   "lat": 35.735706,
+   "lon": 139.830579,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220021,
+   "registry": null,
+   "name_ja": "熊野公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元五丁目",
+   "town_en": "Higashimizumoto 5",
+   "lat": 35.791762,
+   "lon": 139.865104,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220022,
+   "registry": null,
+   "name_ja": "上平井ゲートボール場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西新小岩五丁目",
+   "town_en": "Nishishinkoiwa 5",
+   "lat": 35.725416,
+   "lon": 139.846836,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220023,
+   "registry": null,
+   "name_ja": "小菅めぐみ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "小菅三丁目",
+   "town_en": "Kosuge 3",
+   "lat": 35.754285,
+   "lon": 139.823994,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220024,
+   "registry": null,
+   "name_ja": "宝町八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "宝町二丁目",
+   "town_en": "Takaramachi 2",
+   "lat": 35.745974,
+   "lon": 139.836842,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220025,
+   "registry": null,
+   "name_ja": "篠原公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "四つ木四丁目",
+   "town_en": "Yotsugi 4",
+   "lat": 35.738241,
+   "lon": 139.834751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220026,
+   "registry": null,
+   "name_ja": "延命寺",
+   "name_reading": null,
+   "name_en": "Enmei-ji Temple",
+   "kind": "temple",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元三丁目",
+   "town_en": "Higashimizumoto 3",
+   "lat": 35.784086,
+   "lon": 139.86703,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220027,
+   "registry": null,
+   "name_ja": "亀有四丁目町会会館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "亀有四丁目",
+   "town_en": "Kameari 4",
+   "lat": 35.761531,
+   "lon": 139.844073,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220028,
+   "registry": null,
+   "name_ja": "青戸南町会会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸二丁目",
+   "town_en": "Aoto 2",
+   "lat": 35.746719,
+   "lon": 139.85928,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220029,
+   "registry": null,
+   "name_ja": "半田稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東金町四丁目",
+   "town_en": "Higashikanamachi 4",
+   "lat": 35.774498,
+   "lon": 139.87549,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220030,
+   "registry": null,
+   "name_ja": "小松南小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "新小岩二丁目",
+   "town_en": "Shinkoiwa 2",
+   "lat": 35.715976,
+   "lon": 139.862179,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220031,
+   "registry": null,
+   "name_ja": "住吉子ども第二広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "高砂七丁目",
+   "town_en": "Takasago 7",
+   "lat": 35.754486,
+   "lon": 139.864309,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220032,
+   "registry": null,
+   "name_ja": "新宿日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "新宿二丁目",
+   "town_en": "Niijuku 2",
+   "lat": 35.762133,
+   "lon": 139.856806,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220033,
+   "registry": null,
+   "name_ja": "西水元宮田公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西水元五丁目",
+   "town_en": "Nishimizumoto 5",
+   "lat": 35.786321,
+   "lon": 139.854239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220034,
+   "registry": null,
+   "name_ja": "水元ふれあい公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "水元一丁目",
+   "town_en": "Mizumoto 1",
+   "lat": 35.781891,
+   "lon": 139.856849,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220035,
+   "registry": null,
+   "name_ja": "木根川中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東四つ木三丁目",
+   "town_en": "Higashiyotsugi 3",
+   "lat": 35.729164,
+   "lon": 139.837075,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220036,
+   "registry": null,
+   "name_ja": "梅田稲荷神社",
+   "name_reading": null,
+   "name_en": "Umeda Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "立石四丁目",
+   "town_en": "Tateishi 4",
+   "lat": 35.74074,
+   "lon": 139.84817,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109405783"
+  },
+  {
+   "id": 131220037,
+   "registry": null,
+   "name_ja": "恵明寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "亀有三丁目",
+   "town_en": "Kameari 3",
+   "lat": 35.765188,
+   "lon": 139.850309,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220038,
+   "registry": null,
+   "name_ja": "中原八幡神社",
+   "name_reading": null,
+   "name_en": "Nakahara Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸二丁目",
+   "town_en": "Aoto 2",
+   "lat": 35.7462,
+   "lon": 139.85711,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109375663"
+  },
+  {
+   "id": 131220039,
+   "registry": null,
+   "name_ja": "細田神社",
+   "name_reading": "ほそだじんじゃ",
+   "name_en": "Hosoda Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "細田三丁目",
+   "town_en": "Hosoda 3",
+   "lat": 35.74198,
+   "lon": 139.8677,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852606"
+  },
+  {
+   "id": 131220040,
+   "registry": null,
+   "name_ja": "葛西城址公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸七丁目",
+   "town_en": "Aoto 7",
+   "lat": 35.755176,
+   "lon": 139.855608,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220041,
+   "registry": null,
+   "name_ja": "二上小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東新小岩七丁目",
+   "town_en": "Higashishinkoiwa 7",
+   "lat": 35.724929,
+   "lon": 139.854294,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220042,
+   "registry": null,
+   "name_ja": "アーバンライフ東新小岩",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東新小岩三丁目",
+   "town_en": "Higashishinkoiwa 3",
+   "lat": 35.722981,
+   "lon": 139.860992,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220043,
+   "registry": null,
+   "name_ja": "葛飾区医師会附属看護専門学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "四つ木一丁目",
+   "town_en": "Yotsugi 1",
+   "lat": 35.732958,
+   "lon": 139.833459,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220044,
+   "registry": null,
+   "name_ja": "西亀有なかよし公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西亀有二丁目",
+   "town_en": "Nishikameari 2",
+   "lat": 35.761217,
+   "lon": 139.833733,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220045,
+   "registry": null,
+   "name_ja": "水元公園 石庭広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元二丁目",
+   "town_en": "Higashimizumoto 2",
+   "lat": 35.779838,
+   "lon": 139.870653,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220046,
+   "registry": null,
+   "name_ja": "東水元みどり公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元一丁目",
+   "town_en": "Higashimizumoto 1",
+   "lat": 35.777122,
+   "lon": 139.868832,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220047,
+   "registry": null,
+   "name_ja": "白鷺公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "小菅四丁目",
+   "town_en": "Kosuge 4",
+   "lat": 35.758888,
+   "lon": 139.824712,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220048,
+   "registry": null,
+   "name_ja": "お花茶屋公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "お花茶屋一丁目",
+   "town_en": "Ohanajaya 1",
+   "lat": 35.7489,
+   "lon": 139.839137,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220049,
+   "registry": null,
+   "name_ja": "青戸平和公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸四丁目",
+   "town_en": "Aoto 4",
+   "lat": 35.750419,
+   "lon": 139.850461,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220050,
+   "registry": null,
+   "name_ja": "青戸中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸五丁目",
+   "town_en": "Aoto 5",
+   "lat": 35.749436,
+   "lon": 139.854304,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220051,
+   "registry": null,
+   "name_ja": "まんだら公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "鎌倉一丁目",
+   "town_en": "Kamakura 1",
+   "lat": 35.742729,
+   "lon": 139.878158,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220052,
+   "registry": null,
+   "name_ja": "北野小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "柴又三丁目",
+   "town_en": "Shibamata 3",
+   "lat": 35.760223,
+   "lon": 139.872372,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220053,
+   "registry": null,
+   "name_ja": "西水元つばさ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西水元四丁目",
+   "town_en": "Nishimizumoto 4",
+   "lat": 35.794152,
+   "lon": 139.847194,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220054,
+   "registry": null,
+   "name_ja": "新宿6丁目アパート団地広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "新宿六丁目",
+   "town_en": "Niijuku 6",
+   "lat": 35.771838,
+   "lon": 139.861148,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220055,
+   "registry": null,
+   "name_ja": "飯塚小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "南水元一丁目",
+   "town_en": "Minamimizumoto 1",
+   "lat": 35.775069,
+   "lon": 139.858032,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220056,
+   "registry": null,
+   "name_ja": "金町第二団地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "南水元三丁目",
+   "town_en": "Minamimizumoto 3",
+   "lat": 35.775004,
+   "lon": 139.864156,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220057,
+   "registry": null,
+   "name_ja": "渋江東公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東四つ木二丁目",
+   "town_en": "Higashiyotsugi 2",
+   "lat": 35.729732,
+   "lon": 139.844405,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220058,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元四丁目",
+   "town_en": "Higashimizumoto 4",
+   "lat": 35.788285,
+   "lon": 139.866406,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220059,
+   "registry": null,
+   "name_ja": "大曲自治会団地集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西亀有二丁目",
+   "town_en": "Nishikameari 2",
+   "lat": 35.761217,
+   "lon": 139.833733,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220060,
+   "registry": null,
+   "name_ja": "白鳥小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "白鳥三丁目",
+   "town_en": "Shiratori 3",
+   "lat": 35.753358,
+   "lon": 139.844415,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220061,
+   "registry": null,
+   "name_ja": "水元総合スポーツセンター公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "水元一丁目",
+   "town_en": "Mizumoto 1",
+   "lat": 35.781891,
+   "lon": 139.856849,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220062,
+   "registry": null,
+   "name_ja": "金町第一団地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220063,
+   "registry": null,
+   "name_ja": "柴又川甚まちなみ館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220064,
+   "registry": null,
+   "name_ja": "四つ木白髭神社",
+   "name_reading": null,
+   "name_en": "Yotsugi Shirahige Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "四つ木二丁目",
+   "town_en": "Yotsugi 2",
+   "lat": 35.73734,
+   "lon": 139.83761,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852442"
+  },
+  {
+   "id": 131220065,
+   "registry": null,
+   "name_ja": "渋江白髭神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東四つ木四丁目",
+   "town_en": "Higashiyotsugi 4",
+   "lat": 35.733497,
+   "lon": 139.840198,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220066,
+   "registry": null,
+   "name_ja": "大道中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "四つ木五丁目",
+   "town_en": "Yotsugi 5",
+   "lat": 35.742017,
+   "lon": 139.840078,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220067,
+   "registry": null,
+   "name_ja": "新小岩駅南口 駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "新小岩一丁目",
+   "town_en": "Shinkoiwa 1",
+   "lat": 35.714252,
+   "lon": 139.854932,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220068,
+   "registry": null,
+   "name_ja": "砂原第一公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西亀有四丁目",
+   "town_en": "Nishikameari 4",
+   "lat": 35.765137,
+   "lon": 139.840946,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220069,
+   "registry": null,
+   "name_ja": "梅田小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "立石三丁目",
+   "town_en": "Tateishi 3",
+   "lat": 35.739613,
+   "lon": 139.844151,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220070,
+   "registry": null,
+   "name_ja": "ガーデンプラザ柴又弐番館駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "柴又二丁目",
+   "town_en": "Shibamata 2",
+   "lat": 35.758391,
+   "lon": 139.869244,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220071,
+   "registry": null,
+   "name_ja": "南綾瀬中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "堀切七丁目",
+   "town_en": "Horikiri 7",
+   "lat": 35.755142,
+   "lon": 139.831128,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220072,
+   "registry": null,
+   "name_ja": "亀有銀座商店街（ゆうろーど）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "亀有三丁目",
+   "town_en": "Kameari 3",
+   "lat": 35.765188,
+   "lon": 139.850309,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220073,
+   "registry": null,
+   "name_ja": "上平井公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西新小岩四丁目",
+   "town_en": "Nishishinkoiwa 4",
+   "lat": 35.72053,
+   "lon": 139.852763,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220074,
+   "registry": null,
+   "name_ja": "テクノプラザかつしか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸七丁目",
+   "town_en": "Aoto 7",
+   "lat": 35.755176,
+   "lon": 139.855608,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220075,
+   "registry": null,
+   "name_ja": "新小岩駅北口駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220076,
+   "registry": null,
+   "name_ja": "立石諏訪神社",
+   "name_reading": null,
+   "name_en": "Tateishi Suwa Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "立石八丁目",
+   "town_en": "Tateishi 8",
+   "lat": 35.73854,
+   "lon": 139.85036,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109406575"
+  },
+  {
+   "id": 131220077,
+   "registry": null,
+   "name_ja": "原稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東立石四丁目",
+   "town_en": "Higashitateishi 4",
+   "lat": 35.733744,
+   "lon": 139.852052,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220078,
+   "registry": null,
+   "name_ja": "みよし公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "南水元一丁目",
+   "town_en": "Minamimizumoto 1",
+   "lat": 35.775069,
+   "lon": 139.858032,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220079,
+   "registry": null,
+   "name_ja": "西青戸つどい交流館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220080,
+   "registry": null,
+   "name_ja": "亀有学び交流館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220081,
+   "registry": null,
+   "name_ja": "かなえ通り商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220082,
+   "registry": null,
+   "name_ja": "柴又小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220083,
+   "registry": null,
+   "name_ja": "亀有駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 131220084,
+   "registry": null,
+   "name_ja": "新小岩公園",
+   "name_reading": null,
+   "name_en": "Shin-Koiwa Park",
+   "kind": "venue",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西新小岩一丁目",
+   "town_en": "Nishishinkoiwa 1",
+   "lat": 35.715611,
+   "lon": 139.853778,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q20045003"
+  },
+  {
+   "id": 131220085,
+   "registry": null,
+   "name_ja": "古録天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "柴又二丁目",
+   "town_en": "Shibamata 2",
+   "lat": 35.758391,
+   "lon": 139.869244,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220086,
+   "registry": null,
+   "name_ja": "於玉稲荷神社",
+   "name_reading": "おたまいなりじんじゃ",
+   "name_en": "Otama Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "新小岩四丁目",
+   "town_en": "Shinkoiwa 4",
+   "lat": 35.718389,
+   "lon": 139.865667,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q97207227"
+  },
+  {
+   "id": 131220087,
+   "registry": null,
+   "name_ja": "下小松天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "新小岩四丁目",
+   "town_en": "Shinkoiwa 4",
+   "lat": 35.721574,
+   "lon": 139.866331,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220088,
+   "registry": null,
+   "name_ja": "道祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西新小岩三丁目",
+   "town_en": "Nishishinkoiwa 3",
+   "lat": 35.720481,
+   "lon": 139.847128,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220089,
+   "registry": null,
+   "name_ja": "奥戸天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "奥戸二丁目",
+   "town_en": "Okudo 2",
+   "lat": 35.734848,
+   "lon": 139.857812,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220090,
+   "registry": null,
+   "name_ja": "平井天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東新小岩八丁目",
+   "town_en": "Higashishinkoiwa 8",
+   "lat": 35.727192,
+   "lon": 139.853289,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220091,
+   "registry": null,
+   "name_ja": "香取神社",
+   "name_reading": "かとりじんじゃ",
+   "name_en": "Katori Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元二丁目",
+   "town_en": "Higashimizumoto 2",
+   "lat": 35.779838,
+   "lon": 139.870653,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220092,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東水元五丁目",
+   "town_en": "Higashimizumoto 5",
+   "lat": 35.791762,
+   "lon": 139.865104,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220093,
+   "registry": null,
+   "name_ja": "水元神社",
+   "name_reading": "みずもとじんじゃ",
+   "name_en": "Mizumoto Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西水元六丁目",
+   "town_en": "Nishimizumoto 6",
+   "lat": 35.789094,
+   "lon": 139.856953,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852609"
+  },
+  {
+   "id": 131220094,
+   "registry": null,
+   "name_ja": "富士神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "南水元二丁目",
+   "town_en": "Minamimizumoto 2",
+   "lat": 35.777659,
+   "lon": 139.856057,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220095,
+   "registry": null,
+   "name_ja": "亀有香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "亀有三丁目",
+   "town_en": "Kameari 3",
+   "lat": 35.765188,
+   "lon": 139.850309,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220096,
+   "registry": null,
+   "name_ja": "高木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "西亀有四丁目",
+   "town_en": "Nishikameari 4",
+   "lat": 35.765137,
+   "lon": 139.840946,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220097,
+   "registry": null,
+   "name_ja": "青砥神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸七丁目",
+   "town_en": "Aoto 7",
+   "lat": 35.755176,
+   "lon": 139.855608,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220098,
+   "registry": null,
+   "name_ja": "小谷野神社",
+   "name_reading": "こやのじんじゃ",
+   "name_en": "Koyano Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "堀切四丁目",
+   "town_en": "Horikiri 4",
+   "lat": 35.748043,
+   "lon": 139.82216,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852448"
+  },
+  {
+   "id": 131220099,
+   "registry": null,
+   "name_ja": "堀切氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "堀切五丁目",
+   "town_en": "Horikiri 5",
+   "lat": 35.749398,
+   "lon": 139.830124,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220100,
+   "registry": null,
+   "name_ja": "上千葉香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "堀切八丁目",
+   "town_en": "Horikiri 8",
+   "lat": 35.757426,
+   "lon": 139.832027,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220101,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "立石八丁目",
+   "town_en": "Tateishi 8",
+   "lat": 35.73959,
+   "lon": 139.855887,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220102,
+   "registry": null,
+   "name_ja": "小菅神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "小菅三丁目",
+   "town_en": "Kosuge 3",
+   "lat": 35.754285,
+   "lon": 139.823994,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220103,
+   "registry": null,
+   "name_ja": "天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "堀切三丁目",
+   "town_en": "Horikiri 3",
+   "lat": 35.745146,
+   "lon": 139.83261,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220104,
+   "registry": null,
+   "name_ja": "川端諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東立石二丁目",
+   "town_en": "Higashitateishi 2",
+   "lat": 35.733363,
+   "lon": 139.846833,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220105,
+   "registry": null,
+   "name_ja": "篠原稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "四つ木四丁目",
+   "town_en": "Yotsugi 4",
+   "lat": 35.738241,
+   "lon": 139.834751,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220106,
+   "registry": null,
+   "name_ja": "王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "東四つ木一丁目",
+   "town_en": "Higashiyotsugi 1",
+   "lat": 35.725927,
+   "lon": 139.839893,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131220107,
+   "registry": null,
+   "name_ja": "福森稲荷神社",
+   "name_reading": null,
+   "name_en": "Fukumori Inari Shrine",
+   "kind": "shrine",
+   "municipality": "13122",
+   "address_ja": null,
+   "town_ja": "青戸一丁目",
+   "town_en": "Aoto 1",
+   "lat": 35.74477,
+   "lon": 139.8565,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q109375788"
   }
  ],
  "events": [
@@ -725,15 +2357,15 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:10:1",
+   "rule": "NS:10:1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-10-01",
-     "end": "2027-10-01",
+     "start": "2027-10-03",
+     "end": "2027-10-03",
      "month": 10,
      "state": "uncertain",
      "alternative_start": null,
@@ -746,6 +2378,5369 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/天祖神社_(葛飾区高砂)",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220013,
+   "place": 131220012,
+   "name_ja": "亀有五丁目西町会・リリオ自治会合同 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220014,
+   "place": 131220013,
+   "name_ja": "西水元飯塚新町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:3:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220015,
+   "place": 131220014,
+   "name_ja": "水元猿町東町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220016,
+   "place": 131220015,
+   "name_ja": "東水元二丁目仲町町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220017,
+   "place": 131220016,
+   "name_ja": "水元中之橋町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220018,
+   "place": 131220017,
+   "name_ja": "西水元圦谷町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220019,
+   "place": 131220018,
+   "name_ja": "西小菅ふるさと祭り 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220020,
+   "place": 131220019,
+   "name_ja": "亀有一丁目南自治会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220021,
+   "place": 131220020,
+   "name_ja": "四つ木三丁目若宮町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220022,
+   "place": 131220021,
+   "name_ja": "水元小合新町町会 納涼踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220023,
+   "place": 131220022,
+   "name_ja": "西新小岩五丁目町会・子ども会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220024,
+   "place": 131220023,
+   "name_ja": "小菅東自治会・こすげ小学校PTA 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220025,
+   "place": 131220014,
+   "name_ja": "水元圦谷町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220026,
+   "place": 131220024,
+   "name_ja": "宝町町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220027,
+   "place": 131220025,
+   "name_ja": "篠原町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220028,
+   "place": 131220026,
+   "name_ja": "水元下手町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220029,
+   "place": 131220027,
+   "name_ja": "亀有四丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220030,
+   "place": 131220028,
+   "name_ja": "青戸南町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220031,
+   "place": 131220029,
+   "name_ja": "東金町三和自治会・半田自治会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220032,
+   "place": 131220030,
+   "name_ja": "新小岩納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220033,
+   "place": 131220031,
+   "name_ja": "住吉・高砂北合同盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:5:3:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-29",
+     "end": "2027-07-30",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220034,
+   "place": 131220032,
+   "name_ja": "新栄町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220035,
+   "place": 131220033,
+   "name_ja": "青葉子ども会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:7:-1:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220036,
+   "place": 131220034,
+   "name_ja": "水元圦谷南町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220037,
+   "place": 131220035,
+   "name_ja": "木根川町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220038,
+   "place": 131220036,
+   "name_ja": "梅田町会 納涼盆踊大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220039,
+   "place": 131220037,
+   "name_ja": "亀有三和町会・三和子供会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220040,
+   "place": 131220038,
+   "name_ja": "中原町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220041,
+   "place": 131220039,
+   "name_ja": "細田三丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220042,
+   "place": 131220040,
+   "name_ja": "西青戸町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220043,
+   "place": 131220041,
+   "name_ja": "東新小岩七丁目町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220044,
+   "place": 131220042,
+   "name_ja": "アーバンライフ東新小岩三丁目自治会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "三丁目自治会 盆踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220045,
+   "place": 131220043,
+   "name_ja": "四つ木一丁目西町会・中町会合同 子どもまつり・納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-08-01",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220046,
+   "place": 131220044,
+   "name_ja": "西亀有二丁目町会 ふれあい納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220047,
+   "place": 131220045,
+   "name_ja": "水元宮前町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220048,
+   "place": 131220046,
+   "name_ja": "東水元一丁目町会 納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220049,
+   "place": 131220047,
+   "name_ja": "小菅四丁目町会 子ども祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220050,
+   "place": 131220048,
+   "name_ja": "お花茶屋ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:1:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-02",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220051,
+   "place": 131220049,
+   "name_ja": "中青戸町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220052,
+   "place": 131220050,
+   "name_ja": "青戸中学校 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220053,
+   "place": 131220051,
+   "name_ja": "鎌倉自治会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220054,
+   "place": 131220052,
+   "name_ja": "柴又北野町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:2:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220055,
+   "place": 131220053,
+   "name_ja": "つばさ夏祭り 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:2:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220056,
+   "place": 131220054,
+   "name_ja": "さつき自治会 ふれあい夏まつり盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/post-22.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220057,
+   "place": 131220055,
+   "name_ja": "いいづか夏祭り 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-07",
+     "alternative_end": "2027-08-08",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220058,
+   "place": 131220056,
+   "name_ja": "金町第二団地自治会 夕涼みイベント",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "自治会 夕涼みイベント",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220059,
+   "place": 131220001,
+   "name_ja": "柴又青友会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:13:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220060,
+   "place": 131220057,
+   "name_ja": "ふれあい渋江納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:3:3:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-19",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220061,
+   "place": 131220058,
+   "name_ja": "水元小合上町町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:4:5:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220062,
+   "place": 131220059,
+   "name_ja": "大曲自治会 大曲納涼夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220063,
+   "place": 131220060,
+   "name_ja": "白鳥東町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220064,
+   "place": 131220061,
+   "name_ja": "水元中央町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220065,
+   "place": 131220062,
+   "name_ja": "金町第一団地自治会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "自治会 夏祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220066,
+   "place": 131220063,
+   "name_ja": "柴又川甚まちなみ館 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220067,
+   "place": 131220064,
+   "name_ja": "四つ木町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-22",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220068,
+   "place": 131220065,
+   "name_ja": "渋江白鬚神社 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220069,
+   "place": 131220066,
+   "name_ja": "四つ木五丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220070,
+   "place": 131220067,
+   "name_ja": "新小岩銀座 夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220071,
+   "place": 131220068,
+   "name_ja": "砂原町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220072,
+   "place": 131220069,
+   "name_ja": "本田町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220073,
+   "place": 131220070,
+   "name_ja": "ガーデンプラザ柴又自治会 夏まつり盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "WD:8:-1:4:0:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/28635.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220074,
+   "place": 131220071,
+   "name_ja": "堀切七丁目町会 ふれあい広場と盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220075,
+   "place": 131220072,
+   "name_ja": "亀有銀座商店街 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220076,
+   "place": 131220068,
+   "name_ja": "西亀有四丁目町会 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SAT:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220077,
+   "place": 131220073,
+   "name_ja": "西新小岩四丁目町会 盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220078,
+   "place": 131220074,
+   "name_ja": "かつしか区民盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220079,
+   "place": 131220075,
+   "name_ja": "新小岩北口盆踊りフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220080,
+   "place": 131220076,
+   "name_ja": "立石諏訪神社 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220081,
+   "place": 131220077,
+   "name_ja": "原町会 奉納盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220082,
+   "place": 131220078,
+   "name_ja": "南水元一丁目 むつみ太鼓の会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220083,
+   "place": 131220079,
+   "name_ja": "西青戸町会大祭 流し踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220084,
+   "place": 131220012,
+   "name_ja": "亀有まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/10/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220085,
+   "place": 131220080,
+   "name_ja": "亀参まつり スマイル盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/katsushika",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220086,
+   "place": 131220074,
+   "name_ja": "伝統産業職人会まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/27541.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220087,
+   "place": 131220081,
+   "name_ja": "鎌倉かなえ通りまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/27541.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220088,
+   "place": 131220067,
+   "name_ja": "商交会まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220089,
+   "place": 131220082,
+   "name_ja": "葛飾舞祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tsushin",
+     "url": "https://katsushika-tsushin.com/event",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220090,
+   "place": 131220003,
+   "name_ja": "冬の堀切菖蒲園 和の光のおもてなし",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220091,
+   "place": 131220012,
+   "name_ja": "おいでよ亀有 WinterFestival",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220092,
+   "place": 131220074,
+   "name_ja": "葛飾区産業フェア",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220093,
+   "place": 131220083,
+   "name_ja": "亀有パフォーマンスフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220094,
+   "place": 131220084,
+   "name_ja": "かつしかフードフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katsushika-tourism",
+     "url": "https://www.katsushika-kanko.com/p2-event_schedule/index.html",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220095,
+   "place": 131220032,
+   "name_ja": "新宿日枝神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220096,
+   "place": 131220085,
+   "name_ja": "古録天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220097,
+   "place": 131220006,
+   "name_ja": "柴又八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220098,
+   "place": 131220029,
+   "name_ja": "半田稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:4:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220099,
+   "place": 131220086,
+   "name_ja": "於玉稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220100,
+   "place": 131220087,
+   "name_ja": "下小松天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220101,
+   "place": 131220088,
+   "name_ja": "道祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:6:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220102,
+   "place": 131220089,
+   "name_ja": "奥戸天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220103,
+   "place": 131220090,
+   "name_ja": "平井天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:8:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220104,
+   "place": 131220039,
+   "name_ja": "細田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220105,
+   "place": 131220058,
+   "name_ja": "水元日枝神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220106,
+   "place": 131220091,
+   "name_ja": "下小合香取神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220107,
+   "place": 131220092,
+   "name_ja": "水元熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220108,
+   "place": 131220093,
+   "name_ja": "水元神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220109,
+   "place": 131220094,
+   "name_ja": "飯塚富士神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220110,
+   "place": 131220095,
+   "name_ja": "亀有香取神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-09",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kameari-katori",
+     "url": "https://kameari-katori.or.jp/reitaisai/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220111,
+   "place": 131220096,
+   "name_ja": "砂原高木神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220112,
+   "place": 131220097,
+   "name_ja": "青砥神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220113,
+   "place": 131220038,
+   "name_ja": "中原八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220114,
+   "place": 131220098,
+   "name_ja": "小谷野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220115,
+   "place": 131220099,
+   "name_ja": "堀切氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220116,
+   "place": 131220100,
+   "name_ja": "上千葉香取神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220117,
+   "place": 131220101,
+   "name_ja": "立石熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220118,
+   "place": 131220076,
+   "name_ja": "立石諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220119,
+   "place": 131220036,
+   "name_ja": "梅田稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220120,
+   "place": 131220065,
+   "name_ja": "渋江白髭神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220121,
+   "place": 131220102,
+   "name_ja": "小菅神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220122,
+   "place": 131220103,
+   "name_ja": "堀切天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220123,
+   "place": 131220024,
+   "name_ja": "宝町八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220124,
+   "place": 131220104,
+   "name_ja": "川端諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220125,
+   "place": 131220077,
+   "name_ja": "原稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220126,
+   "place": 131220064,
+   "name_ja": "四つ木白髭神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220127,
+   "place": 131220020,
+   "name_ja": "若宮八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220128,
+   "place": 131220105,
+   "name_ja": "篠原稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NS:9:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220129,
+   "place": 131220106,
+   "name_ja": "王子神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131220130,
+   "place": 131220107,
+   "name_ja": "福森稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-katsushika.htm",
      "checked_on": "2026-12-25"
     }
    ]

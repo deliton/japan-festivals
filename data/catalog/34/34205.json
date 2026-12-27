@@ -222,23 +222,6 @@
    "wikidata": null
   },
   {
-   "id": 342050022,
-   "registry": null,
-   "name_ja": "山波町",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "34205",
-   "address_ja": null,
-   "town_ja": "山波町",
-   "town_en": "Sambacho",
-   "lat": 34.417717,
-   "lon": 133.225492,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 342050023,
    "registry": null,
    "name_ja": "大山神社",
@@ -307,23 +290,6 @@
    "wikidata": null
   },
   {
-   "id": 342050028,
-   "registry": null,
-   "name_ja": "百島町",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "34205",
-   "address_ja": null,
-   "town_ja": "百島町",
-   "town_en": "Momoshimacho",
-   "lat": 34.372646,
-   "lon": 133.269177,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 342050029,
    "registry": null,
    "name_ja": "瀬戸田町",
@@ -355,6 +321,40 @@
    "lon": null,
    "precision": "unknown",
    "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 342050031,
+   "registry": null,
+   "name_ja": "百島八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "百島町",
+   "town_en": "Momoshimacho",
+   "lat": 34.372646,
+   "lon": 133.269177,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 342050032,
+   "registry": null,
+   "name_ja": "山波小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "34205",
+   "address_ja": null,
+   "town_ja": "山波町",
+   "town_en": "Sambacho",
+   "lat": 34.417717,
+   "lon": 133.225492,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   }
  ],
@@ -440,7 +440,7 @@
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -854,12 +854,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/sightseeing/event/detail.html?detail_id=197",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/detail.html?detail_id=197",
      "checked_on": "2026-12-25"
     }
@@ -900,12 +900,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/sightseeing/event/detail.html?detail_id=204",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/detail.html?detail_id=204",
      "checked_on": "2026-12-25"
     }
@@ -946,12 +946,12 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/sightseeing/event/detail.html?detail_id=203",
      "checked_on": "2026-12-25"
     },
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=3424&ym=202407",
      "checked_on": "2026-12-25"
     }
@@ -1016,15 +1016,15 @@
    "motif": "fire",
    "rule": "F:1:8",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-08",
      "end": "2027-01-08",
      "month": 1,
-     "state": "uncertain",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1033,15 +1033,20 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "onomichi-tourism",
+     "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4196&ym=202601",
      "checked_on": "2026-12-25"
     }
    ]
   },
   {
    "id": 342050019,
-   "place": 342050028,
+   "place": 342050031,
    "name_ja": "百島 お弓神事",
    "name_reading": null,
    "name_en": null,
@@ -1055,17 +1060,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "S:1:3",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
      "month": 1,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1074,15 +1079,25 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "onomichi-tourism",
+     "url": "https://www.ononavi.jp/sp/sightseeing/event/detail.html?detail_id=213",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "momoshima-net",
+     "url": "https://momoshima.net/miru/%E5%BE%A1%E5%BC%93%E7%A5%9E%E4%BA%8B",
      "checked_on": "2026-12-25"
     }
    ]
   },
   {
    "id": 342050020,
-   "place": 342050022,
+   "place": 342050032,
    "name_ja": "山波とんど行事（神明祭）",
    "name_reading": null,
    "name_en": null,
@@ -1098,8 +1113,8 @@
    "motif": "fire",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -1115,8 +1130,13 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "shimanami-yamanami",
+     "url": "https://syamanami.jp/event/detail.php?id=4095",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1156,7 +1176,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1197,7 +1217,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1238,7 +1258,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1279,7 +1299,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1320,7 +1340,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1361,7 +1381,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1402,7 +1422,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }
@@ -1443,7 +1463,7 @@
    "past": [],
    "sources": [
     {
-     "source": "other",
+     "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
     }

@@ -647,10 +647,10 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:1",
+   "rule": "WD:1:2:0:-1:-1",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -664,16 +664,31 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
     }
    ],
    "past": [
+    {
+     "year": 2021,
+     "day": "2021-01-10",
+     "state": "held"
+    },
+    {
+     "year": 2022,
+     "day": "2022-01-09",
+     "state": "held"
+    },
+    {
+     "year": 2023,
+     "day": "2023-01-08",
+     "state": "held"
+    },
     {
      "year": 2024,
      "day": "2024-01-07",

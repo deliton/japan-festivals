@@ -1847,6 +1847,58 @@
      "checked_on": "2026-12-26"
     }
    ]
+  },
+  {
+   "id": 242070035,
+   "place": 242070007,
+   "name_ja": "椿大神社 獅子神御祈祷神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子神御祈祷神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": "https://tsubaki.or.jp/saiji/saiji_01-03.html",
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:2",
+   "every_years": 3,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-04-12",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    }
+   ],
+   "past": [
+    {
+     "year": 2024,
+     "day": "2024-02-11",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tsubaki-grand-shrine",
+     "url": "https://tsubaki.or.jp/saiji/saiji_01-03.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "other",
+     "url": "https://ameblo.jp/tsubakikaikan/entry-12839671413.html",
+     "checked_on": "2026-12-26"
+    }
+   ]
   }
  ]
 }

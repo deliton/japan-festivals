@@ -111,8 +111,8 @@
    "kind": "shrine",
    "municipality": "14102",
    "address_ja": null,
-   "town_ja": "新町",
-   "town_en": "Shimmachi",
+   "town_ja": "東神奈川二丁目",
+   "town_en": "Higashikanagawa 2",
    "lat": 35.48025,
    "lon": 139.63775,
    "precision": "point",
@@ -626,6 +626,47 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/一之宮神社_(横浜市)",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 141020011,
+   "place": 141020007,
+   "name_ja": "笠䅣稲荷神社 節分追儺式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分追儺式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanagawa-jinjacho",
+     "url": "https://www.kanagawa-jinja.or.jp/shrine/1202038-000/",
      "checked_on": "2026-12-25"
     }
    ]

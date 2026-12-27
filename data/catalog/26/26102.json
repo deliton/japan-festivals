@@ -2634,6 +2634,52 @@
      "checked_on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": 261020052,
+   "place": 261020003,
+   "name_ja": "春の曲水の宴",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kitano-tenmangu",
+     "url": "https://kitanotenmangu.or.jp/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kyoto-city-tourism",
+     "url": "https://ja.kyoto.travel/event/single.php?event_id=5036",
+     "checked_on": "2026-12-25"
+    }
+   ]
   }
  ]
 }

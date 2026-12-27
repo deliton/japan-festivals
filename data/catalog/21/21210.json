@@ -747,6 +747,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 212100061,
+   "registry": null,
+   "name_ja": "西宮恵美寿神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "21210",
+   "address_ja": null,
+   "town_ja": "明智町",
+   "town_en": "Akechicho",
+   "lat": 35.298233,
+   "lon": 137.395775,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1650,7 +1667,7 @@
   },
   {
    "id": 212100019,
-   "place": 212100055,
+   "place": 212100061,
    "name_ja": "明智 八日えびす",
    "name_reading": null,
    "name_en": null,

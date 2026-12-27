@@ -1,0 +1,780 @@
+{
+ "places": [
+  {
+   "id": 121030001,
+   "registry": null,
+   "name_ja": "稲毛浅間神社",
+   "name_reading": "いなげせんげんじんじゃ",
+   "name_en": "Inage-sengen Shrine",
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "稲毛一丁目",
+   "town_en": "Inage 1",
+   "lat": 35.6365,
+   "lon": 140.082528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11596688"
+  },
+  {
+   "id": 121030002,
+   "registry": null,
+   "name_ja": "黒砂浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "黒砂三丁目",
+   "town_en": "Kurosuna 3",
+   "lat": 35.629073,
+   "lon": 140.092724,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 121030003,
+   "registry": null,
+   "name_ja": "穴川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "穴川三丁目",
+   "town_en": "Anagawa 3",
+   "lat": 35.635939,
+   "lon": 140.110364,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 121030004,
+   "registry": null,
+   "name_ja": "白幡大神",
+   "name_reading": "しらはただいしん",
+   "name_en": "Shirahatadaishin Shrine",
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "萩台町",
+   "town_en": "Hagidaicho",
+   "lat": 35.638584,
+   "lon": 140.122101,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134598889"
+  },
+  {
+   "id": 121030005,
+   "registry": null,
+   "name_ja": "園生神社",
+   "name_reading": "そんのうじんじゃ",
+   "name_en": "Sonnō Shrine",
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "園生町",
+   "town_en": "Sonnocho",
+   "lat": 35.648098,
+   "lon": 140.103439,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134598890"
+  },
+  {
+   "id": 121030006,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": "くまのじんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.648567,
+   "lon": 140.093353,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134598891"
+  },
+  {
+   "id": 121030007,
+   "registry": null,
+   "name_ja": "甲大神",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "宮野木町",
+   "town_en": "Miyanogicho",
+   "lat": 35.654789,
+   "lon": 140.103027,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134598892"
+  },
+  {
+   "id": 121030008,
+   "registry": null,
+   "name_ja": "作草部神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "作草部町",
+   "town_en": "Sakusabecho",
+   "lat": 35.628792,
+   "lon": 140.121948,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 121030009,
+   "registry": null,
+   "name_ja": "三社大神",
+   "name_reading": "さんしゃおおかみ",
+   "name_en": "Sanshaōkami Shrine",
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "長沼町",
+   "town_en": "Naganumacho",
+   "lat": 35.660744,
+   "lon": 140.123734,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134598894"
+  },
+  {
+   "id": 121030010,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": "はちまんじんじゃ",
+   "name_en": "Hachiman Shrine",
+   "kind": "shrine",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": "小深町",
+   "town_en": "Kobukecho",
+   "lat": 35.658836,
+   "lon": 140.152786,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134598895"
+  },
+  {
+   "id": 121030011,
+   "registry": null,
+   "name_ja": "穴川中央公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 121030012,
+   "registry": null,
+   "name_ja": "稲毛ファミールハイツ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 121030013,
+   "registry": null,
+   "name_ja": "緑町公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 121030001,
+   "place": 121030001,
+   "name_ja": "稲毛浅間神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "F:7:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/稲毛浅間神社",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030002,
+   "place": 121030002,
+   "name_ja": "黒砂浅間神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-13",
+     "end": "2027-07-13",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030003,
+   "place": 121030003,
+   "name_ja": "穴川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030004,
+   "place": 121030004,
+   "name_ja": "白幡大神例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030005,
+   "place": 121030005,
+   "name_ja": "園生神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-22",
+     "end": "2027-09-22",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030006,
+   "place": 121030006,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030007,
+   "place": 121030007,
+   "name_ja": "甲大神例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-20",
+     "end": "2027-11-20",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030008,
+   "place": 121030008,
+   "name_ja": "作草部神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030009,
+   "place": 121030009,
+   "name_ja": "三社大神例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030010,
+   "place": 121030010,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "NW:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-chiba.htm",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030011,
+   "place": 121030011,
+   "name_ja": "稲毛区民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-city",
+     "url": "https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/hisho/hodo/documents/20260924-4-1.pdf",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/chiba-shi",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030012,
+   "place": 121030012,
+   "name_ja": "千葉市 ふるさと・ファミール夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/chiba-shi",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 121030013,
+   "place": 121030013,
+   "name_ja": "みどりまち盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/chiba-shi",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "places": [
+  {
+   "id": 122270001,
+   "registry": null,
+   "name_ja": "清瀧神社・豊受神社・稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": "堀江四丁目",
+   "town_en": "Horie 4",
+   "lat": 35.660348,
+   "lon": 139.889278,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 122270002,
+   "registry": null,
+   "name_ja": "清瀧神社",
+   "name_reading": "せいりゅうじんじゃ",
+   "name_en": "Seiryu Shrine",
+   "kind": "shrine",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": "堀江四丁目",
+   "town_en": "Horie 4",
+   "lat": 35.662169,
+   "lon": 139.891186,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17228916"
+  },
+  {
+   "id": 122270003,
+   "registry": null,
+   "name_ja": "豊受神社",
+   "name_reading": "とようけじんじゃ",
+   "name_en": "Toyōke Shrine",
+   "kind": "shrine",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": "猫実三丁目",
+   "town_en": "Nekozane 3",
+   "lat": 35.660472,
+   "lon": 139.897583,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q119929527"
+  },
+  {
+   "id": 122270004,
+   "registry": null,
+   "name_ja": "浦安公園ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": "猫実一丁目",
+   "town_en": "Nekozane 1",
+   "lat": 35.655498,
+   "lon": 139.901665,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 122270005,
+   "registry": null,
+   "name_ja": "浦安小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": "猫実四丁目",
+   "town_en": "Nekozane 4",
+   "lat": 35.662941,
+   "lon": 139.893757,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 122270006,
+   "registry": null,
+   "name_ja": "猫実四丁目自治会集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": "猫実四丁目",
+   "town_en": "Nekozane 4",
+   "lat": 35.662941,
+   "lon": 139.893757,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 122270007,
+   "registry": null,
+   "name_ja": "明海の丘公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "12227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 122270001,
+   "place": 122270001,
+   "name_ja": "浦安三社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "M:6",
+   "every_years": 4,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/feature/detail_88.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/event/detail_10862.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "urayasu-city",
+     "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/042/331/koho1243_1-8.pdf",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/chiba-katsunan.htm",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/浦安三社祭",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122270002,
+   "place": 122270002,
+   "name_ja": "清瀧神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/清瀧神社_(浦安市)",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122270003,
+   "place": 122270003,
+   "name_ja": "豊受神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-16",
+     "end": "2027-06-16",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/豊受神社_(浦安市)",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122270004,
+   "place": 122270004,
+   "name_ja": "浦安市民まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:4:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d076_file.pdf",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "chiba-tourism",
+     "url": "https://maruchiba.jp/lsc/upfile/articleDetail/0000/1127/1127_d012_file.pdf",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122270005,
+   "place": 122270005,
+   "name_ja": "浦安市納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "urayasu-city",
+     "url": "https://www.city.urayasu.lg.jp/shisei/koho/topics/1047507/1049067/1049123.html",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/urayasu",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122270006,
+   "place": 122270006,
+   "name_ja": "猫実四丁目自治会まつり 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/urayasu",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": 122270007,
+   "place": 122270007,
+   "name_ja": "明海の丘まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-27"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/chiba/urayasu",
+     "checked_on": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

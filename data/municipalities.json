@@ -1242,6 +1242,546 @@
   "surveyed_on": null
  },
  {
+  "code": "12100",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市",
+  "name_en": "Chiba",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12101",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市中央区",
+  "name_en": "Chuo-ku, Chiba",
+  "parent": "12100",
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12102",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市花見川区",
+  "name_en": "Hanamigawa-ku, Chiba",
+  "parent": "12100",
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12103",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市稲毛区",
+  "name_en": "Inage-ku, Chiba",
+  "parent": "12100",
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12104",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市若葉区",
+  "name_en": "Wakaba-ku, Chiba",
+  "parent": "12100",
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12105",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市緑区",
+  "name_en": "Midori-ku, Chiba",
+  "parent": "12100",
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12106",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "千葉市美浜区",
+  "name_en": "Mihama-ku, Chiba",
+  "parent": "12100",
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12202",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "銚子市",
+  "name_en": "Choshi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12203",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "市川市",
+  "name_en": "Ichikawa",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12204",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "船橋市",
+  "name_en": "Funabashi",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12205",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "館山市",
+  "name_en": "Tateyama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12206",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "木更津市",
+  "name_en": "Kisarazu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12207",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "松戸市",
+  "name_en": "Matsudo",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12208",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "野田市",
+  "name_en": "Noda",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12210",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "茂原市",
+  "name_en": "Mobara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12211",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "成田市",
+  "name_en": "Narita",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12212",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "佐倉市",
+  "name_en": "Sakura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12213",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "東金市",
+  "name_en": "Togane",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12215",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "旭市",
+  "name_en": "Asahi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12216",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "習志野市",
+  "name_en": "Narashino",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12217",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "柏市",
+  "name_en": "Kashiwa",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12218",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "勝浦市",
+  "name_en": "Katsuura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12219",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "市原市",
+  "name_en": "Ichihara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12220",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "流山市",
+  "name_en": "Nagareyama",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12221",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "八千代市",
+  "name_en": "Yachiyo",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12222",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "我孫子市",
+  "name_en": "Abiko",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12223",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "鴨川市",
+  "name_en": "Kamogawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12224",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "鎌ヶ谷市",
+  "name_en": "Kamagaya",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12225",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "君津市",
+  "name_en": "Kimitsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12226",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "富津市",
+  "name_en": "Futtsu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12227",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "浦安市",
+  "name_en": "Urayasu",
+  "parent": null,
+  "surveyed_on": "2026-12-27"
+ },
+ {
+  "code": "12228",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "四街道市",
+  "name_en": "Yotsukaido",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12229",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "袖ヶ浦市",
+  "name_en": "Sodegaura",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12230",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "八街市",
+  "name_en": "Yachimata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12231",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "印西市",
+  "name_en": "Inzai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12232",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "白井市",
+  "name_en": "Shiroi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12233",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "富里市",
+  "name_en": "Tomisato",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12234",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "南房総市",
+  "name_en": "Minamiboso",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12235",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "匝瑳市",
+  "name_en": "Sosa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12236",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "香取市",
+  "name_en": "Katori",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12237",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "山武市",
+  "name_en": "Sammu",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12238",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "いすみ市",
+  "name_en": "Isumi",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12239",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "大網白里市",
+  "name_en": "Oamishirasato",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12322",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "酒々井町",
+  "name_en": "Shisui",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12329",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "栄町",
+  "name_en": "Sakae",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12342",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "神崎町",
+  "name_en": "Kozaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12347",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "多古町",
+  "name_en": "Tako",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12349",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "東庄町",
+  "name_en": "Tonosho",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12403",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "九十九里町",
+  "name_en": "Kujukuri",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12409",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "芝山町",
+  "name_en": "Shibayama",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12410",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "横芝光町",
+  "name_en": "Yokoshibahikari",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12421",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "一宮町",
+  "name_en": "Ichinomiya",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12422",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "睦沢町",
+  "name_en": "Mutsuzawa",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12423",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "長生村",
+  "name_en": "Chosei",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12424",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "白子町",
+  "name_en": "Shirako",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12426",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "長柄町",
+  "name_en": "Nagara",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12427",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "長南町",
+  "name_en": "Chonan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12441",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "大多喜町",
+  "name_en": "Otaki",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12443",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "御宿町",
+  "name_en": "Onjuku",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "12463",
+  "prefecture_ja": "千葉県",
+  "prefecture_en": "Chiba",
+  "name_ja": "鋸南町",
+  "name_en": "Kyonan",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
   "code": "13101",
   "prefecture_ja": "東京都",
   "prefecture_en": "Tokyo",

@@ -67,6 +67,142 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 132270006,
+   "registry": null,
+   "name_ja": "羽村駅西口前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "羽東一丁目",
+   "town_en": "Hanehigashi 1",
+   "lat": 35.759541,
+   "lon": 139.313402,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270007,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "羽東二丁目",
+   "town_en": "Hanehigashi 2",
+   "lat": 35.757725,
+   "lon": 139.312423,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270008,
+   "registry": null,
+   "name_ja": "松本神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "羽西三丁目",
+   "town_en": "Hanenishi 3",
+   "lat": 35.774287,
+   "lon": 139.29429,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270009,
+   "registry": null,
+   "name_ja": "玉川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "羽中四丁目",
+   "town_en": "Hanenaka 4",
+   "lat": 35.759087,
+   "lon": 139.304417,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270010,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "神明台一丁目",
+   "town_en": "Shimmeidai 1",
+   "lat": 35.75521,
+   "lon": 139.320829,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270011,
+   "registry": null,
+   "name_ja": "五ノ神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": "五ノ神一丁目",
+   "town_en": "Gonokami 1",
+   "lat": 35.758443,
+   "lon": 139.318057,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270012,
+   "registry": null,
+   "name_ja": "富士見公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.767198,
+   "lon": 139.31639,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 132270013,
+   "registry": null,
+   "name_ja": "宮の下運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13227",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -286,6 +422,462 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/宗禅寺",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270006,
+   "place": 132270006,
+   "name_ja": "羽村春まつり 山車の曳き合わせ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270007,
+   "place": 132270007,
+   "name_ja": "八雲神社 春季例大祭・神輿の川入れ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭・神輿の川入れ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/68273",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270008,
+   "place": 132270008,
+   "name_ja": "松本神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270009,
+   "place": 132270008,
+   "name_ja": "松本神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-29",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270010,
+   "place": 132270009,
+   "name_ja": "玉川神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270011,
+   "place": 132270009,
+   "name_ja": "玉川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270012,
+   "place": 132270010,
+   "name_ja": "神明神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270013,
+   "place": 132270003,
+   "name_ja": "阿蘇神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270014,
+   "place": 132270011,
+   "name_ja": "五ノ神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-nishitama.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270015,
+   "place": 132270012,
+   "name_ja": "はむら市民と産業のまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/68273",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 132270016,
+   "place": 132270013,
+   "name_ja": "どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "localog",
+     "url": "https://local-media.heteml.net/archives/68273",
      "checked_on": "2026-12-25"
     }
    ]

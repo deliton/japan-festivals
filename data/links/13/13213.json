@@ -1,6 +1,47 @@
 [
  {
   "id": "13213-001",
+  "url": "http://bondance.s1002.xrea.com/2026/09/",
+  "source": "bondance-tokyo",
+  "events": [
+   132130029
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "http://bondance.s1002.xrea.com/2026/09/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13213-002",
+  "url": "https://odottar.com/area/tokyo/higashimurayama",
+  "source": "odottar",
+  "events": [
+   132130031
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://odottar.com/area/tokyo/higashimurayama",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13213-003",
+  "url": "https://town-t.com/?p=8905",
+  "source": "town-t",
+  "events": [
+   132130009,
+   132130028,
+   132130030
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://town-t.com/?p=8905",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13213-004",
   "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/nenkan-event.html",
   "source": "higashimurayama-city",
   "events": [
@@ -26,7 +67,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13213-002",
+  "id": "13213-005",
   "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/syoubu.html",
   "source": "higashimurayama-city",
   "events": [
@@ -36,6 +77,21 @@
   "dates": "year",
   "newest_year": 2026,
   "index": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/yoka/omatsuri/syoubu.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13213-006",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
+  "source": "iwanee",
+  "events": [
+   132130009,
+   132130018,
+   132130028
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-kitatama.htm",
   "checked_on": "2026-12-25"
  }
 ]

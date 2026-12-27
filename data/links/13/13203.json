@@ -40,12 +40,29 @@
    132030008,
    132030009,
    132030010,
-   132030011
+   132030011,
+   132030016,
+   132030017,
+   132030018
   ],
   "kind": "tourism_association",
   "dates": "year",
   "newest_year": 2026,
   "index": "https://musashino-kanko.com/topics/musashino_natsumaturi-bonodori/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13203-004",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+  "source": "iwanee",
+  "events": [
+   132030014,
+   132030015
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
   "checked_on": "2026-12-25"
  }
 ]

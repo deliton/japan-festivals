@@ -27,6 +27,67 @@
  },
  {
   "id": "13204-003",
+  "url": "https://odottar.com/area/tokyo/mitaka",
+  "source": "odottar",
+  "events": [
+   132040016,
+   132040017
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://odottar.com/area/tokyo/mitaka",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-004",
+  "url": "https://withbaby.jp/archives/30474",
+  "source": "withbaby",
+  "events": [
+   132040018,
+   132040019,
+   132040020,
+   132040021
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://withbaby.jp/archives/30474",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-005",
+  "url": "https://withbaby.jp/archives/30622",
+  "source": "withbaby",
+  "events": [
+   132040014,
+   132040022
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://withbaby.jp/archives/30622",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-006",
+  "url": "https://www.city.mitaka.lg.jp/c_event/119/119617.html",
+  "source": "mitaka-city",
+  "events": [
+   132040015,
+   132040019,
+   132040020,
+   132040021,
+   132040022
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.city.mitaka.lg.jp/c_event/119/119617.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-007",
   "url": "https://www.city.mitaka.lg.jp/c_event/120/120053.html",
   "source": "mitaka-city",
   "events": [
@@ -36,6 +97,28 @@
   "dates": "year",
   "newest_year": 2026,
   "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13204-008",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+  "source": "iwanee",
+  "events": [
+   132040004,
+   132040005,
+   132040006,
+   132040007,
+   132040008,
+   132040009,
+   132040010,
+   132040011,
+   132040012,
+   132040013
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
   "checked_on": "2026-12-25"
  }
 ]

@@ -67,6 +67,40 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q17229311"
+  },
+  {
+   "id": 133810006,
+   "registry": null,
+   "name_ja": "島内各漁港（阿古・坪田・湯の浜・大久保・伊ヶ谷）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13381",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 133810007,
+   "registry": null,
+   "name_ja": "ふるさと体験ビレッジ 駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13381",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
   }
  ],
  "events": [
@@ -250,6 +284,88 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/富賀神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133810005,
+   "place": 133810006,
+   "name_ja": "船祝い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu/event/miyakejima/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 133810006,
+   "place": 133810007,
+   "name_ja": "マリンスコーレ21フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "travelroad",
+     "url": "https://travelroad.co.jp/izu/event/miyakejima/",
      "checked_on": "2026-12-25"
     }
    ]

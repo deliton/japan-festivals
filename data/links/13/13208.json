@@ -1,6 +1,44 @@
 [
  {
   "id": "13208-001",
+  "url": "https://chofu.com/event?id=32093",
+  "source": "chofu-com",
+  "events": [
+   132080026,
+   132080027,
+   132080028,
+   132080029,
+   132080032,
+   132080037,
+   132080038,
+   132080039,
+   132080040,
+   132080041,
+   132080042,
+   132080043,
+   132080044
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://chofu.com/event?id=32093",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-002",
+  "url": "https://chofu.com/event?id=33589",
+  "source": "chofu-com",
+  "events": [
+   132080036
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://chofu.com/event?id=33589",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-003",
   "url": "https://csa.gr.jp/sightseeing_event",
   "source": "chofu-tourism",
   "events": [],
@@ -11,7 +49,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-002",
+  "id": "13208-004",
   "url": "https://csa.gr.jp/wp-content/uploads/2017/07/1fd18b4ab64ee56730ef88f970f67d9e.pdf",
   "source": "chofu-tourism",
   "events": [
@@ -28,7 +66,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-003",
+  "id": "13208-005",
   "url": "https://hanabi.csa.gr.jp/about/",
   "source": "chofu-tourism",
   "events": [
@@ -41,7 +79,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-004",
+  "id": "13208-006",
   "url": "https://ja.wikipedia.org/wiki/國領神社",
   "source": "wikipedia",
   "events": [
@@ -55,7 +93,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-005",
+  "id": "13208-007",
   "url": "https://ja.wikipedia.org/wiki/布多天神社",
   "source": "wikipedia",
   "events": [
@@ -68,7 +106,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-006",
+  "id": "13208-008",
   "url": "https://ja.wikipedia.org/wiki/深大寺鬼燈まつり",
   "source": "wikipedia",
   "events": [
@@ -81,7 +119,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-007",
+  "id": "13208-009",
   "url": "https://ja.wikipedia.org/wiki/稲荷神社_(調布市柴崎)",
   "source": "wikipedia",
   "events": [
@@ -94,7 +132,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-008",
+  "id": "13208-010",
   "url": "https://ja.wikipedia.org/wiki/糟嶺神社",
   "source": "wikipedia",
   "events": [
@@ -107,7 +145,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-009",
+  "id": "13208-011",
   "url": "https://ja.wikipedia.org/wiki/虎狛神社_(調布市)",
   "source": "wikipedia",
   "events": [
@@ -120,7 +158,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "13208-010",
+  "id": "13208-012",
   "url": "https://ja.wikipedia.org/wiki/調布市花火大会",
   "source": "wikipedia",
   "events": [
@@ -130,6 +168,65 @@
   "dates": "none",
   "newest_year": null,
   "index": "https://ja.wikipedia.org/wiki/調布市花火大会",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-013",
+  "url": "https://odottar.com/area/tokyo/chofu",
+  "source": "odottar",
+  "events": [
+   132080026,
+   132080027,
+   132080028,
+   132080029,
+   132080030,
+   132080031,
+   132080032,
+   132080033,
+   132080034,
+   132080035
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://odottar.com/area/tokyo/chofu",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-014",
+  "url": "https://withbaby.jp/archives/30622",
+  "source": "withbaby",
+  "events": [
+   132080045
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://withbaby.jp/archives/30622",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "13208-015",
+  "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
+  "source": "iwanee",
+  "events": [
+   132080014,
+   132080015,
+   132080016,
+   132080017,
+   132080018,
+   132080019,
+   132080020,
+   132080021,
+   132080022,
+   132080023,
+   132080024,
+   132080025
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-fuchu.htm",
   "checked_on": "2026-12-25"
  }
 ]

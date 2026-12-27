@@ -9,12 +9,12 @@
    "kind": "shrine",
    "municipality": "13105",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "根津一丁目",
+   "town_en": "Nezu 1",
+   "lat": 35.718815,
+   "lon": 139.762848,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -162,12 +162,12 @@
    "kind": "shrine",
    "municipality": "13105",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "本駒込五丁目",
+   "town_en": "Honkomagome 5",
+   "lat": 35.732798,
+   "lon": 139.751651,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -179,12 +179,12 @@
    "kind": "temple",
    "municipality": "13105",
    "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "town_ja": "小石川三丁目",
+   "town_en": "Koishikawa 3",
+   "lat": 35.713136,
+   "lon": 139.747864,
+   "precision": "town",
+   "position_source": "geolonia",
    "wikidata": null
   },
   {
@@ -373,6 +373,278 @@
    "precision": "point",
    "position_source": "wikidata",
    "wikidata": "Q38277566"
+  },
+  {
+   "id": 131050023,
+   "registry": null,
+   "name_ja": "柳町小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "小石川一丁目",
+   "town_en": "Koishikawa 1",
+   "lat": 35.711978,
+   "lon": 139.752073,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050024,
+   "registry": null,
+   "name_ja": "林町小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "千石二丁目",
+   "town_en": "Sengoku 2",
+   "lat": 35.723697,
+   "lon": 139.740519,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050025,
+   "registry": null,
+   "name_ja": "本郷小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本郷四丁目",
+   "town_en": "Hongo 4",
+   "lat": 35.709455,
+   "lon": 139.755239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050026,
+   "registry": null,
+   "name_ja": "駕籠町小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本駒込二丁目",
+   "town_en": "Honkomagome 2",
+   "lat": 35.728732,
+   "lon": 139.747945,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050027,
+   "registry": null,
+   "name_ja": "京華学園 旧女子高校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "白山五丁目",
+   "town_en": "Hakusan 5",
+   "lat": 35.72349,
+   "lon": 139.749553,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050028,
+   "registry": null,
+   "name_ja": "西原町児童遊園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "千石四丁目",
+   "town_en": "Sengoku 4",
+   "lat": 35.729052,
+   "lon": 139.740683,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050029,
+   "registry": null,
+   "name_ja": "白山指ヶ谷町会 神酒所前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "白山一丁目",
+   "town_en": "Hakusan 1",
+   "lat": 35.718795,
+   "lon": 139.752761,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050030,
+   "registry": null,
+   "name_ja": "後楽二丁目 仲通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "後楽二丁目",
+   "town_en": "Koraku 2",
+   "lat": 35.70557,
+   "lon": 139.745238,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050031,
+   "registry": null,
+   "name_ja": "白山上向丘商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "白山五丁目",
+   "town_en": "Hakusan 5",
+   "lat": 35.72349,
+   "lon": 139.749553,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050032,
+   "registry": null,
+   "name_ja": "駒込天祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本駒込三丁目",
+   "town_en": "Honkomagome 3",
+   "lat": 35.727752,
+   "lon": 139.754442,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050033,
+   "registry": null,
+   "name_ja": "今宮神社（音羽）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "音羽一丁目",
+   "town_en": "Otowa 1",
+   "lat": 35.71392,
+   "lon": 139.730214,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050034,
+   "registry": null,
+   "name_ja": "小日向神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "小日向二丁目",
+   "town_en": "Kohinata 2",
+   "lat": 35.712576,
+   "lon": 139.733626,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050035,
+   "registry": null,
+   "name_ja": "正八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "関口二丁目",
+   "town_en": "Sekiguchi 2",
+   "lat": 35.712312,
+   "lon": 139.725503,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050036,
+   "registry": null,
+   "name_ja": "幸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "関口二丁目",
+   "town_en": "Sekiguchi 2",
+   "lat": 35.712312,
+   "lon": 139.725503,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050037,
+   "registry": null,
+   "name_ja": "桜木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "本郷四丁目",
+   "town_en": "Hongo 4",
+   "lat": 35.709455,
+   "lon": 139.755239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 131050038,
+   "registry": null,
+   "name_ja": "牛天神北野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "13105",
+   "address_ja": null,
+   "town_ja": "春日一丁目",
+   "town_en": "Kasuga 1",
+   "lat": 35.708048,
+   "lon": 139.749428,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1550,6 +1822,927 @@
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/三河稲荷神社",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050029,
+   "place": 131050011,
+   "name_ja": "傳通院 納涼盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼盆踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/07/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050030,
+   "place": 131050023,
+   "name_ja": "サマーファミリーフェスティバル＆盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050031,
+   "place": 131050010,
+   "name_ja": "駒込富士神社 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050032,
+   "place": 131050001,
+   "name_ja": "根津神社 盆踊り（根津弥生七ヶ町連合会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り（根津弥生七ヶ町連合会）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "SATSUN:8:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-14",
+     "alternative_end": "2027-08-15",
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050033,
+   "place": 131050011,
+   "name_ja": "文京思い出横丁 in 伝通院",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050034,
+   "place": 131050024,
+   "name_ja": "大原盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050035,
+   "place": 131050025,
+   "name_ja": "本郷まつり 夏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050036,
+   "place": 131050026,
+   "name_ja": "丸山町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/08/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050037,
+   "place": 131050027,
+   "name_ja": "京華学園 旧女子高校 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/08/",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050038,
+   "place": 131050028,
+   "name_ja": "西原町会 盆踊り 千石のそよ風",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050039,
+   "place": 131050029,
+   "name_ja": "白山指ヶ谷町会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050040,
+   "place": 131050030,
+   "name_ja": "後楽二丁目 仲通り 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2025/09/post-26.php",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050041,
+   "place": 131050009,
+   "name_ja": "白山神社例大祭 奉納盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭 奉納盆踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bondance-tokyo",
+     "url": "http://bondance.s1002.xrea.com/2026/09/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050042,
+   "place": 131050031,
+   "name_ja": "白山まつり 盆おどり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "odottar",
+     "url": "https://odottar.com/area/tokyo/bunkyo",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050043,
+   "place": 131050032,
+   "name_ja": "駒込天祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050044,
+   "place": 131050033,
+   "name_ja": "音羽今宮神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050045,
+   "place": 131050034,
+   "name_ja": "小日向神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050046,
+   "place": 131050035,
+   "name_ja": "正八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050047,
+   "place": 131050036,
+   "name_ja": "幸神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050048,
+   "place": 131050037,
+   "name_ja": "桜木神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
+     "checked_on": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": 131050049,
+   "place": 131050038,
+   "name_ja": "牛天神北野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-25",
+     "end": "2027-05-25",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/tokyo-bunkyo.htm",
      "checked_on": "2026-12-25"
     }
    ]

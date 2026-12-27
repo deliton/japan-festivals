@@ -1426,15 +1426,15 @@
    "motif": "kagura",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-01-25",
+     "end": "2027-01-25",
      "month": 1,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1445,6 +1445,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/12/minzokugeinoujouhou202601-03.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kanagawa-folk-arts",
+     "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/12/minzokugeinoujouhou202701-03.pdf",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3881,16 +3886,16 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": null,
-   "every_years": 1,
+   "rule": "M:5",
+   "every_years": 10,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
     {
-     "year": 2027,
+     "year": 2034,
      "start": null,
      "end": null,
-     "month": null,
+     "month": 5,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
@@ -3902,6 +3907,11 @@
     {
      "source": "kamakura-tourism",
      "url": "https://www.trip-kamakura.com/event/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kamakura-tourism",
+     "url": "https://www.trip-kamakura.com/event/detail.php?id=36",
      "checked_on": "2026-12-25"
     }
    ]
@@ -3922,16 +3932,16 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:7:23:2",
+   "rule": "F:5:23:2",
    "every_years": 1,
-   "basis": "ward_office",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-07-23",
-     "end": "2027-07-24",
-     "month": 7,
+     "start": "2027-05-23",
+     "end": "2027-05-24",
+     "month": 5,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
@@ -3948,6 +3958,11 @@
     {
      "source": "kamakura-city",
      "url": "https://www.city.kamakura.kanagawa.jp/fuuchi/documents/2-2-1.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kenchoji",
+     "url": "https://www.kenchoji.com/news/",
      "checked_on": "2026-12-25"
     }
    ]

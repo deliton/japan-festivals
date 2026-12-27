@@ -425,6 +425,11 @@
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2025/06/minzokugeinoujouhou202507-09.pdf",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.townnews.co.jp/0603/2026/11/14/862090.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -542,17 +547,17 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "SATSUN:4:3",
+   "rule": "M:4",
    "every_years": 1,
    "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-04-17",
-     "end": "2027-04-18",
+     "start": null,
+     "end": null,
      "month": 4,
-     "state": "expected",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -579,6 +584,11 @@
     {
      "source": "kanagawa-folk-arts",
      "url": "https://kanagawa-mzg.jp/wp/wp-content/uploads/2026/03/minzokugeinoujouhou202604-06.pdf",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/大岡越前祭",
      "checked_on": "2026-12-25"
     }
    ]

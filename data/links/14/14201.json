@@ -305,7 +305,8 @@
   "source": "kanagawa-folk-arts",
   "events": [
    142010004,
-   142010006
+   142010006,
+   142010048
   ],
   "kind": "preservation",
   "dates": "year",
@@ -541,6 +542,32 @@
  },
  {
   "id": "14201-040",
+  "url": "https://www.cocoyoko.net/event/post-282.html",
+  "source": "yokosuka-tourism",
+  "events": [
+   142010021
+  ],
+  "kind": "tourism_association",
+  "dates": "none",
+  "newest_year": null,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-041",
+  "url": "https://www.cocoyoko.net/event/takeyama-hatufudo.html",
+  "source": "yokosuka-tourism",
+  "events": [
+   142010007
+  ],
+  "kind": "other",
+  "dates": "both",
+  "newest_year": 2026,
+  "index": "https://www.cocoyoko.net/event/takeyama-hatufudo.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-042",
   "url": "https://www.cocoyoko.net/event/uraga-fes.html",
   "source": "yokosuka-tourism",
   "events": [
@@ -553,7 +580,20 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-041",
+  "id": "14201-043",
+  "url": "https://www.kanagawa-jinja.or.jp/shrine/1205111-000/",
+  "source": "kanagawa-jinjacho",
+  "events": [
+   142010016
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.kanagawa-jinja.or.jp/shrine/1205111-000/",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-044",
   "url": "https://www.kanagawa-kankou.or.jp/event/7881",
   "source": "kanagawa-tourism",
   "events": [
@@ -566,7 +606,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-042",
+  "id": "14201-045",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?areaIds=10%2Flist&page=1&sort=update%2Flist",
   "source": "kanagawa-tourism",
   "events": [
@@ -579,7 +619,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-043",
+  "id": "14201-046",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update",
   "source": "kanagawa-tourism",
   "events": [
@@ -592,7 +632,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-044",
+  "id": "14201-047",
   "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&sort=update&page=3",
   "source": "kanagawa-tourism",
   "events": [
@@ -606,7 +646,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-045",
+  "id": "14201-048",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p399767.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -619,7 +659,7 @@
   "checked_on": "2026-12-25"
  },
  {
-  "id": "14201-046",
+  "id": "14201-049",
   "url": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
   "source": "kanagawa-prefecture",
   "events": [
@@ -629,6 +669,32 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www.pref.kanagawa.jp/docs/ar3/cnt/f6658/p401458.html",
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-050",
+  "url": "https://yokosuka-diy.com/2024/08/01/%E9%B4%A8%E5%B1%85%E7%A5%9E%E7%A4%BE%E7%A5%AD%E7%A4%BC/",
+  "source": "other",
+  "events": [
+   142010016
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2024,
+  "index": null,
+  "checked_on": "2026-12-25"
+ },
+ {
+  "id": "14201-051",
+  "url": "https://yokosuka-kanko.com/events/events-22700/",
+  "source": "yokosuka-kanko",
+  "events": [
+   142010007
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2027,
+  "index": "https://yokosuka-kanko.com/events/events-22700/",
   "checked_on": "2026-12-25"
  }
 ]

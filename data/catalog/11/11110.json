@@ -290,17 +290,17 @@
    "category": "community",
    "scale": "regional",
    "motif": "general",
-   "rule": null,
+   "rule": "NEAR:2:27:6:0:0",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": null,
-     "state": "month_only",
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -316,6 +316,11 @@
     {
      "source": "saitama-city",
      "url": "https://www.city.saitama.lg.jp/001/010/009/001/p005665_d/fil/1-1-3.pdf",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "iwatsuki-dolls",
+     "url": "https://doll.or.jp/event/nagashibina/",
      "checked_on": "2026-12-26"
     }
    ]

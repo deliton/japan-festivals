@@ -292,7 +292,7 @@
   {
    "id": 342050029,
    "registry": null,
-   "name_ja": "瀬戸田町",
+   "name_ja": "瀬戸田市民会館前広場",
    "name_reading": null,
    "name_en": null,
    "kind": "venue",
@@ -1157,17 +1157,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "setsubun",
-   "rule": "SETSU",
+   "rule": "M:2",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-02-03",
-     "end": "2027-02-03",
+     "start": null,
+     "end": null,
      "month": 2,
-     "state": "uncertain",
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -1178,6 +1178,11 @@
     {
      "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oyama-shrine-innoshima",
+     "url": "https://ooyama.sun.bindcloud.jp/matsuri/maturi.html",
      "checked_on": "2026-12-25"
     }
    ]
@@ -1302,6 +1307,11 @@
      "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
      "checked_on": "2026-12-25"
+    },
+    {
+     "source": "oyama-shrine-innoshima",
+     "url": "https://ooyama.sun.bindcloud.jp/matsuri/maturi.html",
+     "checked_on": "2026-12-25"
     }
    ]
   },
@@ -1323,8 +1333,8 @@
    "motif": "general",
    "rule": "M:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
@@ -1342,6 +1352,11 @@
     {
      "source": "onomichi-tourism",
      "url": "https://www.ononavi.jp/spots/?category%5B%5D=4",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "other",
+     "url": "https://www.kankokeizai.com/2603171500kks/",
      "checked_on": "2026-12-25"
     }
    ]

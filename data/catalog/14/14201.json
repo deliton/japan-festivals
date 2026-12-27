@@ -2977,17 +2977,17 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:3",
+   "rule": "SAT:3:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-13",
+     "end": "2027-03-13",
      "month": 3,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3009,6 +3009,11 @@
     {
      "source": "yokosuka-tourism",
      "url": "https://www.cocoyoko.net/event/genre/traditionalevent/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "yokosuka-kanko",
+     "url": "https://yokosuka-kanko.com/events/events-18588/",
      "checked_on": "2026-12-25"
     }
    ]

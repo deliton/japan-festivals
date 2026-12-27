@@ -1271,25 +1271,36 @@
    "motif": "general",
    "rule": "M:3",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "last_known_date",
+   "stability": "single_year",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
      "month": 3,
-     "state": "month_only",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
     }
    ],
-   "past": [],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-03-20",
+     "state": "held"
+    }
+   ],
    "sources": [
     {
      "source": "wikipedia",
      "url": "https://ja.wikipedia.org/wiki/檜尾神社",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "koka-portal",
+     "url": "https://koka-portal.jp/gallery/15441/",
      "checked_on": "2026-12-25"
     }
    ]

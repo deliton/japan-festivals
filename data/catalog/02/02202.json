@@ -4022,15 +4022,15 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
+   "basis": "shrine",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-13",
+     "end": "2027-02-13",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -4041,6 +4041,11 @@
     {
      "source": "aomori-prefecture",
      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_56.html",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "iwakiyama-shrine",
+     "url": "https://iwakiyamajinja.or.jp/fair.html",
      "checked_on": "2026-12-25"
     }
    ]

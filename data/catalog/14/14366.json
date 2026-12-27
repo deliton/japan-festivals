@@ -54,15 +54,15 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-20",
+     "end": "2027-03-07",
      "month": 2,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -79,6 +79,11 @@
     {
      "source": "kanagawa-tourism",
      "url": "https://www.kanagawa-kankou.or.jp/event/list?categoryIds=59&page=2&sort=event_begin_at",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "kaisei-hina",
+     "url": "https://kaisei-hinamatsuri.com/",
      "checked_on": "2026-12-25"
     }
    ]

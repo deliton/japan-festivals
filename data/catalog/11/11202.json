@@ -1107,10 +1107,10 @@
    "category": "temple",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "M:2",
+   "rule": "F:2:25",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1124,10 +1124,10 @@
     },
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-25",
+     "end": "2027-02-25",
      "month": 2,
-     "state": "month_only",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-26"
@@ -1143,6 +1143,11 @@
     {
      "source": "kumagaya-city",
      "url": "https://www.city.kumagaya.lg.jp/kanko/matsuri/monjujienniti.html",
+     "checked_on": "2026-12-26"
+    },
+    {
+     "source": "kumagaya-city",
+     "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/monjuji.html",
      "checked_on": "2026-12-26"
     }
    ]

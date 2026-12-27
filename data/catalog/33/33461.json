@@ -618,15 +618,15 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:2:1",
+   "rule": "S:2:1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-02-01",
-     "end": "2027-02-01",
+     "start": "2027-02-07",
+     "end": "2027-02-07",
      "month": 2,
      "state": "uncertain",
      "alternative_start": null,
@@ -644,6 +644,11 @@
     {
      "source": "takahashi-river-basin",
      "url": "https://takahashiryuiki.com/category/feature/%E8%A1%8C%E4%BA%8B%E3%81%A8%E8%8A%B8%E8%83%BD/page/6/",
+     "checked_on": "2026-12-25"
+    },
+    {
+     "source": "okayama-jinjacho",
+     "url": "https://www.okayama-jinjacho.or.jp/search/18294/",
      "checked_on": "2026-12-25"
     }
    ]

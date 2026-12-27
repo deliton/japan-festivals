@@ -52,23 +52,6 @@
    "wikidata": null
   },
   {
-   "id": 332040005,
-   "registry": null,
-   "name_ja": "田井八幡宮",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "33204",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 332040006,
    "registry": null,
    "name_ja": "UNO HOTEL",
@@ -796,7 +779,7 @@
   },
   {
    "id": 332040005,
-   "place": 332040005,
+   "place": 332040010,
    "name_ja": "田井八幡宮 節分祭",
    "name_reading": null,
    "name_en": null,
@@ -973,7 +956,7 @@
    "has_fireworks": false,
    "category": "shrine",
    "scale": "neighbourhood",
-   "motif": "general",
+   "motif": "mikoshi",
    "rule": "F:10:17",
    "every_years": 1,
    "basis": "independent_list",

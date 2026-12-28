@@ -1,0 +1,1786 @@
+{
+ "places": [
+  {
+   "id": 372060001,
+   "registry": null,
+   "name_ja": "さぬき市役所北側の沖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "志度",
+   "town_en": "Shido",
+   "lat": 34.315781,
+   "lon": 134.178627,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060002,
+   "registry": null,
+   "name_ja": "津田の松原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "津田町津田",
+   "town_en": "Tsudamachi Tsuda",
+   "lat": 34.30597,
+   "lon": 134.240484,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060003,
+   "registry": null,
+   "name_ja": "津田石清水神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "津田町津田",
+   "town_en": "Tsudamachi Tsuda",
+   "lat": 34.30597,
+   "lon": 134.240484,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060004,
+   "registry": null,
+   "name_ja": "塚原稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "長尾西",
+   "town_en": "Nagaonishi",
+   "lat": 34.259239,
+   "lon": 134.172346,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060005,
+   "registry": null,
+   "name_ja": "お大師山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "大川町富田中",
+   "town_en": "Okawamachi Tomidanaka",
+   "lat": 34.264825,
+   "lon": 134.23912,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060006,
+   "registry": null,
+   "name_ja": "新川庵",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "寒川町石田東",
+   "town_en": "Sangawamachi Ishidahigashi",
+   "lat": 34.236643,
+   "lon": 134.215596,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060008,
+   "registry": null,
+   "name_ja": "志度寺",
+   "name_reading": null,
+   "name_en": "Shido-ji Temple",
+   "kind": "temple",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "志度",
+   "town_en": "Shido",
+   "lat": 34.324306,
+   "lon": 134.179639,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11490894"
+  },
+  {
+   "id": 372060009,
+   "registry": null,
+   "name_ja": "大窪寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "多和",
+   "town_en": "Tawa",
+   "lat": 34.185501,
+   "lon": 134.188697,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060010,
+   "registry": null,
+   "name_ja": "宝円寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "長尾東",
+   "town_en": "Nagaohigashi",
+   "lat": 34.252587,
+   "lon": 134.188389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060011,
+   "registry": null,
+   "name_ja": "鴨部神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "鴨部",
+   "town_en": "Kabe",
+   "lat": 34.311285,
+   "lon": 134.221889,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060012,
+   "registry": null,
+   "name_ja": "宇佐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "長尾名",
+   "town_en": "Nagaomyo",
+   "lat": 34.245078,
+   "lon": 134.182232,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060013,
+   "registry": null,
+   "name_ja": "宮池",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "長尾東",
+   "town_en": "Nagaohigashi",
+   "lat": 34.252587,
+   "lon": 134.188389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060014,
+   "registry": null,
+   "name_ja": "長尾寺",
+   "name_reading": null,
+   "name_en": "Nagao-ji Temple",
+   "kind": "venue",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "長尾西",
+   "town_en": "Nagaonishi",
+   "lat": 34.26672,
+   "lon": 134.17169,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11651831"
+  },
+  {
+   "id": 372060015,
+   "registry": null,
+   "name_ja": "志度 源内通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "志度",
+   "town_en": "Shido",
+   "lat": 34.315781,
+   "lon": 134.178627,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060016,
+   "registry": null,
+   "name_ja": "多和神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "志度",
+   "town_en": "Shido",
+   "lat": 34.315781,
+   "lon": 134.178627,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060017,
+   "registry": null,
+   "name_ja": "小田天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "小田",
+   "town_en": "Oda",
+   "lat": 34.346388,
+   "lon": 134.250779,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060018,
+   "registry": null,
+   "name_ja": "富田八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "大川町富田中",
+   "town_en": "Okawamachi Tomidanaka",
+   "lat": 34.264825,
+   "lon": 134.23912,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060019,
+   "registry": null,
+   "name_ja": "多和神社",
+   "name_reading": "たわじんじゃ",
+   "name_en": "Tawa Shrine",
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "前山",
+   "town_en": "Maeyama",
+   "lat": 34.210106,
+   "lon": 134.185182,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134989551"
+  },
+  {
+   "id": 372060020,
+   "registry": null,
+   "name_ja": "阿岐武神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "昭和",
+   "town_en": "Showa",
+   "lat": 34.291105,
+   "lon": 134.162601,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060021,
+   "registry": null,
+   "name_ja": "阿岐武神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "多和",
+   "town_en": "Tawa",
+   "lat": 34.185501,
+   "lon": 134.188697,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060022,
+   "registry": null,
+   "name_ja": "造田神社",
+   "name_reading": "ぞうたじんじゃ",
+   "name_en": "Zouta Shrine",
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.285648,
+   "lon": 134.178787,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134988795"
+  },
+  {
+   "id": 372060023,
+   "registry": null,
+   "name_ja": "男山神社",
+   "name_reading": "おとこやまじんじゃ",
+   "name_en": "Otokoyama Shrine",
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "寒川町神前",
+   "town_en": "Sangawamachi Kanzaki",
+   "lat": 34.290058,
+   "lon": 134.217964,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134988800"
+  },
+  {
+   "id": 372060024,
+   "registry": null,
+   "name_ja": "石田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "寒川町石田東",
+   "town_en": "Sangawamachi Ishidahigashi",
+   "lat": 34.236643,
+   "lon": 134.215596,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060025,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "寒川町石田東",
+   "town_en": "Sangawamachi Ishidahigashi",
+   "lat": 34.236643,
+   "lon": 134.215596,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 372060026,
+   "registry": null,
+   "name_ja": "造田神社",
+   "name_reading": "ぞうたじんじゃ",
+   "name_en": "Zouta Shrine",
+   "kind": "venue",
+   "municipality": "37206",
+   "address_ja": null,
+   "town_ja": "造田是弘",
+   "town_en": "Zotakorehiro",
+   "lat": 34.285648,
+   "lon": 134.178787,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134988795"
+  }
+ ],
+ "events": [
+  {
+   "id": 372060001,
+   "place": 372060001,
+   "name_ja": "志度花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ksb-news",
+     "url": "https://news.ksb.co.jp/article/16823225",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060002,
+   "place": 372060002,
+   "name_ja": "津田まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/summer",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060003,
+   "place": 372060003,
+   "name_ja": "津田石清水神社 夏越し神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越し神事",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/nosonseibi/green/takarabako/8.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060004,
+   "place": 372060003,
+   "name_ja": "津田の春市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-09",
+     "end": "2026-05-09",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/spring",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060005,
+   "place": 372060004,
+   "name_ja": "塚原稲荷神社のあばれ神輿",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "あばれ神輿",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/kanko-bunka-sports/bunka/1005026/1005032/1005201/1005215/1005218.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060006,
+   "place": 372060005,
+   "name_ja": "お大師山の火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:8:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/nosonseibi/green/takarabako/8.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060007,
+   "place": 372060006,
+   "name_ja": "新川庵の地蔵まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "地蔵まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:20",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/nosonseibi/green/takarabako/8.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060008,
+   "place": 372060026,
+   "name_ja": "釜鳴神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/spring",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/documents/12820/calender2026.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060009,
+   "place": 372060008,
+   "name_ja": "志度寺 柴灯護摩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "柴灯護摩",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-17",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/spring",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060010,
+   "place": 372060009,
+   "name_ja": "大窪寺 柴灯大護摩供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "柴灯大護摩供養",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-03-20",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/winter",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060011,
+   "place": 372060010,
+   "name_ja": "宝円寺 春市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-01",
+     "end": "2026-06-01",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-01",
+     "end": "2027-06-01",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/spring",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/documents/12820/calender2026.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060012,
+   "place": 372060011,
+   "name_ja": "鴨部神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-01",
+     "end": "2026-02-01",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/winter",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060013,
+   "place": 372060012,
+   "name_ja": "鎮花祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-05",
+     "end": "2026-04-05",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/spring",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060014,
+   "place": 372060013,
+   "name_ja": "長尾ショウブまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-14",
+     "end": "2026-06-14",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/spring",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060015,
+   "place": 372060014,
+   "name_ja": "かぐや姫カーニバル長尾",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/nosonseibi/green/takarabako/1.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060016,
+   "place": 372060014,
+   "name_ja": "さぬきバル 竹あかり長尾寺編",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/autumn",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060017,
+   "place": 372060015,
+   "name_ja": "志度あかり夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-24",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sanuki-tourism",
+     "url": "https://sanuki-kanko.jp/event/autumn",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060018,
+   "place": 372060016,
+   "name_ja": "志度の多和神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060019,
+   "place": 372060011,
+   "name_ja": "鴨部神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060020,
+   "place": 372060017,
+   "name_ja": "小田天満宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "NW:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060021,
+   "place": 372060003,
+   "name_ja": "津田石清水神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060022,
+   "place": 372060018,
+   "name_ja": "富田八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060023,
+   "place": 372060012,
+   "name_ja": "宇佐神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060024,
+   "place": 372060019,
+   "name_ja": "前山の多和神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-09",
+     "end": "2027-09-09",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060025,
+   "place": 372060020,
+   "name_ja": "昭和の阿岐武神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060026,
+   "place": 372060021,
+   "name_ja": "多和槇川の阿岐武神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060027,
+   "place": 372060022,
+   "name_ja": "造田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:9:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060028,
+   "place": 372060023,
+   "name_ja": "男山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:9:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-25",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060029,
+   "place": 372060024,
+   "name_ja": "石田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 372060030,
+   "place": 372060025,
+   "name_ja": "八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:19:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-19",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

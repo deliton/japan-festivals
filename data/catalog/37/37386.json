@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": 373860001,
+   "registry": null,
+   "name_ja": "宇夫階神社",
+   "name_reading": "うぶしなじんじゃ",
+   "name_en": "Ubushina Shrine",
+   "kind": "shrine",
+   "municipality": "37386",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.308225,
+   "lon": 133.820658,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q63147912"
+  },
+  {
+   "id": 373860002,
+   "registry": null,
+   "name_ja": "宇夫階神社",
+   "name_reading": "うぶしなじんじゃ",
+   "name_en": "Ubushina Shrine",
+   "kind": "shrine",
+   "municipality": "37386",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.308225,
+   "lon": 133.820658,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q63147912"
+  },
+  {
+   "id": 373860003,
+   "registry": null,
+   "name_ja": "神石神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37386",
+   "address_ja": null,
+   "town_ja": "浜八番丁",
+   "town_en": "Hama8-Bancho",
+   "lat": 34.309809,
+   "lon": 133.820527,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 373860001,
+   "place": 373860001,
+   "name_ja": "宇多津秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utazu-town",
+     "url": "https://www.town.utazu.lg.jp/page/1167.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "my-kagawa",
+     "url": "https://www.my-kagawa.jp/feature/autumnfestival/list/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-sakaide.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373860002,
+   "place": 373860002,
+   "name_ja": "宇夫階神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "NW:10:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-sakaide.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373860003,
+   "place": 373860003,
+   "name_ja": "神石神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-sakaide.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

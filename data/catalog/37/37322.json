@@ -1,0 +1,780 @@
+{
+ "places": [
+  {
+   "id": 373220001,
+   "registry": null,
+   "name_ja": "肥土山離宮八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "肥土山",
+   "town_en": "Hitoyama",
+   "lat": 34.507467,
+   "lon": 134.226159,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220002,
+   "registry": null,
+   "name_ja": "多聞寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "肥土山",
+   "town_en": "Hitoyama",
+   "lat": 34.507467,
+   "lon": 134.226159,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220003,
+   "registry": null,
+   "name_ja": "富丘八幡神社 馬場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "淵崎",
+   "town_en": null,
+   "lat": 34.49307,
+   "lon": 134.18154,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220004,
+   "registry": null,
+   "name_ja": "土庄八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "甲",
+   "town_en": "Ko.Otsu",
+   "lat": 34.482658,
+   "lon": 134.179379,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220005,
+   "registry": null,
+   "name_ja": "伊喜末八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "伊喜末",
+   "town_en": "Igisue",
+   "lat": 34.505828,
+   "lon": 134.172253,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220006,
+   "registry": null,
+   "name_ja": "富丘八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "淵崎",
+   "town_en": null,
+   "lat": 34.49307,
+   "lon": 134.18154,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220007,
+   "registry": null,
+   "name_ja": "家浦八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "豊島家浦",
+   "town_en": "Teshimaieura",
+   "lat": 34.485193,
+   "lon": 134.059545,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220008,
+   "registry": null,
+   "name_ja": "唐櫃八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "豊島唐櫃",
+   "town_en": "Teshimakarato",
+   "lat": 34.479767,
+   "lon": 134.092278,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220009,
+   "registry": null,
+   "name_ja": "土庄町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "甲",
+   "town_en": "Ko.Otsu",
+   "lat": 34.482658,
+   "lon": 134.179379,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 373220010,
+   "registry": null,
+   "name_ja": "西光寺",
+   "name_reading": null,
+   "name_en": "Saikō-ji Temple",
+   "kind": "temple",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": "甲",
+   "town_en": "Ko.Otsu",
+   "lat": 34.483056,
+   "lon": 134.187278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11627244"
+  },
+  {
+   "id": 373220011,
+   "registry": null,
+   "name_ja": "鹿島明神",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "37322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 373220001,
+   "place": 373220001,
+   "name_ja": "肥土山農村歌舞伎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/sightseeing/spot/cms-500/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shodoshima-town",
+     "url": "https://www.town.shodoshima.lg.jp/gyousei/kakuka/shogaigakushuka/2/1/8257.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/documents/12820/calender2026.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/kenkyoui/shogaigakushu/bunkazai/culturalassets/culturalassets_11.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220002,
+   "place": 373220002,
+   "name_ja": "肥土山の虫送り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:7:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-02",
+     "end": "2026-07-02",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-02",
+     "end": "2027-07-02",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/documents/12820/calender2026.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/nosonseibi/green/takarabako/5.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220003,
+   "place": 373220003,
+   "name_ja": "小豆島まつり（土庄町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220004,
+   "place": 373220004,
+   "name_ja": "小豆島秋まつり 土庄八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:10:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tonosho-town",
+     "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shoko/4/3/2030.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-shodoshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220005,
+   "place": 373220005,
+   "name_ja": "小豆島秋まつり 伊喜末八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:10:13",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tonosho-town",
+     "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shoko/4/3/2030.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-shodoshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220006,
+   "place": 373220006,
+   "name_ja": "小豆島秋まつり 富丘八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tonosho-town",
+     "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shoko/4/3/2030.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-shodoshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220007,
+   "place": 373220007,
+   "name_ja": "小豆島秋まつり 家浦八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "F:10:18",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tonosho-town",
+     "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shoko/4/3/2030.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-shodoshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220008,
+   "place": 373220008,
+   "name_ja": "小豆島秋まつり 唐櫃八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "futon_daiko",
+   "rule": "F:10:21",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-21",
+     "end": "2027-10-21",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tonosho-town",
+     "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shoko/4/3/2030.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-shodoshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220009,
+   "place": 373220009,
+   "name_ja": "土庄の夜念仏",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagawa-prefecture",
+     "url": "https://www.pref.kagawa.lg.jp/nosonseibi/green/takarabako/8.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220010,
+   "place": 373220010,
+   "name_ja": "西光寺 霜月大師市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "霜月大師市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:21",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-21",
+     "end": "2027-12-21",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220011,
+   "place": 373220010,
+   "name_ja": "尾崎放哉忌",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-07",
+     "end": "2027-04-07",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shodoshima-tourism",
+     "url": "https://shodoshima.or.jp/calendar/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 373220012,
+   "place": 373220011,
+   "name_ja": "鹿島明神の子供相撲",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "子供相撲",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagawa-shodoshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

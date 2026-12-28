@@ -220,6 +220,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 104640014,
+   "registry": null,
+   "name_ja": "上陽小学校西",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10464",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.322139,
+   "lon": 139.124444,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
   }
  ],
  "events": [
@@ -1046,6 +1063,63 @@
     {
      "source": "tamamura-town",
      "url": "https://www.town.tamamura.lg.jp/docs/2023020200029/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104640018,
+   "place": 104640014,
+   "name_ja": "たまむら花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [
+    {
+     "year": 2025,
+     "day": "2025-07-12",
+     "state": "held"
+    }
+   ],
+   "sources": [
+    {
+     "source": "tamamura-town",
+     "url": "https://www.town.tamamura.lg.jp/docs/2015050800034/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tamamura-town",
+     "url": "https://www.town.tamamura.lg.jp/docs/2026020400017/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tamamura-town",
+     "url": "https://www.town.tamamura.lg.jp/docs/2025052200015/file_contents/teirei7_0902.pdf",
      "checked_on": "2026-12-28"
     }
    ]

@@ -22,7 +22,8 @@
   "events": [
    104640009,
    104640012,
-   104640013
+   104640013,
+   104640018
   ],
   "kind": "other",
   "dates": "rule",
@@ -136,6 +137,32 @@
   "dates": "rule",
   "newest_year": null,
   "index": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=511",
+  "checked_on": "2026-12-28"
+ },
+ {
+  "id": "10464-010",
+  "url": "https://www.town.tamamura.lg.jp/docs/2026020400017/",
+  "source": "tamamura-town",
+  "events": [
+   104640018
+  ],
+  "kind": "other",
+  "dates": "rule",
+  "newest_year": null,
+  "index": "https://www.town.tamamura.lg.jp/docs/2015050800034/",
+  "checked_on": "2026-12-28"
+ },
+ {
+  "id": "10464-011",
+  "url": "https://www.town.tamamura.lg.jp/docs/2025052200015/file_contents/teirei7_0902.pdf",
+  "source": "tamamura-town",
+  "events": [
+   104640018
+  ],
+  "kind": "other",
+  "dates": "year",
+  "newest_year": 2025,
+  "index": "https://www.town.tamamura.lg.jp/docs/2015050800034/",
   "checked_on": "2026-12-28"
  }
 ]

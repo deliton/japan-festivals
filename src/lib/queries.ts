@@ -23,7 +23,7 @@ export function listEvents(
   const rows = all<EventSummary>(
     db,
     `${SUMMARY} WHERE ${sql.join(" AND ")}
-     ORDER BY coalesce(start_date, printf('%04d-%02d-99', year, occurrence.month)) ${order}, is_platinum DESC, event.id
+     ORDER BY coalesce(start_date, printf('%04d-%02d-99', year, occurrence.month)) ${order}, tier DESC, event.id
      LIMIT ? OFFSET ?`,
     [...values, limit + 1, offset],
   );

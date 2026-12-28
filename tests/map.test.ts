@@ -3,7 +3,8 @@ import { openDatabase } from "@/lib/db";
 import { mapEvents, tooWide, wholeCells } from "@/lib/map";
 import { must } from "@/lib/must";
 import { listEvents } from "@/lib/queries";
-import { severalYears } from "./versions";
+import type { Filters } from "@/lib/clauses";
+import { makeVersions, severalYears } from "./versions";
 import { SAMPLE } from "./expectations";
 
 const db = openDatabase(SAMPLE);
@@ -35,10 +36,21 @@ describe("map area", () => {
   it("shows a festival once, however many years it has", () => {
     const years = severalYears();
     const once = listEvents(db, {}, 100).items.filter((event) => event.lat !== null).length;
-    expect(mapEvents(years, japan, 5, {}).clusters.reduce((sum, cluster) => sum + cluster.total, 0)).toBe(once);
+    const far = mapEvents(years, japan, 5, {});
+    expect(far.clusters.reduce((sum, cluster) => sum + cluster.total, far.pins.length)).toBe(once);
     const pins = mapEvents(years, japan, 14, { from: "2027-01-01" }).pins;
     expect(pins).toHaveLength(once);
     expect(new Set(pins.map((event) => event.year))).toEqual(new Set([2027]));
+  });
+
+  it("shows gold apart from the clusters, and every rank once a rank is asked for", () => {
+    const ranked = makeVersions().copy(1);
+    ranked.exec("UPDATE event SET tier = 1 WHERE id = 1212; UPDATE event SET tier = 2 WHERE id = 1205");
+    const ids = (filters: Filters) => mapEvents(ranked, japan, 5, filters).pins.map((event) => event.id);
+    expect(ids({})).toEqual([1045]);
+    expect(ids({ tier: 2 })).toEqual([1045, 1205]);
+    expect(ids({ tier: 1 })).toEqual([1045, 1205, 1212]);
+    expect(mapEvents(ranked, japan, 5, { tier: 1 }).clusters).toEqual([]);
   });
 
   it("refuses an area far larger than a screen", () => {

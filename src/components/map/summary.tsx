@@ -4,9 +4,9 @@ import { TYPE_LABEL } from "@/lib/text";
 import { pathOfSlug } from "@/lib/site";
 import { Distance } from "../event/distance";
 import { PhotoCredit, Picture } from "../event/event-card";
-import { PlatinumBadge } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
 import { TypeIcon } from "../event/type-icon";
+import { rankName } from "../rank/copy";
 import ui from "../ui/ui.module.css";
 import { MAP } from "./copy";
 import { isApproximate, isPlaced, type MapEvent } from "./points";
@@ -27,11 +27,12 @@ export function Summary({ event, lang, nearest, withPlace = false }: Props) {
         <Picture event={event} lang={lang} />
       </div>
       <div className={styles.text}>
-        {event.is_platinum === 1 && <PlatinumBadge lang={lang} />}
         <div className={styles.name}>
           <TypeIcon type={event.type} size={15} />
           <span>
-            <span className={ui.visuallyHidden}>{TYPE_LABEL[event.type][lang]}</span>
+            <span className={ui.visuallyHidden}>
+              {TYPE_LABEL[event.type][lang]} {rankName(event.tier, lang)}
+            </span>
             <strong>{event.name}</strong>
             {event.original && <span lang="ja">{event.original}</span>}
           </span>

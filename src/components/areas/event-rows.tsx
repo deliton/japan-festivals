@@ -3,8 +3,8 @@ import type { Lang } from "@/lib/dates";
 import { eventPath } from "@/lib/site";
 import { eventName, streetText } from "@/lib/text";
 import type { EventSummary } from "@/lib/types";
-import { PlatinumMark } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
+import { RankMark } from "../rank/medal";
 import styles from "./areas.module.css";
 import { rowWhen } from "./year";
 
@@ -37,7 +37,7 @@ function EventRow({ event, lang, placeOf }: Omit<Props, "events"> & { event: Eve
           </span>
         </span>
         <strong lang={inJapanese ? "ja" : undefined}>
-          {event.is_platinum === 1 && <PlatinumMark />}
+          <RankMark tier={event.tier} lang={lang} />
           {name}
         </strong>
         <span className={styles.town}>{placeOf(event, lang)}</span>

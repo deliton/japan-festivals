@@ -4,16 +4,14 @@ import { eventName, placeText, TYPE_LABEL } from "@/lib/text";
 import { eventPath } from "@/lib/site";
 import { kmText } from "../event/distance";
 import { PhotoCredit, Picture } from "../event/event-card";
-import { PlatinumMark } from "../event/platinum";
 import { StateBadge } from "../event/state-badge";
 import { TypeIcon } from "../event/type-icon";
 import type { CardEvent } from "../event/types";
+import { rankName } from "../rank/copy";
 import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
 import { CALENDAR } from "./copy";
 import styles from "./event-rows.module.css";
-
-const PLATINUM: Record<Lang, string> = { ja: "プラチナ", en: "Platinum" };
 
 function Where({ event, lang }: { event: CardEvent; lang: Lang }) {
   if (typeof event.distance_km !== "number") return <span>{placeText(event, lang)}</span>;
@@ -35,7 +33,9 @@ function Row({ event, lang }: { event: CardEvent; lang: Lang }) {
         <span className={styles.name}>
           <TypeIcon type={event.type} size={16} />
           <span>
-            <span className={ui.visuallyHidden}>{TYPE_LABEL[event.type][lang]} </span>
+            <span className={ui.visuallyHidden}>
+              {TYPE_LABEL[event.type][lang]} {event.tier > 0 && `${rankName(event.tier, lang)} `}
+            </span>
             <strong lang={lang === "en" && name === event.name_ja ? "ja" : undefined}>{name}</strong>
           </span>
         </span>
@@ -45,12 +45,6 @@ function Row({ event, lang }: { event: CardEvent; lang: Lang }) {
         </span>
         <PhotoCredit event={event} />
       </span>
-      {event.is_platinum === 1 && (
-        <span>
-          <PlatinumMark />
-          <span className={ui.visuallyHidden}>{PLATINUM[lang]}</span>
-        </span>
-      )}
     </Link>
   );
 }

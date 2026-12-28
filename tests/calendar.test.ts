@@ -29,7 +29,7 @@ const span = (start: string | null, end = start, rest: Partial<Span> = {}): Span
   month: 10,
   state: start ? "expected" : "month_only",
   has_fireworks: 0,
-  is_platinum: 0,
+  tier: 0,
   city_code: "28203",
   lat: 34.65,
   lon: 134.99,
@@ -60,17 +60,28 @@ describe("counting days", () => {
     expect(countSpans(spans, "2027-10-01", "2027-10-31").size).toBe(0);
   });
 
-  test("states and Platinum are counted apart", () => {
+  test("states are counted apart, and the day keeps its highest rank", () => {
     const spans = [
       span("2027-10-09", "2027-10-09", { state: "confirmed" }),
-      span("2027-10-09", "2027-10-09", { state: "uncertain", is_platinum: 1 }),
+      span("2027-10-09", "2027-10-09", { state: "uncertain", tier: 2 }),
+      span("2027-10-09", "2027-10-09", { tier: 1 }),
     ];
     expect(countSpans(spans, "2027-10-09", "2027-10-09").get("2027-10-09")).toMatchObject({
-      total: 2,
+      total: 3,
       confirmed: 1,
       uncertain: 1,
-      platinum: 1,
+      tier: 2,
     });
+  });
+});
+
+describe("the ornament of a day", () => {
+  test("an event of more than half a month does not decorate its days", () => {
+    const month = span("2027-07-01", "2027-07-31", { tier: 3 });
+    const half = span("2027-07-01", "2027-07-15", { tier: 2 });
+    const days = countSpans([month, half], "2027-07-01", "2027-07-31");
+    expect(days.get("2027-07-15")).toMatchObject({ total: 2, tier: 2 });
+    expect(days.get("2027-07-16")).toMatchObject({ total: 1, tier: 0 });
   });
 });
 
@@ -88,10 +99,11 @@ describe("the points of an address", () => {
 });
 
 describe("the area shown", () => {
-  test("near counts what is inside the radius, and Platinum anywhere", () => {
+  test("near counts what is inside the radius, and gold anywhere", () => {
     expect(inScope(span("2027-10-09"), near(25))).toBe(true);
     expect(inScope(span("2027-10-09", undefined, TAKAYAMA), near(25))).toBe(false);
-    expect(inScope(span("2027-10-09", undefined, { ...TAKAYAMA, is_platinum: 1 }), near(25))).toBe(true);
+    expect(inScope(span("2027-10-09", undefined, { ...TAKAYAMA, tier: 3 }), near(25))).toBe(true);
+    expect(inScope(span("2027-10-09", undefined, { ...TAKAYAMA, tier: 2 }), near(25))).toBe(false);
     expect(inScope(span("2027-10-09", undefined, { lat: null, lon: null }), near(300))).toBe(false);
   });
 
@@ -170,7 +182,7 @@ describe("months that are over", () => {
   });
 
   test("open on their first day with events", () => {
-    const { chosen } = calendarMonth("2027-08", { scope: { kind: "all" }, query: [] }, {}, AFTER);
+    const { chosen } = calendarMonth("2027-08", { scope: { kind: "all" } }, {}, AFTER);
     expect(chosen?.date.slice(0, 7)).toBe("2027-08");
     expect(chosen?.total).toBeGreaterThan(0);
   });
@@ -179,7 +191,7 @@ describe("months that are over", () => {
 describe("the rows of a day", () => {
   const rows = [{ km: 300 }, { km: 2 }, { km: 5 }, { km: null }, { km: 24 }];
 
-  test("near a place, Platinum from far away is always shown and never counted as more", () => {
+  test("near a place, gold from far away is always shown and never counted as more", () => {
     expect(rowsToShow(rows, near(25), 2)).toEqual({
       shown: [{ km: 300 }, { km: 2 }, { km: 5 }, { km: null }],
       rest: 1,
@@ -188,19 +200,23 @@ describe("the rows of a day", () => {
     expect(rowsToShow([], near(25), 2)).toEqual({ shown: [], rest: 0 });
   });
 
-  test.each([{ near: "34.65,135.15" }, { near: "34.65,135.15", radius_km: "3" }, { city: "28106" }, {}])(
-    "the list opens with the shown and the remaining events for %j",
-    (params) => {
-      const chosen = chosenScope(params);
-      const day = "2027-10-10";
-      const shown = chosen && calendarMonth("2027-10", chosen, { ...params, day }, "2026-12-25").chosen;
-      const dates = [["from", day] as const, ["to", day] as const, ["undated", "0"] as const];
-      const { searchParams } = new URL(listHref("ja", chosen?.query ?? [], dates), "http://x");
-      expect(searchParams.get("radius_km")).toBe("near" in params ? (params.radius_km ?? "25") : null);
-      const { address } = readAddress(Object.fromEntries(searchParams), "2026-12-25");
-      expect(countList(address, "2026-12-25")).toBe((shown?.events.length ?? 0) + (shown?.rest ?? 0));
-    },
-  );
+  test.each([
+    { near: "34.65,135.15" },
+    { near: "34.65,135.15", radius_km: "3" },
+    { city: "28106" },
+    { tier: "bronze" },
+    { city: "28106", tier: "gold" },
+    {},
+  ])("the list opens with the shown and the remaining events for %j", (params) => {
+    const chosen = chosenScope(params);
+    const day = "2027-10-10";
+    const shown = chosen && calendarMonth("2027-10", chosen, { ...params, day }, "2026-12-25").chosen;
+    const dates = [["from", day] as const, ["to", day] as const, ["undated", "0"] as const];
+    const { searchParams } = new URL(listHref("ja", chosen?.query ?? [], dates), "http://x");
+    expect(searchParams.get("radius_km")).toBe("near" in params ? (params.radius_km ?? "25") : null);
+    const { address } = readAddress(Object.fromEntries(searchParams), "2026-12-25");
+    expect(countList(address, "2026-12-25")).toBe((shown?.events.length ?? 0) + (shown?.rest ?? 0));
+  });
 });
 
 describe("the chosen day", () => {

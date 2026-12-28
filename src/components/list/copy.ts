@@ -1,5 +1,4 @@
 import type { Lang } from "@/lib/dates";
-import type { Scale } from "@/lib/types";
 import type { Name, Sort } from "./address";
 import type { When } from "./when";
 
@@ -16,7 +15,6 @@ interface Words {
   quick: string;
   weekend: string;
   nearby: string;
-  platinum: string;
   type: string;
   when: string;
   whens: Record<When, string>;
@@ -32,9 +30,7 @@ interface Words {
   everywhere: string;
   whole: (prefecture: string) => string;
   uncovered: string;
-  scale: string;
-  scales: Record<Scale, string>;
-  platinumOnly: string;
+  rankHint: string;
   state: string;
   uncertain: string;
   show: (count: number) => string;
@@ -86,7 +82,6 @@ export const LIST: Record<Lang, Words> = {
     quick: "よく使う条件",
     weekend: "今週末",
     nearby: "近く",
-    platinum: "プラチナ",
     type: "種類",
     when: "いつ",
     whens: { any: "これからすべて", today: "今日", weekend: "今週末", month: "今月", dates: "日付を選ぶ" },
@@ -102,9 +97,7 @@ export const LIST: Record<Lang, Words> = {
     everywhere: "全国",
     whole: (prefecture) => `${prefecture}すべて`,
     uncovered: "まだ掲載のない地域",
-    scale: "規模",
-    scales: { neighbourhood: "地域の小さな祭り", regional: "地域の行事", national: "全国的な行事" },
-    platinumOnly: "プラチナだけ",
+    rankHint: "上げるほど、近所の小さな祭りが隠れます。",
     state: "日程の状態",
     uncertain: "日程が未確認のものも表示",
     show: (count) => `${count.toLocaleString("ja")}件を表示`,
@@ -128,8 +121,7 @@ export const LIST: Record<Lang, Words> = {
       from: "開始日",
       to: "終了日",
       type: "種類",
-      scale: "規模",
-      platinum: "プラチナ",
+      tier: "ランク",
       state: "日程の状態",
       undated: "日にち未定",
       prefecture: "都道府県",
@@ -171,7 +163,6 @@ export const LIST: Record<Lang, Words> = {
     quick: "Quick filters",
     weekend: "This weekend",
     nearby: "Near me",
-    platinum: "Platinum",
     type: "Type",
     when: "When",
     whens: {
@@ -193,9 +184,7 @@ export const LIST: Record<Lang, Words> = {
     everywhere: "All Japan",
     whole: (prefecture) => `All of ${prefecture}`,
     uncovered: "An area not covered yet",
-    scale: "Scale",
-    scales: { neighbourhood: "Neighbourhood", regional: "Regional", national: "National" },
-    platinumOnly: "Platinum only",
+    rankHint: "The higher you go, the more small local festivals are hidden.",
     state: "Date status",
     uncertain: "Include unconfirmed dates",
     show: (count) => (count === 1 ? "Show 1 event" : `Show ${count.toLocaleString("en")} events`),
@@ -219,8 +208,7 @@ export const LIST: Record<Lang, Words> = {
       from: "first day",
       to: "last day",
       type: "type",
-      scale: "scale",
-      platinum: "Platinum",
+      tier: "rank",
       state: "date status",
       undated: "day not set",
       prefecture: "prefecture",

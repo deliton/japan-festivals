@@ -3,11 +3,11 @@ import prefectures from "../../data/prefectures.json";
 import { all } from "./db";
 import { must } from "./must";
 import { metaValue } from "./queries";
-import { STATES, type State } from "./types";
+import { GOLD, STATES, type State, type Tier } from "./types";
 
 interface Counts {
   events: number;
-  platinum: number;
+  gold: number;
   states: Record<State, number>;
   months: number[];
 }
@@ -40,7 +40,7 @@ type CityRow = Omit<City, keyof Counts>;
 
 const nothing = (): Counts => ({
   events: 0,
-  platinum: 0,
+  gold: 0,
   states: Object.fromEntries(STATES.map((state) => [state, 0])) as Record<State, number>,
   months: Array(12).fill(0),
 });
@@ -57,14 +57,14 @@ export function calendarYear(today: string): number {
 type Holders = (code: string) => Counts[];
 
 function countHeld(db: DatabaseSync, holders: Holders): void {
-  const events = all<{ code: string; is_platinum: number }>(
+  const events = all<{ code: string; tier: Tier }>(
     db,
-    "SELECT municipality_code AS code, is_platinum FROM event JOIN place ON place.id = place_id",
+    "SELECT municipality_code AS code, tier FROM event JOIN place ON place.id = place_id",
   );
-  for (const { code, is_platinum } of events) {
+  for (const { code, tier } of events) {
     for (const holder of holders(code)) {
       holder.events += 1;
-      holder.platinum += is_platinum;
+      holder.gold += Number(tier === GOLD);
     }
   }
 }

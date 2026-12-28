@@ -1,6 +1,6 @@
 import { thisWeekend } from "@/components/event/when";
 import type { Lang } from "@/lib/dates";
-import { TYPES, type EventType } from "@/lib/types";
+import { RANK_NAMES, TYPES, type EventType, type RankName } from "@/lib/types";
 
 export const PERIODS = ["weekend", "month", "all"] as const;
 export type Period = (typeof PERIODS)[number];
@@ -11,6 +11,7 @@ export type Trial = (typeof TRIALS)[number];
 export interface MapQuery {
   period: Period;
   type?: EventType | undefined;
+  tier?: RankName | undefined;
   area?: string | undefined;
 }
 
@@ -25,11 +26,16 @@ export function readQuery(values: Record<string, unknown>): Partial<MapQuery> {
   const area = [values.city, values.prefecture].find(
     (code): code is string => typeof code === "string" && AREA.test(code),
   );
-  return { ...(period && { period }), type: oneOf(TYPES, values.type), ...(area && { area }) };
+  return {
+    ...(period && { period }),
+    type: oneOf(TYPES, values.type),
+    tier: oneOf(RANK_NAMES, values.tier),
+    ...(area && { area }),
+  };
 }
 
-function searchWith(period: Record<string, string | undefined>, { type, area }: Partial<MapQuery>): string {
-  const values = { ...period, type, [area?.length === 2 ? "prefecture" : "city"]: area };
+function searchWith(period: Record<string, string | undefined>, { type, tier, area }: Partial<MapQuery>): string {
+  const values = { ...period, type, tier, [area?.length === 2 ? "prefecture" : "city"]: area };
   const given = Object.entries(values).filter((entry): entry is [string, string] => Boolean(entry[1]));
   return given.length > 0 ? `?${new URLSearchParams(given).toString()}` : "";
 }

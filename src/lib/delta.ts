@@ -35,7 +35,7 @@ const TABLES = [
   "event_source",
   "image",
   "event_image",
-  "platinum_criterion",
+  "tier_reason",
 ];
 const DELTA_TABLES = [...TABLES, "place_text", "kind_text"];
 

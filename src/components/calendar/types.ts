@@ -1,3 +1,4 @@
+import type { Tier } from "@/lib/types";
 import type { CardEvent } from "../event/types";
 
 export interface DayCount {
@@ -6,7 +7,7 @@ export interface DayCount {
   fireworks: number;
   confirmed: number;
   uncertain: number;
-  platinum: number;
+  tier: Tier;
 }
 
 export interface MonthEntry {

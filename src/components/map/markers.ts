@@ -1,5 +1,6 @@
 import type { Lang } from "@/lib/dates";
-import type { EventType } from "@/lib/types";
+import type { EventType, Tier } from "@/lib/types";
+import { rankName } from "../rank/copy";
 import { MARKERS } from "./copy";
 import { isApproximate, isUnconfirmed, type MapPoint, type PointCollection } from "./points";
 import type { Box } from "./view";
@@ -10,18 +11,21 @@ interface LeafProperties {
   fireworks: number;
   unsure: number;
   rough: number;
+  tier: number;
   x: number;
   y: number;
 }
 
 const sum = (name: keyof LeafProperties) => ["+", ["get", name]];
-const reach = (operator: "min" | "max", name: "x" | "y") => [operator, ["get", name]];
+const reach = (operator: "min" | "max", name: "x" | "y" | "tier") => [operator, ["get", name]];
 
 export const CLUSTER_PROPERTIES = {
   matsuri: sum("matsuri"),
   fireworks: sum("fireworks"),
   unsure: sum("unsure"),
   rough: sum("rough"),
+  tier: reach("max", "tier"),
+  lowest: reach("min", "tier"),
   west: reach("min", "x"),
   south: reach("min", "y"),
   east: reach("max", "x"),
@@ -40,6 +44,7 @@ export function leaves(points: readonly MapPoint[]): PointCollection<LeafPropert
         fireworks: Number(point.type === "fireworks"),
         unsure: Number(isUnconfirmed(point)),
         rough: Number(isApproximate(point)),
+        tier: point.tier,
         x: point.lon,
         y: point.lat,
       },
@@ -56,7 +61,7 @@ export interface MarkerData {
   count: number;
   matsuri: number;
   type: EventType;
-  platinum: boolean;
+  tier: Tier;
   unconfirmed: boolean;
   approximate: boolean;
   box: Box;
@@ -85,7 +90,6 @@ export function markerOf(
   values: Record<string, unknown>,
   [lon = 0, lat = 0]: readonly number[],
   source: string,
-  platinum: boolean,
 ): MarkerData {
   const read = reader(values);
   const identity = identityOf(values, source);
@@ -98,7 +102,7 @@ export function markerOf(
     lat: together ? box[1] : lat,
     matsuri: read("matsuri"),
     type: read("matsuri") > 0 ? "matsuri" : "fireworks",
-    platinum,
+    tier: (together || read("lowest") > 0 ? read("tier") : 0) as Tier,
     unconfirmed: read("unsure") > 0,
     approximate: read("rough") > 0,
   };
@@ -117,7 +121,7 @@ export function chosenMarker(chosen: readonly MapPoint[]): MarkerData | null {
     count: chosen.length,
     matsuri,
     type: matsuri > 0 ? "matsuri" : "fireworks",
-    platinum: chosen.some(({ is_platinum }) => is_platinum === 1),
+    tier: chosen.reduce<Tier>((highest, { tier }) => (tier > highest ? tier : highest), 0),
     unconfirmed: chosen.some(isUnconfirmed),
     approximate: chosen.some(isApproximate),
     box: [first.lon, first.lat, first.lon, first.lat],
@@ -161,15 +165,16 @@ export function labelOf(marker: MarkerData, points: ReadonlyMap<number, MapPoint
   const count = marker.count.toLocaleString(lang);
   const point = marker.id === null ? undefined : points.get(marker.id);
   if (marker.kind === "cluster") {
-    return words.cluster(
+    const cluster = words.cluster(
       count,
       marker.matsuri.toLocaleString(lang),
       (marker.count - marker.matsuri).toLocaleString(lang),
     );
+    return [cluster, rankName(marker.tier, lang)].filter(Boolean).join(words.comma);
   }
   const parts = [
     point ? `${point.name}${words.comma}${point.when}` : words.together(count),
-    marker.platinum && words.platinum,
+    rankName(marker.tier, lang),
     marker.unconfirmed && words.unconfirmed,
     marker.approximate && words.approximate,
   ];

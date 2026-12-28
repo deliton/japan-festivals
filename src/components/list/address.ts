@@ -1,8 +1,7 @@
 import { isDate, type Lang } from "@/lib/dates";
-import { STATES, TYPES, type EventType, type Scale, type State } from "@/lib/types";
+import { RANK_NAMES, STATES, TYPES, type EventType, type RankName, type State } from "@/lib/types";
 import { coversMonth, rangeOf, WHENS } from "./when";
 
-export const SCALES: readonly Scale[] = ["neighbourhood", "regional", "national"];
 export const SORTS = ["best", "date", "distance"] as const;
 export const RADII = [5, 10, 30, 50, 100, 200] as const;
 export const PAGE_SIZE = 24;
@@ -15,8 +14,7 @@ const NAMES = [
   "from",
   "to",
   "type",
-  "scale",
-  "platinum",
+  "tier",
   "state",
   "undated",
   "prefecture",
@@ -37,8 +35,7 @@ export interface ListAddress {
   from?: string | undefined;
   to?: string | undefined;
   type?: EventType | undefined;
-  scales: readonly Scale[];
-  platinum: boolean;
+  tier?: RankName | undefined;
   states: readonly State[];
   undated?: boolean | undefined;
   prefecture?: string | undefined;
@@ -172,8 +169,7 @@ export function readAddress(raw: RawAddress, today: string): ReadAddress {
     q: take("q", (text) => text.slice(0, 100)),
     ...readDates(take, today),
     type: types[0],
-    scales: take("scale", someOf(SCALES)) ?? [],
-    platinum: take("platinum", checked(flag)) ?? false,
+    tier: take("tier", oneOf(RANK_NAMES)),
     states: take("state", someOf(STATES)) ?? [],
     ...readArea(take),
     ...readOrder(take),
@@ -188,16 +184,14 @@ export function readAddress(raw: RawAddress, today: string): ReadAddress {
 export const sortOf = ({ sort, near }: ListAddress): Sort => sort ?? (near.length > 0 ? "best" : "date");
 
 function entries(address: ListAddress): [Name, string | undefined][] {
-  const { q, from, to, type, scales, platinum, states, undated, prefecture, city, near, radius, offset, page } =
-    address;
+  const { q, from, to, type, tier, states, undated, prefecture, city, near, radius, offset, page } = address;
   const sort = sortOf(address);
   return [
     ["q", q],
     ["from", from],
     ["to", to],
     ["type", type],
-    ["scale", scales.join(",")],
-    ["platinum", platinum ? "1" : undefined],
+    ["tier", tier],
     ["state", states.join(",")],
     ["undated", undated === undefined ? undefined : String(Number(undated))],
     ["prefecture", city ? undefined : prefecture],
@@ -227,6 +221,6 @@ export function changed(address: ListAddress, patch: Partial<ListAddress>): List
   return { ...next, radius: undefined, sort: next.sort === "distance" ? undefined : next.sort };
 }
 
-export function isNarrow({ q, city, platinum, scales, from, to }: ListAddress): boolean {
-  return Boolean(q || city || platinum || scales.length > 0 || (from && from === to));
+export function isNarrow({ q, city, tier, from, to }: ListAddress): boolean {
+  return Boolean(q || city || tier || (from && from === to));
 }

@@ -12,6 +12,7 @@
 | `media/subjects/`, `media/reviews/`, `media/stories/` | What the photos and texts are made from, described in [media/README.md](media/README.md) | `scripts/media` and whoever looked at the photos |
 | `prefectures.json` | The 47 prefectures and their regions | by hand |
 | `municipalities.json` | Municipality codes and names, the city of each ward, and the day the town was looked through | by hand |
+| `tiers.json` | Why a festival is gold, silver or bronze, by its id: heritage, lists, Wikipedia articles, crowds and television, each with its page | by hand |
 | `titles_en.json` | English for generic festival titles such as 秋祭り | by hand |
 | `names_en.json` | English names of festivals that have an item of their own in Wikidata, by festival id. They fill an empty `name_en` and `wikidata` | Wikidata, CC0 1.0, chosen by hand |
 | `sources.json` | Each source, its terms, what may be used from it, the credit it needs, and `official` when it is an organiser or a city hall | by hand |
@@ -41,11 +42,26 @@ New ids are the municipality code times 10,000 plus a counter. An id never chang
 - `type`, `has_fireworks`, `category`, `scale` and `motif` are our own sorting. Take them from the name, the kind of place or an open source, never from the words of a `facts_only` page. The check cannot see where they came from.
 - A text on such a festival needs its facts in `media/facts/`, each with its page.
 - A row of `links/` to a `facts_only` page holds no words, only the address and codes.
-- `facts` and the statements of `platinum` come from `open` sources only.
+- `facts` come from `open` sources only.
+- `tiers.json` may use `open` and `facts_only` pages: a crowd, a year or a designation is a fact, and the sentence the reader sees is written by `scripts/data/tiers.py`, with the page named.
 - Our own texts, in `media/texts/`, `media/place_texts/` and `media/kinds/`, may be written from `open` and `facts_only` pages: a fact belongs to nobody, its wording does. Read, put the page away, and write it anew. The page is named in `media/facts/` or in `sources` of the text, and the reader sees it under the text. A page of a site not listed here counts only when a festival names it as `other`. Nothing comes from a `not_allowed` page.
 - A photo from a `facts_only` site needs the written permission of its owner. The exception is a photo bank whose rules allow the use with a credit: `photos` of that source names its pages, the folder of its files, the credit line and the day the project accepted the rules, and the check holds each photo to them. Such a photo has `clearance` `site_terms`.
 
 `python3 scripts/quality/run.py repository` checks all the rest of this.
+
+## Gold, silver and bronze
+
+A rank says how far a festival is worth travelling. `scripts/data/tiers.py` works it out at build from `tiers.json`, and a festival without evidence there has none.
+
+Three signs of fame count: it is an Important Intangible Folk Cultural Property, it is on a list such as Japan's three great festivals, and it has its own article in four or more Wikipedias. The crowd is the newest published figure. An event longer than two weeks counts two weeks of it.
+
+| Rank | A festival has it with |
+| --- | --- |
+| Gold | Two signs and more than 30,000 people, or one sign and 300,000 |
+| Silver | Two signs, or one sign and 30,000 people, or 500,000 people alone |
+| Bronze | One sign, or 100,000 people alone, or an article in the Japanese Wikipedia, unless fewer than 10,000 people come |
+
+National television lifts a festival to silver. It lifts one to gold only with `unmissable`, for what is worth a trip from another part of Japan. That word is a choice of the owner of the project, never of a script. Few festivals have it.
 
 ## The three levels of text
 

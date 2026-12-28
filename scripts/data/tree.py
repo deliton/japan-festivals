@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 
 TOWN_TABLES = ("places", "events")
-ATTACHED = ("texts", "address", "festival_kind", "story")
+ATTACHED = ("texts", "address", "festival_kind", "story", "tier", "tier_reasons")
 COPY = "/photos/{code}/{number}-{width}.webp"
 RESIZED = "縮小 / Resized"
 

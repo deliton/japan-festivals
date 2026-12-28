@@ -9,10 +9,11 @@ import {
 } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Lang } from "@/lib/dates";
+import { GOLD } from "@/lib/types";
 import { type MarkerData, markerOf } from "./markers";
 import type { MapPoint } from "./points";
 import { type MapTrouble, type Signal, signalOf } from "./status";
-import { BASE, CLOSEST, dataFor, HERE, layersOf, mapStyle, PLATINUM, POINT_SOURCES } from "./style";
+import { BASE, CLOSEST, dataFor, HERE, layersOf, mapStyle, POINT_SOURCES } from "./style";
 import { type Box, boxOf } from "./view";
 import { WORKER } from "./worker";
 
@@ -24,7 +25,7 @@ const EDGE = 60;
 const AROUND = { top: EDGE, right: 84, bottom: EDGE, left: EDGE };
 const CARD_HEIGHT = 200;
 const BY_PERSON = { byPerson: true };
-const DEPTH = { cluster: "1", pin: "2", platinum: "3", chosen: "4" };
+const DEPTH = { cluster: "1", pin: "2", gold: "3", chosen: "4" };
 
 export interface PlacedMarker {
   key: string;
@@ -48,7 +49,7 @@ export interface EngineOptions {
 
 function depthOf(data: MarkerData): string {
   if (data.key === "chosen") return DEPTH.chosen;
-  return data.platinum ? DEPTH.platinum : DEPTH[data.kind];
+  return data.tier === GOLD ? DEPTH.gold : DEPTH[data.kind];
 }
 
 const sameMarker = (old: MarkerData, now: MarkerData | undefined): boolean =>
@@ -115,7 +116,7 @@ export class MapEngine {
       if (!this.#map.getSource(source) || !this.#map.isSourceLoaded(source)) return null;
       for (const { properties, geometry } of this.#map.querySourceFeatures(source)) {
         if (geometry.type !== "Point") continue;
-        const data = markerOf(properties, geometry.coordinates, source, source === PLATINUM);
+        const data = markerOf(properties, geometry.coordinates, source);
         if (bounds.contains([data.lon, data.lat])) found.set(data.key, data);
       }
     }

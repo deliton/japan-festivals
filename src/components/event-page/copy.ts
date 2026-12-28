@@ -30,17 +30,6 @@ export const STABILITY_TEXT: Record<string, Record<Lang, string>> = {
   unstable: { ja: "例年の決まりを見つけられていません。", en: "We have not found a regular pattern." },
 };
 
-export const CRITERIA: readonly { key: string; ja: string; en: string }[] = [
-  {
-    key: "heritage",
-    ja: "ユネスコ無形文化遺産、または国の重要無形民俗文化財",
-    en: "UNESCO intangible heritage, or an Important Intangible Folk Cultural Property of Japan",
-  },
-  { key: "national_list", ja: "定着した全国的な一覧に名前がある", en: "Named in a well-established national list" },
-  { key: "attendance", ja: "公式発表の人出が50万人以上", en: "Official attendance of 500,000 or more" },
-  { key: "broadcast", ja: "全国向けの生中継や特別番組", en: "Live or special national broadcast" },
-];
-
 const JA = {
   close: "閉じる",
   unread: "読み方は未確認",
@@ -113,8 +102,6 @@ const JA = {
   adapted: "内容を編集しています",
   reportPhoto: "この写真を報告",
   allPhotos: (count: number) => `すべて表示（${count}枚）`,
-  platinum: "プラチナとは",
-  platinumLead: "全国で知られる行事です。次の4つのうち2つ以上に当てはまります。",
   met: "当てはまる",
   unmet: "確認していません",
   colon: "：",
@@ -192,8 +179,6 @@ const EN: typeof JA = {
   adapted: "Edited by us",
   reportPhoto: "Report this photo",
   allPhotos: (count) => `Show all ${count} photos`,
-  platinum: "What Platinum means",
-  platinumLead: "An event known across Japan. It meets at least two of these four points.",
   met: "Met",
   unmet: "Not checked",
   colon: ": ",

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { cache } from "react";
 import { coveredAreas, searchList } from "@/app/_data/list";
 import { countText } from "@/components/home/area-list";
-import { type ListAddress, type RawAddress, readAddress } from "@/components/list/address";
+import { changed, hrefOf, type ListAddress, type RawAddress, readAddress } from "@/components/list/address";
 import { Cards } from "@/components/list/cards";
 import { Chips } from "@/components/list/chips";
 import { LIST } from "@/components/list/copy";
@@ -13,9 +13,11 @@ import { Filters } from "@/components/list/filters";
 import styles from "@/components/list/list.module.css";
 import { More } from "@/components/list/more";
 import { NearCards } from "@/components/list/near-cards";
+import { Pending } from "@/components/list/pending";
 import { PlacesLine } from "@/components/list/places-line";
 import { PlacesPanel } from "@/components/list/places-panel";
 import { SortControl } from "@/components/list/sort-control";
+import { RankLinks } from "@/components/rank/rank-links";
 import { Icon } from "@/components/ui/icon";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, rangeText, todayInJapan } from "@/lib/dates";
@@ -62,6 +64,13 @@ function Results({ lang, address, today, areas, events, folds, total, more }: Re
         <Icon name="filter" size={20} />
         {LIST[lang].filters}
       </button>
+      <RankLinks
+        lang={lang}
+        current={address.tier}
+        hrefOf={(tier) => hrefOf(lang, changed(address, { tier }))}
+        pending={<Pending />}
+        className={styles.ranks}
+      />
       <SortControl lang={lang} address={address} />
       {!isNear && <PlacesPanel lang={lang} address={address} />}
       {total > 0 ? (

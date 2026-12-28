@@ -30,7 +30,7 @@ describe("reading the address", () => {
 
   it("keeps every value it understands", () => {
     const query =
-      `q=盆踊り&from=2027-08-01&to=2027-08-31&type=fireworks&scale=neighbourhood,regional&platinum=1&state=confirmed` +
+      `q=盆踊り&from=2027-08-01&to=2027-08-31&type=fireworks&tier=silver&state=confirmed` +
       `&undated=0&city=28108&near=${AKASHI};${SANNOMIYA}&radius_km=30&sort=distance&offset=24&page=2`;
     const { address, ignored } = read(Object.fromEntries(new URLSearchParams(query)));
     expect(ignored).toEqual([]);
@@ -47,7 +47,7 @@ describe("reading the address", () => {
       near: [AKASHI, SANNOMIYA],
       radius_km: "",
       city: "28",
-      scale: ["neighbourhood", "regional", "national"],
+      tier: "",
       state: ["confirmed,expected,month_only,cancelled", "uncertain"],
       sort: "best",
     });

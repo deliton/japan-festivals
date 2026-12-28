@@ -58,7 +58,7 @@ CREATE TABLE event (
   motif TEXT NOT NULL CHECK (motif IN (
     'mikoshi', 'danjiri', 'futon_daiko', 'lion_dance', 'bon_dance', 'sea_procession', 'fire', 'lantern', 'tanabata',
     'summer_night', 'kagura', 'ebisu', 'setsubun', 'fireworks', 'general')),
-  is_platinum INTEGER NOT NULL DEFAULT 0 CHECK (is_platinum IN (0, 1)),
+  tier INTEGER NOT NULL DEFAULT 0 CHECK (tier BETWEEN 0 AND 3),
   official_url TEXT,
   wikidata_id TEXT,
   slug_ja TEXT NOT NULL,
@@ -220,15 +220,16 @@ CREATE TABLE event_image (
   UNIQUE (event_id, image_id)
 );
 
-CREATE TABLE platinum_criterion (
+CREATE TABLE tier_reason (
   id INTEGER PRIMARY KEY,
   event_id INTEGER NOT NULL REFERENCES event (id),
-  criterion TEXT NOT NULL CHECK (criterion IN ('heritage', 'national_list', 'attendance', 'broadcast')),
+  criterion TEXT NOT NULL CHECK (criterion IN ('heritage', 'list', 'article', 'visitors', 'television')),
+  counts INTEGER NOT NULL CHECK (counts IN (0, 1)),
   statement_ja TEXT NOT NULL,
   statement_en TEXT NOT NULL,
-  source_url TEXT NOT NULL,
-  checked_on TEXT NOT NULL,
-  UNIQUE (event_id, criterion)
+  source_ja TEXT NOT NULL,
+  source_en TEXT NOT NULL,
+  source_url TEXT NOT NULL
 );
 
 CREATE INDEX event_place ON event (place_id);

@@ -80,7 +80,7 @@ export function calendar(db: DatabaseSync, event: number): Pick<EventDetail, "oc
   };
 }
 
-export function evidence(db: DatabaseSync, event: number): Pick<EventDetail, "sources" | "facts" | "platinum"> {
+export function evidence(db: DatabaseSync, event: number): Pick<EventDetail, "sources" | "facts" | "tier_reasons"> {
   return {
     sources: all(
       db,
@@ -94,9 +94,9 @@ export function evidence(db: DatabaseSync, event: number): Pick<EventDetail, "so
        JOIN source ON source.id = source_id WHERE event_id = ? ORDER BY event_fact.id`,
       [event],
     ),
-    platinum: all(
+    tier_reasons: all(
       db,
-      "SELECT criterion, statement_ja, statement_en, source_url, checked_on FROM platinum_criterion WHERE event_id = ?",
+      "SELECT criterion, counts, statement_ja, statement_en, source_ja, source_en, source_url FROM tier_reason WHERE event_id = ? ORDER BY id",
       [event],
     ),
   };

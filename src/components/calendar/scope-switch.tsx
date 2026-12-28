@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef } from "react";
 import type { Lang } from "@/lib/dates";
+import type { RankName } from "@/lib/types";
 import { nearParameter, useOrigins } from "../places/store";
 import styles from "./calendar.module.css";
 import { CALENDAR } from "./copy";
@@ -12,18 +13,19 @@ import { Pending } from "./pending";
 interface Props {
   lang: Lang;
   path: string;
+  tier: RankName | undefined;
   nearHref: string | null;
   inArea: boolean;
 }
 
-function useFollowing(near: string, path: string) {
+function useFollowing(near: string, path: string, tail: string) {
   const router = useRouter();
   const followed = useRef<string | null>(null);
   useEffect(() => {
     if (followed.current === null || !near || followed.current === near) return;
     followed.current = near;
-    router.push(`${path}?near=${near}`, { scroll: false });
-  }, [near, path, router]);
+    router.push(`${path}?near=${near}${tail}`, { scroll: false });
+  }, [near, path, tail, router]);
   return {
     follow: () => {
       followed.current = "";
@@ -34,11 +36,12 @@ function useFollowing(near: string, path: string) {
   };
 }
 
-export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
+export function ScopeSwitch({ lang, path, tier, nearHref, inArea }: Props) {
   const near = nearParameter(useOrigins());
-  const { follow, stop } = useFollowing(near, path);
+  const tail = tier ? `&tier=${tier}` : "";
+  const { follow, stop } = useFollowing(near, path, tail);
   const words = CALENDAR[lang];
-  const target = near ? `${path}?near=${near}` : nearHref;
+  const target = near ? `${path}?near=${near}${tail}` : nearHref;
   return (
     <div role="group" aria-label={words.scope} className={styles.switch}>
       {target ? (
@@ -52,7 +55,7 @@ export function ScopeSwitch({ lang, path, nearHref, inArea }: Props) {
         </button>
       )}
       <Link
-        href={path}
+        href={tier ? `${path}?tier=${tier}` : path}
         scroll={false}
         prefetch={false}
         aria-current={nearHref || inArea ? undefined : "true"}

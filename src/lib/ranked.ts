@@ -48,7 +48,7 @@ const SHOWN_PER_DAY = 3;
 const dateKey = ({ start_date, year, month }: Candidate) =>
   start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
 const byDate = (a: Placed, b: Placed) =>
-  dateKey(a.row) < dateKey(b.row) ? -1 : dateKey(a.row) > dateKey(b.row) ? 1 : b.row.is_platinum - a.row.is_platinum;
+  dateKey(a.row) < dateKey(b.row) ? -1 : dateKey(a.row) > dateKey(b.row) ? 1 : b.row.tier - a.row.tier;
 
 const ORDER: Record<Sort, (a: Placed, b: Placed) => number> = {
   date: byDate,
@@ -71,7 +71,7 @@ function placed(row: Candidate, places: Point[], today: string, sort: Sort): Pla
 function foldDays(rows: Placed[]): { kept: Placed[]; folded: Folded[] } {
   const days = new Map<string, { shown: number; after: number; total: number }>();
   const kept = rows.filter(({ row }) => {
-    if (row.scale !== "neighbourhood" || row.is_platinum || !row.start_date) return true;
+    if (row.scale !== "neighbourhood" || row.tier || !row.start_date) return true;
     const day = days.get(row.start_date) ?? { shown: 0, after: row.occurrence_id, total: 0 };
     days.set(row.start_date, day);
     if (day.shown === SHOWN_PER_DAY) {
@@ -107,7 +107,7 @@ export function rankEvents(
   const { sql, values } = clauseOf(db, filters);
   const candidates = all<Candidate>(
     db,
-    `SELECT event.id, occurrence.id AS occurrence_id, state, scale, is_platinum, start_date, end_date, month, year, lat, lon
+    `SELECT event.id, occurrence.id AS occurrence_id, state, scale, tier, start_date, end_date, month, year, lat, lon
      FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id WHERE ${sql.join(" AND ")}`,
     values,
   );

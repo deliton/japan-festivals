@@ -3,6 +3,7 @@ import type { CalendarMonth, ChosenDay, DayCount, RankedEvents } from "@/compone
 import { isDate } from "@/lib/dates";
 import { database } from "@/lib/db";
 import { type Filters, listEvents } from "@/lib/queries";
+import { rankOf } from "@/lib/rank";
 import { score } from "@/lib/ranking";
 import { type State, STATES } from "@/lib/types";
 import { type Chosen, type SearchParams, single } from "./calendar-scope";
@@ -19,7 +20,6 @@ import {
   neighbours,
   openingMonth,
   rowsToShow,
-  type Scope,
   type Span,
   spansOfMonth,
 } from "./spans";
@@ -27,16 +27,23 @@ import {
 const ROWS = 5;
 const POOL = 5000;
 
-const spansIn = (scope: Scope): Span[] => everySpan().filter((span) => inScope(span, scope));
+type Shown = Pick<Chosen, "scope" | "tier">;
+
+function spansIn({ scope, tier }: Shown): Span[] {
+  const lowest = rankOf(tier) ?? 0;
+  return everySpan().filter((span) => span.tier >= lowest && inScope(span, scope));
+}
 
 export function openMonths(today: string): (month: string) => boolean {
   const { first, last } = calendarRange(everySpan(), today);
   return (month) => /^\d{4}-(0[1-9]|1[0-2])$/.test(month) && month >= first && month <= last;
 }
 
-function eventRows(filters: Filters, scope: Scope, day: string): RankedEvents {
+function eventRows(filters: Filters, { scope, tier }: Shown, day: string): RankedEvents {
   const points = scope.kind === "near" ? scope.points : [];
-  const inside = listEvents(database(), filters, POOL).items.filter((event) => inScope(event, scope));
+  const inside = listEvents(database(), { ...filters, tier: rankOf(tier) }, POOL).items.filter((event) =>
+    inScope(event, scope),
+  );
   const ranked = inside
     .map((event) => {
       const km = nearest(event, points);
@@ -49,11 +56,11 @@ function eventRows(filters: Filters, scope: Scope, day: string): RankedEvents {
   return { events, total: inside.length - cancelled, cancelled, rest };
 }
 
-function openDay(spans: readonly Span[], day: string, scope: Scope, today: string): ChosenDay {
+function openDay(spans: readonly Span[], day: string, chosen: Shown, today: string): ChosenDay {
   return {
     date: day,
     ...neighbours(spans, day, `${calendarRange(everySpan(), today).first}-01`),
-    ...eventRows({ from: day, to: day, undated: false }, scope, day),
+    ...eventRows({ from: day, to: day, undated: false }, chosen, day),
   };
 }
 
@@ -67,13 +74,13 @@ function askedDay(params: SearchParams): string | null {
   return day && isDate(day) ? day : null;
 }
 
-export function monthToShow(scope: Scope, params: SearchParams, today: string): string {
+export function monthToShow(chosen: Shown, params: SearchParams, today: string): string {
   const month = askedDay(params)?.slice(0, 7);
-  return month && openMonths(today)(month) ? month : openingMonth(spansIn(scope), today);
+  return month && openMonths(today)(month) ? month : openingMonth(spansIn(chosen), today);
 }
 
-export function calendarMonth(month: string, { scope }: Chosen, params: SearchParams, today: string): CalendarMonth {
-  const spans = spansIn(scope);
+export function calendarMonth(month: string, chosen: Shown, params: SearchParams, today: string): CalendarMonth {
+  const spans = spansIn(chosen);
   const bounds = monthBounds(month);
   const days = countSpans(spans, bounds.from, bounds.to);
   const asked = askedDay(params);
@@ -87,15 +94,15 @@ export function calendarMonth(month: string, { scope }: Chosen, params: SearchPa
     year: countYear(spans, month.slice(0, 4)).map((entry) => ({ ...entry, open: open(entry.month) })),
     days,
     total: spansOfMonth(spans, month).length,
-    undated: eventRows({ ...bounds, states: ["month_only"] }, scope, bounds.to),
-    chosen: day ? openDay(spans, day, scope, today) : null,
+    undated: eventRows({ ...bounds, states: ["month_only"] }, chosen, bounds.to),
+    chosen: day ? openDay(spans, day, chosen, today) : null,
     upcoming: dayAfter(spans, day ?? bounds.to, bounds.from),
     empty: spans.length === 0,
   };
 }
 
-export function stateCounts(scope: Scope, month: string): { state: State; count: number }[] {
-  const spans = spansOfMonth(spansIn(scope), month);
+export function stateCounts(chosen: Shown, month: string): { state: State; count: number }[] {
+  const spans = spansOfMonth(spansIn(chosen), month);
   return STATES.map((state) => ({ state, count: spans.filter((span) => span.state === state).length })).filter(
     ({ count }) => count > 0,
   );

@@ -3,10 +3,13 @@ import Link from "next/link";
 import type { Lang } from "@/lib/dates";
 import { eventName, placeText, TYPE_LABEL } from "@/lib/text";
 import { eventPath } from "@/lib/site";
+import { GOLD, type Tier } from "@/lib/types";
+import { Medal, RankBadge } from "../rank/medal";
+import { metalClass } from "../rank/metals";
+import rank from "../rank/rank.module.css";
 import { Cover } from "./cover";
 import { Distance } from "./distance";
 import styles from "./event-card.module.css";
-import { PlatinumBadge } from "./platinum";
 import { Reason } from "./reason";
 import { StateBadge } from "./state-badge";
 import { TypeIcon } from "./type-icon";
@@ -43,7 +46,7 @@ const WORDS = {
   },
 } as const;
 
-type Pictured = Pick<CardEvent, "id" | "motif" | "type" | "is_platinum"> &
+type Pictured = Pick<CardEvent, "id" | "motif" | "type" | "tier"> &
   Partial<Pick<CardEvent, "image_url" | "image_kind" | "image_focus_x" | "image_focus_y">>;
 
 function Photo({ event: { image_url, image_focus_x: x, image_focus_y: y } }: { event: Pictured }) {
@@ -52,12 +55,29 @@ function Photo({ event: { image_url, image_focus_x: x, image_focus_y: y } }: { e
   return <img src={thumb(image_url, 330)} alt="" loading="lazy" decoding="async" style={{ objectPosition: focus }} />;
 }
 
+const SIZE: Record<Tier, string | undefined> = {
+  0: styles.picture,
+  1: styles.picture,
+  2: styles.pictureSilver,
+  3: styles.pictureGold,
+};
+
+const frameOf = (tier: Tier): string =>
+  [SIZE[tier], tier > 0 && rank.frame, metalClass(rank, tier)].filter(Boolean).join(" ");
+
 export function Picture({ event, lang }: { event: Pictured; lang: Lang }) {
   const kind = event.image_url ? (event.image_kind ?? "illustration") : "illustration";
   return (
-    <div className={event.is_platinum ? styles.pictureLarge : styles.picture}>
-      {event.image_url ? <Photo event={event} /> : <Cover event={event} />}
-      {kind !== "event" && <span className={styles.label}>{WORDS[lang][kind]}</span>}
+    <div className={frameOf(event.tier)}>
+      <div className={styles.art}>
+        {event.image_url ? <Photo event={event} /> : <Cover event={event} />}
+        {kind !== "event" && <span className={styles.label}>{WORDS[lang][kind]}</span>}
+      </div>
+      {event.tier !== 0 && (
+        <span className={rank.mark}>
+          <Medal rank={event.tier} size={24} />
+        </span>
+      )}
     </div>
   );
 }
@@ -86,7 +106,7 @@ function Name({ event, lang }: { event: CardEvent; lang: Lang }) {
 }
 
 function CardReason({ event, lang }: { event: CardEvent; lang: Lang }) {
-  const famous = event.is_platinum || event.scale === "national" ? WORDS[lang].famous : null;
+  const famous = event.tier === GOLD || event.scale === "national" ? WORDS[lang].famous : null;
   if (!famous && !hasCountdown(event)) return null;
   const { start_date, end_date, state } = event;
   return <Reason event={{ start_date, end_date, state }} famous={famous} lang={lang} />;
@@ -99,7 +119,7 @@ export function EventCard({ event, lang, today, origins = [], withReason = false
       <div className={styles.body}>
         <Picture event={event} lang={lang} />
         <div className={styles.text}>
-          {event.is_platinum === 1 && <PlatinumBadge lang={lang} />}
+          <RankBadge tier={event.tier} lang={lang} />
           <Name event={event} lang={lang} />
           <span className={styles.when}>{shortWhen(event, lang, today)}</span>
           <StateBadge state={event.state} lang={lang} />

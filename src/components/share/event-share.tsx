@@ -1,13 +1,15 @@
 import type { ImageResponse } from "next/og";
 import type { Lang } from "@/lib/dates";
 import { eventName, STATE_LABEL } from "@/lib/text";
-import type { EventSummary, State } from "@/lib/types";
+import type { EventSummary, Rank, State } from "@/lib/types";
 import { motifOf } from "../art/motifs";
 import { schemeOf } from "../event/cover";
-import { PlatinumMark } from "../event/platinum";
 import { TypeIcon } from "../event/type-icon";
 import { EVENT_PAGE } from "../event-page/copy";
 import { plainWhen } from "../event-page/dates";
+import { rankName } from "../rank/copy";
+import { Medal } from "../rank/medal";
+import { METAL } from "../rank/metals";
 import { Icon } from "../ui/icon";
 import { COVER_SIZE, Lines, shareImage } from "./card";
 import { coverPicture } from "./picture";
@@ -49,7 +51,8 @@ function StatePill({ state, label }: { state: State; label: string }) {
   );
 }
 
-function Platinum({ label }: { label: string }) {
+function RankPill({ rank, lang }: { rank: Rank; lang: Lang }) {
+  const { fill, line } = METAL[rank];
   return (
     <div
       style={{
@@ -60,13 +63,13 @@ function Platinum({ label }: { label: string }) {
         height: 54,
         padding: "0 18px 0 6px",
         borderRadius: 99,
-        border: "1px solid #7c8a9c",
-        background: "#e6ebf1",
+        border: `1px solid ${line}`,
+        background: fill,
         fontSize: 26,
       }}
     >
-      <PlatinumMark size={41} />
-      {label}
+      <Medal rank={rank} size={41} />
+      {rankName(rank, lang)}
     </div>
   );
 }
@@ -82,16 +85,15 @@ export function eventShare(event: EventSummary, lang: Lang, hasOthers: boolean):
   const when = `${plainWhen(event, lang)}${hasOthers ? EVENT_PAGE[lang].andOthers : ""}`;
   const state = STATE_LABEL[event.state][lang];
   const place = lang === "ja" ? event.city_ja : event.city_en;
-  const platinum = lang === "ja" ? "プラチナ" : "Platinum";
   const cancelled = event.state === "cancelled" ? { textDecoration: "line-through", color: CANCELLED } : {};
   return shareImage({
     picture: coverPicture(motifOf(event), schemeOf(event), COVER_SIZE),
     label: EVENT_PAGE[lang].illustration,
     lang,
-    texts: [name, when, state, place, platinum],
+    texts: [name, when, state, place, rankName(event.tier, lang)],
     children: (
       <Lines>
-        {event.is_platinum === 1 && <Platinum label={platinum} />}
+        {event.tier !== 0 && <RankPill rank={event.tier} lang={lang} />}
         <div style={{ display: "flex", gap: 14, fontSize: nameSize(name), fontWeight: 900, lineHeight: 1.35 }}>
           <div style={{ display: "flex", paddingTop: 14, color: TYPE_COLOR[event.type] }}>
             <TypeIcon type={event.type} size={40} />

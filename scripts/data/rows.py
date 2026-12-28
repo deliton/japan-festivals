@@ -89,7 +89,7 @@ def event_row(event: dict, texts_sha256: str | None) -> dict:
         "category": event["category"],
         "scale": event["scale"],
         "motif": event["motif"],
-        "is_platinum": int(len(event.get("platinum", [])) >= 2),
+        "tier": event["tier"],
         "official_url": event.get("official_url"),
         "wikidata_id": event.get("wikidata"),
         "slug_ja": event["address"]["ja"],
@@ -195,7 +195,7 @@ def child_rows(event: dict) -> dict[str, list[dict]]:
         "occurrence": occurrence_rows(event),
         "past_date": numbered_rows(event, event["past"], past_row),
         "event_source": numbered_rows(event, event["sources"], source_row),
-        "platinum_criterion": numbered_rows(event, event.get("platinum", []), dict),
+        "tier_reason": numbered_rows(event, event["tier_reasons"], dict),
     }
 
 

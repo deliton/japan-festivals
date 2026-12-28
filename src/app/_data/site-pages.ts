@@ -8,11 +8,12 @@ import { everySpan } from "./days";
 import { monthsWithEvents } from "./spans";
 import { weekendPaths } from "./weekend";
 
-interface SitePage {
+export interface SitePage {
   paths: Paths;
   checked?: string | undefined;
 }
 
+const MOST_IN_A_PART = 10_000;
 const FIXED = ["", "/list", "/map", "/areas", "/about", "/sources", "/app"];
 
 function areaPages(): SitePage[] {
@@ -34,7 +35,7 @@ function areaPages(): SitePage[] {
   }));
 }
 
-export function sitePages(): SitePage[] {
+function otherPages(): SitePage[] {
   return [
     ...FIXED.map((path) => ({ paths: bothLanguages(path) })),
     ...monthsWithEvents(everySpan(), todayInJapan()).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
@@ -43,6 +44,18 @@ export function sitePages(): SitePage[] {
       paths: bothLanguages(path),
       checked: weekendsAt(todayInJapan()).since,
     })),
-    ...indexableEvents(database()).map((event) => ({ paths: eventPaths(event), checked: event.checked_on })),
   ];
 }
+
+const eventPages = (): SitePage[] =>
+  indexableEvents(database()).map((event) => ({ paths: eventPaths(event), checked: event.checked_on }));
+
+function inParts(pages: SitePage[]): SitePage[][] {
+  return Array.from({ length: Math.ceil(pages.length / MOST_IN_A_PART) }, (_, index) =>
+    pages.slice(index * MOST_IN_A_PART, (index + 1) * MOST_IN_A_PART),
+  );
+}
+
+export const siteParts = (): SitePage[][] => [eventPages(), otherPages()].flatMap(inParts);
+
+export const sitePages = (): SitePage[] => siteParts().flat();

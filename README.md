@@ -91,6 +91,7 @@ Made again after an hour:
 | Address | Content |
 | --- | --- |
 | `/api/v1/areas` | The 47 prefectures and their municipalities, with counts. The year it counts changes on 1 October |
+| `/sitemap/ja-1.xml`, `/sitemap/en-1.xml` and the numbers after them | Every page for search engines, at most 10,000 addresses in each part, because Vercel does not publish a page above 20 MB. `/robots.txt`, made once at build, names all the parts |
 | `/llms.txt` | Main pages and what the date states mean, for AI assistants. No search engine is known to need it |
 
 Functions that read the database:

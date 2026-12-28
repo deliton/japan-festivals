@@ -1,0 +1,499 @@
+{
+ "places": [
+  {
+   "id": 44240001,
+   "registry": null,
+   "name_ja": "昭和万葉の森・万葉クリエートパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "大衡",
+   "town_en": "Ohira",
+   "lat": 38.475207,
+   "lon": 140.875456,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 44240002,
+   "registry": null,
+   "name_ja": "大衡村役場前駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "大衡",
+   "town_en": "Ohira",
+   "lat": 38.475207,
+   "lon": 140.875456,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 44240003,
+   "registry": null,
+   "name_ja": "昭和万葉の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "大衡",
+   "town_en": "Ohira",
+   "lat": 38.475207,
+   "lon": 140.875456,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 44240004,
+   "registry": null,
+   "name_ja": "貴船神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "大瓜",
+   "town_en": "Ouri",
+   "lat": 38.481279,
+   "lon": 140.829663,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 44240005,
+   "registry": null,
+   "name_ja": "須岐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "駒場",
+   "town_en": "Komaba",
+   "lat": 38.493451,
+   "lon": 140.902227,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 44240006,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "大瓜",
+   "town_en": "Ouri",
+   "lat": 38.481279,
+   "lon": 140.829663,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 44240007,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04424",
+   "address_ja": null,
+   "town_ja": "大衡",
+   "town_en": "Ohira",
+   "lat": 38.475207,
+   "lon": 140.875456,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 44240001,
+   "place": 44240001,
+   "name_ja": "おおひら万葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240002,
+   "place": 44240002,
+   "name_ja": "おおひらふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "machico",
+     "url": "https://machico.mu/machico-cms/images/cms/files/260625_21choson_cp/21chosonoencp2026_eventcalendar10.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240003,
+   "place": 44240003,
+   "name_ja": "山ゆりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/page/upload/file/welcome/2023/034-045s.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240004,
+   "place": 44240004,
+   "name_ja": "貴船神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020396",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240005,
+   "place": 44240004,
+   "name_ja": "貴船神社 どんと祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんと祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020396",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240006,
+   "place": 44240005,
+   "name_ja": "須岐神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020397",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240007,
+   "place": 44240006,
+   "name_ja": "八幡神社例大祭（大瓜八幡）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（大瓜八幡）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-09",
+     "end": "2027-09-09",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020398",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240008,
+   "place": 44240007,
+   "name_ja": "八幡神社 春祭（大衡八幡）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭（大衡八幡）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020399",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 44240009,
+   "place": 44240007,
+   "name_ja": "八幡神社 秋祭（大衡八幡）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭（大衡八幡）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020399",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

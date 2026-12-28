@@ -1,0 +1,1383 @@
+{
+ "places": [
+  {
+   "id": 42070001,
+   "registry": null,
+   "name_ja": "ゆりあげ港朝市",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "閖上",
+   "town_en": "Yuriage",
+   "lat": 38.185152,
+   "lon": 140.938119,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070002,
+   "registry": null,
+   "name_ja": "名取が丘",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 38.156399,
+   "lon": 140.876025,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070003,
+   "registry": null,
+   "name_ja": "花町神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "増田",
+   "town_en": "Masuda",
+   "lat": 38.169684,
+   "lon": 140.896578,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070004,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": "くまのじんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "高舘熊野堂",
+   "town_en": "Takadate Kumanodo",
+   "lat": 38.203,
+   "lon": 140.84675,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11568942"
+  },
+  {
+   "id": 42070005,
+   "registry": null,
+   "name_ja": "佐倍乃神社",
+   "name_reading": "さえのじんじゃ",
+   "name_en": "Saeno Shrine",
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "愛島笠島",
+   "town_en": "Medeshima Kasashima",
+   "lat": 38.153511,
+   "lon": 140.819695,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070006,
+   "registry": null,
+   "name_ja": "熊野本宮社",
+   "name_reading": "くまのほんぐうしゃ",
+   "name_en": "Kumano Hongū Shrine",
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "高舘熊野堂",
+   "town_en": "Takadate Kumanodo",
+   "lat": 38.208056,
+   "lon": 140.836778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11568920"
+  },
+  {
+   "id": 42070007,
+   "registry": null,
+   "name_ja": "熊野那智神社",
+   "name_reading": null,
+   "name_en": "Kumano-Nachi Shrine",
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "高舘吉田",
+   "town_en": "Takadate Yoshida",
+   "lat": 38.187639,
+   "lon": 140.838417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11568983"
+  },
+  {
+   "id": 42070008,
+   "registry": null,
+   "name_ja": "名取市民体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "増田",
+   "town_en": "Masuda",
+   "lat": 38.169684,
+   "lon": 140.896578,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070009,
+   "registry": null,
+   "name_ja": "ゆりあげ港朝市",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "閖上",
+   "town_en": "Yuriage",
+   "lat": 38.185152,
+   "lon": 140.938119,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070010,
+   "registry": null,
+   "name_ja": "増田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "増田二丁目",
+   "town_en": "Masuda 2",
+   "lat": 38.170136,
+   "lon": 140.884578,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070011,
+   "registry": null,
+   "name_ja": "多賀神社",
+   "name_reading": "たがじんじゃ",
+   "name_en": "Taga Shrine",
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "高柳",
+   "town_en": "Takayanagi",
+   "lat": 38.177083,
+   "lon": 140.913389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q111303544"
+  },
+  {
+   "id": 42070012,
+   "registry": null,
+   "name_ja": "湊神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "閖上二丁目",
+   "town_en": "Yuriage 2",
+   "lat": 38.176941,
+   "lon": 140.951957,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070013,
+   "registry": null,
+   "name_ja": "清水峯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "愛島小豆島",
+   "town_en": "Medeshima Azukishima",
+   "lat": 38.149851,
+   "lon": 140.869762,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070014,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "愛島北目",
+   "town_en": "Medeshima Kitame",
+   "lat": 38.139705,
+   "lon": 140.8438,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070015,
+   "registry": null,
+   "name_ja": "下増田神社",
+   "name_reading": "しもますだじんじゃ",
+   "name_en": "Shimomasuda Shrine",
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "下増田",
+   "town_en": "Shimomasuda",
+   "lat": 38.150697,
+   "lon": 140.93742,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070016,
+   "registry": null,
+   "name_ja": "館腰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "植松四丁目",
+   "town_en": "Uematsu 4",
+   "lat": 38.144439,
+   "lon": 140.877881,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070017,
+   "registry": null,
+   "name_ja": "今熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "高舘川上",
+   "town_en": "Takadate Kawakami",
+   "lat": 38.171306,
+   "lon": 140.8019,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070018,
+   "registry": null,
+   "name_ja": "閖上地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "閖上",
+   "town_en": "Yuriage",
+   "lat": 38.185152,
+   "lon": 140.938119,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42070019,
+   "registry": null,
+   "name_ja": "名取市役所前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04207",
+   "address_ja": null,
+   "town_ja": "増田",
+   "town_en": "Masuda",
+   "lat": 38.169684,
+   "lon": 140.896578,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 42070001,
+   "place": 42070001,
+   "name_ja": "ゆりあげ港朝市 さんま祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さんま祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=19563",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070002,
+   "place": 42070018,
+   "name_ja": "なとり夏まつり",
+   "name_reading": "なとりなつまつり",
+   "name_en": "Natori Summer Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=14203",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070003,
+   "place": 42070009,
+   "name_ja": "ゆりあげ港朝市 はらこめし祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "はらこめし祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=15990",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070004,
+   "place": 42070019,
+   "name_ja": "なとり春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-04-11",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=4561",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070005,
+   "place": 42070002,
+   "name_ja": "名取が丘夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tbc-tohoku-broadcasting",
+     "url": "https://www.tbc-sendai.co.jp/fes-month08/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070006,
+   "place": 42070003,
+   "name_ja": "花町神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:4:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "omaturilink",
+     "url": "https://omaturilink.com/%E5%AE%AE%E5%9F%8E%E7%9C%8C/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070007,
+   "place": 42070004,
+   "name_ja": "熊野堂神楽（熊野神社 春の例祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "omaturilink",
+     "url": "https://omaturilink.com/%E5%AE%AE%E5%9F%8E%E7%9C%8C/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyagi-prefecture",
+     "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/20kumano.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070008,
+   "place": 42070005,
+   "name_ja": "道祖神神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:4:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "omaturilink",
+     "url": "https://omaturilink.com/%E5%AE%AE%E5%9F%8E%E7%9C%8C/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070009,
+   "place": 42070004,
+   "name_ja": "熊野神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010298",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070010,
+   "place": 42070006,
+   "name_ja": "熊野本宮社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010297",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070011,
+   "place": 42070007,
+   "name_ja": "熊野那智神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010296",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070012,
+   "place": 42070007,
+   "name_ja": "熊野那智神社 夏例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:7:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070013,
+   "place": 42070008,
+   "name_ja": "ふるさと名取秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070014,
+   "place": 42070004,
+   "name_ja": "熊野堂神楽（熊野神社 秋の例祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-prefecture",
+     "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/20kumano.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070015,
+   "place": 42070009,
+   "name_ja": "ゆりあげ港朝市 新春初市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新春初市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/page/upload/file/welcome/2023/034-045s.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070016,
+   "place": 42070010,
+   "name_ja": "増田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010290",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070017,
+   "place": 42070011,
+   "name_ja": "多賀神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010291",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070018,
+   "place": 42070012,
+   "name_ja": "湊神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010292",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070019,
+   "place": 42070013,
+   "name_ja": "清水峯神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010300",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070020,
+   "place": 42070005,
+   "name_ja": "佐倍乃神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010301",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070021,
+   "place": 42070014,
+   "name_ja": "諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010302",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070022,
+   "place": 42070015,
+   "name_ja": "下増田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010318",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070023,
+   "place": 42070016,
+   "name_ja": "館腰神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010308",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42070024,
+   "place": 42070017,
+   "name_ja": "今熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010299",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

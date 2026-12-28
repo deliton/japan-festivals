@@ -1,0 +1,664 @@
+{
+ "places": [
+  {
+   "id": 473010001,
+   "registry": null,
+   "name_ja": "字安田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字安田",
+   "town_en": null,
+   "lat": 26.756896,
+   "lon": 128.289824,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010002,
+   "registry": null,
+   "name_ja": "字安波",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字安波",
+   "town_en": null,
+   "lat": 26.709047,
+   "lon": 128.264275,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010003,
+   "registry": null,
+   "name_ja": "字与那",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字与那",
+   "town_en": null,
+   "lat": 26.755557,
+   "lon": 128.225375,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010004,
+   "registry": null,
+   "name_ja": "字安波・字安田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字安波",
+   "town_en": null,
+   "lat": 26.709047,
+   "lon": 128.264275,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010006,
+   "registry": null,
+   "name_ja": "奥間小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字奥間",
+   "town_en": null,
+   "lat": 26.72219,
+   "lon": 128.206095,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010007,
+   "registry": null,
+   "name_ja": "字奥間",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字奥間",
+   "town_en": null,
+   "lat": 26.72219,
+   "lon": 128.206095,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010009,
+   "registry": null,
+   "name_ja": "字辺戸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字辺戸",
+   "town_en": null,
+   "lat": 26.858017,
+   "lon": 128.265028,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010010,
+   "registry": null,
+   "name_ja": "字奥",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字奥",
+   "town_en": null,
+   "lat": 26.827621,
+   "lon": 128.28024,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010011,
+   "registry": null,
+   "name_ja": "国頭村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 473010012,
+   "registry": null,
+   "name_ja": "兼久海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字辺土名",
+   "town_en": null,
+   "lat": 26.732582,
+   "lon": 128.200744,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473010013,
+   "registry": null,
+   "name_ja": "宜名真漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47301",
+   "address_ja": null,
+   "town_ja": "字宜名真",
+   "town_en": null,
+   "lat": 26.845449,
+   "lon": 128.259023,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473010001,
+   "place": 473010001,
+   "name_ja": "安田のシヌグ",
+   "name_reading": "あだのしぬぐ",
+   "name_en": "Shinugu of Ada",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-12",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/302/159",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/region/entry-4611268.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5492784.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-563969.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010002,
+   "place": 473010002,
+   "name_ja": "安波のシヌグ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5489983.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010003,
+   "place": 473010003,
+   "name_ja": "与那のウンジャミ（海神祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4692276.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-2151241.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010004,
+   "place": 473010004,
+   "name_ja": "安波・安田のアブシバレーとハーリー大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5300404.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010006,
+   "place": 473010006,
+   "name_ja": "奥間大綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/local/entry-3529097.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010007,
+   "place": 473010007,
+   "name_ja": "奥間の金剛山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-1022867.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010009,
+   "place": 473010009,
+   "name_ja": "辺戸の大川御水取り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-191610.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010010,
+   "place": 473010010,
+   "name_ja": "奥ヤンバル鯉のぼり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawa-pref",
+     "url": "https://www.pref.okinawa.jp/machizukuri/doboku/1013979/1022560/1014020.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010011,
+   "place": 473010012,
+   "name_ja": "国頭村まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019988",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010012,
+   "place": 473010011,
+   "name_ja": "国頭村産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "産業まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawa-pref",
+     "url": "https://www.pref.okinawa.jp/machizukuri/doboku/1013979/1022560/1014020.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473010013,
+   "place": 473010013,
+   "name_ja": "フーヌイユまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020892",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

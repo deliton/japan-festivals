@@ -1,0 +1,147 @@
+{
+ "places": [
+  {
+   "id": 473750001,
+   "registry": null,
+   "name_ja": "土原御願所・ピトゥマタ御願所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "47375",
+   "address_ja": null,
+   "town_ja": "字仲筋",
+   "town_en": null,
+   "lat": 24.657777777,
+   "lon": 124.7,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 473750003,
+   "registry": null,
+   "name_ja": "多良間村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47375",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 24.657777777,
+   "lon": 124.7,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473750001,
+   "place": 473750001,
+   "name_ja": "多良間の八月踊り（豊年祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-08",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tarama-village",
+     "url": "https://www.vill.tarama.okinawa.jp/kankou/event/hachigatsuodori/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://online.bunka.go.jp/db/heritages/detail/188922",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022903",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020320",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-804764.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473750003,
+   "place": 473750003,
+   "name_ja": "多良間のウプリ（虫送り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-2993681.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-1695146.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

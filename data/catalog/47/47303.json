@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": 473030001,
+   "registry": null,
+   "name_ja": "東村村民の森つつじ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47303",
+   "address_ja": null,
+   "town_ja": "字平良",
+   "town_en": null,
+   "lat": 26.630942,
+   "lon": 128.151612,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473030003,
+   "registry": null,
+   "name_ja": "有銘幼小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47303",
+   "address_ja": null,
+   "town_ja": "字有銘",
+   "town_en": null,
+   "lat": 26.603556,
+   "lon": 128.119185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473030005,
+   "registry": null,
+   "name_ja": "東村村民の森つつじ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47303",
+   "address_ja": null,
+   "town_ja": "字平良",
+   "town_en": null,
+   "lat": 26.630942,
+   "lon": 128.151612,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473030001,
+   "place": 473030001,
+   "name_ja": "東村つつじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-01",
+     "end": "2026-03-22",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021656",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473030002,
+   "place": 473030005,
+   "name_ja": "東村祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019921",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473030003,
+   "place": 473030003,
+   "name_ja": "有銘大綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4563427.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

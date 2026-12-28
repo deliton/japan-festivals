@@ -1,0 +1,961 @@
+{
+ "places": [
+  {
+   "id": 472100001,
+   "registry": null,
+   "name_ja": "糸満漁港中地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字糸満",
+   "town_en": null,
+   "lat": 26.12972222,
+   "lon": 127.65777778,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 472100002,
+   "registry": null,
+   "name_ja": "糸満ロータリー～白銀堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字糸満",
+   "town_en": null,
+   "lat": 26.128823,
+   "lon": 127.670145,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100003,
+   "registry": null,
+   "name_ja": "糸満漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字糸満",
+   "town_en": null,
+   "lat": 26.128823,
+   "lon": 127.670145,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100004,
+   "registry": null,
+   "name_ja": "平和祈念公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字摩文仁",
+   "town_en": null,
+   "lat": 26.097461,
+   "lon": 127.721548,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100005,
+   "registry": null,
+   "name_ja": "名城",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字名城",
+   "town_en": null,
+   "lat": 26.10368,
+   "lon": 127.663106,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100006,
+   "registry": null,
+   "name_ja": "喜屋武",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字喜屋武",
+   "town_en": null,
+   "lat": 26.087777,
+   "lon": 127.664681,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100007,
+   "registry": null,
+   "name_ja": "米須公民館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字米須",
+   "town_en": null,
+   "lat": 26.09273,
+   "lon": 127.696389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100009,
+   "registry": null,
+   "name_ja": "真栄里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字真栄里",
+   "town_en": null,
+   "lat": 26.115919,
+   "lon": 127.676428,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100011,
+   "registry": null,
+   "name_ja": "与座コミュニティーセンター隣の馬場公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字与座",
+   "town_en": null,
+   "lat": 26.13015,
+   "lon": 127.703002,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100012,
+   "registry": null,
+   "name_ja": "糸満市",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 472100013,
+   "registry": null,
+   "name_ja": "沖縄県営平和祈念公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字摩文仁",
+   "town_en": null,
+   "lat": 26.097461,
+   "lon": 127.721548,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100014,
+   "registry": null,
+   "name_ja": "平和祈念公園式典広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "字摩文仁",
+   "town_en": null,
+   "lat": 26.097461,
+   "lon": 127.721548,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472100015,
+   "registry": null,
+   "name_ja": "西崎運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47210",
+   "address_ja": null,
+   "town_ja": "西崎町三丁目",
+   "town_en": "Nishizakicho 3",
+   "lat": 26.146656,
+   "lon": 127.666412,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 472100001,
+   "place": 472100001,
+   "name_ja": "糸満ハーレー",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-08",
+     "end": "2027-06-08",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022121",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E6%BA%80%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%BC",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019432",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600016793",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100002,
+   "place": 472100002,
+   "name_ja": "糸満大綱引",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022974",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5524706.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E6%BA%80%E5%A4%A7%E7%B6%B1%E5%BC%95",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020382",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017308",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100003,
+   "place": 472100003,
+   "name_ja": "糸満の旧正月（大漁旗）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/national/entry-5044571.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/national/entry-3913092.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-2792986.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100004,
+   "place": 472100004,
+   "name_ja": "摩文仁・火と鐘のまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:31:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2027-01-01",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2028-01-01",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600023569",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021108",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600018257",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100005,
+   "place": 472100005,
+   "name_ja": "名城ハーリー",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ハーリー",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-18",
+     "end": "2026-06-18",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022197",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019433",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600016800",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawa-pref",
+     "url": "https://www.pref.okinawa.jp/muradukuri/tamentekikinou/kouryu/chura/pdf/062-063.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100006,
+   "place": 472100006,
+   "name_ja": "喜屋武ハーレー",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ハーレー",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-21",
+     "end": "2026-06-21",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022198",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019434",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100007,
+   "place": 472100007,
+   "name_ja": "米須大綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-1752940.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/prentry-229057.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100009,
+   "place": 472100009,
+   "name_ja": "真栄里大綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大綱引き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-1142198.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100011,
+   "place": 472100011,
+   "name_ja": "与座大綱引き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4583433.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100012,
+   "place": 472100006,
+   "name_ja": "喜屋武のチリタンチョウ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "チリタンチョウ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-417719.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100013,
+   "place": 472100013,
+   "name_ja": "糸満市平和祈念祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-20",
+     "end": "2026-06-20",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022323",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100014,
+   "place": 472100014,
+   "name_ja": "平和祈念こいのぼりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-01",
+     "end": "2026-05-06",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022021",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100015,
+   "place": 472100015,
+   "name_ja": "糸満市産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-21",
+     "end": "2026-02-22",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021615",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472100016,
+   "place": 472100012,
+   "name_ja": "ぜんぶ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022783",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019761",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017183",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

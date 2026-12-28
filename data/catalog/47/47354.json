@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 473540001,
+   "registry": null,
+   "name_ja": "阿嘉島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47354",
+   "address_ja": null,
+   "town_ja": "字阿嘉",
+   "town_en": null,
+   "lat": 26.199931,
+   "lon": 127.277528,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473540001,
+   "place": 473540001,
+   "name_ja": "阿嘉島の獅子マーシ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子マーシ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5540603.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

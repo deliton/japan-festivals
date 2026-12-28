@@ -1,0 +1,248 @@
+{
+ "places": [
+  {
+   "id": 473820001,
+   "registry": null,
+   "name_ja": "祖納",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47382",
+   "address_ja": null,
+   "town_ja": "字与那国",
+   "town_en": null,
+   "lat": 24.455925,
+   "lon": 122.987678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473820002,
+   "registry": null,
+   "name_ja": "島内の五つの公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "47382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 473820003,
+   "registry": null,
+   "name_ja": "久部良",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47382",
+   "address_ja": null,
+   "town_ja": "字与那国",
+   "town_en": null,
+   "lat": 24.455925,
+   "lon": 122.987678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473820004,
+   "registry": null,
+   "name_ja": "金刀比羅神社（ナーマ浜）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "47382",
+   "address_ja": null,
+   "town_ja": "字与那国",
+   "town_en": null,
+   "lat": 24.455925,
+   "lon": 122.987678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473820001,
+   "place": 473820001,
+   "name_ja": "与那国島の節祭（シティ）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5633144.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473820002,
+   "place": 473820002,
+   "name_ja": "与那国島のマチリ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/prentry-237466.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473820003,
+   "place": 473820003,
+   "name_ja": "久部良の海神祭（ハーリー）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "海神祭（ハーリー）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019446",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawa-pref",
+     "url": "https://www.pref.okinawa.jp/muradukuri/tamentekikinou/kouryu/chura/pdf/062-063.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600016802",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473820004,
+   "place": 473820004,
+   "name_ja": "久部良の金刀比羅祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-628260.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

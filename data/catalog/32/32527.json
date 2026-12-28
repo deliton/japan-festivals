@@ -1,0 +1,359 @@
+{
+ "places": [
+  {
+   "id": 325270001,
+   "registry": null,
+   "name_ja": "天佐志比古命神社",
+   "name_reading": "あまさしひこのみことじんじゃ",
+   "name_en": "Amasashihikonomikoto Shrine",
+   "kind": "shrine",
+   "municipality": "32527",
+   "address_ja": null,
+   "town_ja": "郡",
+   "town_en": "Kori",
+   "lat": 36.013739,
+   "lon": 133.041971,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q127783765"
+  },
+  {
+   "id": 325270002,
+   "registry": null,
+   "name_ja": "知夫里島の7つの集落",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "32527",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.013889,
+   "lon": 133.039556,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 325270003,
+   "registry": null,
+   "name_ja": "知夫村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "32527",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.013889,
+   "lon": 133.039556,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 325270004,
+   "registry": null,
+   "name_ja": "姫宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "32527",
+   "address_ja": null,
+   "town_ja": "古海",
+   "town_en": "Urumi",
+   "lat": 36.025745,
+   "lon": 133.031829,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 325270005,
+   "registry": null,
+   "name_ja": "大山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "32527",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 325270006,
+   "registry": null,
+   "name_ja": "渡津神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "32527",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 325270001,
+   "place": 325270001,
+   "name_ja": "天佐志比古命神社 夏季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:7:-1",
+   "every_years": 2,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": "2028-07-29",
+     "end": "2028-07-30",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2028-07-22",
+     "alternative_end": "2028-07-23",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimane-kanko",
+     "url": "https://www.kankou-shimane.com/feature/74210",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oki-geopark",
+     "url": "https://www.oki-geopark.jp/geopark-sites-features-list/features_category/lifestyles-and-traditions/festivals/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 325270002,
+   "place": 325270002,
+   "name_ja": "ジャー（蛇）巻神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-28",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oki-tabi",
+     "url": "https://www.e-oki.net/features/12369/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 325270003,
+   "place": 325270003,
+   "name_ja": "知夫里島花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimane-kanko",
+     "url": "https://www.kankou-shimane.com/feature/74210",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 325270004,
+   "place": 325270004,
+   "name_ja": "姫宮神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-12",
+     "end": "2027-07-12",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shimane-shimane-oki.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 325270005,
+   "place": 325270005,
+   "name_ja": "大山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shimane-shimane-oki.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 325270006,
+   "place": 325270006,
+   "name_ja": "渡津神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shimane-shimane-oki.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

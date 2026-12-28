@@ -159,6 +159,12 @@
    "en": "Shikoku's three great festivals",
    "page": "四国三大祭り",
    "revision": "105936731"
+  },
+  "japan_boat_rites": {
+   "ja": "日本三大船神事",
+   "en": "Japan's three great boat rites",
+   "page": "日本三大一覧",
+   "revision": "112307978"
   }
  },
  "festivals": {
@@ -5152,6 +5158,168 @@
    "heritage": {
     "name": "三朝のジンショ",
     "since": 2009
+   }
+  },
+  "322010001": {
+   "visitors": {
+    "people": 690000,
+    "year": 2025,
+    "days": 2,
+    "source": "matsue-city",
+    "url": "https://www.city.matsue.lg.jp/material/files/group/27/R7_honpen.pdf"
+   }
+  },
+  "322010003": {
+   "visitors": {
+    "people": 145000,
+    "year": 2025,
+    "days": 1,
+    "source": "matsue-city",
+    "url": "https://www.city.matsue.lg.jp/material/files/group/27/R7_honpen.pdf"
+   }
+  },
+  "322010004": {
+   "visitors": {
+    "people": 162000,
+    "year": 2025,
+    "days": 15,
+    "source": "matsue-city",
+    "url": "https://www.city.matsue.lg.jp/material/files/group/27/R7_honpen.pdf"
+   }
+  },
+  "322010010": {
+   "lists": [
+    "japan_boat_rites"
+   ],
+   "visitors": {
+    "people": 380000,
+    "year": 2019,
+    "days": 3,
+    "source": "other",
+    "by": {
+     "ja": "nippon.com",
+     "en": "nippon.com"
+    },
+    "url": "https://www.nippon.com/ja/guide-to-japan/gu900100/"
+   },
+   "article": {
+    "title": "ホーランエンヤ (島根県)"
+   },
+   "television": {
+    "shows": [
+     {
+      "network": {
+       "ja": "NHK",
+       "en": "NHK"
+      },
+      "programme": "小さな旅",
+      "year": 2022,
+      "source": "other",
+      "by": {
+       "ja": "NHK",
+       "en": "NHK"
+      },
+      "url": "https://www.web.nhk/tv/pl/series-tep-J7LGP7YZ81/ep/XK38398R2Y"
+     }
+    ]
+   }
+  },
+  "322010011": {
+   "heritage": {
+    "name": "佐陀神能",
+    "since": 1976,
+    "unesco": 2011
+   },
+   "article": {
+    "title": "佐陀神能",
+    "languages": 2
+   }
+  },
+  "322030001": {
+   "television": {
+    "shows": [
+     {
+      "network": {
+       "ja": "NHK",
+       "en": "NHK"
+      },
+      "programme": "よみがえる新日本紀行",
+      "year": 2024,
+      "source": "other",
+      "by": {
+       "ja": "NHK",
+       "en": "NHK"
+      },
+      "url": "https://www.web.nhk/tv/pl/series-tep-W56365KYPX/ep/GX7WL4LZV4"
+     }
+    ]
+   }
+  },
+  "322030015": {
+   "heritage": {
+    "name": "大土地神楽",
+    "since": 2005
+   },
+   "article": {
+    "title": "大土地神楽"
+   }
+  },
+  "322050001": {
+   "heritage": {
+    "name": "五十猛のグロ",
+    "since": 2005
+   },
+   "article": {
+    "title": "五十猛のグロ"
+   }
+  },
+  "322050002": {
+   "article": {
+    "title": "おおだ彼岸市"
+   }
+  },
+  "322050003": {
+   "article": {
+    "title": "おおだ彼岸市"
+   }
+  },
+  "325010001": {
+   "heritage": {
+    "name": "津和野弥栄神社の鷺舞",
+    "since": 1994,
+    "unesco": 2022
+   }
+  },
+  "325260001": {
+   "heritage": {
+    "name": "隠岐の田楽と庭の舞",
+    "since": 1992
+   },
+   "article": {
+    "title": "隠岐の田楽と庭の舞"
+   }
+  },
+  "325260002": {
+   "heritage": {
+    "name": "隠岐の田楽と庭の舞",
+    "since": 1992
+   },
+   "article": {
+    "title": "隠岐の田楽と庭の舞"
+   }
+  },
+  "325280004": {
+   "heritage": {
+    "name": "隠岐国分寺蓮華会舞",
+    "since": 1977
+   },
+   "article": {
+    "title": "隠岐国分寺蓮華会舞"
+   }
+  },
+  "325280006": {
+   "article": {
+    "title": "隠岐の牛突き"
    }
   },
   "331030001": {

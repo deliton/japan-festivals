@@ -2612,11 +2612,61 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": "M:7",
+   "rule": "S:4:2",
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-08",
+     "end": "2026-02-08",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-03-08",
+     "end": "2026-03-08",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-04-12",
+     "end": "2026-04-12",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-05-10",
+     "end": "2026-05-10",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-06-14",
+     "end": "2026-06-14",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
     {
      "year": 2026,
      "start": "2026-07-12",
@@ -2628,11 +2678,61 @@
      "checked_on": "2026-12-28"
     },
     {
+     "year": 2026,
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 7,
-     "state": "month_only",
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2648,6 +2748,11 @@
     {
      "source": "iwatetabi",
      "url": "https://iwatetabi.jp/events/?month=2026-04",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-02",
      "checked_on": "2026-12-28"
     }
    ]
@@ -3457,6 +3562,46 @@
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
     }
    ],
    "past": [],
@@ -3740,9 +3885,29 @@
      "checked_on": "2026-12-28"
     },
     {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
      "year": 2027,
      "start": "2027-08-14",
      "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
      "month": 8,
      "state": "uncertain",
      "alternative_start": null,
@@ -5204,7 +5369,7 @@
    "category": "city",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": "M:6",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
@@ -5220,11 +5385,41 @@
      "checked_on": "2026-12-28"
     },
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 6,
-     "state": "month_only",
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-09-21",
+     "end": "2026-09-21",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"

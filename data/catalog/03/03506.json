@@ -221,6 +221,16 @@
      "checked_on": "2026-12-28"
     },
     {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
      "year": 2027,
      "start": null,
      "end": null,
@@ -236,6 +246,11 @@
     {
      "source": "iwatetabi",
      "url": "https://iwatetabi.jp/events/?month=2026-10",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-11",
      "checked_on": "2026-12-28"
     }
    ]

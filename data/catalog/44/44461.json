@@ -1,0 +1,569 @@
+{
+ "places": [
+  {
+   "id": 444610001,
+   "registry": null,
+   "name_ja": "九重町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 444610002,
+   "registry": null,
+   "name_ja": "宝泉寺温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 444610003,
+   "registry": null,
+   "name_ja": "筋湯温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 444610004,
+   "registry": null,
+   "name_ja": "園田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": "大字野上",
+   "town_en": null,
+   "lat": 33.235144,
+   "lon": 131.248391,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 444610005,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": "大字右田",
+   "town_en": null,
+   "lat": 33.241431,
+   "lon": 131.199274,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 444610006,
+   "registry": null,
+   "name_ja": "大山積神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": "大字湯坪",
+   "town_en": null,
+   "lat": 33.128288,
+   "lon": 131.18934,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 444610007,
+   "registry": null,
+   "name_ja": "宝八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": "大字松木",
+   "town_en": null,
+   "lat": 33.276284,
+   "lon": 131.204971,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 444610008,
+   "registry": null,
+   "name_ja": "小倉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": "大字町田",
+   "town_en": null,
+   "lat": 33.189965,
+   "lon": 131.185128,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 444610009,
+   "registry": null,
+   "name_ja": "引治天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "44461",
+   "address_ja": null,
+   "town_ja": "大字引治",
+   "town_en": null,
+   "lat": 33.223637,
+   "lon": 131.165241,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 444610001,
+   "place": 444610001,
+   "name_ja": "九重ふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-oita",
+     "url": "https://www.visit-oita.jp/events/detail/14504",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610002,
+   "place": 444610002,
+   "name_ja": "宝泉寺温泉郷 星祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "郷 星祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-oita",
+     "url": "https://www.visit-oita.jp/events/detail/14438",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610003,
+   "place": 444610002,
+   "name_ja": "宝泉寺温泉 おもてなし冬花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "おもてなし冬花火",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-oita",
+     "url": "https://www.visit-oita.jp/events/detail/14273",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610004,
+   "place": 444610003,
+   "name_ja": "筋湯温泉湯けむり夢花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯けむり夢花火",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-oita",
+     "url": "https://www.visit-oita.jp/events/detail/13396",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610005,
+   "place": 444610004,
+   "name_ja": "園田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-oita-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610006,
+   "place": 444610005,
+   "name_ja": "八雲神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-oita-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610007,
+   "place": 444610006,
+   "name_ja": "湯坪楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:20:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-20",
+     "end": "2027-09-22",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-oita-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610008,
+   "place": 444610007,
+   "name_ja": "宝楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-oita-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610009,
+   "place": 444610008,
+   "name_ja": "町田楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-11",
+     "end": "2027-10-13",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-oita-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 444610010,
+   "place": 444610009,
+   "name_ja": "玖珠神楽 引治天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:10:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-oita-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

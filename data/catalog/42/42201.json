@@ -2468,15 +2468,15 @@
    "motif": "general",
    "rule": "F:10:7:3",
    "every_years": 1,
-   "basis": "announcement",
-   "stability": "announced",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-07",
      "end": "2027-10-09",
      "month": 10,
-     "state": "confirmed",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2680,7 +2680,7 @@
    "place": 422010004,
    "name_ja": "精霊流し",
    "name_reading": "しょうろうながし",
-   "name_en": "Shoro Nagashi (spirit boat procession)",
+   "name_en": "Shoro Nagashi",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2693,15 +2693,15 @@
    "motif": "general",
    "rule": "F:8:15",
    "every_years": 1,
-   "basis": "announcement",
-   "stability": "announced",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-15",
      "end": "2027-08-15",
      "month": 8,
-     "state": "confirmed",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2951,7 +2951,7 @@
    "place": 422010009,
    "name_ja": "竹ン芸",
    "name_reading": "たけんげい",
-   "name_en": "Takengei (acrobatics on bamboo poles)",
+   "name_en": "Takengei",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2964,8 +2964,8 @@
    "motif": "general",
    "rule": "F:10:14:2",
    "every_years": 1,
-   "basis": "announcement",
-   "stability": "announced",
+   "basis": "shrine",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -2982,7 +2982,7 @@
      "start": "2027-10-14",
      "end": "2027-10-15",
      "month": 10,
-     "state": "confirmed",
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"

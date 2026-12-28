@@ -1,0 +1,599 @@
+{
+ "places": [
+  {
+   "id": 392050001,
+   "registry": null,
+   "name_ja": "土佐市商工会周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "高岡町甲",
+   "town_en": "Takaokacho Ko",
+   "lat": 33.492437,
+   "lon": 133.430087,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050002,
+   "registry": null,
+   "name_ja": "宇佐しおかぜ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "宇佐町宇佐",
+   "town_en": "Usachousa",
+   "lat": 33.450824,
+   "lon": 133.435395,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050003,
+   "registry": null,
+   "name_ja": "蓮池公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "蓮池",
+   "town_en": "Hasuike",
+   "lat": 33.491281,
+   "lon": 133.407678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050004,
+   "registry": null,
+   "name_ja": "十二所神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "北地",
+   "town_en": "Kitaji",
+   "lat": 33.492652,
+   "lon": 133.388092,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050005,
+   "registry": null,
+   "name_ja": "西ノ宮八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "蓮池",
+   "town_en": "Hasuike",
+   "lat": 33.491281,
+   "lon": 133.407678,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050006,
+   "registry": null,
+   "name_ja": "宇佐八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "波介",
+   "town_en": "Hage",
+   "lat": 33.47597,
+   "lon": 133.414385,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050007,
+   "registry": null,
+   "name_ja": "若一王子宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "波介",
+   "town_en": "Hage",
+   "lat": 33.47597,
+   "lon": 133.414385,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050008,
+   "registry": null,
+   "name_ja": "宇佐八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "宇佐町宇佐",
+   "town_en": "Usachousa",
+   "lat": 33.450824,
+   "lon": 133.435395,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 392050009,
+   "registry": null,
+   "name_ja": "天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39205",
+   "address_ja": null,
+   "town_ja": "市野々",
+   "town_en": "Ichinono",
+   "lat": 33.447075,
+   "lon": 133.323078,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 392050001,
+   "place": 392050001,
+   "name_ja": "土佐市大綱まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:8:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-21",
+     "end": "2027-08-21",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tosa-city-tourism",
+     "url": "https://tosacity-kankou.com/kankou/category04/otsunafes/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tosa-city-tourism",
+     "url": "https://tosacity-kankou.com/kankou/category04/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050002,
+   "place": 392050002,
+   "name_ja": "宇佐港まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:11:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-14",
+     "end": "2026-11-14",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tosa-city-tourism",
+     "url": "https://tosacity-kankou.com/kankou/category04/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050003,
+   "place": 392050002,
+   "name_ja": "宇佐大鍋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tosa-city-tourism",
+     "url": "https://tosacity-kankou.com/kankou/category04/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050004,
+   "place": 392050003,
+   "name_ja": "蓮池ハスまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050005,
+   "place": 392050004,
+   "name_ja": "十二所神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-01",
+     "end": "2027-11-01",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050006,
+   "place": 392050005,
+   "name_ja": "西ノ宮八幡宮の太刀踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太刀踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050007,
+   "place": 392050006,
+   "name_ja": "波介の宇佐八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050008,
+   "place": 392050007,
+   "name_ja": "若一王子宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-29",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050009,
+   "place": 392050008,
+   "name_ja": "宇佐町宇佐の宇佐八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 392050010,
+   "place": 392050009,
+   "name_ja": "天満宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

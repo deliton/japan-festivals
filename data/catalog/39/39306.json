@@ -1,0 +1,185 @@
+{
+ "places": [
+  {
+   "id": 393060001,
+   "registry": null,
+   "name_ja": "馬路村農協 ゆずの森加工場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "39306",
+   "address_ja": null,
+   "town_ja": "大字馬路",
+   "town_en": null,
+   "lat": 33.58627,
+   "lon": 134.052818,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 393060002,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39306",
+   "address_ja": null,
+   "town_ja": "大字馬路",
+   "town_en": null,
+   "lat": 33.58627,
+   "lon": 134.052818,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 393060003,
+   "registry": null,
+   "name_ja": "魚梁瀬熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39306",
+   "address_ja": null,
+   "town_ja": "大字魚梁瀬",
+   "town_en": null,
+   "lat": 33.642715,
+   "lon": 134.116666,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 393060001,
+   "place": 393060001,
+   "name_ja": "ゆずはじまる祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2026032500347/file_contents/file_2026325314468_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 393060002,
+   "place": 393060002,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "SATSUN:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-04",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 393060003,
+   "place": 393060003,
+   "name_ja": "魚梁瀬熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-tobu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

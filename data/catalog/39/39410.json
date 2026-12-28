@@ -1,0 +1,185 @@
+{
+ "places": [
+  {
+   "id": 394100001,
+   "registry": null,
+   "name_ja": "小村神社",
+   "name_reading": "おむらじんじゃ",
+   "name_en": "Omura Shrine",
+   "kind": "shrine",
+   "municipality": "39410",
+   "address_ja": null,
+   "town_ja": "下分",
+   "town_en": "Shimobun",
+   "lat": 33.543278,
+   "lon": 133.393,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q63471"
+  },
+  {
+   "id": 394100002,
+   "registry": null,
+   "name_ja": "沖名正八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39410",
+   "address_ja": null,
+   "town_ja": "沖名",
+   "town_en": "Okina",
+   "lat": 33.515588,
+   "lon": 133.36885,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 394100003,
+   "registry": null,
+   "name_ja": "城八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39410",
+   "address_ja": null,
+   "town_ja": "本郷",
+   "town_en": "Hongo",
+   "lat": 33.529533,
+   "lon": 133.361286,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 394100001,
+   "place": 394100001,
+   "name_ja": "小村神社 秋の大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niyodo-blue",
+     "url": "https://niyodoblue.jp/event/detail.php?id=51",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394100002,
+   "place": 394100002,
+   "name_ja": "沖名正八幡宮の太刀踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太刀踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394100003,
+   "place": 394100003,
+   "name_ja": "城八幡宮の太刀踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太刀踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-niyodogawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

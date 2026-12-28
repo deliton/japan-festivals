@@ -1,0 +1,456 @@
+{
+ "places": [
+  {
+   "id": 103670001,
+   "registry": null,
+   "name_ja": "中山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10367",
+   "address_ja": null,
+   "town_ja": "大字魚尾",
+   "town_en": null,
+   "lat": 36.098871,
+   "lon": 138.853338,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103670002,
+   "registry": null,
+   "name_ja": "万場 神流川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10367",
+   "address_ja": null,
+   "town_ja": "大字万場",
+   "town_en": null,
+   "lat": 36.131565,
+   "lon": 138.912058,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103670003,
+   "registry": null,
+   "name_ja": "神流町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10367",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103670004,
+   "registry": null,
+   "name_ja": "万場八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10367",
+   "address_ja": null,
+   "town_ja": "大字万場",
+   "town_en": null,
+   "lat": 36.131565,
+   "lon": 138.912058,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103670005,
+   "registry": null,
+   "name_ja": "間物",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10367",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103670006,
+   "registry": null,
+   "name_ja": "土生神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10367",
+   "address_ja": null,
+   "town_ja": "大字小平",
+   "town_en": null,
+   "lat": 36.101089,
+   "lon": 138.894866,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 103670001,
+   "place": 103670001,
+   "name_ja": "中山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721787.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kanna-town",
+     "url": "https://www.town.kanna.gunma.jp/soshiki/kyoikuiinkai/4/bunkazai/kanna_shiteibunkazai/1041.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670002,
+   "place": 103670002,
+   "name_ja": "神流町鯉のぼり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721787.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kanna-town",
+     "url": "https://www.town.kanna.gunma.jp/soshiki/sangyokensetsuka/12/983.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670003,
+   "place": 103670003,
+   "name_ja": "神流ふる里まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721787.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670004,
+   "place": 103670004,
+   "name_ja": "万場八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721787.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670005,
+   "place": 103670005,
+   "name_ja": "間物の御神体まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御神体まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanna-town",
+     "url": "https://www.town.kanna.gunma.jp/material/files/group/2/149_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670006,
+   "place": 103670003,
+   "name_ja": "神流町のどんどん焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanna-town",
+     "url": "https://www.town.kanna.gunma.jp/material/files/group/2/149_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670007,
+   "place": 103670003,
+   "name_ja": "神流町のひな市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanna-town",
+     "url": "https://www.town.kanna.gunma.jp/material/files/group/2/149_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103670008,
+   "place": 103670006,
+   "name_ja": "土生神社 お川下げ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お川下げ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/info/minzokugyoji.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

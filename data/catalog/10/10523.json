@@ -1,0 +1,210 @@
+{
+ "places": [
+  {
+   "id": 105230001,
+   "registry": null,
+   "name_ja": "利根川河畔 赤岩渡船場付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10523",
+   "address_ja": null,
+   "town_ja": "大字赤岩",
+   "town_en": null,
+   "lat": 36.214873,
+   "lon": 139.443561,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105230002,
+   "registry": null,
+   "name_ja": "ジョイフル本田千代田店東側駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10523",
+   "address_ja": null,
+   "town_ja": "大字萱野",
+   "town_en": null,
+   "lat": 36.20771,
+   "lon": 139.46564,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105230003,
+   "registry": null,
+   "name_ja": "第一三共なかさと公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10523",
+   "address_ja": null,
+   "town_ja": "大字舞木",
+   "town_en": null,
+   "lat": 36.218392,
+   "lon": 139.428127,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 105230001,
+   "place": 105230001,
+   "name_ja": "千代田の祭 川せがき",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:8:18:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-18",
+     "end": "2026-08-18",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-18",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/189",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "chiyoda-town",
+     "url": "https://www.town.chiyoda.gunma.jp/keizai/syoko/syoko007.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=511",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105230002,
+   "place": 105230002,
+   "name_ja": "千代田町産業祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-07",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiyoda-town",
+     "url": "https://www.town.chiyoda.gunma.jp/keizai/nousei/nousei001.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105230003,
+   "place": 105230003,
+   "name_ja": "なかさと公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-27",
+     "end": "2027-03-27",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "chiyoda-town",
+     "url": "https://www.town.chiyoda.gunma.jp/kikakuzaisei/kikaku/post-649.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

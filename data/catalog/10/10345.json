@@ -1,0 +1,588 @@
+{
+ "places": [
+  {
+   "id": 103450001,
+   "registry": null,
+   "name_ja": "下八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字南下",
+   "town_en": null,
+   "lat": 36.439403,
+   "lon": 139.002016,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103450002,
+   "registry": null,
+   "name_ja": "三宮神社",
+   "name_reading": "さんのみやじんじゃ",
+   "name_en": "Sannomiya Shrine",
+   "kind": "shrine",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字大久保",
+   "town_en": null,
+   "lat": 36.439464,
+   "lon": 139.01375,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q21655265"
+  },
+  {
+   "id": 103450003,
+   "registry": null,
+   "name_ja": "上八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字南下",
+   "town_en": null,
+   "lat": 36.439403,
+   "lon": 139.002016,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103450004,
+   "registry": null,
+   "name_ja": "矢落観世音",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字漆原",
+   "town_en": null,
+   "lat": 36.441729,
+   "lon": 139.031572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103450005,
+   "registry": null,
+   "name_ja": "川原田不動尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字漆原",
+   "town_en": null,
+   "lat": 36.441729,
+   "lon": 139.031572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103450006,
+   "registry": null,
+   "name_ja": "吉岡町役場周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103450007,
+   "registry": null,
+   "name_ja": "町内各地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103450008,
+   "registry": null,
+   "name_ja": "漆原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字漆原",
+   "town_en": null,
+   "lat": 36.445698,
+   "lon": 139.026901,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425540"
+  },
+  {
+   "id": 103450009,
+   "registry": null,
+   "name_ja": "道の駅よしおか温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10345",
+   "address_ja": null,
+   "town_ja": "大字漆原",
+   "town_en": null,
+   "lat": 36.441729,
+   "lon": 139.031572,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 103450001,
+   "place": 103450001,
+   "name_ja": "下八幡宮春季祭典 獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季祭典 獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450002,
+   "place": 103450002,
+   "name_ja": "三宮神社春季例大祭 溝祭獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭 溝祭獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450003,
+   "place": 103450003,
+   "name_ja": "上八幡宮春祭り 大藪獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450004,
+   "place": 103450004,
+   "name_ja": "矢落観世音の縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721784.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450005,
+   "place": 103450005,
+   "name_ja": "川原田不動尊縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721784.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450006,
+   "place": 103450006,
+   "name_ja": "よしおかふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721784.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450007,
+   "place": 103450007,
+   "name_ja": "吉岡町の道祖神祭り どんどん焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450008,
+   "place": 103450008,
+   "name_ja": "漆原神社春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou-bunka/bunka/sairei.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103450009,
+   "place": 103450009,
+   "name_ja": "漆原しだれ桜祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yoshioka-town",
+     "url": "https://www.town.yoshioka.gunma.jp/kankou/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

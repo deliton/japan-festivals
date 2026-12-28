@@ -1,0 +1,306 @@
+{
+ "places": [
+  {
+   "id": 105220001,
+   "registry": null,
+   "name_ja": "三嶋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10522",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 105220002,
+   "registry": null,
+   "name_ja": "明和町ふるさとの広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10522",
+   "address_ja": null,
+   "town_ja": "南大島",
+   "town_en": "Minamioshima",
+   "lat": 36.216009,
+   "lon": 139.538615,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105220003,
+   "registry": null,
+   "name_ja": "斗合田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10522",
+   "address_ja": null,
+   "town_ja": "斗合田",
+   "town_en": "Togota",
+   "lat": 36.212776,
+   "lon": 139.582564,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105220004,
+   "registry": null,
+   "name_ja": "江口",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10522",
+   "address_ja": null,
+   "town_ja": "江口",
+   "town_en": "Eguchi",
+   "lat": 36.202011,
+   "lon": 139.54652,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105220005,
+   "registry": null,
+   "name_ja": "長良神社",
+   "name_reading": "ながらじんじゃ",
+   "name_en": "Nagara Shrine",
+   "kind": "shrine",
+   "municipality": "10522",
+   "address_ja": null,
+   "town_ja": "中谷",
+   "town_en": "Nakaya",
+   "lat": 36.210037,
+   "lon": 139.524231,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425277"
+  }
+ ],
+ "events": [
+  {
+   "id": 105220001,
+   "place": 105220001,
+   "name_ja": "三嶋神社春の例大祭 板倉里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例大祭 板倉里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:3:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105220002,
+   "place": 105220002,
+   "name_ja": "明和まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "meiwa-town",
+     "url": "https://www.town.meiwa.gunma.jp/life/soshiki/sangyoukankyo/event/5632.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105220003,
+   "place": 105220003,
+   "name_ja": "斗合田のささら",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ささら",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=511",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105220004,
+   "place": 105220004,
+   "name_ja": "江口のささら",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ささら",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=511",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105220005,
+   "place": 105220005,
+   "name_ja": "中谷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-03",
+     "end": "2027-07-03",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

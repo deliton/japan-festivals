@@ -126,7 +126,7 @@ The study and the design brief count 235 and 12. The registry gives 東尻池長
 | --- | --- | --- |
 | `point` | 66 | The shrine itself, from Wikidata |
 | `venue` | 21 | The park, school or street where it is held, from Wikidata |
-| `nearby` | 5 | A station beside the place |
+| `nearby` | 5 | A station or another landmark beside the place |
 | `town` | 307 | The representative point of the 町丁目 or 大字 |
 | `town_group` | 2 | The middle of a few neighbouring towns |
 | `unknown` | 13 | No position. The event is in lists and search, not on the map or in "near me" |
@@ -136,6 +136,8 @@ For the 66 places that have both, the town point is 94 m from the shrine in the 
 The Ministry's own block-level file (街区レベル位置参照情報) would place most of them within a block. Its download page asks the person to agree to terms, so it was not fetched.
 
 A Wikidata item is used only when its name equals the shrine's, it lies within 1.5 km of the town point, and no other shrine of that name is almost as near.
+
+A parade or a festival held all over a town has no single place. It gets the point of its start, of its main venue or of a landmark on its way, as `nearby`, so the map shows it as an approximate point.
 
 ## Photos
 

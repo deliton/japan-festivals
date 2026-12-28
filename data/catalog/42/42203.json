@@ -1,0 +1,2047 @@
+{
+ "places": [
+  {
+   "id": 422030001,
+   "registry": null,
+   "name_ja": "白土湖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "白土町",
+   "town_en": "Shirachimachi",
+   "lat": 32.781248,
+   "lon": 130.367939,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030002,
+   "registry": null,
+   "name_ja": "島原港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "湊町",
+   "town_en": "Minatomachi",
+   "lat": 32.770679,
+   "lon": 130.372181,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030003,
+   "registry": null,
+   "name_ja": "湊新地海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "湊新地町",
+   "town_en": "Minatoshinchimachi",
+   "lat": 32.773732,
+   "lon": 130.377578,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030004,
+   "registry": null,
+   "name_ja": "島原駅前周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "片町",
+   "town_en": "Katamachi",
+   "lat": 32.790165,
+   "lon": 130.370516,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030005,
+   "registry": null,
+   "name_ja": "島原城",
+   "name_reading": null,
+   "name_en": "Shimabara Castle",
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "城内一丁目",
+   "town_en": "Jonai 1",
+   "lat": 32.789161,
+   "lon": 130.367222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q1322463"
+  },
+  {
+   "id": 422030006,
+   "registry": null,
+   "name_ja": "島原市復興アリーナ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "平成町",
+   "town_en": "Heiseimachi",
+   "lat": 32.744006,
+   "lon": 130.375281,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030007,
+   "registry": null,
+   "name_ja": "しまばら火張山花公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "上折橋町",
+   "town_en": "Kamiorihashimachi",
+   "lat": 32.788946,
+   "lon": 130.33686,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030008,
+   "registry": null,
+   "name_ja": "島原市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "万町",
+   "town_en": "Yorozumachi",
+   "lat": 32.786568,
+   "lon": 130.369422,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030009,
+   "registry": null,
+   "name_ja": "温泉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "有明町湯江甲",
+   "town_en": null,
+   "lat": 32.852931,
+   "lon": 130.328234,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030010,
+   "registry": null,
+   "name_ja": "温泉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "有明町大三東丁",
+   "town_en": "Ariakecho Omisaki Otsu",
+   "lat": 32.825196,
+   "lon": 130.323913,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030011,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "有明町大三東乙",
+   "town_en": null,
+   "lat": 32.830595,
+   "lon": 130.332672,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030012,
+   "registry": null,
+   "name_ja": "三会温泉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "亀の甲町",
+   "town_en": "Kamenokomachi",
+   "lat": 32.820555,
+   "lon": 130.352533,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030013,
+   "registry": null,
+   "name_ja": "温泉熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "杉山町",
+   "town_en": "Sugiyamamachi",
+   "lat": 32.795516,
+   "lon": 130.351018,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030014,
+   "registry": null,
+   "name_ja": "猛島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "宮の町",
+   "town_en": "Miyanomachi",
+   "lat": 32.792691,
+   "lon": 130.369995,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030015,
+   "registry": null,
+   "name_ja": "霊丘神社",
+   "name_reading": "れいきゅうじんじゃ",
+   "name_en": "Reikyū Shrine",
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "弁天町二丁目",
+   "town_en": "Bentemmachi 2",
+   "lat": 32.7822,
+   "lon": 130.3759,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11660683"
+  },
+  {
+   "id": 422030016,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "八幡町",
+   "town_en": "Yahatamachi",
+   "lat": 32.776148,
+   "lon": 130.371265,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030017,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 422030018,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "門内町",
+   "town_en": "Kadochimachi",
+   "lat": 32.748278,
+   "lon": 130.357198,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030020,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 422030021,
+   "registry": null,
+   "name_ja": "安徳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 422030022,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 422030023,
+   "registry": null,
+   "name_ja": "中原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "津吹町",
+   "town_en": "Tsubukimachi",
+   "lat": 32.814871,
+   "lon": 130.340534,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030024,
+   "registry": null,
+   "name_ja": "高城神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "中野町",
+   "town_en": "Nakanomachi",
+   "lat": 32.824848,
+   "lon": 130.347143,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030025,
+   "registry": null,
+   "name_ja": "彌都波能賣神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "北千本木町",
+   "town_en": "Kitasembongimachi",
+   "lat": 32.786982,
+   "lon": 130.324447,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030026,
+   "registry": null,
+   "name_ja": "恵里神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "江里町",
+   "town_en": "Erimachi",
+   "lat": 32.798756,
+   "lon": 130.336427,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030027,
+   "registry": null,
+   "name_ja": "天満神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "中尾町",
+   "town_en": "Nakaomachi",
+   "lat": 32.804033,
+   "lon": 130.348275,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030028,
+   "registry": null,
+   "name_ja": "生穂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "宇土町",
+   "town_en": "Utomachi",
+   "lat": 32.795315,
+   "lon": 130.338617,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030029,
+   "registry": null,
+   "name_ja": "折橋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "上折橋町",
+   "town_en": "Kamiorihashimachi",
+   "lat": 32.788946,
+   "lon": 130.33686,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030030,
+   "registry": null,
+   "name_ja": "海神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "中原町",
+   "town_en": "Nakabaramachi",
+   "lat": 32.81851,
+   "lon": 130.349591,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030031,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "寺中町",
+   "town_en": "Jichumachi",
+   "lat": 32.819647,
+   "lon": 130.342366,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 422030032,
+   "registry": null,
+   "name_ja": "温泉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "42203",
+   "address_ja": null,
+   "town_ja": "有明町大三東戊",
+   "town_en": null,
+   "lat": 32.828056,
+   "lon": 130.3187,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 422030001,
+   "place": 422030001,
+   "name_ja": "島原水まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10132.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/feature/detail_43.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%8E%9F%E6%B0%B4%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://fukucyan.net/archives/2615762.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030002,
+   "place": 422030002,
+   "name_ja": "島原温泉ガマダス花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "WD:8:4:3:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-27",
+     "end": "2026-08-27",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-26",
+     "end": "2027-08-26",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10133.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/feature/detail_43.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://fukucyan.net/archives/2616847.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030003,
+   "place": 422030003,
+   "name_ja": "島原の精霊流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10130.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://fukucyan.net/archives/2615762.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030004,
+   "place": 422030004,
+   "name_ja": "島原初市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-06",
+     "end": "2026-03-09",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10192.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030005,
+   "place": 422030005,
+   "name_ja": "島原不知火まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-17",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10350.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030006,
+   "place": 422030005,
+   "name_ja": "島原城薪能",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "薪能",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10134.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030007,
+   "place": 422030005,
+   "name_ja": "しまばら春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-03-20",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10191.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030008,
+   "place": 422030005,
+   "name_ja": "しまばら梅まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-15",
+     "end": "2026-02-15",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10286.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030009,
+   "place": 422030006,
+   "name_ja": "島原ふるさと産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-21",
+     "end": "2026-11-22",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10218.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030010,
+   "place": 422030007,
+   "name_ja": "しまばら秋桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10193.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://fukucyan.net/archives/2651295.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030011,
+   "place": 422030008,
+   "name_ja": "しまばら浪漫ひなめぐりん",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-peninsula-tourism",
+     "url": "https://www.shimakanren.com/event/detail_10135.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030012,
+   "place": 422030009,
+   "name_ja": "温泉神社 風除祭（湯江）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風除祭（湯江）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:25:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030013,
+   "place": 422030010,
+   "name_ja": "温泉神社 風除祭（大三東）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風除祭（大三東）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:24:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-26",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030014,
+   "place": 422030011,
+   "name_ja": "八幡神社 風除祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風除祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:27:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030015,
+   "place": 422030012,
+   "name_ja": "三会温泉神社 風除祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "風除祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:9:27:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-27",
+     "end": "2027-09-30",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030016,
+   "place": 422030013,
+   "name_ja": "温泉熊野神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:13:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030017,
+   "place": 422030014,
+   "name_ja": "猛島神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:13:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030018,
+   "place": 422030015,
+   "name_ja": "霊丘神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:13:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030019,
+   "place": 422030016,
+   "name_ja": "八幡神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:13:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-13",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030020,
+   "place": 422030017,
+   "name_ja": "天満神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:27",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-27",
+     "end": "2027-10-27",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030021,
+   "place": 422030018,
+   "name_ja": "安中八幡神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:27",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-27",
+     "end": "2027-10-27",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimabara-city",
+     "url": "https://www.city.shimabara.lg.jp/kanko/page3032.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030022,
+   "place": 422030020,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-29",
+     "end": "2027-10-29",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030023,
+   "place": 422030021,
+   "name_ja": "安徳神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-18",
+     "end": "2027-03-18",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030024,
+   "place": 422030022,
+   "name_ja": "中木場町の天満神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030025,
+   "place": 422030023,
+   "name_ja": "中原神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-17",
+     "end": "2027-09-17",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030026,
+   "place": 422030024,
+   "name_ja": "高城神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030027,
+   "place": 422030025,
+   "name_ja": "彌都波能賣神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030028,
+   "place": 422030026,
+   "name_ja": "恵里神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-18",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030029,
+   "place": 422030027,
+   "name_ja": "中尾町の天満神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-24",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030030,
+   "place": 422030028,
+   "name_ja": "生穂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-14",
+     "end": "2027-10-14",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030031,
+   "place": 422030029,
+   "name_ja": "折橋神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030032,
+   "place": 422030030,
+   "name_ja": "海神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-20",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030033,
+   "place": 422030031,
+   "name_ja": "稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 422030034,
+   "place": 422030032,
+   "name_ja": "温泉神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-19",
+     "end": "2027-11-19",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-shimabara.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

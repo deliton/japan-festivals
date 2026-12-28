@@ -96,11 +96,11 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
+   "lat": 35.039069,
+   "lon": 135.773012,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q701620"
   },
   {
    "id": 261030007,
@@ -198,10 +198,10 @@
    "address_ja": null,
    "town_ja": null,
    "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
+   "lat": 35.01973,
+   "lon": 135.81161,
+   "precision": "nearby",
+   "position_source": "wikidata",
    "wikidata": null
   },
   {

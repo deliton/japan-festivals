@@ -174,6 +174,7 @@ public struct FilterState: Codable, Hashable, Sendable {
             active.remove(chip.id)
         } else {
             active.insert(chip.id)
+            if chip.filter.rank != nil { rank = nil }
         }
     }
 

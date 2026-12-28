@@ -1,0 +1,760 @@
+{
+ "places": [
+  {
+   "id": 223060002,
+   "registry": null,
+   "name_ja": "佐波神社",
+   "name_reading": null,
+   "name_en": "Sawa Shrine",
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "仁科",
+   "town_en": "Nishina",
+   "lat": 34.777309,
+   "lon": 138.770591,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q123179471"
+  },
+  {
+   "id": 223060003,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "中",
+   "town_en": "Naka",
+   "lat": 34.773788,
+   "lon": 138.790461,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135193006"
+  },
+  {
+   "id": 223060004,
+   "registry": null,
+   "name_ja": "堂ヶ島海岸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "仁科",
+   "town_en": "Nishina",
+   "lat": 34.782994,
+   "lon": 138.767402,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 223060005,
+   "registry": null,
+   "name_ja": "田子港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "田子",
+   "town_en": "Tago",
+   "lat": 34.806992,
+   "lon": 138.776939,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060006,
+   "registry": null,
+   "name_ja": "出崎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "宇久須",
+   "town_en": "Ugusu",
+   "lat": 34.849641,
+   "lon": 138.805862,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060007,
+   "registry": null,
+   "name_ja": "宇久須神社",
+   "name_reading": "うぐすじんじゃ",
+   "name_en": "Ugusu Shrine",
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "宇久須",
+   "town_en": "Ugusu",
+   "lat": 34.847867,
+   "lon": 138.791438,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117091796"
+  },
+  {
+   "id": 223060008,
+   "registry": null,
+   "name_ja": "神田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "宇久須",
+   "town_en": "Ugusu",
+   "lat": 34.849641,
+   "lon": 138.805862,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060009,
+   "registry": null,
+   "name_ja": "別所神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "宇久須",
+   "town_en": "Ugusu",
+   "lat": 34.849641,
+   "lon": 138.805862,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060010,
+   "registry": null,
+   "name_ja": "多爾夜神社",
+   "name_reading": "たにやじんじゃ",
+   "name_en": "Taniya Shrine",
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "安良里",
+   "town_en": "Arari",
+   "lat": 34.826193,
+   "lon": 138.773085,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q117097275"
+  },
+  {
+   "id": 223060011,
+   "registry": null,
+   "name_ja": "大田子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "田子",
+   "town_en": "Tago",
+   "lat": 34.806992,
+   "lon": 138.776939,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060012,
+   "registry": null,
+   "name_ja": "天神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "仁科",
+   "town_en": "Nishina",
+   "lat": 34.781195,
+   "lon": 138.774344,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060013,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "宇久須",
+   "town_en": "Ugusu",
+   "lat": 34.849641,
+   "lon": 138.805862,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 223060014,
+   "registry": null,
+   "name_ja": "牛越神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22306",
+   "address_ja": null,
+   "town_ja": "宇久須",
+   "town_en": "Ugusu",
+   "lat": 34.849641,
+   "lon": 138.805862,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 223060001,
+   "place": 223060014,
+   "name_ja": "宇久須の人形三番叟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:2:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004974/1021025.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060002,
+   "place": 223060002,
+   "name_ja": "仁科の人形三番叟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:2:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004974/1021026.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060003,
+   "place": 223060003,
+   "name_ja": "海名野の人形三番叟",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:2:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004974/1021027.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060004,
+   "place": 223060004,
+   "name_ja": "堂ヶ島火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/shizuoka-hanabi-fireworks-2026/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060005,
+   "place": 223060005,
+   "name_ja": "田子港まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/obon-hanabi-shizuoka-2026/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060006,
+   "place": 223060006,
+   "name_ja": "出崎神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060007,
+   "place": 223060007,
+   "name_ja": "宇久須神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060008,
+   "place": 223060008,
+   "name_ja": "神田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060009,
+   "place": 223060009,
+   "name_ja": "別所神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060010,
+   "place": 223060010,
+   "name_ja": "多爾夜神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060011,
+   "place": 223060011,
+   "name_ja": "大田子神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:8:14:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060012,
+   "place": 223060012,
+   "name_ja": "天神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:11:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 223060013,
+   "place": 223060013,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-izu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

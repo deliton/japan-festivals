@@ -1,0 +1,841 @@
+{
+ "places": [
+  {
+   "id": 222090001,
+   "registry": null,
+   "name_ja": "大井神社",
+   "name_reading": "おおいじんじゃ",
+   "name_en": "Oi Shrine (Shimada)",
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "大井町",
+   "town_en": "Oicho",
+   "lat": 34.833661,
+   "lon": 138.171778,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11432216"
+  },
+  {
+   "id": 222090003,
+   "registry": null,
+   "name_ja": "天王神社",
+   "name_reading": null,
+   "name_en": "Tenno Shrine",
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "阪本",
+   "town_en": "Sakamoto",
+   "lat": 34.808475,
+   "lon": 138.214294,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134956760"
+  },
+  {
+   "id": 222090004,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "横岡",
+   "town_en": "Yokoka",
+   "lat": 34.858797,
+   "lon": 138.107762,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 222090005,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": "ひよしじんじゃ",
+   "name_en": "Hiyoshi Shrine",
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "東光寺",
+   "town_en": "Tokoji",
+   "lat": 34.862685,
+   "lon": 138.195178,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q107237597"
+  },
+  {
+   "id": 222090007,
+   "registry": null,
+   "name_ja": "野守の池",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "川根町家山",
+   "town_en": "Kawanecho Ieyama",
+   "lat": 34.955971,
+   "lon": 138.040104,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 222090008,
+   "registry": null,
+   "name_ja": "八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "東町",
+   "town_en": "Higashicho",
+   "lat": 34.834744,
+   "lon": 138.223622,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 222090009,
+   "registry": null,
+   "name_ja": "春日神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "落合",
+   "town_en": "Ochiai",
+   "lat": 34.85778,
+   "lon": 138.17842,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 222090010,
+   "registry": null,
+   "name_ja": "敬満神社",
+   "name_reading": "きょうまんじんじゃ",
+   "name_en": "Keiman Shrine",
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "阪本",
+   "town_en": "Sakamoto",
+   "lat": 34.817457,
+   "lon": 138.203924,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11499585"
+  },
+  {
+   "id": 222090011,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": "やくもじんじゃ",
+   "name_en": "Yakumo Shrine",
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "金谷宮崎町",
+   "town_en": "Kanayamiyazakicho",
+   "lat": 34.827259,
+   "lon": 138.128815,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134957085"
+  },
+  {
+   "id": 222090012,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": "くまのじんじゃ",
+   "name_en": "Kumano Shrine",
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "牛尾",
+   "town_en": "Ushio",
+   "lat": 34.85239,
+   "lon": 138.128525,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q134957420"
+  },
+  {
+   "id": 222090013,
+   "registry": null,
+   "name_ja": "家山八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "川根町家山",
+   "town_en": "Kawanecho Ieyama",
+   "lat": 34.955971,
+   "lon": 138.040104,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 222090014,
+   "registry": null,
+   "name_ja": "鵜田寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": "野田",
+   "town_en": "Noda",
+   "lat": 34.845389,
+   "lon": 138.181556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q132040933"
+  },
+  {
+   "id": 222090015,
+   "registry": null,
+   "name_ja": "大井川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22209",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 34.831583,
+   "lon": 138.155556,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 222090001,
+   "place": 222090001,
+   "name_ja": "島田大祭（帯まつり）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 3,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimada-city",
+     "url": "https://www.city.shimada.shizuoka.jp/fs/9/5/0/0/9/3/_/020_shimadataisai.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/shizuoka-aki-matsuri-2026/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004979/1021247.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "visit-shizuoka",
+     "url": "https://www.visit-shizuoka.com/_images/file/81.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%A4%A7%E7%A5%AD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090002,
+   "place": 222090001,
+   "name_ja": "大井神社 御例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/shizuoka-aki-matsuri-2026/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090003,
+   "place": 222090014,
+   "name_ja": "島田髷まつり",
+   "name_reading": "しまだまげまつり",
+   "name_en": "Shimada Mage Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/hamamatsu-matsuri-2027-preview/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E9%AB%B7%E7%A5%AD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090004,
+   "place": 222090003,
+   "name_ja": "天王神社 秋祭り（おせん女踊り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り（おせん女踊り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/shizuoka-aki-matsuri-2026/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090005,
+   "place": 222090004,
+   "name_ja": "横岡八幡神社の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/shizuoka-aki-matsuri-2026/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090006,
+   "place": 222090005,
+   "name_ja": "東光寺の猿舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-14",
+     "end": "2027-04-14",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004979/1021246.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090007,
+   "place": 222090015,
+   "name_ja": "大井川大花火大会",
+   "name_reading": "おおいがわだいはなびたいかい",
+   "name_en": "Oi River Fireworks",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/shizuoka-hanabi-fireworks-2026/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E5%B7%9D%E5%A4%A7%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090008,
+   "place": 222090007,
+   "name_ja": "野守まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shizuoka-press",
+     "url": "https://shizuoka-press.com/obon-hanabi-shizuoka-2026/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090009,
+   "place": 222090008,
+   "name_ja": "八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-14",
+     "end": "2027-09-14",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090010,
+   "place": 222090009,
+   "name_ja": "春日神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090011,
+   "place": 222090010,
+   "name_ja": "敬満神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090012,
+   "place": 222090011,
+   "name_ja": "八雲神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:7:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090013,
+   "place": 222090012,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 222090014,
+   "place": 222090013,
+   "name_ja": "家山八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

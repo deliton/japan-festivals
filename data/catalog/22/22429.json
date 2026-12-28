@@ -1,0 +1,669 @@
+{
+ "places": [
+  {
+   "id": 224290001,
+   "registry": null,
+   "name_ja": "徳山浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "徳山",
+   "town_en": "Tokuyama",
+   "lat": 35.0747,
+   "lon": 138.111,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 224290003,
+   "registry": null,
+   "name_ja": "徳谷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "東藤川",
+   "town_en": "Higashifujikawa",
+   "lat": 35.104941,
+   "lon": 138.164129,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290005,
+   "registry": null,
+   "name_ja": "久野脇",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "久野脇",
+   "town_en": "Kunowaki",
+   "lat": 35.004793,
+   "lon": 138.059658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290007,
+   "registry": null,
+   "name_ja": "徳山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "徳山",
+   "town_en": "Tokuyama",
+   "lat": 35.068323,
+   "lon": 138.121271,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290009,
+   "registry": null,
+   "name_ja": "大井神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "元藤川",
+   "town_en": "Motofujikawa",
+   "lat": 35.111575,
+   "lon": 138.076535,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290010,
+   "registry": null,
+   "name_ja": "外森神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "千頭",
+   "town_en": "Senzu",
+   "lat": 35.226582,
+   "lon": 138.079524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290011,
+   "registry": null,
+   "name_ja": "寸又峡温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "千頭",
+   "town_en": "Senzu",
+   "lat": 35.226582,
+   "lon": 138.079524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290012,
+   "registry": null,
+   "name_ja": "千頭駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "千頭",
+   "town_en": "Senzu",
+   "lat": 35.226582,
+   "lon": 138.079524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290013,
+   "registry": null,
+   "name_ja": "平谷地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 224290014,
+   "registry": null,
+   "name_ja": "大井川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "下長尾",
+   "town_en": "Shimonagao",
+   "lat": 35.021792,
+   "lon": 138.052048,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 224290015,
+   "registry": null,
+   "name_ja": "若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "22429",
+   "address_ja": null,
+   "town_ja": "犬間",
+   "town_en": "Inuma",
+   "lat": 35.209226,
+   "lon": 138.177149,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 224290001,
+   "place": 224290011,
+   "name_ja": "春を呼ぶ天狗祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290002,
+   "place": 224290012,
+   "name_ja": "奥大井ふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290003,
+   "place": 224290001,
+   "name_ja": "徳山の盆踊",
+   "name_reading": "とくやまのぼんおどり",
+   "name_en": "Tokuyama Bon Dance",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041885/1004976/1021191.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B1%B1%E3%81%AE%E7%9B%86%E8%B8%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290004,
+   "place": 224290013,
+   "name_ja": "平谷の流したい",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290005,
+   "place": 224290003,
+   "name_ja": "徳谷神社の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290006,
+   "place": 224290014,
+   "name_ja": "百八たい",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290007,
+   "place": 224290005,
+   "name_ja": "久野脇の灯ろう流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "灯ろう流し",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290009,
+   "place": 224290007,
+   "name_ja": "徳山神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041885/1004976/1021194.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290010,
+   "place": 224290015,
+   "name_ja": "梅津神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SAT:1:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-16",
+     "end": "2027-01-16",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawanehon-town",
+     "url": "https://www.town.kawanehon.shizuoka.jp/kanko/2/644.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shizuoka-pref",
+     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041885/1004976/1021192.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290011,
+   "place": 224290009,
+   "name_ja": "大井神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 224290012,
+   "place": 224290010,
+   "name_ja": "外森神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/shizuoka-ooi.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -21,6 +21,10 @@ let server: ChildProcess;
 const get = (path: string, init?: RequestInit) => fetch(`${base}${path}`, { redirect: "manual", ...init });
 const json = async <Answer>(path: string) => (await (await get(path)).json()) as Answer;
 const html = async (path: string) => (await fetch(`${base}${path}`)).text();
+const sitemapJa = async () => {
+  const listed = (await html("/robots.txt")).matchAll(/^Sitemap: \S+(\/sitemap\/ja-\d+\.xml)$/gm);
+  return (await Promise.all(Array.from(listed, ([, path]) => html(path ?? "")))).join("");
+};
 const JA = "塩屋-盆踊り-神戸市垂水区";
 const EN = "塩屋-盆踊り-tarumi-kobe";
 let shioya: number;
@@ -248,14 +252,13 @@ it("answers what is on this weekend, for every reader, in the first answer of th
   expect(hyogo).not.toContain('name="robots"');
   expect(hyogo).toMatch(/<main[^]*\d{4}年\d+月\d+日\([^)]\)[^<]*、兵庫県の祭り・花火の掲載は/);
   expect(await html("/ja/areas/tokyo/this-weekend")).toContain('content="noindex, follow"');
-  expect(await html("/sitemap/ja.xml")).toContain("/ja/areas/hyogo/this-weekend<");
+  expect(await sitemapJa()).toContain("/ja/areas/hyogo/this-weekend<");
 });
 
 it("marks announced dates for search engines and lists the pages for them", async () => {
   const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
   expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
-  const sitemap = await html("/sitemap/ja.xml");
-  expect(sitemap).toContain(`/ja/events/${encodeURIComponent(JA)}<`);
+  expect(await sitemapJa()).toContain(`/ja/events/${encodeURIComponent(JA)}<`);
   expect(await html("/robots.txt")).toContain("Disallow: /api/");
   const guide = await get("/llms.txt");
   expect(guide.headers.get("content-type")).toBe("text/plain; charset=utf-8");

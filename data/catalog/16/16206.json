@@ -1,0 +1,566 @@
+{
+ "places": [
+  {
+   "id": 162060001,
+   "registry": null,
+   "name_ja": "中川原海岸（和田の浜）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.774444,
+   "lon": 137.344444,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 162060002,
+   "registry": null,
+   "name_ja": "ほたるいかミュージアム周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.774444,
+   "lon": 137.344444,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 162060003,
+   "registry": null,
+   "name_ja": "旧宮崎酒造周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 162060006,
+   "registry": null,
+   "name_ja": "赤浜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": "赤浜",
+   "town_en": "Akahama",
+   "lat": 36.733028,
+   "lon": 137.364658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 162060007,
+   "registry": null,
+   "name_ja": "栗山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": "栗山",
+   "town_en": "Kuriyama",
+   "lat": 36.764464,
+   "lon": 137.401331,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 162060008,
+   "registry": null,
+   "name_ja": "櫟原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": "神明町",
+   "town_en": "Shimmeicho",
+   "lat": 36.76801,
+   "lon": 137.340325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 162060009,
+   "registry": null,
+   "name_ja": "加積雪嶋神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": "加島町",
+   "town_en": "Kashimacho",
+   "lat": 36.758914,
+   "lon": 137.332452,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 162060010,
+   "registry": null,
+   "name_ja": "加積神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "16206",
+   "address_ja": null,
+   "town_ja": "上小泉",
+   "town_en": "Kamikoizumi",
+   "lat": 36.755767,
+   "lon": 137.351083,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 162060001,
+   "place": 162060001,
+   "name_ja": "滑川のネブタ流し",
+   "name_reading": "なめりかわのねぶたながし",
+   "name_en": "Namerikawa Nebuta Nagashi",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:7:31",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-07-31",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "namerikawa-city",
+     "url": "https://www.city.namerikawa.toyama.jp/soshiki/22/2/594.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "info-toyama",
+     "url": "https://www.info-toyama.com/stories/toyamafestival",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "toyama-prefecture",
+     "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/digital/02-gallery_013/02-gallery_013_2.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%BB%91%E5%B7%9D%E3%81%AE%E3%83%8D%E3%83%96%E3%82%BF%E6%B5%81%E3%81%97",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060002,
+   "place": 162060002,
+   "name_ja": "ふるさと龍宮まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "info-toyama",
+     "url": "https://www.info-toyama.com/events/50025",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060003,
+   "place": 162060003,
+   "name_ja": "なめりかわランタンまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "namerikawa-city",
+     "url": "https://www.city.namerikawa.toyama.jp/soshiki/13/3/5327.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060004,
+   "place": 162060002,
+   "name_ja": "春のホタルイカ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-25",
+     "end": "2026-04-25",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "namerikawa-city",
+     "url": "https://www.city.namerikawa.toyama.jp/soshiki/13/3/5327.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060005,
+   "place": 162060009,
+   "name_ja": "加積雪嶋神社 鯛行灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鯛行灯",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:5:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-21",
+     "end": "2027-05-21",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toyama-prefecture",
+     "url": "https://www.pref.toyama.jp/documents/14266/maturi.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/toyama-namerikawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060006,
+   "place": 162060008,
+   "name_ja": "櫟原神社の祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-17",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toyama-prefecture",
+     "url": "https://www.pref.toyama.jp/documents/14266/maturi.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/toyama-namerikawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060007,
+   "place": 162060006,
+   "name_ja": "赤浜の菖蒲打",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "菖蒲打",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toyama-prefecture",
+     "url": "https://www.pref.toyama.jp/documents/14266/maturi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060008,
+   "place": 162060007,
+   "name_ja": "栗山の七夕",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七夕",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "toyama-prefecture",
+     "url": "https://www.pref.toyama.jp/documents/14266/gyouji.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 162060009,
+   "place": 162060010,
+   "name_ja": "加積神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/toyama-namerikawa.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

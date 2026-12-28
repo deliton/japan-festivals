@@ -147,6 +147,12 @@
    "en": "Osaka's three great summer festivals",
    "page": "大阪三大夏祭り",
    "revision": "110077582"
+  },
+  "japan_kunchi": {
+   "ja": "日本三大くんち",
+   "en": "Japan's three great Kunchi",
+   "page": "日本三大一覧",
+   "revision": "112307978"
   }
  },
  "festivals": {
@@ -4309,6 +4315,190 @@
    "heritage": {
     "name": "八幡古表神社の傀儡子の舞と相撲",
     "since": 1983
+   }
+  },
+  "422010001": {
+   "heritage": {
+    "name": "長崎くんちの奉納踊",
+    "since": 1979
+   },
+   "lists": [
+    "japan_kunchi"
+   ],
+   "article": {
+    "title": "長崎くんち",
+    "languages": 8
+   },
+   "television": {
+    "shows": [
+     {
+      "network": {
+       "ja": "NHK総合",
+       "en": "NHK General TV"
+      },
+      "programme": "生中継 長崎くんち2026",
+      "year": 2026,
+      "source": "other",
+      "by": {
+       "ja": "NHK",
+       "en": "NHK"
+      },
+      "url": "https://www.web.nhk/tv/pl/series-tep-66V5M1VVK3/ep/ZM78E58XY9"
+     },
+     {
+      "network": {
+       "ja": "NHK BS",
+       "en": "NHK BS"
+      },
+      "programme": "豪華絢爛！長崎くんち2026",
+      "year": 2026,
+      "source": "other",
+      "by": {
+       "ja": "NHK",
+       "en": "NHK"
+      },
+      "url": "https://www.web.nhk/tv/pl/series-tep-1FW36ZRVJX"
+     }
+    ]
+   },
+   "unmissable": true
+  },
+  "422010005": {
+   "article": {
+    "title": "長崎ランタンフェスティバル"
+   },
+   "visitors": {
+    "people": 800000,
+    "year": 2026,
+    "days": 18,
+    "source": "other",
+    "by": {
+     "ja": "長崎文化放送",
+     "en": "Nagasaki Culture Telecasting"
+    },
+    "url": "https://www.ncctv.co.jp/news/article/16411830"
+   }
+  },
+  "422010006": {
+   "article": {
+    "title": "精霊流し"
+   }
+  },
+  "422010010": {
+   "article": {
+    "title": "長崎帆船まつり"
+   },
+   "visitors": {
+    "people": 126457,
+    "year": 2023,
+    "source": "nagasaki-city",
+    "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/63554.pdf"
+   }
+  },
+  "422010012": {
+   "article": {
+    "title": "竹ン芸"
+   }
+  },
+  "422020001": {
+   "article": {
+    "title": "佐世保くんち"
+   }
+  },
+  "422020002": {
+   "article": {
+    "title": "YOSAKOIさせぼ祭り"
+   },
+   "visitors": {
+    "people": 220000,
+    "year": 2025,
+    "days": 3,
+    "source": "sasebo-city",
+    "url": "https://www.city.sasebo.lg.jp/documents/43269/toukei07.pdf"
+   }
+  },
+  "422020003": {
+   "article": {
+    "title": "させぼシーサイドフェスティバル"
+   },
+   "visitors": {
+    "people": 89500,
+    "year": 2025,
+    "days": 2,
+    "source": "sasebo-city",
+    "url": "https://www.city.sasebo.lg.jp/documents/43269/toukei07.pdf"
+   }
+  },
+  "422020004": {
+   "article": {
+    "title": "きらきらフェスティバル"
+   },
+   "visitors": {
+    "people": 305285,
+    "year": 2025,
+    "days": 35,
+    "source": "sasebo-city",
+    "url": "https://www.city.sasebo.lg.jp/documents/43269/toukei07.pdf"
+   }
+  },
+  "422020005": {
+   "article": {
+    "title": "千灯籠まつり"
+   },
+   "visitors": {
+    "people": 45000,
+    "year": 2025,
+    "days": 2,
+    "source": "sasebo-city",
+    "url": "https://www.city.sasebo.lg.jp/documents/43269/toukei07.pdf"
+   }
+  },
+  "422030001": {
+   "article": {
+    "title": "島原水まつり"
+   }
+  },
+  "422050005": {
+   "heritage": {
+    "name": "大村の郡三踊（寿古踊・沖田踊・黒丸踊）",
+    "since": 2014,
+    "unesco": 2022
+   }
+  },
+  "422070003": {
+   "heritage": {
+    "name": "平戸のジャンガラ",
+    "since": 1997,
+    "unesco": 2022
+   }
+  },
+  "422100001": {
+   "article": {
+    "title": "郷ノ浦祇園山笠"
+   }
+  },
+  "422110001": {
+   "heritage": {
+    "name": "下崎山のヘトマト行事",
+    "since": 1987
+   }
+  },
+  "422110008": {
+   "article": {
+    "title": "オーモンデー"
+   }
+  },
+  "423230001": {
+   "visitors": {
+    "people": 260000,
+    "year": 2026,
+    "days": 7,
+    "source": "other",
+    "by": {
+     "ja": "テレビ長崎",
+     "en": "KTN TV Nagasaki"
+    },
+    "url": "https://www.ktn.co.jp/news/detail.php?id=20260511008"
    }
   }
  }

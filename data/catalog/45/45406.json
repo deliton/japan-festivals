@@ -1,0 +1,209 @@
+{
+ "places": [
+  {
+   "id": 454060001,
+   "registry": null,
+   "name_ja": "都農神社",
+   "name_reading": "つのじんじゃ",
+   "name_en": "Tsuno Shrine",
+   "kind": "shrine",
+   "municipality": "45406",
+   "address_ja": null,
+   "town_ja": "大字川北",
+   "town_en": null,
+   "lat": 32.277334,
+   "lon": 131.504216,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 454060002,
+   "registry": null,
+   "name_ja": "菅原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45406",
+   "address_ja": null,
+   "town_ja": "大字川北",
+   "town_en": null,
+   "lat": 32.277334,
+   "lon": 131.504216,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 454060001,
+   "place": 454060001,
+   "name_ja": "都農神社 夏祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:8:1:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-02",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/event/2590",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E8%BE%B2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454060002,
+   "place": 454060001,
+   "name_ja": "都農神社 冬祭 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "冬祭 例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E8%BE%B2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454060003,
+   "place": 454060001,
+   "name_ja": "結びのまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/event/2398",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454060004,
+   "place": 454060002,
+   "name_ja": "寺迫奴踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-miyazaki.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

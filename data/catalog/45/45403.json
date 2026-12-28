@@ -1,0 +1,384 @@
+{
+ "places": [
+  {
+   "id": 454030001,
+   "registry": null,
+   "name_ja": "児原稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45403",
+   "address_ja": null,
+   "town_ja": "大字越野尾",
+   "town_en": null,
+   "lat": 32.193809,
+   "lon": 131.244948,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 454030002,
+   "registry": null,
+   "name_ja": "村所公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45403",
+   "address_ja": null,
+   "town_ja": "大字村所",
+   "town_en": null,
+   "lat": 32.192345,
+   "lon": 131.131805,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 454030003,
+   "registry": null,
+   "name_ja": "竹原協業センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45403",
+   "address_ja": null,
+   "town_ja": "大字竹原",
+   "town_en": null,
+   "lat": 32.262296,
+   "lon": 131.1623,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 454030004,
+   "registry": null,
+   "name_ja": "米良神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45403",
+   "address_ja": null,
+   "town_ja": "大字小川",
+   "town_en": null,
+   "lat": 32.261579,
+   "lon": 131.199239,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 454030005,
+   "registry": null,
+   "name_ja": "狭上稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45403",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 454030006,
+   "registry": null,
+   "name_ja": "一ツ瀬川河原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "45403",
+   "address_ja": null,
+   "town_ja": "大字村所",
+   "town_en": null,
+   "lat": 32.192345,
+   "lon": 131.131805,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 454030001,
+   "place": 454030001,
+   "name_ja": "越野尾神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/shinwanofurusato/kagura/mera/index",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "pmiyazaki",
+     "url": "https://www.pmiyazaki.com/db/kagura.htm",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyazaki-pref",
+     "url": "https://www.pref.miyazaki.lg.jp/documents/78000/78000_20230601084055-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454030002,
+   "place": 454030002,
+   "name_ja": "村所神楽（村所八幡神社大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SATSUN:12:3",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-18",
+     "end": "2027-12-19",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/shinwanofurusato/kagura/mera/index",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "pmiyazaki",
+     "url": "https://www.pmiyazaki.com/db/kagura.htm",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyazaki-pref",
+     "url": "https://www.pref.miyazaki.lg.jp/documents/78000/78000_20230601084055-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454030003,
+   "place": 454030003,
+   "name_ja": "村所神楽（竹原天満神社大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SATSUN:12:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-04",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "pmiyazaki",
+     "url": "https://www.pmiyazaki.com/db/kagura.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454030004,
+   "place": 454030004,
+   "name_ja": "小川神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "kagura",
+   "rule": "SAT:12:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-11",
+     "end": "2027-12-11",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/shinwanofurusato/kagura/mera/index",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "pmiyazaki",
+     "url": "https://www.pmiyazaki.com/db/kagura.htm",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyazaki-pref",
+     "url": "https://www.pref.miyazaki.lg.jp/documents/78000/78000_20230601084055-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454030005,
+   "place": 454030005,
+   "name_ja": "狭上神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "SATSUN:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-04",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/shinwanofurusato/kagura/mera/index",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 454030006,
+   "place": 454030006,
+   "name_ja": "やまびこ花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyazaki-kanko",
+     "url": "https://www.kanko-miyazaki.jp/feature/hanabi",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

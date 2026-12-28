@@ -19,7 +19,7 @@ public struct MapGroup: Identifiable, Hashable, Sendable {
         return events.allSatisfy { $0.place.coordinate == first }
     }
 
-    public var isPlatinum: Bool { events.first?.isPlatinum ?? false }
+    public var rank: Rank? { isSameSpot ? events.compactMap(\.rank).max() : events.sharedRank }
 }
 
 public struct MapGrouping: Sendable {
@@ -28,7 +28,7 @@ public struct MapGrouping: Sendable {
 
     public let id: Int
     private let ordinary: [Point]
-    private let platinum: [Point]
+    private let golden: [Point]
 
     public init(events: [EventSummary]) {
         var hasher = Hasher()
@@ -39,16 +39,16 @@ public struct MapGrouping: Sendable {
         }
         id = hasher.finalize()
         let points = events.filter { $0.state != .cancelled }.compactMap(Point.init)
-        ordinary = points.filter { !$0.event.isPlatinum }
-        platinum = points.filter { $0.event.isPlatinum }
+        ordinary = points.filter { $0.event.rank != .gold }
+        golden = points.filter { $0.event.rank == .gold }
     }
 
-    public var isEmpty: Bool { ordinary.isEmpty && platinum.isEmpty }
+    public var isEmpty: Bool { ordinary.isEmpty && golden.isEmpty }
 
     public func groups(zoom: Double) -> [MapGroup] {
         let level = zoom.rounded(.down)
-        guard level < Self.streetZoom else { return sameSpots(ordinary) + sameSpots(platinum) }
-        return merged(ordinary, level: level) + merged(platinum, level: level)
+        guard level < Self.streetZoom else { return sameSpots(ordinary) + sameSpots(golden) }
+        return merged(ordinary, level: level) + merged(golden, level: level)
     }
 
     private struct Point: Sendable {

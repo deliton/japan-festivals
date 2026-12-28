@@ -61,11 +61,10 @@ struct EventFacts: View {
     }
 
     private var scale: String {
-        if event.isPlatinum { return language("全国で知られる行事", "Known all over Japan") }
         switch event.scale {
-        case .national: return language("全国規模の行事", "National event")
-        case .regional: return language("地域の行事", "Regional event")
-        case .neighbourhood: return language("地域の小さな祭り", "Neighbourhood festival")
+        case .national: language("全国規模の行事", "National event")
+        case .regional: language("地域の行事", "Regional event")
+        case .neighbourhood: language("地域の小さな祭り", "Neighbourhood festival")
         }
     }
 }

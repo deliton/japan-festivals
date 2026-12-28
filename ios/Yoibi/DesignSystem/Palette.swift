@@ -32,8 +32,6 @@ enum Palette {
     static let warningLine = UIColor.pair(0x8A5A00, 0xFFD27A)
     static let warningFill = UIColor.pair(0xFFE8B3, 0x3B2C08)
     static let hairline = UIColor.pair(0xD3DAE6, 0x2B3552)
-    static let platinum = UIColor(hex: 0xE6EBF1)
-    static let platinumEdge = UIColor(hex: 0x7C8A9C)
     static let night = UIColor(hex: 0x141B2E)
     static let nightPanel = UIColor.pair(0x141B2E, 0x161D30)
     static let nightRaised = UIColor(hex: 0x232D47)
@@ -46,6 +44,7 @@ enum Palette {
     static let lanternLit = UIColor(hex: 0xFF8A63)
     static let nightConfirmed = UIColor(hex: 0x62D6B6)
     static let nightFireworks = UIColor(hex: 0x9DB1FF)
+    static let goldShade = UIColor(hex: 0xC8922A)
     static let badge = UIColor(hex: 0xB4320F)
 }
 
@@ -66,8 +65,6 @@ extension Color {
     static let warningLine = Color(uiColor: Palette.warningLine)
     static let warningFill = Color(uiColor: Palette.warningFill)
     static let hairline = Color(uiColor: Palette.hairline)
-    static let platinum = Color(uiColor: Palette.platinum)
-    static let platinumEdge = Color(uiColor: Palette.platinumEdge)
     static let night = Color(uiColor: Palette.night)
     static let nightPanel = Color(uiColor: Palette.nightPanel)
     static let nightRaised = Color(uiColor: Palette.nightRaised)
@@ -80,4 +77,5 @@ extension Color {
     static let lanternLit = Color(uiColor: Palette.lanternLit)
     static let nightConfirmed = Color(uiColor: Palette.nightConfirmed)
     static let nightFireworks = Color(uiColor: Palette.nightFireworks)
+    static let goldShade = Color(uiColor: Palette.goldShade)
 }

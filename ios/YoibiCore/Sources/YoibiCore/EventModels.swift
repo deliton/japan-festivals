@@ -110,6 +110,8 @@ public struct CardPhoto: Hashable, Sendable {
 }
 
 public struct EventSummary: Identifiable, Hashable, Sendable {
+    private static let halfAMonth = 15
+
     public let id: Int
     public let eventID: Int
     public let nameJa: String
@@ -121,7 +123,7 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
     public let hasFireworks: Bool
     public let scale: EventScale
     public let motif: Motif
-    public let isPlatinum: Bool
+    public let rank: Rank?
     public let place: EventPlace
     public let year: Int
     public let start: Day?
@@ -154,6 +156,11 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
         if let end { return end < today }
         guard let yearMonth else { return year < today.year }
         return yearMonth < today.yearMonth
+    }
+
+    public var rankOfItsDays: Rank? {
+        guard let start, let end, end - start < Self.halfAMonth else { return nil }
+        return rank
     }
 
     public func overlaps(_ range: ClosedRange<Day>) -> Bool {

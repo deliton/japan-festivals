@@ -13,14 +13,14 @@ public struct DayCell: Hashable, Sendable, Identifiable {
     public let isAllUncertain: Bool
     public let hasConfirmed: Bool
     public let hasFireworks: Bool
-    public let platinum: Int
+    public let rank: Rank?
     public let isHoliday: Bool
 
     public var id: Day { day }
 
     public static func empty(_ day: Day) -> DayCell {
         DayCell(
-            day: day, count: 0, isAllUncertain: false, hasConfirmed: false, hasFireworks: false, platinum: 0,
+            day: day, count: 0, isAllUncertain: false, hasConfirmed: false, hasFireworks: false, rank: nil,
             isHoliday: false
         )
     }
@@ -67,7 +67,7 @@ public struct CalendarPlanner: Sendable {
         everywhere.places = nil
         self.events = events
         scoped = events.filter { near.accepts($0, places: places, today: today) }
-        national = events.filter { $0.isPlatinum && everywhere.accepts($0, places: places, today: today) }
+        national = events.filter { $0.rank == .gold && everywhere.accepts($0, places: places, today: today) }
     }
 
     public var years: ClosedRange<Int> {
@@ -78,17 +78,17 @@ public struct CalendarPlanner: Sendable {
     public func plan(for month: YearMonth) -> MonthPlan {
         let range = month.first...month.last
         let inMonth = scoped.filter { $0.start != nil && $0.overlaps(range) }
-        let platinum = national.filter { $0.start != nil && $0.overlaps(range) }
+        let golden = national.filter { $0.start != nil && $0.overlaps(range) }
         let holidays = Holidays.days(in: month.year)
         let ranking = Ranking(today: today, places: places)
         let known = scoped.filter { $0.state != .cancelled && $0.overlaps(range) }
         return MonthPlan(
             month: month,
-            cells: month.days.map { cell($0, inMonth, platinum, holidays) },
+            cells: month.days.map { cell($0, inMonth, golden, holidays) },
             undated: scoped.filter { $0.start == nil && $0.yearMonth == month && $0.state != .cancelled }
                 .map { ranking.rank($0) }.sorted { ($1.score, $0.id) < ($0.score, $1.id) },
             yearCounts: (1...12).map { count(in: YearMonth(year: month.year, month: $0)) },
-            motif: motif(inMonth + platinum),
+            motif: motif(inMonth + golden),
             hasAnyKnownEvent: events.contains { $0.state != .cancelled && $0.overlaps(range) },
             onlyEvent: known.count == 1 ? known.first : nil
         )
@@ -122,15 +122,16 @@ public struct CalendarPlanner: Sendable {
     }
 
     private func cell(
-        _ day: Day, _ events: [EventSummary], _ platinum: [EventSummary], _ holidays: Set<Day>
+        _ day: Day, _ events: [EventSummary], _ golden: [EventSummary], _ holidays: Set<Day>
     ) -> DayCell {
         let found = events.filter { $0.covers(day) && $0.state != .cancelled }
+        let famous = golden.filter { $0.covers(day) && $0.state != .cancelled }
         return DayCell(
             day: day, count: found.count,
             isAllUncertain: !found.isEmpty && found.allSatisfy { $0.state == .uncertain },
             hasConfirmed: found.contains { $0.state == .confirmed },
             hasFireworks: found.contains { $0.hasFireworks || $0.type == .fireworks },
-            platinum: platinum.filter { $0.covers(day) && $0.state != .cancelled }.count,
+            rank: (found + famous).compactMap(\.rankOfItsDays).max(),
             isHoliday: holidays.contains(day)
         )
     }
@@ -138,7 +139,7 @@ public struct CalendarPlanner: Sendable {
     private func motif(_ events: [EventSummary]) -> Motif? {
         var counts: [Motif: Int] = [:]
         for event in events where event.motif != .general {
-            counts[event.motif, default: 0] += event.isPlatinum ? 10 : 1
+            counts[event.motif, default: 0] += event.rank == .gold ? 10 : 1
         }
         return counts.max { ($0.value, $1.key.rawValue) < ($1.value, $0.key.rawValue) }?.key
     }

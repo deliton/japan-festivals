@@ -5,7 +5,7 @@ struct EventTitle: View {
     @Environment(\.language) private var language
     let event: EventSummary
     let today: Day
-    let explainPlatinum: () -> Void
+    let explainRank: () -> Void
 
     private var text: EventText { EventText(language: language, today: today) }
 
@@ -16,11 +16,11 @@ struct EventTitle: View {
                 Text(event.type.name(language)).font(.subheadline.weight(.bold))
             }
             .foregroundStyle(event.type.color)
-            .frame(minHeight: event.isPlatinum ? 44 : 24)
-            if event.isPlatinum {
-                Button(action: explainPlatinum) { PlatinumPill().frame(minHeight: 44) }
+            .frame(minHeight: event.rank == nil ? 24 : 44)
+            if let rank = event.rank {
+                Button(action: explainRank) { RankPill(rank: rank).frame(minHeight: 44) }
                     .buttonStyle(PressableStyle())
-                    .accessibilityHint(language("プラチナとは", "What Platinum means"))
+                    .accessibilityHint(language("ランクとは", "What the ranks mean"))
             }
         }
         VStack(alignment: .leading, spacing: 2) {

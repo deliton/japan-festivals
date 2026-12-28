@@ -80,7 +80,7 @@ public struct EventFeed: Sendable {
 
     private static func fold(_ events: [RankedEvent], today: Day) -> [FeedItem] {
         func foldDay(_ ranked: RankedEvent) -> Day? {
-            guard !ranked.event.isPlatinum, ranked.event.scale == .neighbourhood, let start = ranked.event.start else {
+            guard ranked.event.rank == nil, ranked.event.scale == .neighbourhood, let start = ranked.event.start else {
                 return nil
             }
             return max(start, today)

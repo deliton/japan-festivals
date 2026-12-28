@@ -6,8 +6,10 @@ struct FilterSummary {
 
     func text(_ filter: EventFilter) -> String {
         let shown = filter.resolved(for: places)
-        let text = [period(shown), types(shown), place(shown), scale(shown), certainty(shown)].compactMap { $0 }
-            .joined(separator: language("・", ", "))
+        let parts = [
+            period(shown), types(shown), place(shown), shown.rank?.filterTitle(language), certainty(shown),
+        ]
+        let text = parts.compactMap { $0 }.joined(separator: language("・", ", "))
         return text.prefix(1).uppercased() + text.dropFirst()
     }
 
@@ -31,17 +33,6 @@ struct FilterSummary {
             "\(places.count)か所から\(filter.radius)km",
             "within \(filter.radius) km of \(places.count == 1 ? "1 place" : "\(places.count) places")"
         )
-    }
-
-    private func scale(_ filter: EventFilter) -> String? {
-        guard filter.scales.count < ScaleTier.allCases.count else { return nil }
-        let names = ScaleTier.allCases.filter { filter.scales.contains($0) }.map(name)
-            .joined(separator: language("と", " and "))
-        return language("\(names)のみ", "\(names) events only")
-    }
-
-    private func name(_ tier: ScaleTier) -> String {
-        tier == .platinum ? tier.title(language) : lowered(tier.title(language))
     }
 
     private func certainty(_ filter: EventFilter) -> String? {

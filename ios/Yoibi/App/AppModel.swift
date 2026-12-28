@@ -58,11 +58,16 @@ final class AppModel {
         needsOnboarding = options.onboarding != nil || !(options.skipsOnboarding || preferences.isOnboarded)
         isLocationDenied = options.isLocationDenied
         for chip in chips where chip.preset.map(options.chips.contains) ?? false { filter.toggle(chip) }
+        if let rank = options.rank { filter.choose(rank, chips: chips) }
     }
 
     var language: Language { languageChoice.resolved(preferred: Locale.preferredLanguages) }
     var events: [EventSummary] { snapshot?.events ?? [] }
     var activeFilter: EventFilter { filter.effective(chips).resolved(for: places) }
+    var rank: Rank? {
+        get { activeFilter.rank }
+        set { filter.choose(newValue, chips: chips) }
+    }
     var isFiltering: Bool { activeFilter != .plain }
     var isNight: Bool { nightPage != nil }
     var showsAdverts: Bool { !store.isAdFree && options.showsAdFrames }

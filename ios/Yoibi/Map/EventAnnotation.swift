@@ -49,28 +49,28 @@ struct AnnotationLook {
 
     private func dress(_ view: MKAnnotationView, _ annotation: EventAnnotation, isSelected: Bool) {
         let group = annotation.group
-        view.clusteringIdentifier = group.isPlatinum ? "platinum" : "event"
+        view.clusteringIdentifier = group.rank == .gold ? "gold" : "event"
         view.displayPriority = .required
         guard annotation.isSpot, let first = group.events.first else { return dressCluster(view, group.events) }
         var style = PinStyle(first, among: group.events)
         style.isSelected = isSelected
         view.image = images.pin(style)
         view.centerOffset = CGPoint(x: 0, y: -2)
-        view.zPriority = isSelected ? .max : group.isPlatinum ? .defaultSelected : .defaultUnselected
+        view.zPriority = isSelected ? .max : group.rank == .gold ? .defaultSelected : .defaultUnselected
         view.accessibilityLabel = group.events.count == 1 ? label(first) : label(group.events)
     }
 
     private func dressCluster(_ view: MKAnnotationView, _ events: [EventSummary]) {
         let fireworks = events.filter { $0.type == .fireworks }.count
-        let isPlatinum = events.first?.isPlatinum ?? false
+        let rank = events.sharedRank
         view.image = images.cluster(
             ClusterStyle(
-                matsuri: events.count - fireworks, fireworks: fireworks, isPlatinum: isPlatinum, language: language
+                matsuri: events.count - fireworks, fireworks: fireworks, rank: rank, language: language
             )
         )
-        view.centerOffset = isPlatinum ? CGPoint(x: 0, y: -2) : .zero
+        view.centerOffset = rank == nil ? .zero : CGPoint(x: 0, y: -2)
         view.displayPriority = .required
-        view.zPriority = isPlatinum ? .defaultSelected : .defaultUnselected
+        view.zPriority = rank == .gold ? .defaultSelected : .defaultUnselected
         view.accessibilityLabel = label(events)
     }
 
@@ -91,16 +91,17 @@ struct AnnotationLook {
     private func label(_ event: EventSummary) -> String {
         let text = EventText(language: language, today: today)
         let state = RuleText(language: language).label(event.state)
-        let platinum = event.isPlatinum ? language("プラチナ、", "Platinum, ") : ""
-        return language("\(text.name(event))、\(platinum)\(state)", "\(text.name(event)), \(platinum)\(state)")
+        let rank = event.rank.map { $0.title(language) + language("、", ", ") } ?? ""
+        return language("\(text.name(event))、\(rank)\(state)", "\(text.name(event)), \(rank)\(state)")
     }
 
     private func label(_ events: [EventSummary]) -> String {
         let fireworks = events.filter { $0.type == .fireworks }.count
         let matsuri = events.count - fireworks
+        let rank = events.sharedRank.map { $0.title(language) + language("。", ". ") } ?? ""
         return language(
-            "\(events.count)件のまとまり。祭り\(matsuri)件、花火\(fireworks)件。\(certainty(events))",
-            "Group of \(events.count). \(matsuri) matsuri, \(fireworks) fireworks. \(certainty(events))"
+            "\(events.count)件のまとまり。祭り\(matsuri)件、花火\(fireworks)件。\(rank)\(certainty(events))",
+            "Group of \(events.count). \(matsuri) matsuri, \(fireworks) fireworks. \(rank)\(certainty(events))"
         )
     }
 

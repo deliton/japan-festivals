@@ -24,11 +24,24 @@ struct MapGroupingTests {
         #expect(grouping.groups(zoom: 15).count == events.count)
     }
 
-    @Test func platinumStaysOutOfOrdinaryGroups() {
-        let famous = Fixture.event(900, at: Coordinate(latitude: 34.61, longitude: 135.01)) { $0.isPlatinum = true }
+    @Test func goldStaysOutOfOrdinaryGroups() {
+        let famous = Fixture.event(900, at: Coordinate(latitude: 34.61, longitude: 135.01)) { $0.rank = .gold }
         let groups = MapGrouping(events: grid(5, step: 0.01) + [famous]).groups(zoom: 5)
         #expect(groups.count == 2)
-        #expect(groups.contains { $0.isPlatinum && $0.events.count == 1 })
+        #expect(groups.contains { $0.rank == .gold && $0.events.count == 1 })
+    }
+
+    @Test func aGroupHasARankOnlyWhenAllItsEventsHaveOne() {
+        func groups(_ ranks: [Rank?]) -> [MapGroup] {
+            let events = ranks.enumerated().map { index, rank in
+                Fixture.event(index + 1, at: Coordinate(latitude: 34.6, longitude: 135 + Double(index) * 0.01)) {
+                    $0.rank = rank
+                }
+            }
+            return MapGrouping(events: events).groups(zoom: 5)
+        }
+        #expect(groups([.bronze, .silver]).map(\.rank) == [.silver])
+        #expect(groups([.silver, nil]).map(\.rank) == [nil])
     }
 
     @Test func eventsAtOneSpotShareAPin() {

@@ -23,10 +23,14 @@ struct RankingTests {
         #expect(abs(ranking.score(monthOnly) - 61.3) < 0.3)
     }
 
-    @Test func platinumCountsAsNearFromFarAway() {
+    @Test func aRankCountsAsNearFromFarther() {
         let coordinate = Coordinate(latitude: 36.14, longitude: 137.26)
-        let famous = Fixture.event(1, at: coordinate) { $0.isPlatinum = true }
-        #expect(ranking.score(famous) > ranking.score(Fixture.event(2, at: coordinate)) + 15)
+        let scores = [nil, .bronze, .silver, .gold].map { rank in
+            ranking.score(Fixture.event(1, at: coordinate) { $0.rank = rank })
+        }
+        #expect(scores == scores.sorted())
+        #expect(scores[1] > scores[0] + 13)
+        #expect(scores[3] > scores[0] + 34)
     }
 
     @Test func cancelledIsNeverRanked() {

@@ -60,7 +60,7 @@ jobs:
           - part: map
             names: ^(warm-up|map|calendar|legend)
           - part: other
-            names: ^(warm-up|basis|platinum|send|report|filter|save|settings|place|chips|remove|bought|about|credits|privacy)
+            names: ^(warm-up|basis|ranks|send|report|filter|save|settings|place|chips|remove|bought|about|credits|privacy)
     concurrency:
       group: ios-screens-${{ matrix.part }}-${{ github.event.pull_request.number || github.sha }}
       cancel-in-progress: true

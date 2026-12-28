@@ -148,6 +148,7 @@ extension Widening.Change {
         case .anyDate: language("期間の条件を外す", "Look at any date")
         case .distance(let radius): language("距離を\(radius)kmに広げる", "Look within \(radius) km")
         case .everywhere: language("全国に広げる", "Look in all Japan")
+        case .rank: language("ランクの条件を外す", "Show every rank")
         case .uncertain: language("日程未確認も表示する", "Include unconfirmed dates")
         case .everything: language("条件をすべて外す", "Clear every filter")
         }
@@ -159,6 +160,7 @@ extension Widening.Change {
         case .anyDate: language("別の日なら見つかります。", "There are events on other dates.")
         case .distance: language("もう少し遠くまで広げると見つかります。", "There are events a little further away.")
         case .everywhere: language("ほかの地域では見つかります。", "There are events in other areas.")
+        case .rank: language("ほかのランクなら見つかります。", "There are events of other ranks.")
         case .uncertain: language("日程が未確認の予定があります。", "There are events with unconfirmed dates.")
         case .everything: language("条件を外すと見つかります。", "There are events without these filters.")
         }

@@ -219,7 +219,7 @@ final class MapCoordinator: NSObject, MKMapViewDelegate {
     private static func mostImportant(_ groups: [MapGroup]) -> [MapGroup] {
         guard groups.count > limit else { return groups }
         let ranked = groups.sorted {
-            $0.isPlatinum != $1.isPlatinum ? $0.isPlatinum : $0.events.count > $1.events.count
+            $0.rank != $1.rank ? ($0.rank?.rawValue ?? 0) > ($1.rank?.rawValue ?? 0) : $0.events.count > $1.events.count
         }
         return Array(ranked.prefix(limit))
     }

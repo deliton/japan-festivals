@@ -1,11 +1,5 @@
 import Foundation
 
-public enum ScaleTier: String, Codable, Sendable, CaseIterable {
-    case neighbourhood
-    case regional
-    case platinum
-}
-
 public enum Period: Codable, Hashable, Sendable {
     case any
     case today
@@ -44,7 +38,7 @@ public struct EventFilter: Codable, Hashable, Sendable {
     public var period = Period.any
     public var places: Set<PlaceSlot>?
     public var radius = EventFilter.defaultRadius
-    public var scales = Set(ScaleTier.allCases)
+    public var rank: Rank?
     public var includesUncertain = true
 
     public var isDefault: Bool {
@@ -63,7 +57,7 @@ public struct EventFilter: Codable, Hashable, Sendable {
     public func merged(with other: EventFilter) -> EventFilter {
         var result = self
         result.types.formIntersection(other.types)
-        result.scales.formIntersection(other.scales)
+        result.rank = [rank, other.rank].compactMap { $0 }.max()
         result.includesUncertain = includesUncertain && other.includesUncertain
         if other.period != .any { result.period = other.period }
         if let chosen = other.places {
@@ -74,7 +68,7 @@ public struct EventFilter: Codable, Hashable, Sendable {
     }
 
     public func accepts(_ event: EventSummary, places saved: [SavedPlace], today: Day) -> Bool {
-        guard acceptsType(event), acceptsScale(event) else { return false }
+        guard acceptsType(event), acceptsRank(event) else { return false }
         if !includesUncertain, event.state == .uncertain || event.state == .monthOnly { return false }
         if period.isTooShort(for: event) { return false }
         if let days = period.days(from: today), !event.overlaps(days) { return false }
@@ -85,9 +79,9 @@ public struct EventFilter: Codable, Hashable, Sendable {
         types.contains(event.type) || (types.contains(.fireworks) && event.hasFireworks)
     }
 
-    private func acceptsScale(_ event: EventSummary) -> Bool {
-        if event.isPlatinum { return scales.contains(.platinum) }
-        return scales.contains(event.scale == .neighbourhood ? .neighbourhood : .regional)
+    private func acceptsRank(_ event: EventSummary) -> Bool {
+        guard let rank else { return true }
+        return event.rank.map { $0 >= rank } ?? false
     }
 
     private func acceptsDistance(_ event: EventSummary, _ saved: [SavedPlace]) -> Bool {
@@ -99,6 +93,23 @@ public struct EventFilter: Codable, Hashable, Sendable {
     }
 }
 
+extension EventFilter {
+    private enum SavedKeys: String, CodingKey {
+        case types, period, places, radius, rank, scales, includesUncertain
+    }
+
+    public init(from decoder: Decoder) throws {
+        let saved = try decoder.container(keyedBy: SavedKeys.self)
+        types = try saved.decode(Set<EventType>.self, forKey: .types)
+        period = try saved.decode(Period.self, forKey: .period)
+        places = try saved.decodeIfPresent(Set<PlaceSlot>.self, forKey: .places)
+        radius = try saved.decode(Int.self, forKey: .radius)
+        includesUncertain = try saved.decode(Bool.self, forKey: .includesUncertain)
+        let onlyPlatinum = try saved.decodeIfPresent([String].self, forKey: .scales) == ["platinum"]
+        rank = try saved.decodeIfPresent(Rank.self, forKey: .rank) ?? (onlyPlatinum ? .gold : nil)
+    }
+}
+
 public struct FilterChip: Codable, Identifiable, Hashable, Sendable {
     public static let limit = 8
 
@@ -106,7 +117,7 @@ public struct FilterChip: Codable, Identifiable, Hashable, Sendable {
         case weekend
         case nearby
         case fireworks
-        case platinum
+        case gold = "platinum"
     }
 
     public let id: UUID
@@ -126,7 +137,6 @@ public struct FilterChip: Codable, Identifiable, Hashable, Sendable {
             FilterChip(preset: .weekend, filter: EventFilter(period: .weekend)),
             FilterChip(preset: .nearby, filter: EventFilter(places: Set(PlaceSlot.allCases))),
             FilterChip(preset: .fireworks, filter: EventFilter(types: [.fireworks])),
-            FilterChip(preset: .platinum, filter: EventFilter(scales: [.platinum])),
         ]
     }
 
@@ -136,7 +146,7 @@ public struct FilterChip: Codable, Identifiable, Hashable, Sendable {
         case .weekend: return language("今週末", "This weekend")
         case .nearby: return language("近く", "Nearby")
         case .fireworks: return language("花火", "Fireworks")
-        case .platinum: return language("プラチナ", "Platinum")
+        case .gold: return Rank.gold.title(language)
         case nil: return language("保存した条件", "Saved filter")
         }
     }
@@ -145,6 +155,7 @@ public struct FilterChip: Codable, Identifiable, Hashable, Sendable {
 public struct FilterState: Codable, Hashable, Sendable {
     public private(set) var active: Set<UUID>
     public private(set) var manual: EventFilter?
+    private var rank: Rank?
 
     public init(active: Set<UUID> = [], manual: EventFilter? = nil) {
         self.active = active
@@ -152,7 +163,10 @@ public struct FilterState: Codable, Hashable, Sendable {
     }
 
     public func effective(_ chips: [FilterChip]) -> EventFilter {
-        chips.filter { active.contains($0.id) }.reduce(manual ?? EventFilter()) { $0.merged(with: $1.filter) }
+        var result = chips.filter { active.contains($0.id) }
+            .reduce(manual ?? EventFilter()) { $0.merged(with: $1.filter) }
+        result.rank = rank ?? result.rank
+        return result
     }
 
     public mutating func toggle(_ chip: FilterChip) {
@@ -163,14 +177,24 @@ public struct FilterState: Codable, Hashable, Sendable {
         }
     }
 
+    public mutating func choose(_ rank: Rank?, chips: [FilterChip]) {
+        self.rank = rank
+        var edited = effective(chips)
+        guard edited.rank != rank else { return }
+        edited.rank = rank
+        set(edited, chips: chips)
+    }
+
     public mutating func set(_ filter: EventFilter, chips: [FilterChip]) {
         if filter == effective(chips) { return }
         active = []
+        rank = nil
         manual = filter.isDefault ? nil : filter
     }
 
     public mutating func clear() {
         active = []
+        rank = nil
         manual = nil
     }
 }
@@ -181,6 +205,7 @@ public struct Widening: Hashable, Sendable {
         case anyDate
         case distance(Int)
         case everywhere
+        case rank
         case uncertain
         case everything
     }
@@ -209,6 +234,7 @@ public struct Widening: Hashable, Sendable {
             if filter.radius < 100 { add(.distance(100)) { $0.radius = 100 } }
             add(.everywhere) { $0.places = nil }
         }
+        if filter.rank != nil { add(.rank) { $0.rank = nil } }
         if !filter.includesUncertain { add(.uncertain) { $0.includesUncertain = true } }
         add(.everything) { $0 = EventFilter() }
         return options

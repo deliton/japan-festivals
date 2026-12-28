@@ -34,13 +34,27 @@ struct CalendarPlannerTests {
         #expect(!plan.cells[5].isAllUncertain)
     }
 
-    @Test func platinumCountsFromAllOfJapan() {
-        let far = Fixture.event(1, at: Coordinate(latitude: 43, longitude: 141)) { $0.isPlatinum = true }
+    @Test func goldCountsFromAllOfJapan() {
+        let far = Fixture.event(1, at: Coordinate(latitude: 43, longitude: 141)) { $0.rank = .gold }
         let cell = planner([far]).plan(for: october).cells[8]
         #expect(cell.level == 0)
-        #expect(cell.platinum == 1)
+        #expect(cell.rank == .gold)
         #expect(planner([far]).events(on: Day(year: 2027, month: 10, day: 9)).count == 1)
         #expect(planner([far], .all).plan(for: october).cells[8].count == 1)
+    }
+
+    @Test func theLanternShowsTheHighestRankOfTheDay() {
+        func day(_ id: Int, _ end: String, _ rank: Rank) -> EventSummary {
+            Fixture.event(id, start: "2027-10-01", at: Fixture.home.coordinate) {
+                $0.end = end
+                $0.rank = rank
+            }
+        }
+        let cells = planner([day(1, "2027-10-31", .gold), day(2, "2027-10-15", .silver), day(3, "2027-10-02", .bronze)])
+            .plan(for: october).cells
+        #expect(cells[0].rank == .silver)
+        #expect(cells[14].rank == .silver)
+        #expect(cells[15].rank == nil)
     }
 
     @Test func undatedEventsWaitUnderTheMonth() {
@@ -63,7 +77,7 @@ struct CalendarPlannerTests {
         func level(_ count: Int) -> Int {
             DayCell(
                 day: Fixture.today, count: count, isAllUncertain: false, hasConfirmed: false, hasFireworks: false,
-                platinum: 0, isHoliday: false
+                rank: nil, isHoliday: false
             ).level
         }
         #expect([0, 1, 2, 3, 9, 10, 29, 30, 300].map(level) == [0, 1, 1, 2, 2, 3, 3, 4, 4])

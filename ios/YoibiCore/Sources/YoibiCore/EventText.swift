@@ -144,7 +144,7 @@ extension EventText {
     public func reason(_ ranked: RankedEvent) -> String? {
         let event = ranked.event
         let distance = ranked.nearest.map { self.distance($0.kilometres, from: placeTitle($0.place)) }
-        if event.isPlatinum || event.scale == .national {
+        if event.rank == .gold || event.scale == .national {
             let fame = language("全国的に有名", "Famous nationwide")
             guard let distance else { return fame }
             return language("\(fame)・\(distance)", "\(fame), \(lowered(distance))")

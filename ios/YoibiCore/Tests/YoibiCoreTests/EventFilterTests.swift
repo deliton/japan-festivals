@@ -18,16 +18,20 @@ struct EventFilterTests {
         #expect(Period.any.days(from: Fixture.today) == nil)
     }
 
-    @Test func filtersByTypeScaleAndState() {
+    @Test func filtersByTypeRankAndState() {
         let festival = Fixture.event(1)
         let fireworks = Fixture.event(2, state: .uncertain) {
             $0.type = .fireworks
-            $0.scale = .regional
+            $0.rank = .silver
         }
         #expect(accepts(EventFilter(types: [.fireworks]), fireworks))
         #expect(!accepts(EventFilter(types: [.fireworks]), festival))
-        #expect(!accepts(EventFilter(scales: [.platinum]), festival))
-        #expect(accepts(EventFilter(scales: [.regional]), fireworks))
+        #expect(!accepts(EventFilter(rank: .bronze), festival))
+        #expect(accepts(EventFilter(rank: .bronze), fireworks))
+        #expect(accepts(EventFilter(rank: .silver), fireworks))
+        #expect(!accepts(EventFilter(rank: .gold), fireworks))
+        #expect(EventFilter(rank: .bronze).merged(with: EventFilter(rank: .gold)).rank == .gold)
+        #expect(EventFilter(rank: .bronze).merged(with: EventFilter()).rank == .bronze)
         #expect(!accepts(EventFilter(includesUncertain: false), fireworks))
     }
 
@@ -65,6 +69,20 @@ struct EventFilterTests {
         #expect(state.effective(chips) == EventFilter(period: .month))
         state.clear()
         #expect(state.effective(chips).isDefault)
+    }
+
+    @Test func aRankKeepsTheChipsAndAllTakesItAway() throws {
+        let chips = FilterChip.defaults() + [FilterChip(name: "Gold", filter: EventFilter(rank: .gold))]
+        var state = FilterState()
+        state.toggle(try #require(chips.first { $0.preset == .fireworks }))
+        state.choose(.silver, chips: chips)
+        #expect(state.active.count == 1)
+        #expect(state.effective(chips) == EventFilter(types: [.fireworks], rank: .silver))
+        state.choose(nil, chips: chips)
+        #expect(state.effective(chips) == EventFilter(types: [.fireworks]))
+        state.toggle(try #require(chips.last))
+        state.choose(nil, chips: chips)
+        #expect(state.effective(chips) == EventFilter(types: [.fireworks]))
     }
 
     @Test func savesAndReadsChips() throws {

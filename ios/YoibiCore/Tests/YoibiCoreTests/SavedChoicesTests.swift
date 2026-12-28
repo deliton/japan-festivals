@@ -39,7 +39,7 @@ struct SavedChoicesTests {
         #expect(
             chips.last?.filter
                 == EventFilter(
-                    types: [.fireworks], places: [.second, .third], radius: 10, scales: [.platinum],
+                    types: [.fireworks], places: [.second, .third], radius: 10, rank: .gold,
                     includesUncertain: false
                 )
         )

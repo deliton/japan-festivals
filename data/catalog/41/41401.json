@@ -1,0 +1,814 @@
+{
+ "places": [
+  {
+   "id": 414010001,
+   "registry": null,
+   "name_ja": "有田町の中心街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.183389,
+   "lon": 129.882094,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 414010002,
+   "registry": null,
+   "name_ja": "歴史と文化の森公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 414010003,
+   "registry": null,
+   "name_ja": "陶山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": "大樽二丁目",
+   "town_en": "Odaru 2",
+   "lat": 33.188861,
+   "lon": 129.899417,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q251156"
+  },
+  {
+   "id": 414010004,
+   "registry": null,
+   "name_ja": "龍泉寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": "大木宿",
+   "town_en": "Ogishuku",
+   "lat": 33.220158,
+   "lon": 129.853288,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414010005,
+   "registry": null,
+   "name_ja": "有田町下本地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": "下本",
+   "town_en": "Shimohon",
+   "lat": 33.190783,
+   "lon": 129.849074,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414010006,
+   "registry": null,
+   "name_ja": "山田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 414010007,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.185915,
+   "lon": 129.892295,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414010008,
+   "registry": null,
+   "name_ja": "大木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": "桑木原",
+   "town_en": "Kuwanokibaru",
+   "lat": 33.220067,
+   "lon": 129.833223,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414010009,
+   "registry": null,
+   "name_ja": "曲川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41401",
+   "address_ja": null,
+   "town_ja": "下山谷",
+   "town_en": "Shimoyamadani",
+   "lat": 33.230616,
+   "lon": 129.856251,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 414010001,
+   "place": 414010001,
+   "name_ja": "有田陶器市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:4:29:7",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-05-05",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/files/download/news_blocks/24a17d5c-e60d-4ef3-8749-411ac42e5621/value01/value02",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "saga-tv",
+     "url": "https://www.sagatv.co.jp/news/archives/2026050523183",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%94%B0%E9%99%B6%E5%99%A8%E5%B8%82",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010002,
+   "place": 414010002,
+   "name_ja": "有田夏祭り 納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/articles/detail/214d2c32-ad21-447c-873a-149323557caf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010003,
+   "place": 414010001,
+   "name_ja": "有田皿山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/news/pickup/6817.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010004,
+   "place": 414010003,
+   "name_ja": "陶山神社と山ん神さんの夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/news/pickup/6746.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010005,
+   "place": 414010004,
+   "name_ja": "十八夜",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:18",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-18",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/events/detail/43c5d05f-f561-43f8-9cdb-8b3748c8f1f9",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010006,
+   "place": 414010003,
+   "name_ja": "有田碗灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "F:12:31:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2027-01-01",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2028-01-01",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010007,
+   "place": 414010005,
+   "name_ja": "にげ餅",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:22",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-22",
+     "end": "2027-11-22",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010008,
+   "place": 414010001,
+   "name_ja": "有田雛のやきものまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-03-22",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/files/download/news_blocks/85d0babb-d9c3-4c07-ae0b-adcfbffd6351/value01/value02",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010009,
+   "place": 414010001,
+   "name_ja": "秋の有田陶磁器まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/files/download/news_blocks/f1f0c9ed-5b65-48db-a089-4335c85830db/value01/value02",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010010,
+   "place": 414010006,
+   "name_ja": "丹後シャクナゲ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "arita-kanko",
+     "url": "https://www.arita.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010011,
+   "place": 414010003,
+   "name_ja": "陶山神社 陶祖祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "陶祖祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-04",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-hokubu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010012,
+   "place": 414010003,
+   "name_ja": "陶山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-16",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-hokubu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010013,
+   "place": 414010007,
+   "name_ja": "八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-hokubu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010014,
+   "place": 414010008,
+   "name_ja": "大木神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-18",
+     "end": "2027-12-18",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-hokubu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414010015,
+   "place": 414010009,
+   "name_ja": "曲川神社の浮立",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "浮立",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-hokubu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

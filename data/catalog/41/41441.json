@@ -1,0 +1,369 @@
+{
+ "places": [
+  {
+   "id": 414410001,
+   "registry": null,
+   "name_ja": "竹崎観世音寺",
+   "name_reading": "たけざきかんぜおんじ",
+   "name_en": "Takezakikanzeon-ji Temple",
+   "kind": "temple",
+   "municipality": "41441",
+   "address_ja": null,
+   "town_ja": "大字大浦甲",
+   "town_en": null,
+   "lat": 32.957226,
+   "lon": 130.219998,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q124142868"
+  },
+  {
+   "id": 414410002,
+   "registry": null,
+   "name_ja": "太良嶽神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41441",
+   "address_ja": null,
+   "town_ja": "大字多良",
+   "town_en": null,
+   "lat": 33.007711,
+   "lon": 130.123232,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414410003,
+   "registry": null,
+   "name_ja": "太良町B&G海洋センター運動広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41441",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 414410004,
+   "registry": null,
+   "name_ja": "大魚神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41441",
+   "address_ja": null,
+   "town_ja": "大字多良",
+   "town_en": null,
+   "lat": 33.007711,
+   "lon": 130.123232,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414410005,
+   "registry": null,
+   "name_ja": "戸口神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41441",
+   "address_ja": null,
+   "town_ja": "大字伊福甲",
+   "town_en": null,
+   "lat": 33.035952,
+   "lon": 130.149167,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 414410006,
+   "registry": null,
+   "name_ja": "平浜神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41441",
+   "address_ja": null,
+   "town_ja": "大字大浦丙",
+   "town_en": null,
+   "lat": 32.96951,
+   "lon": 130.213838,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 414410001,
+   "place": 414410001,
+   "name_ja": "竹崎観世音寺修正会鬼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "修正会鬼祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:1:2:2",
+   "every_years": 1,
+   "basis": "two_sources",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/events/detail/200dd3aa-7c8d-454e-aa38-9bec9c31ff5e",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/files/download/news_blocks/be4e006a-91dc-4da1-9b1b-850d85511ef0/value01/value02",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "saga-prefecture",
+     "url": "https://www.pref.saga.lg.jp/kiji0031631/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414410002,
+   "place": 414410002,
+   "name_ja": "太良嶽神社秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/articles/detail/6c0daa2a-ef16-418a-9078-37b0d914751d",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-kitou.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414410003,
+   "place": 414410003,
+   "name_ja": "太良町納涼夏まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/articles/detail/214d2c32-ad21-447c-873a-149323557caf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414410004,
+   "place": 414410004,
+   "name_ja": "千乃燈篭祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-kitou.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414410005,
+   "place": 414410005,
+   "name_ja": "戸口神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-kitou.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 414410006,
+   "place": 414410006,
+   "name_ja": "平浜神社の野狐踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "野狐踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-01",
+     "end": "2027-04-01",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-kitou.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

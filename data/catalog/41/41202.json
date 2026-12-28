@@ -2165,15 +2165,15 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "general",
-   "rule": "F:10:1",
+   "rule": "S:10:1",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-10-01",
-     "end": "2027-10-01",
+     "start": "2027-10-03",
+     "end": "2027-10-03",
      "month": 10,
      "state": "uncertain",
      "alternative_start": null,

@@ -1,0 +1,3458 @@
+{
+ "places": [
+  {
+   "id": 72030001,
+   "registry": null,
+   "name_ja": "21世紀記念公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72030002,
+   "registry": null,
+   "name_ja": "ベリーズパーク郡山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72030003,
+   "registry": null,
+   "name_ja": "大安場史跡公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.355833,
+   "lon": 140.403611,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11434323"
+  },
+  {
+   "id": 72030004,
+   "registry": null,
+   "name_ja": "ビッグパレットふくしま",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.369167,
+   "lon": 140.373889,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11330766"
+  },
+  {
+   "id": 72030005,
+   "registry": null,
+   "name_ja": "磐梯熱海温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.481917,
+   "lon": 140.270194,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72030006,
+   "registry": null,
+   "name_ja": "如意宝寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "堂前町",
+   "town_en": "Domaemachi",
+   "lat": 37.394998,
+   "lon": 140.379647,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030007,
+   "registry": null,
+   "name_ja": "郡山駅前周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.397778,
+   "lon": 140.388333,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72030008,
+   "registry": null,
+   "name_ja": "湖南町舘浜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "湖南町舘",
+   "town_en": "Konammachi Tate",
+   "lat": 37.40542,
+   "lon": 140.14394,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030009,
+   "registry": null,
+   "name_ja": "郡山駅前大通りほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.397778,
+   "lon": 140.388333,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72030010,
+   "registry": null,
+   "name_ja": "富久山河川敷多目的広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72030011,
+   "registry": null,
+   "name_ja": "磐梯熱海温泉街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.481917,
+   "lon": 140.270194,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72030012,
+   "registry": null,
+   "name_ja": "郡山カルチャーパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.366694,
+   "lon": 140.328861,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11643134"
+  },
+  {
+   "id": 72030013,
+   "registry": null,
+   "name_ja": "采女神社ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "片平町",
+   "town_en": "Katahiramachi",
+   "lat": 37.423555,
+   "lon": 140.310206,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030014,
+   "registry": null,
+   "name_ja": "郡山駅西口駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.397778,
+   "lon": 140.388333,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72030015,
+   "registry": null,
+   "name_ja": "菅布禰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "中田町柳橋",
+   "town_en": "Nakatamachi Yanagihashi",
+   "lat": 37.364313,
+   "lon": 140.536467,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030016,
+   "registry": null,
+   "name_ja": "菅布禰神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "中田町高倉",
+   "town_en": "Nakatamachi Takakura",
+   "lat": 37.367391,
+   "lon": 140.439956,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030017,
+   "registry": null,
+   "name_ja": "三渡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "中田町木目沢",
+   "town_en": "Nakatamachi Konomezawa",
+   "lat": 37.376092,
+   "lon": 140.519499,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030018,
+   "registry": null,
+   "name_ja": "篠坂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72030019,
+   "registry": null,
+   "name_ja": "豊景神社",
+   "name_reading": "とよかげじんじゃ",
+   "name_en": "Toyokage Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "富久山町福原",
+   "town_en": "Fukuyamamachi Fukuhara",
+   "lat": 37.420944,
+   "lon": 140.389889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30937956"
+  },
+  {
+   "id": 72030020,
+   "registry": null,
+   "name_ja": "安積国造神社",
+   "name_reading": null,
+   "name_en": "Asakakunituko Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "清水台一丁目",
+   "town_en": "Shimizudai 1",
+   "lat": 37.398778,
+   "lon": 140.382,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11451158"
+  },
+  {
+   "id": 72030021,
+   "registry": null,
+   "name_ja": "富岡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "三穂田町富岡",
+   "town_en": "Mihotamachi Tomioka",
+   "lat": 37.35394,
+   "lon": 140.257724,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030022,
+   "registry": null,
+   "name_ja": "柳橋歌舞伎伝承館 黒石荘",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "中田町柳橋",
+   "town_en": "Nakatamachi Yanagihashi",
+   "lat": 37.364313,
+   "lon": 140.536467,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030023,
+   "registry": null,
+   "name_ja": "海老根手漉和紙工房周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "中田町海老根",
+   "town_en": "Nakatamachi Ebine",
+   "lat": 37.361103,
+   "lon": 140.470402,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030024,
+   "registry": null,
+   "name_ja": "開成山公園",
+   "name_reading": null,
+   "name_en": "Kaiseizan Park",
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "開成一丁目",
+   "town_en": "Kaisei 1",
+   "lat": 37.398056,
+   "lon": 140.358056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11655235"
+  },
+  {
+   "id": 72030025,
+   "registry": null,
+   "name_ja": "高屋敷稲荷神社",
+   "name_reading": null,
+   "name_en": "Takayashiki Inari Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.406978,
+   "lon": 140.448075,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11669277"
+  },
+  {
+   "id": 72030026,
+   "registry": null,
+   "name_ja": "阿弥陀寺",
+   "name_reading": null,
+   "name_en": "Amida-ji Temple",
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.411417,
+   "lon": 140.390556,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28691088"
+  },
+  {
+   "id": 72030027,
+   "registry": null,
+   "name_ja": "郡山スケート場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.483616,
+   "lon": 140.27022,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030028,
+   "registry": null,
+   "name_ja": "菅船神社",
+   "name_reading": "かんふねじんじゃ",
+   "name_en": "Kanfune Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "田村町糠塚",
+   "town_en": "Tamuramachi Nukazuka",
+   "lat": 37.297194,
+   "lon": 140.518569,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030029,
+   "registry": null,
+   "name_ja": "鬼渡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "片平町",
+   "town_en": "Katahiramachi",
+   "lat": 37.423555,
+   "lon": 140.310206,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030030,
+   "registry": null,
+   "name_ja": "太子堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "富田町",
+   "town_en": "Tomitamachi",
+   "lat": 37.414993,
+   "lon": 140.345014,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030031,
+   "registry": null,
+   "name_ja": "笹原川千本桜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "三穂田町下守屋",
+   "town_en": "Mihotamachi Shimomoriya",
+   "lat": 37.354567,
+   "lon": 140.225219,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030032,
+   "registry": null,
+   "name_ja": "高柴デコ屋敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "西田町高柴",
+   "town_en": "Nishitamachi Takashiba",
+   "lat": 37.459122,
+   "lon": 140.464105,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030033,
+   "registry": null,
+   "name_ja": "隠津島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "湖南町福良",
+   "town_en": "Konammachi Fukura",
+   "lat": 37.385002,
+   "lon": 140.092873,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72030034,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": "ひえじんじゃ",
+   "name_en": "Hie Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "西田町三町目",
+   "town_en": "Nishitamachi Sanchome",
+   "lat": 37.45125,
+   "lon": 140.448472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30924303"
+  },
+  {
+   "id": 72030035,
+   "registry": null,
+   "name_ja": "隠津島神社",
+   "name_reading": "おきつしまじんじゃ",
+   "name_en": "Okitsushima Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "喜久田町堀之内",
+   "town_en": "Kikutamachi Horinochi",
+   "lat": 37.456528,
+   "lon": 140.333056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30923269"
+  },
+  {
+   "id": 72030036,
+   "registry": null,
+   "name_ja": "開成山大神宮",
+   "name_reading": null,
+   "name_en": "Kaiseizan Daijingū",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "開成一丁目",
+   "town_en": "Kaisei 1",
+   "lat": 37.397639,
+   "lon": 140.353167,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11655234"
+  },
+  {
+   "id": 72030037,
+   "registry": null,
+   "name_ja": "王宮伊豆神社",
+   "name_reading": null,
+   "name_en": "Ou no Miyaizu Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.416111,
+   "lon": 140.297083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30925481"
+  },
+  {
+   "id": 72030038,
+   "registry": null,
+   "name_ja": "宇奈己呂和気神社",
+   "name_reading": "うなころわけじんじゃ",
+   "name_en": "Unakorowake Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.359855,
+   "lon": 140.288485,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q17217367"
+  },
+  {
+   "id": 72030039,
+   "registry": null,
+   "name_ja": "鹿島大神宮",
+   "name_reading": "かしまだいじんぐう",
+   "name_en": "Kashima Daijingu",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.472861,
+   "lon": 140.474389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28687197"
+  },
+  {
+   "id": 72030040,
+   "registry": null,
+   "name_ja": "大鏑神社",
+   "name_reading": "おおかぶらじんじゃ",
+   "name_en": "Ōkabura Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.47583,
+   "lon": 140.306444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q38276006"
+  },
+  {
+   "id": 72030041,
+   "registry": null,
+   "name_ja": "田村神社",
+   "name_reading": "たむらじんじゃ",
+   "name_en": "Tamura Shrine",
+   "kind": "shrine",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.338333,
+   "lon": 140.406111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11576977"
+  },
+  {
+   "id": 72030042,
+   "registry": null,
+   "name_ja": "龍光寺",
+   "name_reading": "りゅうこうじ",
+   "name_en": "Ryuko-ji Temple",
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.372361,
+   "lon": 140.431528,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28690618"
+  },
+  {
+   "id": 72030043,
+   "registry": null,
+   "name_ja": "東光寺",
+   "name_reading": "とうこうじ",
+   "name_en": "Toko-ji Temple",
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.395694,
+   "lon": 140.133056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q41692671"
+  },
+  {
+   "id": 72030044,
+   "registry": null,
+   "name_ja": "法現寺",
+   "name_reading": "ほうげんじ",
+   "name_en": "Hogen-ji Temple",
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.405556,
+   "lon": 140.376944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q28688728"
+  },
+  {
+   "id": 72030045,
+   "registry": null,
+   "name_ja": "如宝寺",
+   "name_reading": "にょほうじ",
+   "name_en": "Nyohō-ji Temple",
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": "堂前町",
+   "town_en": "Domaemachi",
+   "lat": 37.395889,
+   "lon": 140.379222,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11446698"
+  },
+  {
+   "id": 72030046,
+   "registry": null,
+   "name_ja": "道因寺",
+   "name_reading": "どういんじ",
+   "name_en": "Doin-ji Temple",
+   "kind": "temple",
+   "municipality": "07203",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.392639,
+   "lon": 140.350278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q44393687"
+  }
+ ],
+ "events": [
+  {
+   "id": 72030061,
+   "place": 72030001,
+   "name_ja": "郡山からっぽ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-18",
+     "end": "2026-04-18",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/119208.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030062,
+   "place": 72030002,
+   "name_ja": "ブルーベリーの花祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-04",
+     "end": "2026-05-04",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/119208.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030063,
+   "place": 72030003,
+   "name_ja": "古墳まつり 春",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-04",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/119208.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030064,
+   "place": 72030004,
+   "name_ja": "ふくしまの酒・味噌醤油まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-06",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/119208.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030065,
+   "place": 72030005,
+   "name_ja": "磐梯熱海温泉 湯けむり地酒さんぽ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯けむり地酒さんぽ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-16",
+     "end": "2026-05-16",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/119208.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030066,
+   "place": 72030006,
+   "name_ja": "如意宝寺の七日堂まいり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "七日堂まいり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:6:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-06",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/90667.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030067,
+   "place": 72030007,
+   "name_ja": "郡山うねめまつり",
+   "name_reading": "こおりやまうねめまつり",
+   "name_en": "Koriyama Uneme Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "WD:8:1:3:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-06",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-05",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/642541.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/23/81043.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-chamber",
+     "url": "https://www.ko-cci.or.jp/event/uneme/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030068,
+   "place": 72030008,
+   "name_ja": "湖まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/23/81043.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030069,
+   "place": 72030009,
+   "name_ja": "サマーフェスタ IN KORIYAMA",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/23/81043.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030070,
+   "place": 72030010,
+   "name_ja": "ふくやま夏祭り花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/23/81043.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030071,
+   "place": 72030011,
+   "name_ja": "萩姫まつり",
+   "name_reading": "はぎひめまつり",
+   "name_en": "Hagihime Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:9:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-10",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-10",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/23/81043.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030072,
+   "place": 72030012,
+   "name_ja": "あさか野夏まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "F:8:14:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/23/81043.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030073,
+   "place": 72030013,
+   "name_ja": "うねめ供養祭・かめ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/180/170931.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030074,
+   "place": 72030014,
+   "name_ja": "ビッグツリーページェント IN KORIYAMA",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/659290.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030075,
+   "place": 72030015,
+   "name_ja": "柳橋の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/148/6444.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030076,
+   "place": 72030016,
+   "name_ja": "北高倉の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/148/6444.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030077,
+   "place": 72030016,
+   "name_ja": "南高倉の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/148/6444.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030078,
+   "place": 72030017,
+   "name_ja": "木目沢の三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/148/6444.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030079,
+   "place": 72030018,
+   "name_ja": "篠坂の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/148/6444.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030080,
+   "place": 72030019,
+   "name_ja": "豊景神社の太々神楽 冬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽 冬",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:1:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/143/6922.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030081,
+   "place": 72030019,
+   "name_ja": "豊景神社の太々神楽 春",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽 春",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/143/6922.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/43/6971.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030082,
+   "place": 72030019,
+   "name_ja": "豊景神社の太々神楽 秋",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽 秋",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/143/6922.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/43/6971.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030083,
+   "place": 72030020,
+   "name_ja": "安積国造神社例大祭",
+   "name_reading": "あさかくにつこじんじゃれいたいさい",
+   "name_en": "Asakakunitsuko Shrine Autumn Festival",
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:9:27:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-27",
+     "end": "2027-09-30",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "asakakunitsuko-shrine",
+     "url": "http://www.asakakunituko.jp/html/page07.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%A9%8D%E5%9B%BD%E9%80%A0%E7%A5%9E%E7%A4%BE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%AD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030084,
+   "place": 72030021,
+   "name_ja": "富岡の唐傘行灯花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "唐傘行灯花火",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "WD:10:2:0:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/138/4767.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E3%81%AE%E5%94%90%E5%82%98%E8%A1%8C%E7%81%AF%E8%8A%B1%E7%81%AB",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030085,
+   "place": 72030022,
+   "name_ja": "柳橋歌舞伎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:9:3:0:-1:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/tourism/detail2-3-81.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030086,
+   "place": 72030023,
+   "name_ja": "海老根長月宵あかり",
+   "name_reading": "えびねながつきよいあかり",
+   "name_en": "Ebine Paper Lantern Evening",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030087,
+   "place": 72030024,
+   "name_ja": "郡山市こどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030088,
+   "place": 72030025,
+   "name_ja": "お田植祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030089,
+   "place": 72030020,
+   "name_ja": "安積国造神社大鏡餅つき",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大鏡餅つき",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-28",
+     "end": "2027-12-28",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030090,
+   "place": 72030026,
+   "name_ja": "阿弥陀寺の初寅祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初寅祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030091,
+   "place": 72030027,
+   "name_ja": "磐梯熱海温泉つるりんこ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:12:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-06",
+     "end": "2026-12-06",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-05",
+     "end": "2027-12-05",
+     "month": 12,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-tourism",
+     "url": "https://www.kanko-koriyama.gr.jp/Templates/Files/pamphlet/9.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "bandai-atami",
+     "url": "https://www.bandaiatami.or.jp/info/4384/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030092,
+   "place": 72030028,
+   "name_ja": "糠塚の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/43/6970.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030093,
+   "place": 72030029,
+   "name_ja": "岩倉の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/43/6973.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030094,
+   "place": 72030030,
+   "name_ja": "音路太子堂の三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:7:26:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-26",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/135/6933.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030095,
+   "place": 72030031,
+   "name_ja": "笹原川千本桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "koriyama-city",
+     "url": "https://www.city.koriyama.lg.jp/soshiki/138/4767.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030096,
+   "place": 72030024,
+   "name_ja": "開成山公園 夏！BON踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏！BON踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030097,
+   "place": 72030032,
+   "name_ja": "高柴デコまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-31",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030098,
+   "place": 72030033,
+   "name_ja": "隠津島神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9A%A0%E6%B4%A5%E5%B3%B6%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E6%B9%96%E5%8D%97%E7%94%BA%E7%A6%8F%E8%89%AF%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030099,
+   "place": 72030028,
+   "name_ja": "菅船神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-28",
+     "end": "2027-04-28",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E8%88%B9%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E9%80%A2%E7%80%AC%E7%94%BA%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030100,
+   "place": 72030028,
+   "name_ja": "菅船神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-28",
+     "end": "2027-10-28",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E8%88%B9%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E9%80%A2%E7%80%AC%E7%94%BA%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030101,
+   "place": 72030034,
+   "name_ja": "日枝神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-20",
+     "end": "2027-04-20",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9E%9D%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E8%A5%BF%E7%94%B0%E7%94%BA%E4%B8%89%E7%94%BA%E7%9B%AE%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030102,
+   "place": 72030034,
+   "name_ja": "日枝神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9E%9D%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E8%A5%BF%E7%94%B0%E7%94%BA%E4%B8%89%E7%94%BA%E7%9B%AE%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030103,
+   "place": 72030035,
+   "name_ja": "隠津島神社（喜久田） 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9A%A0%E6%B4%A5%E5%B3%B6%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E5%96%9C%E4%B9%85%E7%94%B0%E7%94%BA%E5%A0%80%E4%B9%8B%E5%86%85%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030104,
+   "place": 72030035,
+   "name_ja": "隠津島神社（喜久田） 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9A%A0%E6%B4%A5%E5%B3%B6%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%E5%96%9C%E4%B9%85%E7%94%B0%E7%94%BA%E5%A0%80%E4%B9%8B%E5%86%85%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030105,
+   "place": 72030036,
+   "name_ja": "開成山大神宮 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:22:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-22",
+     "end": "2027-04-22",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030106,
+   "place": 72030036,
+   "name_ja": "開成山大神宮 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030107,
+   "place": 72030037,
+   "name_ja": "王宮伊豆神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%AE%AE%E4%BC%8A%E8%B1%86%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030108,
+   "place": 72030037,
+   "name_ja": "王宮伊豆神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-29",
+     "end": "2027-10-29",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%AE%AE%E4%BC%8A%E8%B1%86%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030109,
+   "place": 72030038,
+   "name_ja": "宇奈己呂和気神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-02",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A5%88%E5%B7%B1%E5%91%82%E5%92%8C%E6%B0%97%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030110,
+   "place": 72030038,
+   "name_ja": "宇奈己呂和気神社 秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:18:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A5%88%E5%B7%B1%E5%91%82%E5%92%8C%E6%B0%97%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030111,
+   "place": 72030039,
+   "name_ja": "鹿島大神宮例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E5%A4%A7%E7%A5%9E%E5%AE%AE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030112,
+   "place": 72030040,
+   "name_ja": "大鏑神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-09",
+     "end": "2027-04-09",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%8F%91%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030113,
+   "place": 72030040,
+   "name_ja": "大鏑神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%8F%91%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030114,
+   "place": 72030020,
+   "name_ja": "安積国造神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%A9%8D%E5%9B%BD%E9%80%A0%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030115,
+   "place": 72030041,
+   "name_ja": "田村神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E7%A5%9E%E7%A4%BE_%28%E9%83%A1%E5%B1%B1%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030116,
+   "place": 72030042,
+   "name_ja": "龍光寺 子安地蔵尊祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "子安地蔵尊祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E5%85%89%E5%AF%BA_%28%E9%83%A1%E5%B1%B1%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030117,
+   "place": 72030043,
+   "name_ja": "東光寺 千手院例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "千手院例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%85%89%E5%AF%BA_%28%E9%83%A1%E5%B1%B1%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030118,
+   "place": 72030044,
+   "name_ja": "法現寺 鬼子母神祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鬼子母神祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-08",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E7%8F%BE%E5%AF%BA_%28%E9%83%A1%E5%B1%B1%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030119,
+   "place": 72030045,
+   "name_ja": "如宝寺 観世音夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観世音夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A6%82%E5%AE%9D%E5%AF%BA",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72030120,
+   "place": 72030046,
+   "name_ja": "道因寺 開成夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "開成夏祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%9B%A0%E5%AF%BA_%28%E9%83%A1%E5%B1%B1%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

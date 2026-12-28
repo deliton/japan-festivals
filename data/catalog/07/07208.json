@@ -1,0 +1,657 @@
+{
+ "places": [
+  {
+   "id": 72080001,
+   "registry": null,
+   "name_ja": "ふれあい通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": "字二丁目",
+   "town_en": " 2",
+   "lat": 37.652831,
+   "lon": 139.872051,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72080002,
+   "registry": null,
+   "name_ja": "日橋川緑地公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": "塩川町",
+   "town_en": "Shiokawamachi Amanuma",
+   "lat": 37.596676,
+   "lon": 139.888224,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72080003,
+   "registry": null,
+   "name_ja": "山都地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": "山都町",
+   "town_en": "Yamatomachi Aikawa",
+   "lat": 37.645742,
+   "lon": 139.760206,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72080005,
+   "registry": null,
+   "name_ja": "慶徳稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": "慶徳町豊岡",
+   "town_en": "Keitokumachi Toyoka",
+   "lat": 37.633041,
+   "lon": 139.83072,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72080006,
+   "registry": null,
+   "name_ja": "日中線しだれ桜並木",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72080007,
+   "registry": null,
+   "name_ja": "ふれあいランド高郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": "高郷町上郷",
+   "town_en": "Takasatomachi Kamigo",
+   "lat": 37.625807,
+   "lon": 139.724909,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72080008,
+   "registry": null,
+   "name_ja": "御殿場公園",
+   "name_reading": "ごてんばこうえん",
+   "name_en": "Gotemba Park",
+   "kind": "venue",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": "塩川町",
+   "town_en": "Shiokawamachi Amanuma",
+   "lat": 37.597647,
+   "lon": 139.881729,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q26834120"
+  },
+  {
+   "id": 72080010,
+   "registry": null,
+   "name_ja": "飯豊山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 72080013,
+   "place": 72080001,
+   "name_ja": "レトロ横丁",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080014,
+   "place": 72080002,
+   "name_ja": "日橋川「川の祭典」花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21109/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080015,
+   "place": 72080001,
+   "name_ja": "蔵のまち喜多方夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:14:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/20902/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080016,
+   "place": 72080003,
+   "name_ja": "山都新そばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/22637/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080017,
+   "place": 72080002,
+   "name_ja": "会津塩川バルーンフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/autumn2024",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/763215.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080019,
+   "place": 72080005,
+   "name_ja": "慶徳稲荷神社の御田植祭",
+   "name_reading": "けいとくいなりじんじゃのおたうえさい",
+   "name_en": "Keitoku Inari Shrine Rice-Planting Festival",
+   "title_ja": "御田植祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-05",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21272/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080020,
+   "place": 72080006,
+   "name_ja": "喜多方さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-09",
+     "end": "2026-04-23",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21584/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080021,
+   "place": 72080007,
+   "name_ja": "会津たかさと雷神新そばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-11-23",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/20848/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080022,
+   "place": 72080008,
+   "name_ja": "花しょうぶ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-12",
+     "end": "2026-06-30",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21537",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72080024,
+   "place": 72080010,
+   "name_ja": "飯豊山神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-01",
+     "end": "2027-09-01",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E8%B1%8A%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

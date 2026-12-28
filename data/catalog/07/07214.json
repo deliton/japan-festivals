@@ -1,0 +1,659 @@
+{
+ "places": [
+  {
+   "id": 72140001,
+   "registry": null,
+   "name_ja": "岩角山岩角寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72140002,
+   "registry": null,
+   "name_ja": "白岩塩ノ崎",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": "白岩",
+   "town_en": "Shiraiwa",
+   "lat": 37.49992,
+   "lon": 140.464399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72140003,
+   "registry": null,
+   "name_ja": "高松山観音寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72140004,
+   "registry": null,
+   "name_ja": "本宮市中心街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": "本宮",
+   "town_en": "Motomiya Akasaka",
+   "lat": 37.518895,
+   "lon": 140.395093,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72140005,
+   "registry": null,
+   "name_ja": "白沢公民館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72140006,
+   "registry": null,
+   "name_ja": "白沢公民館周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": "本宮",
+   "town_en": "Motomiya Akasaka",
+   "lat": 37.518895,
+   "lon": 140.395093,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72140007,
+   "registry": null,
+   "name_ja": "本宮字中條",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": "本宮",
+   "town_en": "Motomiya Akasaka",
+   "lat": 37.518895,
+   "lon": 140.395093,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72140008,
+   "registry": null,
+   "name_ja": "安達太良神社",
+   "name_reading": "あだたらじんじゃ",
+   "name_en": "Adatara Shrine",
+   "kind": "shrine",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.521156,
+   "lon": 140.40435,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11451521"
+  },
+  {
+   "id": 72140009,
+   "registry": null,
+   "name_ja": "和田神社",
+   "name_reading": "わだじんじゃ",
+   "name_en": "Wada Shrine",
+   "kind": "shrine",
+   "municipality": "07214",
+   "address_ja": null,
+   "town_ja": "和田",
+   "town_en": "Wada",
+   "lat": 37.528722,
+   "lon": 140.443972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q55536485"
+  }
+ ],
+ "events": [
+  {
+   "id": 72140011,
+   "place": 72140001,
+   "name_ja": "岩角山大梵天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:3:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nihonmatsu-tourism",
+     "url": "https://www.nihonmatsu-kanko.jp/wp-content/uploads/2016/08/nihonmatsu_22-23_0326.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/659290.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/maturi.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/771058.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140012,
+   "place": 72140002,
+   "name_ja": "八ッ田内七福神舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nihonmatsu-tourism",
+     "url": "https://www.nihonmatsu-kanko.jp/wp-content/uploads/2016/08/nihonmatsu_22-23_0326.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140013,
+   "place": 72140003,
+   "name_ja": "高松山初寅大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-21",
+     "end": "2026-02-21",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nihonmatsu-tourism",
+     "url": "https://www.nihonmatsu-kanko.jp/wp-content/uploads/2016/08/nihonmatsu_22-23_0326.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/maturi.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/722336.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140014,
+   "place": 72140004,
+   "name_ja": "もとみや秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-23",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nihonmatsu-tourism",
+     "url": "https://www.nihonmatsu-kanko.jp/wp-content/uploads/2016/08/nihonmatsu_22-23_0326.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/maturi.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/motomiya-akimatsuri.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/763215.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140015,
+   "place": 72140005,
+   "name_ja": "しらさわ秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nihonmatsu-tourism",
+     "url": "https://www.nihonmatsu-kanko.jp/wp-content/uploads/2016/08/nihonmatsu_22-23_0326.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140016,
+   "place": 72140006,
+   "name_ja": "本宮市春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/maturi.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenei-village",
+     "url": "https://www.vill.tenei.fukushima.jp/uploaded/attachment/1124.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/678285.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140017,
+   "place": 72140007,
+   "name_ja": "本宮市夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/maturi.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "motomiya-city",
+     "url": "https://www.city.motomiya.lg.jp/site/kanko/motomiya-summer-festival.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/690884.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140018,
+   "place": 72140008,
+   "name_ja": "安達太良神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%81%94%E5%A4%AA%E8%89%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140019,
+   "place": 72140009,
+   "name_ja": "和田神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E7%A5%9E%E7%A4%BE_%28%E6%9C%AC%E5%AE%AE%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72140020,
+   "place": 72140009,
+   "name_ja": "和田神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E7%A5%9E%E7%A4%BE_%28%E6%9C%AC%E5%AE%AE%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "places": [
+  {
+   "id": 74830001,
+   "registry": null,
+   "name_ja": "湯遊ランドはなわ ダリア園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07483",
+   "address_ja": null,
+   "town_ja": "大字湯岐",
+   "town_en": null,
+   "lat": 36.896237,
+   "lon": 140.471973,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74830002,
+   "registry": null,
+   "name_ja": "塙町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07483",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 74830003,
+   "registry": null,
+   "name_ja": "伊香地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07483",
+   "address_ja": null,
+   "town_ja": "大字伊香",
+   "town_en": null,
+   "lat": 36.927446,
+   "lon": 140.405806,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74830004,
+   "registry": null,
+   "name_ja": "風呂山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07483",
+   "address_ja": null,
+   "town_ja": "大字塙",
+   "town_en": null,
+   "lat": 36.956126,
+   "lon": 140.415771,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 74830005,
+   "place": 74830001,
+   "name_ja": "はなわのダリア祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:1:92",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-10-31",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-10-31",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/642541.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/sec/01230a/hanawa.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/756241.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74830006,
+   "place": 74830002,
+   "name_ja": "塙流灯花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hanawa-town",
+     "url": "https://www.town.hanawa.fukushima.jp/sp/page/page000331.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74830007,
+   "place": 74830003,
+   "name_ja": "お諏訪さま",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hanawa-town",
+     "url": "https://www.town.hanawa.fukushima.jp/sp/page/page000331.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74830008,
+   "place": 74830004,
+   "name_ja": "風呂山公園つつじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "つつじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/sec/01230a/hanawa.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

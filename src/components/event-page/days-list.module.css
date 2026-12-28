@@ -1,0 +1,48 @@
+.days h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1.0625rem;
+}
+
+.days li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.125rem 0.625rem;
+  min-height: 2.5rem;
+  padding: 0.375rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.when {
+  display: inline-block;
+  margin-right: auto;
+  font-weight: 700;
+}
+
+.when::first-letter {
+  text-transform: uppercase;
+}
+
+.marks {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.days strong {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.days .next {
+  padding: 0 0.5rem;
+  border-radius: 99px;
+  background: var(--ink);
+  color: var(--on-ink);
+  line-height: 1.6;
+}
+
+.over .when {
+  color: var(--muted);
+  font-weight: 400;
+}

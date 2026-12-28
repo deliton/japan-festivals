@@ -1,8 +1,8 @@
 import { cache } from "react";
-import { isOver } from "@/components/event-page/dates";
 import type { CardEvent } from "@/components/event/types";
 import { todayInJapan } from "@/lib/dates";
 import { database } from "@/lib/db";
+import { isOver } from "@/lib/edition";
 import { eventAt, eventDetail } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
 import type { EventDetail, EventSummary } from "@/lib/types";

@@ -77,9 +77,9 @@ const nameSize = (name: string): number => {
   return width > 30 ? 44 : 52;
 };
 
-export function eventShare(event: EventSummary, lang: Lang): Promise<ImageResponse> {
+export function eventShare(event: EventSummary, lang: Lang, hasOthers: boolean): Promise<ImageResponse> {
   const name = `${eventName(event, lang)} ${event.year}`;
-  const when = plainWhen(event, lang);
+  const when = `${plainWhen(event, lang)}${hasOthers ? EVENT_PAGE[lang].andOthers : ""}`;
   const state = STATE_LABEL[event.state][lang];
   const place = lang === "ja" ? event.city_ja : event.city_en;
   const platinum = lang === "ja" ? "プラチナ" : "Platinum";

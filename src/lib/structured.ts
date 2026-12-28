@@ -1,7 +1,8 @@
 import type { Lang } from "./dates";
+import { editionDays } from "./edition";
 import { eventPath, SITE, SITE_URL } from "./site";
 import { eventName, streetText } from "./text";
-import type { EventDetail, EventImage, EventSummary } from "./types";
+import type { Dated, EventDetail, EventImage, EventSummary } from "./types";
 
 function placeOf(event: EventSummary, lang: Lang) {
   const { lat, lon, position_precision: precision } = event;
@@ -23,26 +24,30 @@ function placeOf(event: EventSummary, lang: Lang) {
 
 const showsFestival = ({ kind }: EventImage): boolean => kind === "event" || kind === "organiser" || kind === "visitor";
 
+const isAnnounced = ({ start_date, state }: Dated): boolean =>
+  start_date !== null && (state === "confirmed" || state === "cancelled");
+
 export function structuredData(
-  { event, images }: Pick<EventDetail, "event" | "images">,
+  detail: Pick<EventDetail, "event" | "images" | "occurrences">,
   lang: Lang,
   description: string,
-): object | null {
-  if (!event.start_date || (event.state !== "confirmed" && event.state !== "cancelled")) return null;
+): object[] {
+  const { event, images } = detail;
+  const days = editionDays(detail);
   const photos = images.filter(showsFestival).map(({ url }) => url);
-  return {
+  return (days.length > 1 ? days : [event]).filter(isAnnounced).map((day) => ({
     "@context": "https://schema.org",
     "@type": "Event",
     name: eventName(event, lang),
     description,
-    startDate: event.start_date,
-    endDate: event.end_date,
-    eventStatus: `https://schema.org/${event.state === "cancelled" ? "EventCancelled" : "EventScheduled"}`,
+    startDate: day.start_date,
+    endDate: day.end_date,
+    eventStatus: `https://schema.org/${day.state === "cancelled" ? "EventCancelled" : "EventScheduled"}`,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     url: `${SITE_URL}${eventPath(event, lang)}`,
     ...(photos.length > 0 && { image: photos }),
     location: placeOf(event, lang),
-  };
+  }));
 }
 
 export function siteData(lang: Lang): object {

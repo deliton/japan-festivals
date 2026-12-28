@@ -41,22 +41,24 @@ describe("the data for search engines", () => {
   const luminarie = detail("神戸ルミナリエ");
 
   it("gives an event only for the announced date that the page shows", () => {
-    expect(structuredData(detail("塩屋 盆踊り"), "ja", "")).toBeNull();
-    expect(structuredData({ ...luminarie, event: { ...luminarie.event, state: "expected" } }, "ja", "")).toBeNull();
-    expect(structuredData(luminarie, "en", "Lights.")).toMatchObject({
-      startDate: "2027-01-29",
-      endDate: "2027-02-07",
-      eventStatus: "https://schema.org/EventScheduled",
-      name: "32nd Kobe Luminarie",
-      description: "Lights.",
-      location: { address: { addressRegion: "Hyogo", addressLocality: "Chuo-ku, Kobe" } },
-    });
+    expect(structuredData(detail("塩屋 盆踊り"), "ja", "")).toEqual([]);
+    expect(structuredData({ ...luminarie, event: { ...luminarie.event, state: "expected" } }, "ja", "")).toEqual([]);
+    expect(structuredData(luminarie, "en", "Lights.")).toMatchObject([
+      {
+        startDate: "2027-01-29",
+        endDate: "2027-02-07",
+        eventStatus: "https://schema.org/EventScheduled",
+        name: "32nd Kobe Luminarie",
+        description: "Lights.",
+        location: { address: { addressRegion: "Hyogo", addressLocality: "Chuo-ku, Kobe" } },
+      },
+    ]);
     const cancelled = { ...luminarie, event: { ...luminarie.event, state: "cancelled" as const } };
-    expect(structuredData(cancelled, "ja", "")).toMatchObject({ eventStatus: "https://schema.org/EventCancelled" });
+    expect(structuredData(cancelled, "ja", "")).toMatchObject([{ eventStatus: "https://schema.org/EventCancelled" }]);
   });
 
   const at = (position_precision: "venue" | "town", town_en: string | null) =>
-    structuredData({ ...luminarie, event: { ...luminarie.event, position_precision, town_en } }, "en", "");
+    structuredData({ ...luminarie, event: { ...luminarie.event, position_precision, town_en } }, "en", "")[0];
 
   it("gives coordinates only for an exact position and a street only where one is known", () => {
     expect(at("venue", "Kanocho")).toMatchObject({ location: { geo: {}, address: { streetAddress: "Kanocho" } } });
@@ -67,8 +69,8 @@ describe("the data for search engines", () => {
   it("never gives the photo of a place as the photo of the festival", () => {
     const [photo] = detail("海神社 盆踊り").images;
     const images = [must(photo), { ...must(photo), kind: "event" as const, url: "https://example.org/lights.jpg" }];
-    expect(structuredData({ ...luminarie, images: [must(photo)] }, "ja", "")).not.toHaveProperty("image");
-    expect(structuredData({ ...luminarie, images }, "ja", "")).toMatchObject({
+    expect(structuredData({ ...luminarie, images: [must(photo)] }, "ja", "")[0]).not.toHaveProperty("image");
+    expect(structuredData({ ...luminarie, images }, "ja", "")[0]).toMatchObject({
       image: ["https://example.org/lights.jpg"],
     });
   });

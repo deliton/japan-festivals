@@ -60,6 +60,8 @@ export interface EventSummary {
   image_credit: string | null;
 }
 
+export type Dated = Pick<EventSummary, "start_date" | "end_date" | "month" | "year" | "state">;
+
 export type NearSummary = EventSummary & { distance_km: number | null; near_index: number | null };
 
 export interface Rule {

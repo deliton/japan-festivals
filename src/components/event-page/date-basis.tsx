@@ -1,10 +1,11 @@
 import type { Lang } from "@/lib/dates";
-import { BASIS_TEXT, ruleText, whenText } from "@/lib/text";
+import { editionDays } from "@/lib/edition";
+import { BASIS_TEXT, whenText } from "@/lib/text";
 import { StateBadge } from "../event/state-badge";
 import { EVENT_PAGE, STABILITY_TEXT } from "./copy";
-import { calendarDay } from "./dates";
+import { calendarDay, plainDays } from "./dates";
 import { type Fact, FactsList } from "./facts-list";
-import { alternativeText } from "./facts";
+import { alternativeText, usualDays } from "./facts";
 import styles from "./page.module.css";
 import { pastRows } from "./past";
 import { Sheet } from "./sheet";
@@ -14,15 +15,20 @@ import type { EventDetail } from "@/lib/types";
 export const BASIS_ID = "date-basis";
 
 export function reasons(detail: EventDetail, lang: Lang): Fact[] {
-  const { event, rule } = detail;
+  const { event } = detail;
+  const days = editionDays(detail);
   const words = EVENT_PAGE[lang];
-  const usual = rule && ruleText(rule, lang);
+  const usual = usualDays(detail, lang);
   const alternative = alternativeText(detail, lang);
   const isFromRule = usual && event.state !== "confirmed";
   const stability = STABILITY_TEXT[event.stability]?.[lang];
   return [
     ...(usual ? [{ key: "rule", label: words.rule, value: usual }] : []),
-    { key: "date", label: isFromRule ? words.applied(event.year) : words.announced, value: whenText(event, lang) },
+    {
+      key: "date",
+      label: isFromRule ? words.applied(event.year) : words.announced,
+      value: days.length > 1 ? plainDays(days, lang).join(words.listed) : whenText(event, lang),
+    },
     ...(alternative ? [{ key: "alternative", label: words.alternative, value: alternative }] : []),
     {
       key: "evidence",

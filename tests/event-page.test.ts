@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isOver, plainWhen, posterParts, posterYear } from "@/components/event-page/dates";
+import { plainWhen, posterParts, posterYear } from "@/components/event-page/dates";
 import { reasons } from "@/components/event-page/date-basis";
 import { directionsUrl, factRows, isUnread, unknownKeys, unknownText } from "@/components/event-page/facts";
 import { pageDescription, pageTitle } from "@/components/event-page/meta";
@@ -8,6 +8,7 @@ import { needsCover, photoText, showsEvent, sourceSet } from "@/components/event
 import { thumb } from "@/components/event/thumb";
 import type { EventDetail } from "@/lib/types";
 import { openDatabase } from "@/lib/db";
+import { isOver } from "@/lib/edition";
 import { eventDetail } from "@/lib/queries";
 import { SAMPLE } from "./expectations";
 

@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/dates";
+import { editionDays } from "@/lib/edition";
 import { EVENT_PAGE } from "./copy";
 import { plainRange } from "./dates";
 import type { EventDetail } from "@/lib/types";
@@ -24,10 +25,12 @@ function editionText({ start, end, state }: Edition, lang: Lang): string {
   return lang === "ja" ? `${days}（${note}）` : `${days} (${note})`;
 }
 
-function earlier({ event, occurrences, past }: EventDetail): Edition[] {
+function earlier(detail: EventDetail): Edition[] {
+  const { event, occurrences, past } = detail;
+  const current = new Set(editionDays(detail).map((day) => day.start_date));
   const listed = new Set(past.map((item) => item.year));
   return occurrences.flatMap(({ year, start_date: start, end_date: end, state }): Edition[] => {
-    if (year >= event.year || listed.has(year)) return [];
+    if (year >= event.year || listed.has(year) || current.has(start)) return [];
     if (state === "cancelled") return [{ year, start, end, state }];
     return state === "confirmed" ? [{ year, start, end, state: "held" }] : [];
   });

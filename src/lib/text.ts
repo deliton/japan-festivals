@@ -1,6 +1,6 @@
 import { type Lang, MONTHS_EN, monthText, rangeText } from "./dates";
 import { must } from "./must";
-import type { EventImage, EventSummary, ImageKind, Rule, State } from "./types";
+import type { Dated, EventImage, EventSummary, ImageKind, Rule, State } from "./types";
 
 export const STATE_LABEL: Record<State, Record<Lang, string>> = {
   confirmed: { ja: "日程確定", en: "Date confirmed" },
@@ -164,7 +164,7 @@ export function warningText(event: EventSummary, rule: Rule | null, lang: Lang):
   return event.state === "month_only" ? monthOnlyWarning(event.month, lang) : null;
 }
 
-export function whenText(event: EventSummary, lang: Lang): string {
+export function whenText(event: Dated, lang: Lang): string {
   if (event.start_date && event.end_date) {
     const text = rangeText(event.start_date, event.end_date, lang);
     if (event.state !== "uncertain") return text;

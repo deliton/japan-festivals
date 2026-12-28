@@ -1,0 +1,157 @@
+{
+ "places": [
+  {
+   "id": 93010001,
+   "registry": null,
+   "name_ja": "上三川町農村環境改善センター南側",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09301",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 93010003,
+   "registry": null,
+   "name_ja": "白鷺神社・上三川通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09301",
+   "address_ja": null,
+   "town_ja": "大字上三川",
+   "town_en": null,
+   "lat": 36.441,
+   "lon": 139.913333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q115032213"
+  }
+ ],
+ "events": [
+  {
+   "id": 93010001,
+   "place": 93010001,
+   "name_ja": "かみのかわサンフラワー祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-21",
+     "alternative_end": "2027-08-22",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/2025/06/a2084ed2b2d92d66684a89ecc105b64c.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://tochigiji.or.jp/wp-content/uploads/2024/07/63fc2ad3fd3c74ae7c31ab1ece1b0663.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e16262",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93010003,
+   "place": 93010003,
+   "name_ja": "かみのかわ夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e16248",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-prefecture",
+     "url": "https://www.pref.tochigi.lg.jp/a03/town/shinkou/shien/documents/20260624103806.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2749 @@
+{
+ "places": [
+  {
+   "id": 92010001,
+   "registry": null,
+   "name_ja": "宇都宮二荒山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "馬場通り一丁目",
+   "town_en": "Babadori 1",
+   "lat": 36.56266,
+   "lon": 139.885733,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q10946254"
+  },
+  {
+   "id": 92010002,
+   "registry": null,
+   "name_ja": "上河原通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92010003,
+   "registry": null,
+   "name_ja": "宇都宮二荒山神社 参道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "馬場通り一丁目",
+   "town_en": "Babadori 1",
+   "lat": 36.56266,
+   "lon": 139.885733,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q10946254"
+  },
+  {
+   "id": 92010004,
+   "registry": null,
+   "name_ja": "",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92010005,
+   "registry": null,
+   "name_ja": "大谷・城山エリア",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "大谷町",
+   "town_en": "Oyamachi",
+   "lat": 36.593859,
+   "lon": 139.824651,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010006,
+   "registry": null,
+   "name_ja": "宇都宮城址公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "本丸町",
+   "town_en": "Hommarucho",
+   "lat": 36.554444,
+   "lon": 139.885833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11449720"
+  },
+  {
+   "id": 92010007,
+   "registry": null,
+   "name_ja": "旧大谷公会堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "大谷町",
+   "town_en": "Oyamachi",
+   "lat": 36.593859,
+   "lon": 139.824651,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010008,
+   "registry": null,
+   "name_ja": "多氣山 山麓会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "田下町",
+   "town_en": "Tagemachi",
+   "lat": 36.606412,
+   "lon": 139.812916,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010009,
+   "registry": null,
+   "name_ja": "道場宿緑地公園・柳田緑地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "道場宿町",
+   "town_en": "Dojojukumachi",
+   "lat": 36.564443,
+   "lon": 139.973896,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010010,
+   "registry": null,
+   "name_ja": "今泉八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "今泉四丁目",
+   "town_en": "Imaizumi 4",
+   "lat": 36.565556,
+   "lon": 139.899444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11377238"
+  },
+  {
+   "id": 92010011,
+   "registry": null,
+   "name_ja": "バンバ広場・オリオン通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.561322,
+   "lon": 139.886078,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010012,
+   "registry": null,
+   "name_ja": "平出雷電神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "平出町",
+   "town_en": "Hiraidemachi",
+   "lat": 36.572972,
+   "lon": 139.94075,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11482122"
+  },
+  {
+   "id": 92010013,
+   "registry": null,
+   "name_ja": "智賀都神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "徳次郎町",
+   "town_en": "Tokujiramachi",
+   "lat": 36.64929,
+   "lon": 139.837873,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010014,
+   "registry": null,
+   "name_ja": "大通り（本町交差点～上河原交差点）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.561322,
+   "lon": 139.886078,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010015,
+   "registry": null,
+   "name_ja": "オリオン通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92010016,
+   "registry": null,
+   "name_ja": "関白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "関白町",
+   "town_en": "Kampakucho",
+   "lat": 36.691247,
+   "lon": 139.882407,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010017,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "逆面町",
+   "town_en": "Sakazuracho",
+   "lat": 36.657285,
+   "lon": 139.895146,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010018,
+   "registry": null,
+   "name_ja": "多藤神社・上横倉公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "上横倉町",
+   "town_en": "Kamiyokokuramachi",
+   "lat": 36.652319,
+   "lon": 139.859784,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010019,
+   "registry": null,
+   "name_ja": "阿蘇神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "飯山町",
+   "town_en": "Iiyamamachi",
+   "lat": 36.703117,
+   "lon": 139.798977,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010020,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "新里町",
+   "town_en": "Nissatomachi",
+   "lat": 36.633895,
+   "lon": 139.8126,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010021,
+   "registry": null,
+   "name_ja": "東武宇都宮駅前交差点",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92010022,
+   "registry": null,
+   "name_ja": "上河内地域自治センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "中里町",
+   "town_en": "Nakazatocho",
+   "lat": 36.676639,
+   "lon": 139.889559,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010023,
+   "registry": null,
+   "name_ja": "多氣山不動尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "田下町",
+   "town_en": "Tagemachi",
+   "lat": 36.606412,
+   "lon": 139.812916,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010024,
+   "registry": null,
+   "name_ja": "羽黒山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "今里町",
+   "town_en": "Imazatocho",
+   "lat": 36.708436,
+   "lon": 139.880725,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135259815"
+  },
+  {
+   "id": 92010025,
+   "registry": null,
+   "name_ja": "平野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "瓦谷町",
+   "town_en": "Kawarayacho",
+   "lat": 36.608513,
+   "lon": 139.896286,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135260235"
+  },
+  {
+   "id": 92010026,
+   "registry": null,
+   "name_ja": "関堀町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "関堀町",
+   "town_en": "Sekiboricho",
+   "lat": 36.598524,
+   "lon": 139.897328,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010027,
+   "registry": null,
+   "name_ja": "悟理道自治会",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "宝木本町",
+   "town_en": "Takaragihoncho",
+   "lat": 36.619867,
+   "lon": 139.847718,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010028,
+   "registry": null,
+   "name_ja": "白沢宿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "白沢町",
+   "town_en": "Shirasawacho",
+   "lat": 36.629825,
+   "lon": 139.941286,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92010029,
+   "registry": null,
+   "name_ja": "東下ヶ橋",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92010030,
+   "registry": null,
+   "name_ja": "石那田八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09201",
+   "address_ja": null,
+   "town_ja": "石那田町",
+   "town_en": "Ishinadamachi",
+   "lat": 36.666114,
+   "lon": 139.812554,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 92010001,
+   "place": 92010001,
+   "name_ja": "宇都宮二荒山神社 春渡祭（おたりや）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春渡祭（おたりや）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20012.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/2025/11/92dee383a77b99e9f76b03c29bd60d78.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010002,
+   "place": 92010001,
+   "name_ja": "宇都宮二荒山神社 冬渡祭（おたりや）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "冬渡祭（おたりや）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-15",
+     "end": "2026-12-15",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-15",
+     "end": "2027-12-15",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20022.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010003,
+   "place": 92010002,
+   "name_ja": "初市（だるま市）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:11",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20011.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010004,
+   "place": 92010003,
+   "name_ja": "花市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:2:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-01",
+     "end": "2027-02-01",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20013.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010005,
+   "place": 92010004,
+   "name_ja": "雷都よさこいフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "雷都よさこいフェスティバル",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010006,
+   "place": 92010005,
+   "name_ja": "フェスタin大谷",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010007,
+   "place": 92010006,
+   "name_ja": "宇都宮城桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20052.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010008,
+   "place": 92010007,
+   "name_ja": "大谷鍋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010009,
+   "place": 92010004,
+   "name_ja": "宇都宮よさこい祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "宇都宮よさこい祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010010,
+   "place": 92010008,
+   "name_ja": "多氣山大火渡り祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_30146.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010011,
+   "place": 92010009,
+   "name_ja": "うつのみや花火大会",
+   "name_reading": "うつのみやはなびたいかい",
+   "name_en": "Utsunomiya Fireworks Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20004.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/index_3_2___4__0___.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%A4%E3%81%AE%E3%81%BF%E3%82%84%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010012,
+   "place": 92010010,
+   "name_ja": "八坂神社 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-23",
+     "end": "2027-02-23",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20014.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010013,
+   "place": 92010001,
+   "name_ja": "宇都宮二荒山神社 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:1:28",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-28",
+     "end": "2026-01-28",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-28",
+     "end": "2027-01-28",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-30",
+     "end": "2027-05-30",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20035.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010014,
+   "place": 92010001,
+   "name_ja": "宇都宮二荒山神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010015,
+   "place": 92010010,
+   "name_ja": "八坂神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "SETSU",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010016,
+   "place": 92010001,
+   "name_ja": "宇都宮二荒山神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-15",
+     "end": "2026-07-20",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20018.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010017,
+   "place": 92010010,
+   "name_ja": "八坂神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-15",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20038.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010018,
+   "place": 92010011,
+   "name_ja": "宮壹祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-05",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010019,
+   "place": 92010012,
+   "name_ja": "平出雷電神社 夏大祭（梵天祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏大祭（梵天祭）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:7:4",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_30181.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010020,
+   "place": 92010013,
+   "name_ja": "智賀都神社の夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "SAT:7:4",
+   "every_years": 3,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2029,
+     "start": "2029-07-28",
+     "end": "2029-07-28",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_30220.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010021,
+   "place": 92010014,
+   "name_ja": "ふるさと宮まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "SATSUN:8:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20002.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/faq/kanko/event/1001037.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E5%AE%AE%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010022,
+   "place": 92010015,
+   "name_ja": "オリオン七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-08-03",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010023,
+   "place": 92010016,
+   "name_ja": "天下一関白神獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20019.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010024,
+   "place": 92010017,
+   "name_ja": "天下一関白流神獅子舞（逆面）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20020.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010025,
+   "place": 92010018,
+   "name_ja": "上横倉の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20024.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010026,
+   "place": 92010019,
+   "name_ja": "飯山の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20025.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010027,
+   "place": 92010020,
+   "name_ja": "宗円獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-29",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20027.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010028,
+   "place": 92010021,
+   "name_ja": "みやの盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010029,
+   "place": 92010022,
+   "name_ja": "上河内ふれあいまつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:8:-1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20041.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010030,
+   "place": 92010023,
+   "name_ja": "多氣山不動尊 八朔祭・万灯会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八朔祭・万灯会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-06",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20064.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010031,
+   "place": 92010011,
+   "name_ja": "宇都宮祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20042.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010032,
+   "place": 92010006,
+   "name_ja": "宇都宮城址まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010033,
+   "place": 92010001,
+   "name_ja": "宇都宮二荒山神社 菊水祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "菊水祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20021.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-prefecture",
+     "url": "https://www.pref.tochigi.lg.jp/culture/bunkajoho/tokushu/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010034,
+   "place": 92010006,
+   "name_ja": "宇都宮餃子祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:11:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-06",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20003.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010035,
+   "place": 92010024,
+   "name_ja": "羽黒山神社 梵天祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梵天祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:11:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-21",
+     "end": "2026-11-21",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-20",
+     "end": "2027-11-20",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/detail_20001.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "utsunomiya-tourism",
+     "url": "https://www.utsunomiya-cvb.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010036,
+   "place": 92010004,
+   "name_ja": "田舞祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "田舞祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/citypromotion/kanko/nenkan/1007348.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010037,
+   "place": 92010025,
+   "name_ja": "瓦谷の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:1:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010038,
+   "place": 92010026,
+   "name_ja": "関堀の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010039,
+   "place": 92010013,
+   "name_ja": "智賀都神社 冬渡祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "冬渡祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-14",
+     "end": "2027-12-14",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010040,
+   "place": 92010027,
+   "name_ja": "悟理道まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010041,
+   "place": 92010028,
+   "name_ja": "宿場まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010042,
+   "place": 92010029,
+   "name_ja": "東下ヶ橋の天棚",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天棚",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92010043,
+   "place": 92010030,
+   "name_ja": "石那田八坂神社 天王祭付祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭付祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "utsunomiya-city",
+     "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/040/806/chiikikeikaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

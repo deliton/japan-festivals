@@ -1,0 +1,766 @@
+{
+ "places": [
+  {
+   "id": 93860001,
+   "registry": null,
+   "name_ja": "加茂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": "大字桑窪",
+   "town_en": null,
+   "lat": 36.620021,
+   "lon": 140.052981,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 93860002,
+   "registry": null,
+   "name_ja": "中阿久津天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": "大字中阿久津",
+   "town_en": null,
+   "lat": 36.641595,
+   "lon": 139.973246,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 93860003,
+   "registry": null,
+   "name_ja": "安住神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": "大字上高根沢",
+   "town_en": null,
+   "lat": 36.59115,
+   "lon": 140.030172,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11450263"
+  },
+  {
+   "id": 93860004,
+   "registry": null,
+   "name_ja": "宝積寺地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": "大字宝積寺",
+   "town_en": null,
+   "lat": 36.620599,
+   "lon": 139.974889,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 93860005,
+   "registry": null,
+   "name_ja": "石末地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": "大字石末",
+   "town_en": null,
+   "lat": 36.629292,
+   "lon": 140.001475,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 93860006,
+   "registry": null,
+   "name_ja": "中阿久津地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": "大字中阿久津",
+   "town_en": null,
+   "lat": 36.641595,
+   "lon": 139.973246,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 93860007,
+   "registry": null,
+   "name_ja": "徳明寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.61166,
+   "lon": 140.059006,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135217744"
+  },
+  {
+   "id": 93860008,
+   "registry": null,
+   "name_ja": "高根沢町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09386",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 93860001,
+   "place": 93860001,
+   "name_ja": "加茂神社 梵天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "梵天祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-08",
+     "end": "2026-03-08",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2025/12/505db12edc71cc07a1d03cc08067f9f2.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/bontensai.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860002,
+   "place": 93860002,
+   "name_ja": "中阿久津天満宮 祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:3:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/tenmanguu.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860003,
+   "place": 93860003,
+   "name_ja": "安住神社 大鏡餅奉納式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大鏡餅奉納式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:30",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-30",
+     "end": "2027-12-30",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/yasuzumi_ookagamimochi.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/2025/11/92dee383a77b99e9f76b03c29bd60d78.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860004,
+   "place": 93860003,
+   "name_ja": "安住神社 元旦祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "元旦祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "F:1:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/yasuzumi_ookagamimochi.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860005,
+   "place": 93860003,
+   "name_ja": "安住神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/yasuzumi_ookagamimochi.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860006,
+   "place": 93860003,
+   "name_ja": "安住神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860007,
+   "place": 93860003,
+   "name_ja": "安住神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860008,
+   "place": 93860004,
+   "name_ja": "宝積寺 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860009,
+   "place": 93860005,
+   "name_ja": "石末の天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860010,
+   "place": 93860006,
+   "name_ja": "中阿久津の天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860011,
+   "place": 93860007,
+   "name_ja": "徳明寺 永代経",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "永代経",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:28",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860012,
+   "place": 93860007,
+   "name_ja": "徳明寺 報恩講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "報恩講",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:27:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-27",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860013,
+   "place": 93860008,
+   "name_ja": "高根沢の暮市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:22",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-22",
+     "end": "2027-12-22",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93860014,
+   "place": 93860008,
+   "name_ja": "たんたん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-07",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2026/08/4ee5d49ad3f16b43e6d6ae18d2c2c634.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "takanezawa-town",
+     "url": "https://www.town.takanezawa.tochigi.jp/kanko/event/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

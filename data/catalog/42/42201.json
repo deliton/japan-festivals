@@ -2454,8 +2454,8 @@
    "id": 422010001,
    "place": 422010145,
    "name_ja": "長崎くんち",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "ながさきくんち",
+   "name_en": "Nagasaki Kunchi",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2468,15 +2468,15 @@
    "motif": "general",
    "rule": "F:10:7:3",
    "every_years": 1,
-   "basis": "past_dates",
-   "stability": "matched_recent_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-10-07",
      "end": "2027-10-09",
      "month": 10,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2484,6 +2484,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "at-nagasaki",
+     "url": "https://www.at-nagasaki.jp/event/60489",
+     "checked_on": "2026-12-28"
+    },
     {
      "source": "nagasaki-tourism",
      "url": "https://www.nagasaki-tabinet.com/event/60489",
@@ -2623,8 +2628,8 @@
    "id": 422010005,
    "place": 422010003,
    "name_ja": "長崎ランタンフェスティバル",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "ながさきランタンフェスティバル",
+   "name_en": "Nagasaki Lantern Festival",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2637,15 +2642,15 @@
    "motif": "lantern",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-05",
      "end": "2027-02-21",
      "month": 2,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2653,6 +2658,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "at-nagasaki",
+     "url": "https://www.at-nagasaki.jp/lantern-festival",
+     "checked_on": "2026-12-28"
+    },
     {
      "source": "nagasaki-tourism",
      "url": "https://www.nagasaki-tabinet.com/event/51795",
@@ -2669,8 +2679,8 @@
    "id": 422010006,
    "place": 422010004,
    "name_ja": "精霊流し",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "しょうろうながし",
+   "name_en": "Shoro Nagashi (spirit boat procession)",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2683,15 +2693,15 @@
    "motif": "general",
    "rule": "F:8:15",
    "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-15",
      "end": "2027-08-15",
      "month": 8,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2699,6 +2709,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "at-nagasaki",
+     "url": "https://www.at-nagasaki.jp/event/51798",
+     "checked_on": "2026-12-28"
+    },
     {
      "source": "nagasaki-tourism",
      "url": "https://www.nagasaki-tabinet.com/event/51798",
@@ -2848,8 +2863,8 @@
    "id": 422010010,
    "place": 422010006,
    "name_ja": "長崎帆船まつり",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "ながさきはんせんまつり",
+   "name_en": "Nagasaki Tall Ships Festival",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2903,15 +2918,15 @@
    "motif": "lantern",
    "rule": "M:8",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-08-27",
      "end": "2027-08-29",
      "month": 8,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2919,6 +2934,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "at-nagasaki",
+     "url": "https://www.at-nagasaki.jp/event/51066",
+     "checked_on": "2026-12-28"
+    },
     {
      "source": "nagasaki-tourism",
      "url": "https://www.nagasaki-tabinet.com/event/51066",
@@ -2930,8 +2950,8 @@
    "id": 422010012,
    "place": 422010009,
    "name_ja": "竹ン芸",
-   "name_reading": null,
-   "name_en": null,
+   "name_reading": "たけんげい",
+   "name_en": "Takengei (acrobatics on bamboo poles)",
    "title_ja": null,
    "title_en": null,
    "highlight_ja": null,
@@ -2944,8 +2964,8 @@
    "motif": "general",
    "rule": "F:10:14:2",
    "every_years": 1,
-   "basis": "two_sources",
-   "stability": "matched_recent_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2026,
@@ -2962,7 +2982,7 @@
      "start": "2027-10-14",
      "end": "2027-10-15",
      "month": 10,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"
@@ -2970,6 +2990,11 @@
    ],
    "past": [],
    "sources": [
+    {
+     "source": "at-nagasaki",
+     "url": "https://www.at-nagasaki.jp/event/51413",
+     "checked_on": "2026-12-28"
+    },
     {
      "source": "nagasaki-tourism",
      "url": "https://www.nagasaki-tabinet.com/event/51413",

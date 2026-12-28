@@ -1,0 +1,757 @@
+{
+ "places": [
+  {
+   "id": 42090001,
+   "registry": null,
+   "name_ja": "多賀城跡あやめ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "市川",
+   "town_en": "Ichikawa",
+   "lat": 38.304235,
+   "lon": 140.985538,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42090004,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "宮内一丁目",
+   "town_en": "Miyauchi 1",
+   "lat": 38.27977,
+   "lon": 141.009969,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42090005,
+   "registry": null,
+   "name_ja": "陸奥総社宮",
+   "name_reading": "むつそうじゃぐう",
+   "name_en": "Mutsu Sōsha-no-miya",
+   "kind": "shrine",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "市川",
+   "town_en": "Ichikawa",
+   "lat": 38.311094,
+   "lon": 140.993306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11658605"
+  },
+  {
+   "id": 42090006,
+   "registry": null,
+   "name_ja": "二和多利神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "笠神一丁目",
+   "town_en": "Kasagami 1",
+   "lat": 38.307735,
+   "lon": 141.02561,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42090007,
+   "registry": null,
+   "name_ja": "多賀神社",
+   "name_reading": "たがじんじゃ",
+   "name_en": "Taga Shrine",
+   "kind": "shrine",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "高崎一丁目",
+   "town_en": "Takasaki 1",
+   "lat": 38.300389,
+   "lon": 140.998056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11431090"
+  },
+  {
+   "id": 42090008,
+   "registry": null,
+   "name_ja": "浮島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "浮島一丁目",
+   "town_en": "Ukishima 1",
+   "lat": 38.302833,
+   "lon": 140.99551,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42090009,
+   "registry": null,
+   "name_ja": "陸上自衛隊多賀城駐屯地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "丸山二丁目",
+   "town_en": "Maruyama 2",
+   "lat": 38.296874,
+   "lon": 141.025656,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 42090010,
+   "registry": null,
+   "name_ja": "多賀城駅前公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "中央二丁目",
+   "town_en": "Chuo 2",
+   "lat": 38.2919,
+   "lon": 141.005,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 42090011,
+   "registry": null,
+   "name_ja": "多賀城駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04209",
+   "address_ja": null,
+   "town_ja": "中央二丁目",
+   "town_en": "Chuo 2",
+   "lat": 38.2919,
+   "lon": 141.005,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 42090001,
+   "place": 42090001,
+   "name_ja": "多賀城跡あやめまつり",
+   "name_reading": "たがじょうあとあやめまつり",
+   "name_en": "Tagajo Iris Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-23",
+     "end": "2026-06-21",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=13221",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090002,
+   "place": 42090009,
+   "name_ja": "多賀城市民夏祭り～ザ・祭りin多賀城～",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=14204",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090003,
+   "place": 42090010,
+   "name_ja": "多賀城ビアサミット",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-17",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=21231",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090004,
+   "place": 42090005,
+   "name_ja": "陸奥総社宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-19",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=1425",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020331",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090005,
+   "place": 42090011,
+   "name_ja": "たがじょう秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-21",
+     "end": "2026-11-21",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=3517",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090006,
+   "place": 42090011,
+   "name_ja": "史都多賀城 万葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090007,
+   "place": 42090010,
+   "name_ja": "悠久の詩都の灯り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sendai-metro-area",
+     "url": "http://www.sendaitoshiken.jp/ivent/nenkan.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090008,
+   "place": 42090004,
+   "name_ja": "八幡神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-17",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020329",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090009,
+   "place": 42090004,
+   "name_ja": "八幡神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-25",
+     "end": "2027-11-25",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020329",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090010,
+   "place": 42090004,
+   "name_ja": "八幡神社 どんと祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんと祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:14:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020329",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090011,
+   "place": 42090006,
+   "name_ja": "二和多利神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020332",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090012,
+   "place": 42090007,
+   "name_ja": "多賀神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020333",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 42090013,
+   "place": 42090008,
+   "name_ja": "浮島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310020330",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

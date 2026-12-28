@@ -1,0 +1,645 @@
+{
+ "places": [
+  {
+   "id": 43020001,
+   "registry": null,
+   "name_ja": "七ヶ宿町全域",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 43020002,
+   "registry": null,
+   "name_ja": "七ヶ宿町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 43020003,
+   "registry": null,
+   "name_ja": "七ヶ宿ダム自然休養公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.959444,
+   "lon": 140.513056,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 43020005,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": "字浦山",
+   "town_en": null,
+   "lat": 38.018565,
+   "lon": 140.404599,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 43020009,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": "字東口道上",
+   "town_en": null,
+   "lat": 38.011363,
+   "lon": 140.326887,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 43020010,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": "字瀬見原",
+   "town_en": null,
+   "lat": 37.994312,
+   "lon": 140.447627,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 43020011,
+   "registry": null,
+   "name_ja": "水分神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": "字神林山",
+   "town_en": null,
+   "lat": 38.007873,
+   "lon": 140.442797,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 43020012,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": "字若林山",
+   "town_en": null,
+   "lat": 37.979748,
+   "lon": 140.491072,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 43020013,
+   "registry": null,
+   "name_ja": "七ヶ宿ダム",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "04302",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.959444,
+   "lon": 140.513056,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q7496102"
+  }
+ ],
+ "events": [
+  {
+   "id": 43020001,
+   "place": 43020001,
+   "name_ja": "七ヶ宿 秋の幸まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=5923",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "machico",
+     "url": "https://machico.mu/machico-cms/images/cms/files/260625_21choson_cp/21chosonoencp2026_eventcalendar10.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020002,
+   "place": 43020013,
+   "name_ja": "七ヶ宿ダム冬のイルミネーション",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "冬のイルミネーション",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-01",
+     "end": "2027-03-31",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=15271",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020003,
+   "place": 43020002,
+   "name_ja": "七ヶ宿 雪だるま・雪像コンテスト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-31",
+     "end": "2026-01-31",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-prefecture",
+     "url": "https://www.pref.miyagi.jp/documents/19549/sennaneventr801.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020004,
+   "place": 43020003,
+   "name_ja": "七ヶ宿湖さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-tourism",
+     "url": "https://www.miyagi-kankou.or.jp/page/upload/file/welcome/2023/034-045s.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020005,
+   "place": 43020009,
+   "name_ja": "熊野神社例大祭（東口道上）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（東口道上）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010145",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020006,
+   "place": 43020005,
+   "name_ja": "愛宕神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010146",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020007,
+   "place": 43020005,
+   "name_ja": "愛宕神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010146",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020008,
+   "place": 43020010,
+   "name_ja": "熊野神社例大祭（瀬見原）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（瀬見原）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010147",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020009,
+   "place": 43020011,
+   "name_ja": "水分神社 春祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭",
+   "title_en": "Spring Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010149",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020010,
+   "place": 43020011,
+   "name_ja": "水分神社 秋祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010149",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 43020011,
+   "place": 43020012,
+   "name_ja": "稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-02",
+     "end": "2027-05-02",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miyagi-shrine-agency",
+     "url": "https://miyagi-jinjacho.or.jp/jinja-search/detail.php?code=310010148",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

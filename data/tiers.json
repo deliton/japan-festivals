@@ -153,6 +153,12 @@
    "en": "Japan's three great Kunchi",
    "page": "日本三大一覧",
    "revision": "112307978"
+  },
+  "shikoku_festivals": {
+   "ja": "四国三大祭り",
+   "en": "Shikoku's three great festivals",
+   "page": "四国三大祭り",
+   "revision": "105936731"
   }
  },
  "festivals": {
@@ -4455,7 +4461,8 @@
   },
   "362010008": {
    "lists": [
-    "japan_bon_dances"
+    "japan_bon_dances",
+    "shikoku_festivals"
    ],
    "article": {
     "title": "阿波踊り",
@@ -4545,8 +4552,16 @@
    }
   },
   "382050001": {
+   "lists": [
+    "shikoku_festivals"
+   ],
    "article": {
     "title": "新居浜太鼓祭り"
+   },
+   "visitors": {
+    "people": 200000,
+    "source": "tabi-kanko",
+    "url": "https://tabi.jtb.or.jp/res/380033-"
    }
   },
   "382050002": {

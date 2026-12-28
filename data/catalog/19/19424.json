@@ -1,0 +1,394 @@
+{
+ "places": [
+  {
+   "id": 194240001,
+   "registry": null,
+   "name_ja": "忍野中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "19424",
+   "address_ja": null,
+   "town_ja": "忍草",
+   "town_en": "Shibokusa",
+   "lat": 35.458665,
+   "lon": 138.828656,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 194240002,
+   "registry": null,
+   "name_ja": "忍草浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "19424",
+   "address_ja": null,
+   "town_ja": "忍草",
+   "town_en": "Shibokusa",
+   "lat": 35.458665,
+   "lon": 138.828656,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 194240003,
+   "registry": null,
+   "name_ja": "内野浅間神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "19424",
+   "address_ja": null,
+   "town_ja": "内野",
+   "town_en": "Uchino",
+   "lat": 35.461574,
+   "lon": 138.870388,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 194240004,
+   "registry": null,
+   "name_ja": "忍草諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "19424",
+   "address_ja": null,
+   "town_ja": "忍草",
+   "town_en": "Shibokusa",
+   "lat": 35.458665,
+   "lon": 138.828656,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 194240005,
+   "registry": null,
+   "name_ja": "天狗社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "19424",
+   "address_ja": null,
+   "town_ja": "内野",
+   "town_en": "Uchino",
+   "lat": 35.461574,
+   "lon": 138.870388,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 194240006,
+   "registry": null,
+   "name_ja": "内野八幡社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "19424",
+   "address_ja": null,
+   "town_ja": "内野",
+   "town_en": "Uchino",
+   "lat": 35.461574,
+   "lon": 138.870388,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 194240001,
+   "place": 194240001,
+   "name_ja": "忍野八海祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamanashi-tourism",
+     "url": "https://www.yamanashi-kankou.jp/oshino/event/oshinohakkai-fes.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamanashi-pref",
+     "url": "https://www.pref.yamanashi.jp/documents/94132/maturi.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamanashi-tourism",
+     "url": "https://www.yamanashi-kankou.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 194240006,
+   "place": 194240006,
+   "name_ja": "内野八幡社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:14:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-14",
+     "end": "2027-09-16",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/yamanashi-minamituru.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 194240007,
+   "place": 194240002,
+   "name_ja": "忍草浅間神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:5:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oshino-village",
+     "url": "https://www.vill.oshino.lg.jp/site/kanko/1592.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamanashi-pref",
+     "url": "https://www.pref.yamanashi.jp/documents/94132/maturi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 194240008,
+   "place": 194240003,
+   "name_ja": "内野浅間神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oshino-village",
+     "url": "https://www.vill.oshino.lg.jp/site/kanko/1590.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamanashi-pref",
+     "url": "https://www.pref.yamanashi.jp/documents/94132/maturi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 194240009,
+   "place": 194240004,
+   "name_ja": "忍草諏訪神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:19:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oshino-village",
+     "url": "https://www.vill.oshino.lg.jp/site/kanko/1648.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamanashi-pref",
+     "url": "https://www.pref.yamanashi.jp/documents/94132/maturi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 194240010,
+   "place": 194240005,
+   "name_ja": "内野天狗社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oshino-village",
+     "url": "https://www.vill.oshino.lg.jp/site/kanko/1594.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamanashi-pref",
+     "url": "https://www.pref.yamanashi.jp/documents/94132/maturi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

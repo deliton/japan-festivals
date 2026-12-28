@@ -6065,6 +6065,62 @@
      "checked_on": "2026-12-28"
     }
    ]
+  },
+  {
+   "id": 202020107,
+   "place": 202020051,
+   "name_ja": "浅間温泉 たいまつ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "asama-onsen",
+     "url": "https://asamaonsen.jp/events/taimatsu/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "matsumoto-tourism",
+     "url": "https://visitmatsumoto.com/spot/detail_1102.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
   }
  ]
 }

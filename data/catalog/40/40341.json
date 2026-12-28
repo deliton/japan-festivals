@@ -105,13 +105,23 @@
    "occurrences": [
     {
      "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
      "start": "2027-10-15",
      "end": "2027-10-15",
      "month": 10,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-28"
     }
    ],
    "past": [],

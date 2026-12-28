@@ -179,12 +179,32 @@
     {
      "year": 2026,
      "start": "2026-07-12",
+     "end": "2026-07-12",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-07-16",
+     "end": "2026-07-16",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-07-18",
      "end": "2026-07-19",
      "month": 7,
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-26"
+     "checked_on": "2026-12-28"
     },
     {
      "year": 2027,
@@ -194,7 +214,7 @@
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-26"
+     "checked_on": "2026-12-28"
     }
    ],
    "past": [],

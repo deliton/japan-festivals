@@ -1,0 +1,418 @@
+{
+ "places": [
+  {
+   "id": 82340001,
+   "registry": null,
+   "name_ja": "冷水",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08234",
+   "address_ja": null,
+   "town_ja": "冷水",
+   "town_en": "Hiyamizu",
+   "lat": 36.209707,
+   "lon": 140.558998,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82340002,
+   "registry": null,
+   "name_ja": "徳宿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08234",
+   "address_ja": null,
+   "town_ja": "徳宿",
+   "town_en": "Tokushuku",
+   "lat": 36.188855,
+   "lon": 140.520937,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82340003,
+   "registry": null,
+   "name_ja": "駒木根",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08234",
+   "address_ja": null,
+   "town_ja": "駒木根",
+   "town_en": "Komagine",
+   "lat": 36.185369,
+   "lon": 140.508937,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82340004,
+   "registry": null,
+   "name_ja": "鉾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08234",
+   "address_ja": null,
+   "town_ja": "鉾田",
+   "town_en": "Hokota",
+   "lat": 36.154247,
+   "lon": 140.510684,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82340005,
+   "registry": null,
+   "name_ja": "鹿島灘海浜公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08234",
+   "address_ja": null,
+   "town_ja": "大竹",
+   "town_en": "Otake",
+   "lat": 36.159828,
+   "lon": 140.574372,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 82340001,
+   "place": 82340001,
+   "name_ja": "冷水の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82340002,
+   "place": 82340002,
+   "name_ja": "徳宿の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82340003,
+   "place": 82340003,
+   "name_ja": "駒木根の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82340004,
+   "place": 82340004,
+   "name_ja": "鉾田の夏祭り（鉾神社例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-28",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokota-tourism",
+     "url": "https://hokota-tpa.org/hokota-summerfest/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82340005,
+   "place": 82340005,
+   "name_ja": "ほこたうまかっぺフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-07",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokota-tourism",
+     "url": "https://hokota-tpa.org/events/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokota-city",
+     "url": "https://www.city.hokota.lg.jp/page/page006996.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82340006,
+   "place": 82340005,
+   "name_ja": "鉾田にぎわい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokota-tourism",
+     "url": "https://hokota-tpa.org/events/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokota-city",
+     "url": "https://www.city.hokota.lg.jp/page/page006996.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82340007,
+   "place": 82340005,
+   "name_ja": "ほこたメロンフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokota-city",
+     "url": "https://www.city.hokota.lg.jp/page/page006996.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

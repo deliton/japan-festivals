@@ -1,0 +1,477 @@
+{
+ "places": [
+  {
+   "id": 83090001,
+   "registry": null,
+   "name_ja": "大洗サンビーチ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08309",
+   "address_ja": null,
+   "town_ja": "港中央",
+   "town_en": "Minatochuo",
+   "lat": 36.306336,
+   "lon": 140.566971,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83090002,
+   "registry": null,
+   "name_ja": "大洗マリンタワー前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08309",
+   "address_ja": null,
+   "town_ja": "港中央",
+   "town_en": "Minatochuo",
+   "lat": 36.310472,
+   "lon": 140.570639,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 83090003,
+   "registry": null,
+   "name_ja": "大洗磯前神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08309",
+   "address_ja": null,
+   "town_ja": "磯浜町",
+   "town_en": "Isohamacho",
+   "lat": 36.321332,
+   "lon": 140.59018,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83090004,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08309",
+   "address_ja": null,
+   "town_ja": "大貫町",
+   "town_en": "Onukicho",
+   "lat": 36.304891,
+   "lon": 140.554507,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 83090001,
+   "place": 83090001,
+   "name_ja": "大洗海上花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=731",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oarai-tourism",
+     "url": "https://www.oarai-info.jp/news/postid_9910/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/shokorodo/kanbutsu/kikaku/documents/r7rekugen.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090002,
+   "place": 83090002,
+   "name_ja": "大洗あんこう祭",
+   "name_reading": "おおあらいあんこうまつり",
+   "name_en": "Oarai Anglerfish Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-14",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oarai-tourism",
+     "url": "https://www.oarai-info.jp/news/postid_9910/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/shokorodo/kanbutsu/kikaku/documents/r7rekugen.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%97%E3%81%82%E3%82%93%E3%81%93%E3%81%86%E7%A5%AD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090003,
+   "place": 83090003,
+   "name_ja": "大洗八朔祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oarai-tourism",
+     "url": "https://www.oarai-info.jp/news/postid_9910/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oarai-tourism",
+     "url": "https://www.oarai-info.jp/season/postid_2678/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kenou/jinja/02001.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090004,
+   "place": 83090002,
+   "name_ja": "大洗春まつり 海楽フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "month": 3,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://prtimes.jp/main/html/rd/p/000000009.000087458.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oarai-tourism",
+     "url": "https://www.oarai-info.jp/news/postid_9910/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090005,
+   "place": 83090001,
+   "name_ja": "大洗波音祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1317",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090006,
+   "place": 83090003,
+   "name_ja": "大洗磯前神社 太々神楽祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kenou/jinja/02001.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090008,
+   "place": 83090004,
+   "name_ja": "諏訪神社 八朔祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "八朔祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kenou/jinja/02007.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83090009,
+   "place": 83090004,
+   "name_ja": "諏訪神社 ご神事祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ご神事祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-11",
+     "end": "2027-11-11",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kenou/jinja/02007.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

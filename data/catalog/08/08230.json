@@ -1,0 +1,374 @@
+{
+ "places": [
+  {
+   "id": 82300001,
+   "registry": null,
+   "name_ja": "歩崎公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08230",
+   "address_ja": null,
+   "town_ja": "坂",
+   "town_en": "Saka",
+   "lat": 36.078297,
+   "lon": 140.363613,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82300002,
+   "registry": null,
+   "name_ja": "須賀神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08230",
+   "address_ja": null,
+   "town_ja": "上稲吉",
+   "town_en": "Kamiinayoshi",
+   "lat": 36.134166,
+   "lon": 140.211274,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82300003,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08230",
+   "address_ja": null,
+   "town_ja": "深谷",
+   "town_en": "Fukaya",
+   "lat": 36.091074,
+   "lon": 140.30692,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82300004,
+   "registry": null,
+   "name_ja": "須賀神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08230",
+   "address_ja": null,
+   "town_ja": "下佐谷",
+   "town_en": "Shimosaya",
+   "lat": 36.155516,
+   "lon": 140.211624,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82300005,
+   "registry": null,
+   "name_ja": "崎浜八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08230",
+   "address_ja": null,
+   "town_ja": "加茂",
+   "town_en": "Kamo",
+   "lat": 36.076129,
+   "lon": 140.29566,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82300006,
+   "registry": null,
+   "name_ja": "崎浜観音",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08230",
+   "address_ja": null,
+   "town_ja": "加茂",
+   "town_en": "Kamo",
+   "lat": 36.076129,
+   "lon": 140.29566,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 82300001,
+   "place": 82300001,
+   "name_ja": "あゆみ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=723",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82300002,
+   "place": 82300002,
+   "name_ja": "上稲吉の須賀神社 例祭（祇園祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:7:27",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-27",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/10119.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82300003,
+   "place": 82300003,
+   "name_ja": "藤切り祇園（八坂神社 例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/10147.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82300004,
+   "place": 82300004,
+   "name_ja": "下佐谷のまとい（祇園祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/houkokusyo.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82300005,
+   "place": 82300005,
+   "name_ja": "加茂のオハケ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:7:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-20",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-27",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/houkokusyo.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82300006,
+   "place": 82300006,
+   "name_ja": "加茂の犬供養",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/houkokusyo.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

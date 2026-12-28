@@ -1,0 +1,780 @@
+{
+ "places": [
+  {
+   "id": 83020001,
+   "registry": null,
+   "name_ja": "広浦公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字下石崎",
+   "town_en": null,
+   "lat": 36.295487,
+   "lon": 140.514814,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020002,
+   "registry": null,
+   "name_ja": "涸沼自然公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字中石崎",
+   "town_en": null,
+   "lat": 36.290021,
+   "lon": 140.49061,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020003,
+   "registry": null,
+   "name_ja": "総合福祉センターゆうゆう館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字小堤",
+   "town_en": null,
+   "lat": 36.28142,
+   "lon": 140.422537,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020004,
+   "registry": null,
+   "name_ja": "香取神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字南島田",
+   "town_en": null,
+   "lat": 36.268798,
+   "lon": 140.430553,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020005,
+   "registry": null,
+   "name_ja": "小鶴",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字小鶴",
+   "town_en": null,
+   "lat": 36.29801,
+   "lon": 140.420739,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020006,
+   "registry": null,
+   "name_ja": "飯塚",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 83020007,
+   "registry": null,
+   "name_ja": "下石崎",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字下石崎",
+   "town_en": null,
+   "lat": 36.295487,
+   "lon": 140.514814,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020008,
+   "registry": null,
+   "name_ja": "馬渡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字馬渡",
+   "town_en": null,
+   "lat": 36.31198,
+   "lon": 140.40562,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020009,
+   "registry": null,
+   "name_ja": "南川又",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字南川又",
+   "town_en": null,
+   "lat": 36.301218,
+   "lon": 140.363086,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020010,
+   "registry": null,
+   "name_ja": "奥谷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字奥谷",
+   "town_en": null,
+   "lat": 36.283871,
+   "lon": 140.412986,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020011,
+   "registry": null,
+   "name_ja": "小堤",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字小堤",
+   "town_en": null,
+   "lat": 36.28142,
+   "lon": 140.422537,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020012,
+   "registry": null,
+   "name_ja": "海老沢",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字海老沢",
+   "town_en": null,
+   "lat": 36.262539,
+   "lon": 140.449466,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 83020013,
+   "registry": null,
+   "name_ja": "下土師",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08302",
+   "address_ja": null,
+   "town_ja": "大字下土師",
+   "town_en": null,
+   "lat": 36.286479,
+   "lon": 140.397848,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 83020001,
+   "place": 83020001,
+   "name_ja": "涸沼あんばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "sea_procession",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/eigyo/tokyo/pr/documents/r0107-17-ibarakikisai2.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020002,
+   "place": 83020002,
+   "name_ja": "ひぬまあじさいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-13",
+     "end": "2026-07-12",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=679",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020003,
+   "place": 83020003,
+   "name_ja": "いばらきまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=737",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020004,
+   "place": 83020004,
+   "name_ja": "南島田の香取神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-23",
+     "end": "2027-11-23",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kenou/jinja/02061.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020005,
+   "place": 83020005,
+   "name_ja": "小鶴の祇園祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:7:20:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-21",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/itiran.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020006,
+   "place": 83020006,
+   "name_ja": "飯塚の祇園祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:7:26:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-26",
+     "end": "2027-07-27",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/itiran.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020007,
+   "place": 83020007,
+   "name_ja": "下石崎のお田植祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お田植祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-28",
+     "end": "2027-07-28",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/itiran.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020008,
+   "place": 83020008,
+   "name_ja": "馬渡の甘酒祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "甘酒祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/itiran.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020009,
+   "place": 83020009,
+   "name_ja": "南川又の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020010,
+   "place": 83020010,
+   "name_ja": "奥谷の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020011,
+   "place": 83020011,
+   "name_ja": "小堤の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020012,
+   "place": 83020012,
+   "name_ja": "海老沢の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 83020013,
+   "place": 83020013,
+   "name_ja": "下土師の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

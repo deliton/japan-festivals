@@ -1,0 +1,277 @@
+{
+ "places": [
+  {
+   "id": 82240001,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08224",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Honcho",
+   "lat": 35.940848,
+   "lon": 140.002061,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82240002,
+   "registry": null,
+   "name_ja": "守谷市内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08224",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 82240003,
+   "registry": null,
+   "name_ja": "高野",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08224",
+   "address_ja": null,
+   "town_ja": "高野",
+   "town_en": "Koya",
+   "lat": 35.929177,
+   "lon": 139.98534,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 82240001,
+   "place": 82240001,
+   "name_ja": "守谷八坂神社 祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SAT:7:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-07-31",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moriya-city",
+     "url": "https://www.city.moriya.ibaraki.jp/citypromotion/aboutmoriya/1007006/1007012.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/15016.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82240002,
+   "place": 82240002,
+   "name_ja": "守谷市商工まつり きらめき守谷夢彩都フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moriya-city",
+     "url": "https://www.city.moriya.ibaraki.jp/citypromotion/aboutmoriya/1007006/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82240003,
+   "place": 82240003,
+   "name_ja": "高野こいのぼりまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "こいのぼりまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moriya-city",
+     "url": "https://www.city.moriya.ibaraki.jp/citypromotion/aboutmoriya/1007006/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82240004,
+   "place": 82240002,
+   "name_ja": "夢っ子まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "moriya-city",
+     "url": "https://www.city.moriya.ibaraki.jp/citypromotion/aboutmoriya/1007006/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82240005,
+   "place": 82240001,
+   "name_ja": "守谷八坂神社 歩射祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-04",
+     "end": "2027-01-04",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/15016.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

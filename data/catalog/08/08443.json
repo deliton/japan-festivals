@@ -1,0 +1,394 @@
+{
+ "places": [
+  {
+   "id": 84430001,
+   "registry": null,
+   "name_ja": "島津",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08443",
+   "address_ja": null,
+   "town_ja": "大字島津",
+   "town_en": null,
+   "lat": 36.029517,
+   "lon": 140.261884,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 84430002,
+   "registry": null,
+   "name_ja": "実穀",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08443",
+   "address_ja": null,
+   "town_ja": "大字実穀",
+   "town_en": null,
+   "lat": 36.009882,
+   "lon": 140.189095,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 84430003,
+   "registry": null,
+   "name_ja": "掛馬",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08443",
+   "address_ja": null,
+   "town_ja": "大字掛馬",
+   "town_en": null,
+   "lat": 36.030661,
+   "lon": 140.244224,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 84430004,
+   "registry": null,
+   "name_ja": "飯倉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08443",
+   "address_ja": null,
+   "town_ja": "大字飯倉",
+   "town_en": null,
+   "lat": 35.994174,
+   "lon": 140.249159,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 84430005,
+   "registry": null,
+   "name_ja": "下小池",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08443",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 84430006,
+   "registry": null,
+   "name_ja": "阿見町総合保健福祉会館隣接特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08443",
+   "address_ja": null,
+   "town_ja": "大字阿見",
+   "town_en": null,
+   "lat": 36.034827,
+   "lon": 140.201053,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 84430001,
+   "place": 84430001,
+   "name_ja": "島津の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 84430002,
+   "place": 84430002,
+   "name_ja": "実穀の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 84430003,
+   "place": 84430003,
+   "name_ja": "掛馬の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 84430004,
+   "place": 84430004,
+   "name_ja": "飯倉の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 84430005,
+   "place": 84430005,
+   "name_ja": "下小池の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 84430006,
+   "place": 84430006,
+   "name_ja": "まい・あみ・まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ami-town",
+     "url": "https://www.town.ami.lg.jp/0000016207.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

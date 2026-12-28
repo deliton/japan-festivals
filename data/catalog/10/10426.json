@@ -1,0 +1,339 @@
+{
+ "places": [
+  {
+   "id": 104260001,
+   "registry": null,
+   "name_ja": "前口諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10426",
+   "address_ja": null,
+   "town_ja": "大字前口",
+   "town_en": null,
+   "lat": 36.593479,
+   "lon": 138.575109,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104260002,
+   "registry": null,
+   "name_ja": "湯畑",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10426",
+   "address_ja": null,
+   "town_ja": "大字草津",
+   "town_en": null,
+   "lat": 36.627368,
+   "lon": 138.575798,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104260003,
+   "registry": null,
+   "name_ja": "白根神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10426",
+   "address_ja": null,
+   "town_ja": "大字草津",
+   "town_en": null,
+   "lat": 36.627368,
+   "lon": 138.575798,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104260004,
+   "registry": null,
+   "name_ja": "光泉寺",
+   "name_reading": null,
+   "name_en": "Kōsen-ji Temple",
+   "kind": "temple",
+   "municipality": "10426",
+   "address_ja": null,
+   "town_ja": "大字草津",
+   "town_en": null,
+   "lat": 36.627368,
+   "lon": 138.575798,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 104260001,
+   "place": 104260001,
+   "name_ja": "前口諏訪神社元日奉納 前口獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "元日奉納 前口獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:1:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/koho/gunmanosisi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104260002,
+   "place": 104260002,
+   "name_ja": "草津温泉感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-tourism",
+     "url": "https://www.kusatsu-onsen.ne.jp/kusatsu2607/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://prtimes.com/main/html/rd/p/000000008.000184606.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104260003,
+   "place": 104260002,
+   "name_ja": "草津温泉 夢の灯り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-04",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-tourism",
+     "url": "https://www.kusatsu-onsen.ne.jp/kusatsu2607/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104260004,
+   "place": 104260003,
+   "name_ja": "白根神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:17:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kusatsu-tourism",
+     "url": "https://www.kusatsu-onsen.ne.jp/kankou/1030.php",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://prtimes.com/main/html/rd/p/000000008.000184606.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104260005,
+   "place": 104260004,
+   "name_ja": "光泉寺 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-07",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E6%B3%89%E5%AF%BA",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

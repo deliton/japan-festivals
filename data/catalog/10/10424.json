@@ -1,0 +1,635 @@
+{
+ "places": [
+  {
+   "id": 104240001,
+   "registry": null,
+   "name_ja": "諏訪神社・長野原地区巡回",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字長野原",
+   "town_en": null,
+   "lat": 36.543665,
+   "lon": 138.645213,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240002,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字長野原",
+   "town_en": null,
+   "lat": 36.543665,
+   "lon": 138.645213,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240003,
+   "registry": null,
+   "name_ja": "川原湯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字川原湯",
+   "town_en": null,
+   "lat": 36.545618,
+   "lon": 138.704151,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240004,
+   "registry": null,
+   "name_ja": "王城山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字林",
+   "town_en": null,
+   "lat": 36.556638,
+   "lon": 138.678566,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240005,
+   "registry": null,
+   "name_ja": "羽根尾諏訪神社ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字羽根尾",
+   "town_en": null,
+   "lat": 36.559488,
+   "lon": 138.593305,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240006,
+   "registry": null,
+   "name_ja": "与喜屋養蚕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字与喜屋",
+   "town_en": null,
+   "lat": 36.532318,
+   "lon": 138.624258,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240007,
+   "registry": null,
+   "name_ja": "川原畑三ツ堂（観音堂）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字川原畑",
+   "town_en": null,
+   "lat": 36.560968,
+   "lon": 138.703688,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240008,
+   "registry": null,
+   "name_ja": "川原湯温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字川原湯",
+   "town_en": null,
+   "lat": 36.545618,
+   "lon": 138.704151,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104240009,
+   "registry": null,
+   "name_ja": "牧宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10424",
+   "address_ja": null,
+   "town_ja": "大字北軽井沢",
+   "town_en": null,
+   "lat": 36.457295,
+   "lon": 138.609194,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 104240001,
+   "place": 104240001,
+   "name_ja": "長野原諏訪神社春季大祭 寿獅子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:4:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240002,
+   "place": 104240002,
+   "name_ja": "長野原地区納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240003,
+   "place": 104240003,
+   "name_ja": "川原湯神社太々神楽奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:4:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-08",
+     "end": "2027-04-08",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240004,
+   "place": 104240004,
+   "name_ja": "王城山神社春祭 神楽奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭 神楽奉納",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240005,
+   "place": 104240005,
+   "name_ja": "羽根尾諏訪神社春祭り 羽根尾の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:4:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-09",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=421",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240006,
+   "place": 104240006,
+   "name_ja": "与喜屋養蚕神社春祭り 神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り 神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:5:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240007,
+   "place": 104240007,
+   "name_ja": "川原畑の百八灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240008,
+   "place": 104240004,
+   "name_ja": "林のだんご相撲",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240009,
+   "place": 104240008,
+   "name_ja": "川原湯温泉 湯かけ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "湯かけ祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-20",
+     "end": "2027-01-20",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naganohara-town",
+     "url": "https://www.town.naganohara.gunma.jp/education/?content=90",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawarayu-onsen",
+     "url": "http://www.kawarayu.jp/yukake.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240010,
+   "place": 104240009,
+   "name_ja": "牧宮神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:29:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%89%A7%E5%AE%AE%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104240011,
+   "place": 104240009,
+   "name_ja": "牧宮神社 秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%89%A7%E5%AE%AE%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

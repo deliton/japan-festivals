@@ -1,0 +1,738 @@
+{
+ "places": [
+  {
+   "id": 104480001,
+   "registry": null,
+   "name_ja": "永井箱根神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104480002,
+   "registry": null,
+   "name_ja": "大森神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字森下",
+   "town_en": null,
+   "lat": 36.60745,
+   "lon": 139.064512,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104480003,
+   "registry": null,
+   "name_ja": "昭和村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104480004,
+   "registry": null,
+   "name_ja": "昭和村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字糸井",
+   "town_en": null,
+   "lat": 36.623233,
+   "lon": 139.100269,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104480005,
+   "registry": null,
+   "name_ja": "道の駅",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104480006,
+   "registry": null,
+   "name_ja": "糸井地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字糸井",
+   "town_en": null,
+   "lat": 36.623233,
+   "lon": 139.100269,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104480007,
+   "registry": null,
+   "name_ja": "川額八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字川額",
+   "town_en": null,
+   "lat": 36.597862,
+   "lon": 139.054537,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104480008,
+   "registry": null,
+   "name_ja": "森下地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字森下",
+   "town_en": null,
+   "lat": 36.60745,
+   "lon": 139.064512,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104480009,
+   "registry": null,
+   "name_ja": "川額地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字川額",
+   "town_en": null,
+   "lat": 36.597862,
+   "lon": 139.054537,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104480010,
+   "registry": null,
+   "name_ja": "貝野瀬地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10448",
+   "address_ja": null,
+   "town_ja": "大字貝野瀬",
+   "town_en": null,
+   "lat": 36.634992,
+   "lon": 139.110092,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 104480001,
+   "place": 104480001,
+   "name_ja": "永井箱根神社祭典 永井太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典 永井太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/event/2017-0308-1801-29.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480002,
+   "place": 104480002,
+   "name_ja": "森下大森神社 諏訪祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:30:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-30",
+     "end": "2027-10-01",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/event/2017-0308-1801-29.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480003,
+   "place": 104480003,
+   "name_ja": "昭和の秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/event/2018-0718-1005-12.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480004,
+   "place": 104480004,
+   "name_ja": "昭和村ウィンターフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ウィンターフェスティバル",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "SAT:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/140",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480005,
+   "place": 104480005,
+   "name_ja": "レタスまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721801.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480006,
+   "place": 104480005,
+   "name_ja": "とうもろこしまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721801.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480007,
+   "place": 104480006,
+   "name_ja": "糸井のなんまいだ 百万遍",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/event/2017-0308-1801-29.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480008,
+   "place": 104480007,
+   "name_ja": "川額八幡宮 諏訪祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "諏訪祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-29",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/event/2017-0308-1801-29.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480009,
+   "place": 104480008,
+   "name_ja": "森下地区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/gyousei/kouhou/r8/files/09/202609_12_13.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480010,
+   "place": 104480009,
+   "name_ja": "川額地区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/gyousei/kouhou/r8/files/09/202609_12_13.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480011,
+   "place": 104480010,
+   "name_ja": "貝野瀬地区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/gyousei/kouhou/r8/files/09/202609_12_13.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104480012,
+   "place": 104480006,
+   "name_ja": "糸井地区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "showa-village",
+     "url": "https://www.vill.showa.gunma.jp/kurashi/gyousei/kouhou/r8/files/09/202609_12_13.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+{
+ "places": [
+  {
+   "id": 104440001,
+   "registry": null,
+   "name_ja": "川場村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104440002,
+   "registry": null,
+   "name_ja": "門前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": "大字門前",
+   "town_en": null,
+   "lat": 36.720598,
+   "lon": 139.091676,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104440003,
+   "registry": null,
+   "name_ja": "川場村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": "大字谷地",
+   "town_en": null,
+   "lat": 36.727406,
+   "lon": 139.104026,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104440004,
+   "registry": null,
+   "name_ja": "厄除観音",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104440005,
+   "registry": null,
+   "name_ja": "21世紀の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104440006,
+   "registry": null,
+   "name_ja": "虚空蔵",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104440007,
+   "registry": null,
+   "name_ja": "愛宕山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": "大字谷地",
+   "town_en": null,
+   "lat": 36.727406,
+   "lon": 139.104026,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104440008,
+   "registry": null,
+   "name_ja": "川場湯原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10444",
+   "address_ja": null,
+   "town_ja": "大字川場湯原",
+   "town_en": null,
+   "lat": 36.753904,
+   "lon": 139.138958,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 104440001,
+   "place": 104440001,
+   "name_ja": "どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721800.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440002,
+   "place": 104440002,
+   "name_ja": "門前の春駒",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春駒",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:2:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-11",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721800.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/140",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440003,
+   "place": 104440001,
+   "name_ja": "ふじやま竹灯籠まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "SAT:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721800.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/140",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440004,
+   "place": 104440001,
+   "name_ja": "川場まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721800.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/item/kawaba_kankou_2023.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440005,
+   "place": 104440003,
+   "name_ja": "川場村花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721800.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-village",
+     "url": "https://www.vill.kawaba.gunma.jp/kurashi/news/2025/001167.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440006,
+   "place": 104440004,
+   "name_ja": "厄除観音縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:18:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-18",
+     "end": "2027-01-18",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/item/kawaba_kankou_2023.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440007,
+   "place": 104440005,
+   "name_ja": "21世紀の森雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "雪まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440008,
+   "place": 104440006,
+   "name_ja": "虚空蔵祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/item/kawaba_kankou_2023.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440009,
+   "place": 104440007,
+   "name_ja": "愛宕山火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "SAT:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kawaba-tourism",
+     "url": "https://kanko.vill.kawaba.gunma.jp/item/kawaba_kankou_2023.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104440010,
+   "place": 104440008,
+   "name_ja": "川場湯原の念仏講",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "念仏講",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=481",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

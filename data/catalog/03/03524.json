@@ -1,0 +1,682 @@
+{
+ "places": [
+  {
+   "id": 35240001,
+   "registry": null,
+   "name_ja": "奥中山高原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "中山",
+   "town_en": "Nakayama",
+   "lat": 40.07508,
+   "lon": 141.254735,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240002,
+   "registry": null,
+   "name_ja": "藤島のフジ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "小鳥谷",
+   "town_en": "Kozuya",
+   "lat": 40.153408,
+   "lon": 141.29769,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240003,
+   "registry": null,
+   "name_ja": "一戸町中心街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "一戸",
+   "town_en": "Ichinohe",
+   "lat": 40.224688,
+   "lon": 141.289535,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240004,
+   "registry": null,
+   "name_ja": "小鳥谷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "小鳥谷",
+   "town_en": "Kozuya",
+   "lat": 40.153408,
+   "lon": 141.29769,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240005,
+   "registry": null,
+   "name_ja": "一戸町コミュニティセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "一戸",
+   "town_en": "Ichinohe",
+   "lat": 40.224688,
+   "lon": 141.289535,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240006,
+   "registry": null,
+   "name_ja": "鳥海稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "西法寺",
+   "town_en": "Saihoji",
+   "lat": 40.200904,
+   "lon": 141.291199,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240007,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "高善寺",
+   "town_en": "Kozenji",
+   "lat": 40.216691,
+   "lon": 141.29043,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240008,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "小鳥谷",
+   "town_en": "Kozuya",
+   "lat": 40.153408,
+   "lon": 141.29769,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 35240009,
+   "registry": null,
+   "name_ja": "八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 35240010,
+   "registry": null,
+   "name_ja": "日吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03524",
+   "address_ja": null,
+   "town_ja": "姉帯",
+   "town_en": "Anetai",
+   "lat": 40.161251,
+   "lon": 141.336756,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 35240001,
+   "place": 35240001,
+   "name_ja": "奥中山高原 夢あかり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夢あかり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-09",
+     "end": "2026-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-16",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-01",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwate-prefecture",
+     "url": "https://www.pref.iwate.jp/kenpoku/kankou/1055955.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240002,
+   "place": 35240002,
+   "name_ja": "藤島のフジまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-17",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-05",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240003,
+   "place": 35240003,
+   "name_ja": "一戸まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-28",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-08",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240004,
+   "place": 35240004,
+   "name_ja": "小鳥谷まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-09",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240005,
+   "place": 35240005,
+   "name_ja": "いちのへ産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-10",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240006,
+   "place": 35240004,
+   "name_ja": "小鳥の谷の雪あかり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-23",
+     "end": "2027-01-23",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-prefecture",
+     "url": "https://www.pref.iwate.jp/kenpoku/kankou/1055955.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240007,
+   "place": 35240006,
+   "name_ja": "鳥海稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13819902.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240008,
+   "place": 35240007,
+   "name_ja": "八坂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:28:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13819940.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240009,
+   "place": 35240008,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13819921.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240010,
+   "place": 35240009,
+   "name_ja": "八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13819876.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 35240011,
+   "place": 35240010,
+   "name_ja": "日吉神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13819846.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

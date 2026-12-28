@@ -1,0 +1,776 @@
+{
+ "places": [
+  {
+   "id": 63650001,
+   "registry": null,
+   "name_ja": "肘折いでゆ館前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字南山",
+   "town_en": null,
+   "lat": 38.585647,
+   "lon": 140.17524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63650002,
+   "registry": null,
+   "name_ja": "肘折温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字南山",
+   "town_en": null,
+   "lat": 38.585647,
+   "lon": 140.17524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63650003,
+   "registry": null,
+   "name_ja": "四ヶ村の棚田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字清水",
+   "town_en": null,
+   "lat": 38.69432,
+   "lon": 140.224395,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63650004,
+   "registry": null,
+   "name_ja": "大蔵村役場裏 最上川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字清水",
+   "town_en": null,
+   "lat": 38.69432,
+   "lon": 140.224395,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63650005,
+   "registry": null,
+   "name_ja": "肘折温泉 湯坐神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字南山",
+   "town_en": null,
+   "lat": 38.585647,
+   "lon": 140.17524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63650006,
+   "registry": null,
+   "name_ja": "大蔵村中央公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字清水",
+   "town_en": null,
+   "lat": 38.69432,
+   "lon": 140.224395,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63650007,
+   "registry": null,
+   "name_ja": "肘折温泉街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06365",
+   "address_ja": null,
+   "town_ja": "大字南山",
+   "town_en": null,
+   "lat": 38.585647,
+   "lon": 140.17524,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 63650001,
+   "place": 63650001,
+   "name_ja": "おおくら雪ものがたり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-03-20",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_7632.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www.pref.yamagata.jp/documents/3470/20240304.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www200.pref.yamagata.jp/documents/34372/event202603-.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650002,
+   "place": 63650002,
+   "name_ja": "肘折幻想雪回廊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-24",
+     "end": "2026-01-24",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-01-31",
+     "end": "2026-01-31",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-02-07",
+     "end": "2026-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-02-14",
+     "end": "2026-02-14",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_7657.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650003,
+   "place": 63650002,
+   "name_ja": "肘折温泉 開湯祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "開湯祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-14",
+     "end": "2026-07-14",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_3178.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www200.pref.yamagata.jp/documents/3470/newibekare.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650004,
+   "place": 63650002,
+   "name_ja": "肘折さんげさんげ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:1:7:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-07",
+     "end": "2026-01-07",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_7871.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www300.pref.yamagata.jp/documents/3470/ibekare20160105_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www10.pref.yamagata.jp/documents/3470/ibekare25122601.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650005,
+   "place": 63650003,
+   "name_ja": "四ヶ村棚田ほたる火コンサート",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_13502.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www100.pref.yamagata.jp/documents/3470/ibekare20190809_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650006,
+   "place": 63650002,
+   "name_ja": "地面出し競争 in 肘折",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-22",
+     "end": "2026-02-22",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_9145.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650007,
+   "place": 63650002,
+   "name_ja": "ひじおりの灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-08-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_9144.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650008,
+   "place": 63650004,
+   "name_ja": "大蔵村納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:9:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-09",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_7964.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/topics/detail_78.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650009,
+   "place": 63650005,
+   "name_ja": "肘折温泉 湯坐神社祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-20",
+     "end": "2026-08-20",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www100.pref.yamagata.jp/documents/3470/ibekare20190809_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www.pref.yamagata.jp/documents/52996/ibekare260708.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650010,
+   "place": 63650006,
+   "name_ja": "おおくら大産業市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www200.pref.yamagata.jp/documents/3470/ibekare250910.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63650011,
+   "place": 63650007,
+   "name_ja": "肘折夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www200.pref.yamagata.jp/documents/3470/newibekare.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

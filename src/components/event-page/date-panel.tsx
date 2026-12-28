@@ -1,11 +1,13 @@
 import type { Lang } from "@/lib/dates";
+import { editionDays, isOver, lastDay } from "@/lib/edition";
 import { STATE_LABEL, warningText, whenText } from "@/lib/text";
 import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
 import { EVENT_PAGE } from "./copy";
 import { BASIS_ID } from "./date-basis";
-import { isOver, lastDay, posterParts, posterYear } from "./dates";
+import { posterParts, posterYear } from "./dates";
 import styles from "./date-panel.module.css";
+import { DaysList } from "./days-list";
 import { Warning } from "./warning";
 import type { EventDetail, EventSummary } from "@/lib/types";
 
@@ -61,7 +63,9 @@ interface Props {
   today: string;
 }
 
-function StateBox({ detail: { event, rule }, lang, today }: Props) {
+function StateBox({ detail, lang, today }: Props) {
+  const { event, rule } = detail;
+  const days = editionDays(detail);
   const words = EVENT_PAGE[lang];
   if (event.state === "cancelled") {
     return (
@@ -72,20 +76,23 @@ function StateBox({ detail: { event, rule }, lang, today }: Props) {
     );
   }
   const passed = isOver(event, today);
-  const text = passed ? words.over : warningText(event, rule, lang);
+  const text = passed ? words.over : warningText(event, days.length > 1 ? null : rule, lang);
   return (
     <button type="button" popoverTarget={BASIS_ID} className={`${styles.box} ${styles[event.state]}`}>
       <StateTitle event={event} lang={lang} />
-      {text && <Warning text={text} over={words.over} until={passed ? null : lastDay(event)} />}
+      {text && <Warning text={text} over={words.over} until={passed ? null : lastDay(days.at(-1) ?? event)} />}
       <BasisLink lang={lang} />
     </button>
   );
 }
 
 export function DatePanel(props: Props) {
+  const { detail, lang, today } = props;
+  const days = editionDays(detail);
   return (
     <div className={styles.panel}>
-      <Poster event={props.detail.event} lang={props.lang} />
+      <Poster event={detail.event} lang={lang} />
+      {days.length > 1 && <DaysList days={days} lang={lang} built={today} />}
       <StateBox {...props} />
     </div>
   );

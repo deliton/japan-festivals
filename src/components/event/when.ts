@@ -1,10 +1,8 @@
 import { addDays, daysBetween, type Lang, monthText, rangeText } from "@/lib/dates";
-import type { EventSummary } from "@/lib/types";
+import type { Dated, EventSummary } from "@/lib/types";
 import { type Days, weekendsAt } from "../weekend/days";
 
 const MONTHS_WITHOUT_YEAR = 300;
-
-type Dated = Pick<EventSummary, "start_date" | "end_date" | "month" | "year" | "state">;
 
 export function withoutYear(text: string, lang: Lang): string {
   return lang === "ja" ? text.replace(/^\d{4}年/, "") : text.replace(/, \d{4}$/, "");

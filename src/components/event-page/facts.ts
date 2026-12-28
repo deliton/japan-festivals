@@ -1,7 +1,7 @@
 import { type Lang, rangeText } from "@/lib/dates";
+import { editionDays, isOver } from "@/lib/edition";
 import { placeText, ruleText, streetText } from "@/lib/text";
 import { EVENT_PAGE, FACT_LABEL, SCALE_LABEL, UNKNOWN } from "./copy";
-import { isOver } from "./dates";
 import type { EventDetail, EventSummary } from "@/lib/types";
 
 export interface FactRow {
@@ -41,9 +41,13 @@ function placeNotes(event: EventSummary, lang: Lang): string[] {
 
 type Row = Omit<FactRow, "notes"> & { notes?: string[] };
 
-function daysRow({ rule }: EventDetail, lang: Lang): Row | null {
+export function usualDays(detail: EventDetail, lang: Lang): string | null {
+  return detail.rule && editionDays(detail).length < 2 ? ruleText(detail.rule, lang) : null;
+}
+
+function daysRow(detail: EventDetail, lang: Lang): Row | null {
   const words = EVENT_PAGE[lang];
-  const usual = rule && ruleText(rule, lang);
+  const usual = usualDays(detail, lang);
   return usual ? { key: "days", label: words.days, value: words.usually(usual) } : null;
 }
 

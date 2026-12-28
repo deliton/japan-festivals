@@ -1,18 +1,6 @@
 import { type Lang, MONTHS_EN, rangeText } from "@/lib/dates";
 import { whenText } from "@/lib/text";
-import type { EventSummary } from "@/lib/types";
-
-type Dated = Pick<EventSummary, "start_date" | "end_date" | "month" | "year" | "state">;
-
-export function lastDay({ start_date, end_date, month, year }: Dated): string | null {
-  if (start_date && end_date) return end_date;
-  return month === null ? null : `${year}-${String(month).padStart(2, "0")}-31`;
-}
-
-export function isOver(event: Dated, today: string): boolean {
-  const last = lastDay(event);
-  return last !== null && last < today;
-}
+import type { Dated } from "@/lib/types";
 
 function dropYear(text: string, lang: Lang): string {
   const years = text.match(/\d{4}/g) ?? [];
@@ -25,7 +13,12 @@ const shorten = (text: string, lang: Lang): string => dropYear(text, lang).repla
 export const plainRange = (start: string, end: string, lang: Lang): string =>
   shorten(rangeText(start, end, lang), lang);
 
-export const plainWhen = (event: EventSummary, lang: Lang): string => shorten(whenText(event, lang), lang);
+export const plainWhen = (event: Dated, lang: Lang): string => shorten(whenText(event, lang), lang);
+
+export function plainDays(days: readonly Dated[], lang: Lang): string[] {
+  const isOneYear = new Set(days.map(({ year }) => year)).size === 1;
+  return days.map((day) => (isOneYear ? plainWhen(day, lang) : whenText(day, lang)));
+}
 
 export function calendarDay(day: string, lang: Lang): string {
   return new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : "en-US", {

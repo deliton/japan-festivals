@@ -15,6 +15,7 @@ import type { EventDetail } from "@/lib/types";
 import { JsonLd } from "@/components/ui/json-ld";
 import ui from "@/components/ui/ui.module.css";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
+import { daysAhead } from "@/lib/edition";
 import { isIndexable } from "@/lib/queries";
 import { alternates, eventPath, eventPaths, isCurrentAddress, openGraph } from "@/lib/site";
 import { structuredData } from "@/lib/structured";
@@ -31,8 +32,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
   const detail = isLang(lang) ? loadEvent(slug) : null;
   if (!isLang(lang) || !detail) return {};
   const { event } = detail;
-  const title = pageTitle(event, lang);
-  const description = pageDescription(event, lang, todayInJapan());
+  const today = todayInJapan();
+  const ahead = daysAhead(detail, today);
+  const title = pageTitle(event, lang, ahead);
+  const description = pageDescription(event, lang, today, ahead);
   return {
     title,
     description,
@@ -43,8 +46,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
 }
 
 function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
-  const data = structuredData(detail, lang, pageDescription(detail.event, lang, todayInJapan()));
-  return data && <JsonLd data={data} />;
+  const today = todayInJapan();
+  const data = structuredData(detail, lang, pageDescription(detail.event, lang, today, daysAhead(detail, today)));
+  const [only] = data;
+  return only && <JsonLd data={data.length > 1 ? data : only} />;
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/events/[slug]">) {

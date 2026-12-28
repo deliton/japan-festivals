@@ -1,0 +1,446 @@
+{
+ "places": [
+  {
+   "id": 453410001,
+   "registry": null,
+   "name_ja": "早馬神社・早馬公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45341",
+   "address_ja": null,
+   "town_ja": "大字樺山",
+   "town_en": null,
+   "lat": 31.710693,
+   "lon": 131.145113,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 453410002,
+   "registry": null,
+   "name_ja": "上米公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "45341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 453410003,
+   "registry": null,
+   "name_ja": "椎八重公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "45341",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 453410004,
+   "registry": null,
+   "name_ja": "御崎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45341",
+   "address_ja": null,
+   "town_ja": "大字長田",
+   "town_en": null,
+   "lat": 31.746795,
+   "lon": 131.2208,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 453410005,
+   "registry": null,
+   "name_ja": "竃門神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45341",
+   "address_ja": null,
+   "town_ja": "大字蓼池",
+   "town_en": null,
+   "lat": 31.756524,
+   "lon": 131.114683,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 453410006,
+   "registry": null,
+   "name_ja": "御年神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "45341",
+   "address_ja": null,
+   "town_ja": "大字宮村",
+   "town_en": null,
+   "lat": 31.698444,
+   "lon": 131.13043,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 453410001,
+   "place": 453410001,
+   "name_ja": "早馬まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "futon_daiko",
+   "rule": "F:4:29",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-29",
+     "end": "2027-04-29",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mimata-town",
+     "url": "https://www.town.mimata.lg.jp/kanko/hayama-festival/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "umk",
+     "url": "https://www.umk.co.jp/mone/goout/13352/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "mimata-town",
+     "url": "https://www.town.mimata.lg.jp/contents/1719.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410002,
+   "place": 453410002,
+   "name_ja": "上米公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mimata-town",
+     "url": "https://www.town.mimata.lg.jp/contents/1719.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410003,
+   "place": 453410003,
+   "name_ja": "椎八重公園つつじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "つつじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mimata-town",
+     "url": "https://www.town.mimata.lg.jp/contents/1719.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410004,
+   "place": 453410004,
+   "name_ja": "御崎神社 棒踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "棒踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410005,
+   "place": 453410004,
+   "name_ja": "御崎神社 六月灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "六月灯",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-20",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410006,
+   "place": 453410005,
+   "name_ja": "竃門神社 奴踊り・俵踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "奴踊り・俵踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410007,
+   "place": 453410006,
+   "name_ja": "御年神社 六月灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "六月灯",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 453410008,
+   "place": 453410006,
+   "name_ja": "御年神社 赤ちゃん豊年土俵入り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "赤ちゃん豊年土俵入り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-seibu.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "places": [
+  {
+   "id": 465300001,
+   "registry": null,
+   "name_ja": "井之川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46530",
+   "address_ja": null,
+   "town_ja": "井之川",
+   "town_en": "Inokawa",
+   "lat": 27.77352,
+   "lon": 129.005143,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465300002,
+   "registry": null,
+   "name_ja": "亀津新漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46530",
+   "address_ja": null,
+   "town_ja": "亀津",
+   "town_en": "Kametsu",
+   "lat": 27.741297,
+   "lon": 128.991815,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465300003,
+   "registry": null,
+   "name_ja": "手々",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46530",
+   "address_ja": null,
+   "town_ja": "手々",
+   "town_en": "Tete",
+   "lat": 27.880967,
+   "lon": 128.925469,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465300004,
+   "registry": null,
+   "name_ja": "亀徳",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46530",
+   "address_ja": null,
+   "town_ja": "亀徳",
+   "town_en": "Kametoku",
+   "lat": 27.748295,
+   "lon": 129.015519,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465300005,
+   "registry": null,
+   "name_ja": "高千穂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46530",
+   "address_ja": null,
+   "town_ja": "亀津",
+   "town_en": "Kametsu",
+   "lat": 27.741297,
+   "lon": 128.991815,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465300006,
+   "registry": null,
+   "name_ja": "白嶺神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46530",
+   "address_ja": null,
+   "town_ja": "徳和瀬",
+   "town_en": "Tokuwase",
+   "lat": 27.754541,
+   "lon": 129.024349,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 465300001,
+   "place": 465300001,
+   "name_ja": "井之川の浜下りと夏目踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "浜下りと夏目踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/event/12320",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095832-1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095728-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465300002,
+   "place": 465300002,
+   "name_ja": "どんどん祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/event/20315",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465300003,
+   "place": 465300003,
+   "name_ja": "手々のムチタボリ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ムチタボリ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095728-1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465300004,
+   "place": 465300004,
+   "name_ja": "亀徳ネンケ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ネンケ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465300005,
+   "place": 465300005,
+   "name_ja": "高千穂神社 六月灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "六月灯",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465300006,
+   "place": 465300006,
+   "name_ja": "白嶺神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

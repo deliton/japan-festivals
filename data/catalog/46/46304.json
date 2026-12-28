@@ -1,0 +1,352 @@
+{
+ "places": [
+  {
+   "id": 463040001,
+   "registry": null,
+   "name_ja": "悪石島小中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46304",
+   "address_ja": null,
+   "town_ja": "大字悪石島",
+   "town_en": null,
+   "lat": 29.465277777,
+   "lon": 129.593888888,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 463040002,
+   "registry": null,
+   "name_ja": "宝島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46304",
+   "address_ja": null,
+   "town_ja": "大字宝島",
+   "town_en": null,
+   "lat": 29.143109,
+   "lon": 129.207809,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 463040003,
+   "registry": null,
+   "name_ja": "口之島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46304",
+   "address_ja": null,
+   "town_ja": "大字口之島",
+   "town_en": null,
+   "lat": 29.978397,
+   "lon": 129.916877,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 463040004,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46304",
+   "address_ja": null,
+   "town_ja": "大字口之島",
+   "town_en": null,
+   "lat": 29.978397,
+   "lon": 129.916877,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 463040006,
+   "registry": null,
+   "name_ja": "平島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46304",
+   "address_ja": null,
+   "town_ja": "大字平島",
+   "town_en": null,
+   "lat": 29.686574,
+   "lon": 129.5325,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 463040001,
+   "place": 463040001,
+   "name_ja": "悪石島のボゼ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-17",
+     "end": "2027-08-17",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/event/20278",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/kids/bunka/matsuri.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095832-1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%82%BC",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 463040002,
+   "place": 463040002,
+   "name_ja": "宝島の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095728-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 463040003,
+   "place": 463040003,
+   "name_ja": "口之島の霜月踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "霜月踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095728-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 463040004,
+   "place": 463040004,
+   "name_ja": "口之島の盆踊り・狂言",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-kumage.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 463040005,
+   "place": 463040006,
+   "name_ja": "平島の十五夜（綱引き・相撲）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十五夜（綱引き・相撲）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-kumage.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 463040006,
+   "place": 463040006,
+   "name_ja": "平島のカセダウチ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "カセダウチ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-kumage.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

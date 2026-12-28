@@ -1,0 +1,241 @@
+{
+ "places": [
+  {
+   "id": 465340001,
+   "registry": null,
+   "name_ja": "知名町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46534",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 465340002,
+   "registry": null,
+   "name_ja": "上平川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46534",
+   "address_ja": null,
+   "town_ja": "大字上平川",
+   "town_en": null,
+   "lat": 27.369398,
+   "lon": 128.580676,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465340003,
+   "registry": null,
+   "name_ja": "世並蔵神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46534",
+   "address_ja": null,
+   "town_ja": "大字徳時",
+   "town_en": null,
+   "lat": 27.353564,
+   "lon": 128.539921,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 465340001,
+   "place": 465340001,
+   "name_ja": "知名町ふるさと夏まつり・大山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ふるさと夏まつり・大山祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/event/50791",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465340002,
+   "place": 465340002,
+   "name_ja": "上平川の大蛇踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大蛇踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095728-1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095832-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465340003,
+   "place": 465340003,
+   "name_ja": "世並蔵神社 冬の相撲大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "冬の相撲大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-20",
+     "end": "2027-01-20",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465340004,
+   "place": 465340003,
+   "name_ja": "世並蔵神社 夏の相撲大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏の相撲大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

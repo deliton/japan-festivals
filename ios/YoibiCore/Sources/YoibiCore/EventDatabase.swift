@@ -160,7 +160,10 @@ public final class EventDatabase {
 
     private func platinum(of event: Int) throws -> [PlatinumCriterion] {
         try connection.rows(
-            "SELECT criterion, statement_ja, statement_en, source_url FROM tier_reason WHERE event_id = ? AND counts = 1",
+            """
+            SELECT criterion, statement_ja, statement_en, source_url FROM tier_reason
+            WHERE event_id = ? AND counts = 1 ORDER BY id
+            """,
             [.init(event)]
         ) { row in
             PlatinumCriterion.Kind(rawValue: row.text(0)).map {

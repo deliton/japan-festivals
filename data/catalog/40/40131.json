@@ -666,13 +666,23 @@
    "occurrences": [
     {
      "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
      "start": "2027-10-17",
      "end": "2027-10-17",
      "month": 10,
      "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-28"
     }
    ],
    "past": [],

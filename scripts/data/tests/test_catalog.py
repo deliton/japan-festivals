@@ -161,6 +161,19 @@ class SampleTests(unittest.TestCase):
         self.assertEqual([row["start_date"] for row in rows], ["2027-05-05", "2027-11-20"])
         self.assertLess(rows[0]["id"], rows[1]["id"])
 
+    def test_a_year_with_many_days_shares_no_number_with_another_year(self):
+        event = copy.deepcopy(self.catalog["events"][0])
+        day = event["occurrences"][0]
+        many = [
+            day | {"year": year, "start": f"{year}-07-{number:02}", "end": f"{year}-07-{number:02}", "month": 7}
+            for year in (2026, 2027, 2028)
+            for number in range(1, 32)
+        ]
+        numbers = [row["id"] for row in occurrence_rows(event | {"occurrences": many})]
+        self.assertEqual(len(set(numbers)), len(many))
+        self.assertEqual({number // 1000000 for number in numbers}, {event["id"]})
+        self.assertEqual(numbers[:10], [event["id"] * 1000000 + 20260 + index for index in range(10)])
+
 
 class TreeTests(unittest.TestCase):
     def test_a_picture_with_a_copy_is_served_from_our_own_folder(self):

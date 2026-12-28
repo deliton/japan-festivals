@@ -273,7 +273,7 @@
    "category": "community",
    "scale": "national",
    "motif": "general",
-   "rule": "F:5:3:3",
+   "rule": "F:5:3",
    "every_years": 1,
    "basis": "ward_office",
    "stability": "unchecked",
@@ -281,6 +281,16 @@
     {
      "year": 2027,
      "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-05",
      "end": "2027-05-05",
      "month": 5,
      "state": "expected",
@@ -861,6 +871,16 @@
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-26"
+    },
     {
      "year": 2027,
      "start": "2027-10-17",

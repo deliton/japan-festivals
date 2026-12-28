@@ -1259,23 +1259,6 @@
    "wikidata": null
   },
   {
-   "id": 462150075,
-   "registry": null,
-   "name_ja": "長谷神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "46215",
-   "address_ja": null,
-   "town_ja": "樋脇町塔之原",
-   "town_en": "Hiwakicho Tonohara",
-   "lat": 31.812354,
-   "lon": 130.395214,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 462150076,
    "registry": null,
    "name_ja": "厳島神社",
@@ -5487,47 +5470,6 @@
      "start": "2027-07-02",
      "end": "2027-07-02",
      "month": 7,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-hokusatu.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 462150082,
-   "place": 462150075,
-   "name_ja": "長谷神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:12:7",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-12-07",
-     "end": "2027-12-07",
-     "month": 12,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

@@ -1395,23 +1395,6 @@
    "wikidata": null
   },
   {
-   "id": 352080084,
-   "registry": null,
-   "name_ja": "河内神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "35208",
-   "address_ja": null,
-   "town_ja": "美和町滑",
-   "town_en": "Miwamachi Namera",
-   "lat": 34.235242,
-   "lon": 132.123134,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 352080085,
    "registry": null,
    "name_ja": "河内大明神",
@@ -5587,47 +5570,6 @@
      "start": "2027-12-04",
      "end": "2027-12-04",
      "month": 12,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/yamaguchi-tobu.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 352080101,
-   "place": 352080084,
-   "name_ja": "美和町滑の河内神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "kagura",
-   "rule": "F:10:22",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-22",
-     "end": "2027-10-22",
-     "month": 10,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

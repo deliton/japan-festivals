@@ -90,6 +90,12 @@ class ReasonTests(unittest.TestCase):
         [row] = self.reasons(crowd(8_000))
         self.assertEqual((row["counts"], row["statement_ja"]), (0, "2025年の来場者は約8000人"))
 
+    def test_an_article_in_fewer_than_four_languages_is_shown_and_does_not_count(self):
+        for languages, counts in ((2, 0), (3, 0), (4, 1)):
+            [row] = self.reasons(article(languages))
+            told = f"{languages}言語のウィキペディアに、この行事の記事があります"
+            self.assertEqual((row["counts"], row["statement_ja"]), (counts, told))
+
 
 class CatalogueTests(unittest.TestCase):
     def test_every_festival_with_evidence_reaches_a_rank(self):

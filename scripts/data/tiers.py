@@ -112,7 +112,8 @@ def article_reasons(evidence: dict) -> list[dict]:
     url = article(item["title"])
     if "languages" in item:
         ja = f"{item['languages']}言語のウィキペディアに、この行事の記事があります"
-        return [reason("article", ja, f"Has its own article in {item['languages']} languages of Wikipedia", url)]
+        en = f"Has its own article in {item['languages']} languages of Wikipedia"
+        return [reason("article", ja, en, url) | {"counts": int(item["languages"] >= MANY_LANGUAGES)}]
     if tier_of(evidence) != BRONZE or signs(evidence):
         return []
     en = "Has its own article in the Japanese Wikipedia"

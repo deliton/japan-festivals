@@ -1,0 +1,298 @@
+{
+ "places": [
+  {
+   "id": 82350001,
+   "registry": null,
+   "name_ja": "高岡愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08235",
+   "address_ja": null,
+   "town_ja": "高岡",
+   "town_en": "Takaoka",
+   "lat": 36.002453,
+   "lon": 140.066087,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82350002,
+   "registry": null,
+   "name_ja": "小張愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08235",
+   "address_ja": null,
+   "town_ja": "小張",
+   "town_en": "Obari",
+   "lat": 35.988196,
+   "lon": 140.045788,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82350003,
+   "registry": null,
+   "name_ja": "総合運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08235",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 82350004,
+   "registry": null,
+   "name_ja": "福岡堰",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08235",
+   "address_ja": null,
+   "town_ja": "北山",
+   "town_en": "Kitayama",
+   "lat": 36.040627,
+   "lon": 140.0322,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 82350001,
+   "place": 82350001,
+   "name_ja": "高岡流綱火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "F:8:23",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-23",
+     "end": "2027-08-23",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukubamirai-city",
+     "url": "https://www.city.tsukubamirai.lg.jp/data/doc/1784681321_doc_6_0.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1132",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.gekkan-mito.jp/news/%E7%B6%B1%E7%81%AB",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82350002,
+   "place": 82350002,
+   "name_ja": "小張松下流綱火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukubamirai-city",
+     "url": "https://www.city.tsukubamirai.lg.jp/data/doc/1784681321_doc_6_0.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1131",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.gekkan-mito.jp/news/%E7%B6%B1%E7%81%AB",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82350003,
+   "place": 82350003,
+   "name_ja": "みらいフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukubamirai-city",
+     "url": "https://www.city.tsukubamirai.lg.jp/data/doc/1784681321_doc_6_0.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82350004,
+   "place": 82350004,
+   "name_ja": "福岡堰さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さくらまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-03",
+     "end": "2026-04-07",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1096",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1357 @@
+{
+ "places": [
+  {
+   "id": 82200001,
+   "registry": null,
+   "name_ja": "つくば駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "吾妻二丁目",
+   "town_en": "Azuma 2",
+   "lat": 36.082767,
+   "lon": 140.111411,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 82200002,
+   "registry": null,
+   "name_ja": "筑波山梅林",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.214194,
+   "lon": 140.090872,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 82200003,
+   "registry": null,
+   "name_ja": "筑波山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "筑波",
+   "town_en": "Tsukuba",
+   "lat": 36.21786,
+   "lon": 140.100344,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200004,
+   "registry": null,
+   "name_ja": "つくばセンター広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "吾妻一丁目",
+   "town_en": "Azuma 1",
+   "lat": 36.081534,
+   "lon": 140.112938,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200005,
+   "registry": null,
+   "name_ja": "筑波山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.225806,
+   "lon": 140.105,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 82200006,
+   "registry": null,
+   "name_ja": "筑波山麓地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 82200007,
+   "registry": null,
+   "name_ja": "研究学園駅前公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "学園南二丁目",
+   "town_en": "Gakuemminami 2",
+   "lat": 36.07891,
+   "lon": 140.082202,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200008,
+   "registry": null,
+   "name_ja": "日枝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "田中",
+   "town_en": "Tanaka",
+   "lat": 36.177547,
+   "lon": 140.070073,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200009,
+   "registry": null,
+   "name_ja": "一ノ矢八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "玉取",
+   "town_en": "Tamatori",
+   "lat": 36.133394,
+   "lon": 140.107909,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200010,
+   "registry": null,
+   "name_ja": "小茎",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "小茎",
+   "town_en": "Oguki",
+   "lat": 35.991916,
+   "lon": 140.114793,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200011,
+   "registry": null,
+   "name_ja": "下岩崎",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "下岩崎",
+   "town_en": "Shimoiwasaki",
+   "lat": 35.973808,
+   "lon": 140.105698,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200012,
+   "registry": null,
+   "name_ja": "栗原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "栗原",
+   "town_en": "Kurihara",
+   "lat": 36.124765,
+   "lon": 140.113606,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200013,
+   "registry": null,
+   "name_ja": "苅間",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "苅間",
+   "town_en": "Karima",
+   "lat": 36.080414,
+   "lon": 140.099452,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200014,
+   "registry": null,
+   "name_ja": "大井",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "大井",
+   "town_en": "Oi",
+   "lat": 36.011587,
+   "lon": 140.138101,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200015,
+   "registry": null,
+   "name_ja": "菅間",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "菅間",
+   "town_en": "Sugama",
+   "lat": 36.009972,
+   "lon": 140.121829,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200016,
+   "registry": null,
+   "name_ja": "六斗",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "六斗",
+   "town_en": "Rokuto",
+   "lat": 35.998079,
+   "lon": 140.105071,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200017,
+   "registry": null,
+   "name_ja": "下広岡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "下広岡",
+   "town_en": "Shimohiroka",
+   "lat": 36.062219,
+   "lon": 140.167602,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200018,
+   "registry": null,
+   "name_ja": "観音寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "百家",
+   "town_en": "Hakke",
+   "lat": 36.096488,
+   "lon": 140.050354,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82200019,
+   "registry": null,
+   "name_ja": "上境",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08220",
+   "address_ja": null,
+   "town_ja": "上境",
+   "town_en": "Kamizakai",
+   "lat": 36.112812,
+   "lon": 140.129125,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 82200001,
+   "place": 82200001,
+   "name_ja": "まつりつくば",
+   "name_reading": "まつりつくば",
+   "name_en": "Matsuri Tsukuba",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "summer_night",
+   "rule": "SATSUN:8:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-28",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1330",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsukuba-city",
+     "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shichokoshitsukokusiteshisuishinka/gyomuannai/37/1017042.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/shokorodo/kanbutsu/kikaku/documents/r7rekugen.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%A4%E3%81%8F%E3%81%B0",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200002,
+   "place": 82200002,
+   "name_ja": "筑波山梅まつり",
+   "name_reading": "つくばさんうめまつり",
+   "name_en": "Mount Tsukuba Plum Blossom Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-03-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukuba-plum",
+     "url": "https://umematsuri.jp/?p=2982",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/shokorodo/kanbutsu/kikaku/documents/r7rekugen.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%B1%B1%E6%A2%85%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200003,
+   "place": 82200003,
+   "name_ja": "筑波山ガマまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-11-30",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukuba-tourism",
+     "url": "https://ttca.jp/autumnmttsukuba/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/eigyo/tokyo/pr/documents/r0107-17-ibarakikisai2.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200004,
+   "place": 82200004,
+   "name_ja": "つくばフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-16",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1108",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsukuba-city",
+     "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shichokoshitsukokusiteshisuishinka/gyomuannai/37/1017042.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200005,
+   "place": 82200005,
+   "name_ja": "筑波山もみじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "もみじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:1:30",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-01",
+     "end": "2027-11-30",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukuba-city",
+     "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shichokoshitsukokusiteshisuishinka/gyomuannai/37/1017042.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200006,
+   "place": 82200006,
+   "name_ja": "筑波山麓秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsukuba-city",
+     "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shichokoshitsukokusiteshisuishinka/gyomuannai/37/1017042.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200007,
+   "place": 82200007,
+   "name_ja": "つくばキッズ盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1353",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200008,
+   "place": 82200003,
+   "name_ja": "筑波山神社 御座替祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御座替祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-01",
+     "end": "2027-04-01",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-01",
+     "end": "2027-11-01",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/11001.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200009,
+   "place": 82200003,
+   "name_ja": "筑波山神社 年越祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "年越祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:2:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-10",
+     "end": "2027-02-11",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/11001.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200010,
+   "place": 82200008,
+   "name_ja": "田中の日枝神社 例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/11043.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200011,
+   "place": 82200008,
+   "name_ja": "田中の日枝神社 大祭（茅輪祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-30",
+     "end": "2027-07-30",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/11043.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200012,
+   "place": 82200008,
+   "name_ja": "田中の日枝神社 流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/11043.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200013,
+   "place": 82200009,
+   "name_ja": "一ノ矢八坂神社 祇園例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-shrine-agency",
+     "url": "https://www.ibarakiken-jinjacho.or.jp/ibaraki/kennan/jinja/11180.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200014,
+   "place": 82200010,
+   "name_ja": "小茎の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200015,
+   "place": 82200011,
+   "name_ja": "下岩崎の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200016,
+   "place": 82200012,
+   "name_ja": "栗原の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200017,
+   "place": 82200013,
+   "name_ja": "苅間の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200018,
+   "place": 82200014,
+   "name_ja": "大井の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200019,
+   "place": 82200015,
+   "name_ja": "菅間の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200020,
+   "place": 82200016,
+   "name_ja": "六斗の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200021,
+   "place": 82200017,
+   "name_ja": "下広岡の盆綱",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆綱",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200022,
+   "place": 82200018,
+   "name_ja": "百家流水万灯",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "S:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/houkokusyo.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82200023,
+   "place": 82200019,
+   "name_ja": "上境の初午",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初午",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "ebisu",
+   "rule": "UMA:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-08",
+     "end": "2027-02-08",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/houkokusyo.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

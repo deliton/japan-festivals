@@ -1,0 +1,283 @@
+{
+ "places": [
+  {
+   "id": 82190001,
+   "registry": null,
+   "name_ja": "花水木通り・牛久市役所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08219",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 35.9785,
+   "lon": 140.147444,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 82190002,
+   "registry": null,
+   "name_ja": "牛久シャトー",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08219",
+   "address_ja": null,
+   "town_ja": "中央三丁目",
+   "town_en": "Chuo 3",
+   "lat": 35.978211,
+   "lon": 140.146439,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82190003,
+   "registry": null,
+   "name_ja": "牛久市中央生涯学習センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08219",
+   "address_ja": null,
+   "town_ja": "柏田町",
+   "town_en": "Kashiwadacho",
+   "lat": 35.974845,
+   "lon": 140.161373,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 82190004,
+   "registry": null,
+   "name_ja": "薬師寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "08219",
+   "address_ja": null,
+   "town_ja": "東猯穴町",
+   "town_en": "Higashimamianacho",
+   "lat": 36.018114,
+   "lon": 140.147754,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 82190001,
+   "place": 82190001,
+   "name_ja": "うしくかっぱ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ushiku-city",
+     "url": "https://www.city.ushiku.lg.jp/data/doc/1783559037_doc_257_0.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://www.pref.ibaraki.jp/shokorodo/kanbutsu/kikaku/documents/r7rekugen.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%81%8F%E3%81%8B%E3%81%A3%E3%81%B1%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82190002,
+   "place": 82190002,
+   "name_ja": "牛久シャトー桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-04-12",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1085",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82190003,
+   "place": 82190003,
+   "name_ja": "うしくWaiワイまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-tourism-guide",
+     "url": "https://www.ibarakiguide.jp/event.php?mode=detail&code=1445",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 82190004,
+   "place": 82190004,
+   "name_ja": "田宮の蛇祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-13",
+     "end": "2027-08-13",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2022/10/houkokusyo.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ibaraki-prefecture",
+     "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2023/04/bonzuna-report.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

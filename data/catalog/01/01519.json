@@ -1,0 +1,268 @@
+{
+ "places": [
+  {
+   "id": 15190001,
+   "registry": null,
+   "name_ja": "鬼脇",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01519",
+   "address_ja": null,
+   "town_ja": "鬼脇",
+   "town_en": "Oniwaki",
+   "lat": 45.161105,
+   "lon": 141.289343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 15190002,
+   "registry": null,
+   "name_ja": "鴛泊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01519",
+   "address_ja": null,
+   "town_ja": "鴛泊",
+   "town_en": "Oshidomari",
+   "lat": 45.222094,
+   "lon": 141.219863,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 15190003,
+   "registry": null,
+   "name_ja": "北見冨士神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01519",
+   "address_ja": null,
+   "town_ja": "鬼脇",
+   "town_en": "Oniwaki",
+   "lat": 45.161105,
+   "lon": 141.289343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 15190004,
+   "registry": null,
+   "name_ja": "利尻山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01519",
+   "address_ja": null,
+   "town_ja": "鴛泊",
+   "town_en": "Oshidomari",
+   "lat": 45.222094,
+   "lon": 141.219863,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 15190001,
+   "place": 15190001,
+   "name_ja": "北海島まつり（鬼脇）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11418.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15190002,
+   "place": 15190002,
+   "name_ja": "北海島まつり（鴛泊）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-03",
+     "end": "2026-08-04",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11418.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15190003,
+   "place": 15190003,
+   "name_ja": "北見冨士神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-25",
+     "end": "2026-06-25",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11426.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15190004,
+   "place": 15190004,
+   "name_ja": "利尻山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%88%a9%e5%b0%bb%e5%b1%b1%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

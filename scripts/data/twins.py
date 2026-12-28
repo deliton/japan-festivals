@@ -5,7 +5,7 @@ from datetime import date
 from itertools import combinations
 from urllib.parse import unquote
 
-ONE_PAGE_EACH = ("hyogo-jinjacho", "wikipedia")
+ONE_PAGE_EACH = ("hokkaido-shrine-agency", "hyogo-jinjacho", "wikipedia")
 CHOME = re.compile(r"[一二三四五六七八九十]+丁目?$")
 FESTIVAL = re.compile(r"例大祭|例祭|大祭|祭り|まつり|祭礼")
 SPELLINGS = (("おどり", "踊"), ("踊り", "踊"), ("季", ""), ("大会", ""))

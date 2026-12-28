@@ -1,0 +1,730 @@
+{
+ "places": [
+  {
+   "id": 12240001,
+   "registry": null,
+   "name_ja": "千歳市幸町4丁目周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": "幸町四丁目",
+   "town_en": "Saiwaicho 4",
+   "lat": 42.824747,
+   "lon": 141.649227,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12240002,
+   "registry": null,
+   "name_ja": "陸上自衛隊北千歳駐屯地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": "北信濃",
+   "town_en": "Kitashinano",
+   "lat": 42.826652,
+   "lon": 141.618419,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12240003,
+   "registry": null,
+   "name_ja": "千歳川河畔公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 12240004,
+   "registry": null,
+   "name_ja": "支笏湖湖畔園地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": "支笏湖温泉",
+   "town_en": "Shikotsukonsen",
+   "lat": 42.778595,
+   "lon": 141.397802,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12240005,
+   "registry": null,
+   "name_ja": "道の駅サーモンパーク千歳",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": "花園二丁目",
+   "town_en": "Hanazono 2",
+   "lat": 42.833833,
+   "lon": 141.659039,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12240006,
+   "registry": null,
+   "name_ja": "千歳市グリーンベルト",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 12240007,
+   "registry": null,
+   "name_ja": "支笏湖温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": "支笏湖温泉",
+   "town_en": "Shikotsukonsen",
+   "lat": 42.778595,
+   "lon": 141.397802,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12240008,
+   "registry": null,
+   "name_ja": "千歳神社",
+   "name_reading": "ちとせじんじゃ",
+   "name_en": "Chitose Shrine",
+   "kind": "shrine",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": "真町",
+   "town_en": "Shincho",
+   "lat": 42.818175,
+   "lon": 141.642089,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11405675"
+  },
+  {
+   "id": 12240009,
+   "registry": null,
+   "name_ja": "千歳市内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01224",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 42.828449,
+   "lon": 141.65175,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 12240001,
+   "place": 12240001,
+   "name_ja": "スカイ・ビア＆YOSAKOI祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "WD:7:3:5:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-20",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-19",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/1/8/3/8/8/8/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88%E3%83%BB%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/ss/srk/kanko/66394.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/1/7/8/5/7/2/5/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%88%E3%83%BB8%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240002,
+   "place": 12240002,
+   "name_ja": "千歳市民花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/1/8/3/8/8/8/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88%E3%83%BB%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/ss/srk/kanko/66394.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/1/7/8/5/7/2/5/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%88%E3%83%BB8%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240003,
+   "place": 12240003,
+   "name_ja": "ちとせ川ビール祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-06",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/1/8/3/8/8/8/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88%E3%83%BB%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/ss/srk/kanko/66394.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/1/7/8/5/7/2/5/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%88%E3%83%BB8%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240004,
+   "place": 12240001,
+   "name_ja": "千歳市民納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-20",
+     "end": "2026-08-21",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/1/8/3/8/8/8/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%88%E3%83%BB%E4%BB%A4%E5%92%8C8%E5%B9%B48%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/ss/srk/kanko/66394.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/1/7/8/5/7/2/5/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%88%E3%83%BB8%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240005,
+   "place": 12240004,
+   "name_ja": "支笏湖チップまつり 支笏湖湖水まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/1/7/8/5/7/2/5/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%88%E3%83%BB8%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240006,
+   "place": 12240005,
+   "name_ja": "インディアン水車まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/2/0/4/8/4/8/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B49%E6%9C%88%E3%83%BB10%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/2/0/9/6/6/5/5/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C7%E5%B9%B49%E6%9C%88%E3%83%BB10%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240007,
+   "place": 12240006,
+   "name_ja": "ふるさとポケット",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/2/0/4/8/4/8/_/%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B49%E6%9C%88%E3%83%BB10%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240008,
+   "place": 12240006,
+   "name_ja": "グリーンベルトまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-06",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.ishikari.pref.hokkaido.lg.jp/fs/1/3/1/2/9/8/3/4/_/%E3%80%90%E4%BF%AE%E6%AD%A3%E7%89%88%E3%80%91%E6%8F%90%E5%87%BA%E7%9F%B3%E7%8B%A9%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BA%88%E5%AE%9A%E8%A1%A8%28%E4%BB%A4%E5%92%8C8%E5%B9%B45%E6%9C%88%E3%83%BB%E4%BB%A4%E5%92%8C8%E5%B9%B46%E6%9C%88%29.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240009,
+   "place": 12240007,
+   "name_ja": "支笏湖氷濤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-30",
+     "end": "2027-02-23",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11029.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240010,
+   "place": 12240008,
+   "name_ja": "千歳神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-02",
+     "end": "2027-09-02",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%AD%B3%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%8d%83%e6%ad%b3%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12240011,
+   "place": 12240009,
+   "name_ja": "千歳市民夏まつり",
+   "name_reading": "ちとせしみんなつまつり",
+   "name_en": "Chitose Citizens' Summer Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%AD%B3%E5%B8%82%E6%B0%91%E5%A4%8F%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

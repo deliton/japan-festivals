@@ -1,0 +1,215 @@
+{
+ "places": [
+  {
+   "id": 13470001,
+   "registry": null,
+   "name_ja": "飯生神社",
+   "name_reading": "いいなりじんじゃ",
+   "name_en": "Iinari Shrine",
+   "kind": "shrine",
+   "municipality": "01347",
+   "address_ja": null,
+   "town_ja": "字長万部",
+   "town_en": null,
+   "lat": 42.520546,
+   "lon": 140.373449,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q38279471"
+  },
+  {
+   "id": 13470002,
+   "registry": null,
+   "name_ja": "ふれあい公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01347",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 13470003,
+   "registry": null,
+   "name_ja": "静狩稲荷神社",
+   "name_reading": "しずかりいなりじんじゃ",
+   "name_en": "Shizukari Inari Shrine",
+   "kind": "shrine",
+   "municipality": "01347",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 42.586877,
+   "lon": 140.466252,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q107410063"
+  }
+ ],
+ "events": [
+  {
+   "id": 13470001,
+   "place": 13470001,
+   "name_ja": "飯生神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:8:9:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-11",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-09",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.oshima.pref.hokkaido.lg.jp/ss/srk/ksnko8.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.oshima.pref.hokkaido.lg.jp/ss/srk/kanko8.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e9%a3%af%e7%94%9f%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 13470002,
+   "place": 13470002,
+   "name_ja": "おしゃまんべ毛がにまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-27",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.oshima.pref.hokkaido.lg.jp/ss/srk/kanko06.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 13470003,
+   "place": 13470003,
+   "name_ja": "静狩稲荷神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-09",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E7%8B%A9%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

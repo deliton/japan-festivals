@@ -1,0 +1,717 @@
+{
+ "places": [
+  {
+   "id": 16010001,
+   "registry": null,
+   "name_ja": "道の駅 樹海ロード日高",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 42.877451,
+   "lon": 142.443385,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16010002,
+   "registry": null,
+   "name_ja": "日高国際スキー場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16010003,
+   "registry": null,
+   "name_ja": "門別競馬場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": "富川駒丘",
+   "town_en": "Tomikawa Komaoka",
+   "lat": 42.540305,
+   "lon": 142.002658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16010004,
+   "registry": null,
+   "name_ja": "せせらぎ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16010005,
+   "registry": null,
+   "name_ja": "富川複合施設「とみくる」",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16010006,
+   "registry": null,
+   "name_ja": "日高国際スキー場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16010007,
+   "registry": null,
+   "name_ja": "旧日高門別駅",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16010008,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": "門別本町",
+   "town_en": "Mombetsuhoncho",
+   "lat": 42.474516,
+   "lon": 142.079071,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16010009,
+   "registry": null,
+   "name_ja": "大神宮社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": "富川東二丁目",
+   "town_en": "Tomikawa Higashi 2",
+   "lat": 42.513223,
+   "lon": 142.053687,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16010010,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01601",
+   "address_ja": null,
+   "town_ja": "字厚賀町",
+   "town_en": null,
+   "lat": 42.432497,
+   "lon": 142.218414,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 16010001,
+   "place": 16010001,
+   "name_ja": "日高町道の駅フェスト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010002,
+   "place": 16010002,
+   "name_ja": "ひだか樹魂まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010003,
+   "place": 16010003,
+   "name_ja": "ホッカイドウ競馬夏のケイバまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:8:2:1:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-11",
+     "end": "2026-08-13",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-10",
+     "end": "2027-08-12",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/1/4/3/2/2/4/6/_/%E3%80%8C%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%20%E6%97%A5%E9%AB%98%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX%E3%80%8D%E5%8F%8A%E3%81%B3%E3%80%8C%E3%81%B2%E3%81%A0%E3%81%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC(2025%20%E5%B9%B44%E6%9C%88)%E3%80%8D%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%90%E5%95%86%E5%B7%A5%E5%8A%B4%E5%83%8D%E8%A6%B3%E5%85%89%E8%AA%B2%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010004,
+   "place": 16010004,
+   "name_ja": "せせらぎ公園花火祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花火祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010005,
+   "place": 16010005,
+   "name_ja": "とみくるフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-03",
+     "end": "2026-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010006,
+   "place": 16010006,
+   "name_ja": "味の市フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-23",
+     "end": "2027-01-23",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010007,
+   "place": 16010006,
+   "name_ja": "ありがとうフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/6/3/4/2/5/_/1%E6%9C%88(R9)%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX(%E4%B8%80%E8%A6%A7).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/ss/srk/kanko/120226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010008,
+   "place": 16010007,
+   "name_ja": "ひだかトロッコまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/1/4/3/2/2/4/6/_/%E3%80%8C%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%20%E6%97%A5%E9%AB%98%E7%AE%A1%E5%86%85%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88INDEX%E3%80%8D%E5%8F%8A%E3%81%B3%E3%80%8C%E3%81%B2%E3%81%A0%E3%81%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC(2025%20%E5%B9%B44%E6%9C%88)%E3%80%8D%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%90%E5%95%86%E5%B7%A5%E5%8A%B4%E5%83%8D%E8%A6%B3%E5%85%89%E8%AA%B2%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010009,
+   "place": 16010008,
+   "name_ja": "稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-09",
+     "end": "2027-09-09",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%a8%b2%e8%8d%b7%e7%a5%9e%e7%a4%be-43/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010010,
+   "place": 16010009,
+   "name_ja": "大神宮社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%a4%a7%e7%a5%9e%e5%ae%ae%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16010011,
+   "place": 16010010,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%85%ab%e5%b9%a1%e7%a5%9e%e7%a4%be-17/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

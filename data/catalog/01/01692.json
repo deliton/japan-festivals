@@ -1,0 +1,226 @@
+{
+ "places": [
+  {
+   "id": 16920001,
+   "registry": null,
+   "name_ja": "中標津神社",
+   "name_reading": "なかしべつじんじゃ",
+   "name_en": "Nakashibetsu Shrine",
+   "kind": "shrine",
+   "municipality": "01692",
+   "address_ja": null,
+   "town_ja": "西一条南四丁目",
+   "town_en": " 4",
+   "lat": 43.544725,
+   "lon": 144.975492,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11366290"
+  },
+  {
+   "id": 16920002,
+   "registry": null,
+   "name_ja": "中標津町総合文化会館 しるべっと広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01692",
+   "address_ja": null,
+   "town_ja": "東二条南三丁目",
+   "town_en": " 3",
+   "lat": 43.548905,
+   "lon": 144.978537,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16920003,
+   "registry": null,
+   "name_ja": "計根別神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01692",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 43.490324,
+   "lon": 144.810932,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 16920001,
+   "place": 16920001,
+   "name_ja": "中標津神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:19:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-19",
+     "end": "2027-07-21",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%A8%99%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e4%b8%ad%e6%a8%99%e6%b4%a5%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16920002,
+   "place": 16920002,
+   "name_ja": "なかしべつ夏まつり",
+   "name_reading": "なかしべつなつまつり",
+   "name_en": "Nakashibetsu Summer Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SATSUN:8:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%8B%E3%81%97%E3%81%B9%E3%81%A4%E5%A4%8F%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16920003,
+   "place": 16920002,
+   "name_ja": "なかしべつ冬まつり",
+   "name_reading": "なかしべつふゆまつり",
+   "name_en": "Nakashibetsu Winter Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:2:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%8B%E3%81%97%E3%81%B9%E3%81%A4%E5%86%AC%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16920004,
+   "place": 16920003,
+   "name_ja": "計根別神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e8%a8%88%e6%a0%b9%e5%88%a5%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

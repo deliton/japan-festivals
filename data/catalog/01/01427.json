@@ -1,0 +1,497 @@
+{
+ "places": [
+  {
+   "id": 14270001,
+   "registry": null,
+   "name_ja": "由仁町健康元気づくり館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 14270002,
+   "registry": null,
+   "name_ja": "JR由仁駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 14270003,
+   "registry": null,
+   "name_ja": "JR川端駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": "川端",
+   "town_en": "Kawabata",
+   "lat": 42.915381,
+   "lon": 141.89568,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14270004,
+   "registry": null,
+   "name_ja": "JR三川駅前広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": "三川旭町",
+   "town_en": "Mikawaasahimachi",
+   "lat": 42.949813,
+   "lon": 141.800687,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14270005,
+   "registry": null,
+   "name_ja": "ゆにガーデン",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": "伏見",
+   "town_en": "Fushimi",
+   "lat": 42.994228,
+   "lon": 141.773005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14270006,
+   "registry": null,
+   "name_ja": "由仁神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 43.015349,
+   "lon": 141.782418,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14270007,
+   "registry": null,
+   "name_ja": "三川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01427",
+   "address_ja": null,
+   "town_ja": "三川旭町",
+   "town_en": "Mikawaasahimachi",
+   "lat": 42.949813,
+   "lon": 141.800687,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 14270001,
+   "place": 14270001,
+   "name_ja": "由仁町夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/3/2/0/1/2/2/5/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902026.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/ss/srk/sorachi_event.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/2/4/6/3/8/0/3/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902025.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14270002,
+   "place": 14270002,
+   "name_ja": "由仁町ビール大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/3/2/0/1/2/2/5/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902026.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/ss/srk/sorachi_event.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/2/4/6/3/8/0/3/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902025.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14270003,
+   "place": 14270003,
+   "name_ja": "川端地区夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/3/2/0/1/2/2/5/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902026.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/ss/srk/sorachi_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14270004,
+   "place": 14270004,
+   "name_ja": "三川地蔵まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/3/2/0/1/2/2/5/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902026.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/ss/srk/sorachi_event.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/2/4/6/3/8/0/3/_/%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902025.08%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14270005,
+   "place": 14270005,
+   "name_ja": "ゆにの秋まるっと収穫祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/3/2/2/1/3/7/8/_/02.%E8%A1%8C%E5%82%AC%E4%BA%8B%E4%BA%88%E5%AE%9A%E8%A1%A8%E3%80%902026.10%E3%80%91.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14270006,
+   "place": 14270006,
+   "name_ja": "由仁神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:21:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%94%b1%e4%bb%81%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14270007,
+   "place": 14270007,
+   "name_ja": "三川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e4%b8%89%e5%b7%9d%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

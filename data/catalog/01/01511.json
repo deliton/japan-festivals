@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 15110001,
+   "registry": null,
+   "name_ja": "道の駅さるふつ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01511",
+   "address_ja": null,
+   "town_ja": "浜鬼志別",
+   "town_en": "Hamaonishibetsu",
+   "lat": 45.336543,
+   "lon": 142.160854,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 15110001,
+   "place": 15110001,
+   "name_ja": "さるふつ観光まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-umi",
+     "url": "https://hokkaido.uminohi.jp/event/%E6%96%B0%E9%AE%AE%E3%81%AA%E6%B5%B7%E7%94%A3%E7%89%A9%E3%81%8C%E5%A4%A7%E9%9B%86%E5%90%88%EF%BC%81%E3%80%90%E7%8C%BF%E6%89%95%E6%9D%91%E3%83%BB%E7%AC%AC51%E5%9B%9E%E3%81%95%E3%82%8B%E3%81%B5%E3%81%A4/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

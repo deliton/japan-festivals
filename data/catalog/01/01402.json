@@ -1,0 +1,152 @@
+{
+ "places": [
+  {
+   "id": 14020001,
+   "registry": null,
+   "name_ja": "岩内地方文化センター西側特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01402",
+   "address_ja": null,
+   "town_ja": "字万代",
+   "town_en": null,
+   "lat": 42.983676,
+   "lon": 140.514582,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14020002,
+   "registry": null,
+   "name_ja": "岩内神社",
+   "name_reading": "いわないじんじゃ",
+   "name_en": "Iwanai Shrine",
+   "kind": "shrine",
+   "municipality": "01402",
+   "address_ja": null,
+   "town_ja": "字宮園",
+   "town_en": null,
+   "lat": 42.974528,
+   "lon": 140.514444,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q30933522"
+  }
+ ],
+ "events": [
+  {
+   "id": 14020001,
+   "place": 14020001,
+   "name_ja": "いわない怒涛まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.shiribeshi.pref.hokkaido.lg.jp/fs/1/3/1/8/6/6/4/4/_/%E3%81%97%E3%82%8A%E3%81%B9%E3%81%97%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC8%E6%9C%88%E5%8F%B7.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.shiribeshi.pref.hokkaido.lg.jp/ss/srk/kankou/kankou/kanko-syoku.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14020002,
+   "place": 14020002,
+   "name_ja": "岩内神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:7:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-07",
+     "end": "2026-07-09",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-09",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11068.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%b2%a9%e5%86%85%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

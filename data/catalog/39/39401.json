@@ -1,0 +1,410 @@
+{
+ "places": [
+  {
+   "id": 394010002,
+   "registry": null,
+   "name_ja": "久礼八幡宮前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "39401",
+   "address_ja": null,
+   "town_ja": "久礼",
+   "town_en": "Kure",
+   "lat": 33.337198,
+   "lon": 133.211529,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 394010003,
+   "registry": null,
+   "name_ja": "廣埜神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39401",
+   "address_ja": null,
+   "town_ja": "上ノ加江",
+   "town_en": "Kaminokae",
+   "lat": 33.285296,
+   "lon": 133.219121,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 394010004,
+   "registry": null,
+   "name_ja": "松尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39401",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 33.24804,
+   "lon": 133.236225,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 394010005,
+   "registry": null,
+   "name_ja": "奈路天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39401",
+   "address_ja": null,
+   "town_ja": "大野見奈路",
+   "town_en": "Onomi Naro",
+   "lat": 33.341964,
+   "lon": 133.136542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 394010006,
+   "registry": null,
+   "name_ja": "竹原熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39401",
+   "address_ja": null,
+   "town_ja": "大野見竹原",
+   "town_en": "Onomi Takehara",
+   "lat": 33.337463,
+   "lon": 133.105636,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 394010007,
+   "registry": null,
+   "name_ja": "久礼八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "39401",
+   "address_ja": null,
+   "town_ja": "久礼",
+   "town_en": "Kure",
+   "lat": 33.3275,
+   "lon": 133.23,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11369563"
+  }
+ ],
+ "events": [
+  {
+   "id": 394010002,
+   "place": 394010002,
+   "name_ja": "かつお祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:5:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394010003,
+   "place": 394010003,
+   "name_ja": "廣埜神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-koban.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394010004,
+   "place": 394010004,
+   "name_ja": "松尾神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-koban.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394010005,
+   "place": 394010005,
+   "name_ja": "奈路天満宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:11:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-25",
+     "end": "2027-11-25",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-koban.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394010006,
+   "place": 394010006,
+   "name_ja": "竹原熊野神社の夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-29",
+     "end": "2027-07-29",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-koban.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394010007,
+   "place": 394010006,
+   "name_ja": "竹原熊野神社の花取踊",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花取踊",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-29",
+     "end": "2027-10-29",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kochi-koban.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 394010008,
+   "place": 394010007,
+   "name_ja": "久礼八幡宮の御神穀祭",
+   "name_reading": "くれはちまんぐうのおみこくさん",
+   "name_en": "Kure Hachimangu Omikokusan",
+   "title_ja": "御神穀祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.bunka.go.jp/prmagazine/rensai/matsuri/matsuri_024.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://online.bunka.go.jp/heritages/detail/421826",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okushimanto",
+     "url": "https://okushimanto.jp/tourism/0327",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

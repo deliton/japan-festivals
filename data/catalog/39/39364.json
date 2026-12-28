@@ -1,0 +1,69 @@
+{
+ "places": [
+  {
+   "id": 393640001,
+   "registry": null,
+   "name_ja": "大川村山村広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "39364",
+   "address_ja": null,
+   "town_ja": "小松",
+   "town_en": "Komatsu",
+   "lat": 33.792373,
+   "lon": 133.465569,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 393640001,
+   "place": 393640001,
+   "name_ja": "大川村謝肉祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:11:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2026032500347/file_contents/file_2026325314468_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kochi-prefecture",
+     "url": "https://www.pref.kochi.lg.jp/doc/2017090600162/file_contents/file_20259302144331_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

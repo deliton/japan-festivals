@@ -1,0 +1,960 @@
+{
+ "places": [
+  {
+   "id": 151010001,
+   "registry": null,
+   "name_ja": "石動神社・稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "葛塚",
+   "town_en": "Kuzutsuka",
+   "lat": 37.922471,
+   "lon": 139.206253,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010002,
+   "registry": null,
+   "name_ja": "阿賀野川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.950833,
+   "lon": 139.134444,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 151010003,
+   "registry": null,
+   "name_ja": "松浜稲荷神社周辺・松浜本町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.95001,
+   "lon": 139.143255,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010004,
+   "registry": null,
+   "name_ja": "石動神社",
+   "name_reading": "いするぎじんじゃ",
+   "name_en": "Isurugi Shrine",
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "白新町一丁目",
+   "town_en": "Hakushincho 1",
+   "lat": 37.920765,
+   "lon": 139.217804,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135462712"
+  },
+  {
+   "id": 151010005,
+   "registry": null,
+   "name_ja": "北区役所地内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 151010006,
+   "registry": null,
+   "name_ja": "水の公園 福島潟",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.91,
+   "lon": 139.246944,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11593172"
+  },
+  {
+   "id": 151010007,
+   "registry": null,
+   "name_ja": "高森薬師堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "高森",
+   "town_en": "Takamori",
+   "lat": 37.905501,
+   "lon": 139.154475,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010008,
+   "registry": null,
+   "name_ja": "内沼神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "内沼",
+   "town_en": "Uchinuma",
+   "lat": 37.889561,
+   "lon": 139.231245,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010009,
+   "registry": null,
+   "name_ja": "中黒山神明宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "太田",
+   "town_en": "Ota",
+   "lat": 37.931828,
+   "lon": 139.235482,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010010,
+   "registry": null,
+   "name_ja": "大瀬柳神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "大瀬柳",
+   "town_en": "Oseyanagi",
+   "lat": 37.891482,
+   "lon": 139.188756,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010011,
+   "registry": null,
+   "name_ja": "葛塚稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "葛塚",
+   "town_en": "Kuzutsuka",
+   "lat": 37.922471,
+   "lon": 139.206253,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010012,
+   "registry": null,
+   "name_ja": "新崎",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "新崎",
+   "town_en": "Niizaki",
+   "lat": 37.917977,
+   "lon": 139.153241,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010013,
+   "registry": null,
+   "name_ja": "葛塚地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "葛塚",
+   "town_en": "Kuzutsuka",
+   "lat": 37.922471,
+   "lon": 139.206253,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151010014,
+   "registry": null,
+   "name_ja": "大久保 神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15101",
+   "address_ja": null,
+   "town_ja": "大久保",
+   "town_en": "Okubo",
+   "lat": 37.891472,
+   "lon": 139.177258,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 151010001,
+   "place": 151010001,
+   "name_ja": "葛塚まつり",
+   "name_reading": "くずつかまつり",
+   "name_en": "Kuzutsuka Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:9:6:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-06",
+     "end": "2026-09-08",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-06",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_15501.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010002,
+   "place": 151010002,
+   "name_ja": "阿賀野川ござれや花火",
+   "name_reading": "あがのがわござれやはなび",
+   "name_en": "Aganogawa Gozareya Fireworks",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:25:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-25",
+     "end": "2026-08-25",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/pickup/hanabi/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r07/higashi_0817/pdf/440_all.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010003,
+   "place": 151010003,
+   "name_ja": "松浜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kita/about/fubutsu/matsufes.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010004,
+   "place": 151010004,
+   "name_ja": "正尺の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:9:6:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-06",
+     "end": "2027-09-07",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kita/shisetsu/yoka/bunka/kyodo/webhakubutukan/kagura-map/isurugi.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010005,
+   "place": 151010005,
+   "name_ja": "うまいもん夜市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010006,
+   "place": 151010006,
+   "name_ja": "福島潟自然文化祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-19",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010007,
+   "place": 151010007,
+   "name_ja": "高森薬師堂春季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-07",
+     "end": "2027-05-09",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010008,
+   "place": 151010007,
+   "name_ja": "高森薬師堂秋季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-07",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010009,
+   "place": 151010008,
+   "name_ja": "内沼神社春祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-14",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010010,
+   "place": 151010008,
+   "name_ja": "内沼神社秋季例祭 内沼の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭 内沼の獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:30:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-30",
+     "end": "2027-08-31",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010011,
+   "place": 151010009,
+   "name_ja": "中黒山神明宮 夫婦欅祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夫婦欅祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010012,
+   "place": 151010010,
+   "name_ja": "大瀬柳神社祭り 大瀬柳の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り 大瀬柳の神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:8:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-29",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010013,
+   "place": 151010011,
+   "name_ja": "他門の神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:9:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-07",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010014,
+   "place": 151010012,
+   "name_ja": "新崎祭盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭盆踊り大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:27:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-27",
+     "end": "2027-08-27",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010015,
+   "place": 151010013,
+   "name_ja": "豊栄大民謡流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:9:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151010016,
+   "place": 151010014,
+   "name_ja": "大久保神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/kitaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

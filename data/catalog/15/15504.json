@@ -1,0 +1,142 @@
+{
+ "places": [
+  {
+   "id": 155040001,
+   "registry": null,
+   "name_ja": "刈羽村生涯学習センター ラピカ周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15504",
+   "address_ja": null,
+   "town_ja": "大字刈羽",
+   "town_en": null,
+   "lat": 37.427818,
+   "lon": 138.616617,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 155040002,
+   "registry": null,
+   "name_ja": "ぴあパークとうりんぼ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15504",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 155040001,
+   "place": 155040001,
+   "name_ja": "刈羽村ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2277.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 155040002,
+   "place": 155040002,
+   "name_ja": "桃の花見フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-19",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_3538.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

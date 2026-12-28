@@ -1,0 +1,409 @@
+{
+ "places": [
+  {
+   "id": 152230001,
+   "registry": null,
+   "name_ja": "水原代官所脇特設ステージ前・水原元町商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15223",
+   "address_ja": null,
+   "town_ja": "水原",
+   "town_en": "Suibara",
+   "lat": 37.85317,
+   "lon": 139.230421,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152230002,
+   "registry": null,
+   "name_ja": "やすだ瓦ロード",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15223",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 152230003,
+   "registry": null,
+   "name_ja": "瓢湖あやめ園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15223",
+   "address_ja": null,
+   "town_ja": "水原",
+   "town_en": "Suibara",
+   "lat": 37.83846,
+   "lon": 139.23738,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 152230004,
+   "registry": null,
+   "name_ja": "瓢湖湖畔・新江用水路桜並木・うららの森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15223",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.83846,
+   "lon": 139.23738,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 152230005,
+   "registry": null,
+   "name_ja": "瓢湖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15223",
+   "address_ja": null,
+   "town_ja": "水原",
+   "town_en": "Suibara",
+   "lat": 37.85317,
+   "lon": 139.230421,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152230006,
+   "registry": null,
+   "name_ja": "京ヶ瀬地区 曽郷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15223",
+   "address_ja": null,
+   "town_ja": "曽郷",
+   "town_en": "Sogo",
+   "lat": 37.847932,
+   "lon": 139.188497,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 152230001,
+   "place": 152230001,
+   "name_ja": "水原まつり",
+   "name_reading": "すいばらまつり",
+   "name_en": "Suibara Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:8:24",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-24",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1822.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "agano-city",
+     "url": "https://www.city.agano.niigata.jp/material/files/group/2/48_suibaramatsuri.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152230002,
+   "place": 152230002,
+   "name_ja": "ふるさとだしの風まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-28",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1821.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152230003,
+   "place": 152230003,
+   "name_ja": "瓢湖あやめまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-06",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_43408.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152230004,
+   "place": 152230004,
+   "name_ja": "阿賀野市桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-04",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1818.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152230005,
+   "place": 152230005,
+   "name_ja": "阿賀野市大花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "agano-city",
+     "url": "https://www.city.agano.niigata.jp/material/files/group/2/48_suibaramatsuri.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152230006,
+   "place": 152230006,
+   "name_ja": "コスモスきょうがせまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_45066.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "places": [
+  {
+   "id": 155810001,
+   "registry": null,
+   "name_ja": "関川村役場周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15581",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 38.089389,
+   "lon": 139.565028,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 155810002,
+   "registry": null,
+   "name_ja": "七ヶ谷地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15581",
+   "address_ja": null,
+   "town_ja": "大字安角",
+   "town_en": null,
+   "lat": 38.045989,
+   "lon": 139.581402,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 155810003,
+   "registry": null,
+   "name_ja": "下川口地先",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15581",
+   "address_ja": null,
+   "town_ja": "大字下川口",
+   "town_en": null,
+   "lat": 38.075349,
+   "lon": 139.586739,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 155810004,
+   "registry": null,
+   "name_ja": "おおいし自然館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15581",
+   "address_ja": null,
+   "town_ja": "大字大石",
+   "town_en": null,
+   "lat": 37.98252,
+   "lon": 139.602965,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 155810001,
+   "place": 155810001,
+   "name_ja": "えちごせきかわ大したもん蛇まつり",
+   "name_reading": "えちごせきかわたいしたもんじゃまつり",
+   "name_en": "Echigo Sekikawa Taishitamonja Serpent Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:8:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-30",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-29",
+     "end": "2027-08-29",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-prefecture",
+     "url": "https://www.pref.niigata.lg.jp/site/murakami-kikaku/event-volunteer.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2222.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sekikawa-village",
+     "url": "https://www.vill.sekikawa.niigata.jp/tourism/209/index.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%A1%E3%81%94%E3%81%9B%E3%81%8D%E3%81%8B%E3%82%8F%E5%A4%A7%E3%81%97%E3%81%9F%E3%82%82%E3%82%93%E8%9B%87%E3%81%BE%E3%81%A4%E3%82%8A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 155810002,
+   "place": 155810002,
+   "name_ja": "七ヶ谷雪ほたる",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-14",
+     "end": "2026-02-15",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-prefecture",
+     "url": "https://www.pref.niigata.lg.jp/site/murakami-kikaku/event-volunteer.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_14431.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 155810003,
+   "place": 155810003,
+   "name_ja": "えちごせきかわ大したもん蛇まつり花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-29",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2226.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 155810004,
+   "place": 155810004,
+   "name_ja": "おおいし・どもんこ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2230.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

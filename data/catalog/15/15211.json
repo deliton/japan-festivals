@@ -1,0 +1,162 @@
+{
+ "places": [
+  {
+   "id": 152110001,
+   "registry": null,
+   "name_ja": "本町・新町商店街一円",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15211",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 37.535427,
+   "lon": 138.936115,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152110002,
+   "registry": null,
+   "name_ja": "ネーブルみつけ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15211",
+   "address_ja": null,
+   "town_ja": "学校町一丁目",
+   "town_en": "Gakkocho 1",
+   "lat": 37.530758,
+   "lon": 138.919544,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 152110001,
+   "place": 152110001,
+   "name_ja": "見附まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "mitsuke-city",
+     "url": "https://www.city.mitsuke.niigata.jp/soshiki/4/2288.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/13808",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "mitsuke-city",
+     "url": "https://www.city.mitsuke.niigata.jp/soshiki/4/2293.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152110002,
+   "place": 152110002,
+   "name_ja": "みつけ秋の物産まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_14409.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

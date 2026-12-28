@@ -1,0 +1,142 @@
+{
+ "places": [
+  {
+   "id": 154820001,
+   "registry": null,
+   "name_ja": "津南町役場周辺の会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15482",
+   "address_ja": null,
+   "town_ja": "大字下船渡",
+   "town_en": null,
+   "lat": 37.026824,
+   "lon": 138.672542,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 154820002,
+   "registry": null,
+   "name_ja": "ニュー・グリーンピア津南",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15482",
+   "address_ja": null,
+   "town_ja": "大字秋成",
+   "town_en": null,
+   "lat": 36.944769,
+   "lon": 138.670733,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 154820001,
+   "place": 154820001,
+   "name_ja": "津南まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2093.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsunan-tourism",
+     "url": "https://tsunan.info/category/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 154820002,
+   "place": 154820002,
+   "name_ja": "つなん雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-13",
+     "end": "2027-03-13",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2094.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsunan-tourism",
+     "url": "https://tsunan.info/%E7%AC%AC50%E5%9B%9E%E3%81%A4%E3%81%AA%E3%82%93%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%86snow-wave2025/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

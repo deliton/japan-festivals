@@ -1,0 +1,840 @@
+{
+ "places": [
+  {
+   "id": 152080001,
+   "registry": null,
+   "name_ja": "浅原神社",
+   "name_reading": "あさはらじんじゃ",
+   "name_en": "Asahara Shrine",
+   "kind": "shrine",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "片貝町",
+   "town_en": "Katakaimachi",
+   "lat": 37.369683,
+   "lon": 138.774522,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11557046"
+  },
+  {
+   "id": 152080002,
+   "registry": null,
+   "name_ja": "小千谷闘牛場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "大字小栗山",
+   "town_en": null,
+   "lat": 37.336656,
+   "lon": 138.851437,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152080003,
+   "registry": null,
+   "name_ja": "西中会場・平沢会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "大字西中",
+   "town_en": null,
+   "lat": 37.296815,
+   "lon": 138.793985,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152080004,
+   "registry": null,
+   "name_ja": "本町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "本町二丁目",
+   "town_en": "Honcho 2",
+   "lat": 37.309001,
+   "lon": 138.796375,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152080005,
+   "registry": null,
+   "name_ja": "妙高寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "大字川井",
+   "town_en": null,
+   "lat": 37.242469,
+   "lon": 138.823389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152080006,
+   "registry": null,
+   "name_ja": "二荒神社",
+   "name_reading": null,
+   "name_en": "Niko Shrine",
+   "kind": "shrine",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "本町一丁目",
+   "town_en": "Honcho 1",
+   "lat": 37.309452,
+   "lon": 138.800462,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135460726"
+  },
+  {
+   "id": 152080007,
+   "registry": null,
+   "name_ja": "小千谷の商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 152080008,
+   "registry": null,
+   "name_ja": "石動神社",
+   "name_reading": "いするぎじんじゃ",
+   "name_en": "Isurugi Shrine",
+   "kind": "shrine",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "大字ひ生",
+   "town_en": null,
+   "lat": 37.310365,
+   "lon": 138.829736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152080009,
+   "registry": null,
+   "name_ja": "魚沼神社",
+   "name_reading": "うおぬまじんじゃ",
+   "name_en": "Uonuma Shrine",
+   "kind": "shrine",
+   "municipality": "15208",
+   "address_ja": null,
+   "town_ja": "土川二丁目",
+   "town_en": "Tsuchikawa 2",
+   "lat": 37.305,
+   "lon": 138.787722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11674000"
+  }
+ ],
+ "events": [
+  {
+   "id": 152080001,
+   "place": 152080001,
+   "name_ja": "片貝まつり",
+   "name_reading": "かたかいまつり",
+   "name_en": "Katakai Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "WD:9:2:5:-1:0",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-11",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ojiya-tourism",
+     "url": "https://www.ojiyakanko.com/festa.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2024.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ojiya-tourism",
+     "url": "https://www.ojiyakanko.com/festa_katagai.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ojiya-city",
+     "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/katakaimatsuri2024.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "katakai-fireworks",
+     "url": "https://katakaimachi-enkakyokai.info/enka_info.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080002,
+   "place": 152080002,
+   "name_ja": "おぢや牛の角突き",
+   "name_reading": "おぢやうしのつのつき",
+   "name_en": "Ojiya Bullfighting",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-06-07",
+     "end": "2026-06-07",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-04",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-03",
+     "end": "2027-07-03",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_15158.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080003,
+   "place": 152080003,
+   "name_ja": "おぢや風船一揆",
+   "name_reading": "おぢやふうせんいっき",
+   "name_en": "Ojiya Balloon Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "lantern",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-21",
+     "end": "2026-02-22",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-21",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2025.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ojiya-city",
+     "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/ojiya-fusenikki2024.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ojiya-city",
+     "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/ojiya-fusenikki2025.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ojiya-city",
+     "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/ojiya-fusenikki2026.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080004,
+   "place": 152080004,
+   "name_ja": "おぢやまつり",
+   "name_reading": "おぢやまつり",
+   "name_en": "Ojiya Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "WD:8:3:4:0:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-21",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-20",
+     "end": "2027-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2028.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ojiya-tourism",
+     "url": "https://www.ojiyakanko.com/festa_ojiya.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080005,
+   "place": 152080005,
+   "name_ja": "愛染明王大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:6:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-13",
+     "end": "2026-06-13",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-12",
+     "end": "2027-06-12",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_15322.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080006,
+   "place": 152080006,
+   "name_ja": "二荒神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "WD:7:3:4:0:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-17",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2027.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080007,
+   "place": 152080007,
+   "name_ja": "絵紙と小千谷のひいな祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-28",
+     "end": "2026-04-05",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_13627.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080008,
+   "place": 152080001,
+   "name_ja": "浅原神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E5%8E%9F%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080009,
+   "place": 152080008,
+   "name_ja": "石動神社 春季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例祭",
+   "title_en": "Spring Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8B%95%E7%A5%9E%E7%A4%BE_%28%E5%B0%8F%E5%8D%83%E8%B0%B7%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080010,
+   "place": 152080008,
+   "name_ja": "石動神社 秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-01",
+     "end": "2027-10-01",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8B%95%E7%A5%9E%E7%A4%BE_%28%E5%B0%8F%E5%8D%83%E8%B0%B7%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152080011,
+   "place": 152080009,
+   "name_ja": "魚沼神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-07",
+     "end": "2027-09-07",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B2%BC%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

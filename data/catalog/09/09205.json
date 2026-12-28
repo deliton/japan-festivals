@@ -52,23 +52,6 @@
    "wikidata": "Q11574494"
   },
   {
-   "id": 92050004,
-   "registry": null,
-   "name_ja": "御殿山公園",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "venue",
-   "municipality": "09205",
-   "address_ja": null,
-   "town_ja": null,
-   "town_en": null,
-   "lat": null,
-   "lon": null,
-   "precision": "unknown",
-   "position_source": null,
-   "wikidata": null
-  },
-  {
    "id": 92050006,
    "registry": null,
    "name_ja": "医王寺",
@@ -475,6 +458,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 92050031,
+   "registry": null,
+   "name_ja": "御殿山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09205",
+   "address_ja": null,
+   "town_ja": "今宮町",
+   "town_en": "Imamiyacho",
+   "lat": 36.566563,
+   "lon": 139.74414,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -664,7 +664,7 @@
   },
   {
    "id": 92050006,
-   "place": 92050004,
+   "place": 92050031,
    "name_ja": "鹿沼城フェスタ",
    "name_reading": null,
    "name_en": null,
@@ -698,7 +698,7 @@
    "sources": [
     {
      "source": "kanuma-tourism",
-     "url": "https://kanuma-kanko.jp/category/event/",
+     "url": "https://kanuma-kanko.jp/%e9%b9%bf%e6%b2%bc%e5%9f%8e%e3%83%95%e3%82%a7%e3%82%b9%e3%82%bf2027/",
      "checked_on": "2026-12-28"
     }
    ]

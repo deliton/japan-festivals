@@ -1,0 +1,714 @@
+{
+ "places": [
+  {
+   "id": 11060001,
+   "registry": null,
+   "name_ja": "石山北グランド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "石山",
+   "town_en": "Ishiyama",
+   "lat": 42.946783,
+   "lon": 141.328331,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060002,
+   "registry": null,
+   "name_ja": "澄川きよすみ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "澄川",
+   "town_en": "Sumikawa",
+   "lat": 42.98197,
+   "lon": 141.364727,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060003,
+   "registry": null,
+   "name_ja": "藻南公園広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "川沿十条二丁目",
+   "town_en": "Kawazoe 10-Jo 2",
+   "lat": 42.983369,
+   "lon": 141.334137,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060004,
+   "registry": null,
+   "name_ja": "定山渓二見公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "定山渓",
+   "town_en": "Jozankei",
+   "lat": 42.952518,
+   "lon": 141.11644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060005,
+   "registry": null,
+   "name_ja": "定山渓温泉 豊平川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "定山渓",
+   "town_en": "Jozankei",
+   "lat": 42.952518,
+   "lon": 141.11644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060006,
+   "registry": null,
+   "name_ja": "真駒内セキスイハイムスタジアム",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "真駒内公園",
+   "town_en": "Makomanaikoen",
+   "lat": 42.994365,
+   "lon": 141.344149,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060007,
+   "registry": null,
+   "name_ja": "石山神社",
+   "name_reading": "いしやまじんじゃ",
+   "name_en": "Ishiyama Shrine",
+   "kind": "shrine",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "石山",
+   "town_en": "Ishiyama",
+   "lat": 42.946783,
+   "lon": 141.328331,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060008,
+   "registry": null,
+   "name_ja": "花岡神社",
+   "name_reading": "はなおかじんじゃ",
+   "name_en": "Hanaoka Shrine",
+   "kind": "shrine",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "簾舞",
+   "town_en": "Misumai 1-Jo",
+   "lat": 42.917035,
+   "lon": 141.254455,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060009,
+   "registry": null,
+   "name_ja": "定山渓神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "定山渓",
+   "town_en": "Jozankei",
+   "lat": 42.952518,
+   "lon": 141.11644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060010,
+   "registry": null,
+   "name_ja": "豊滝神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "豊滝",
+   "town_en": "Toyotaki",
+   "lat": 42.928343,
+   "lon": 141.218081,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11060011,
+   "registry": null,
+   "name_ja": "札幌藤野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01106",
+   "address_ja": null,
+   "town_ja": "藤野",
+   "town_en": "Fujino",
+   "lat": 42.936499,
+   "lon": 141.295094,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 11060001,
+   "place": 11060001,
+   "name_ja": "石山夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060002,
+   "place": 11060002,
+   "name_ja": "わくわくお祭りひろば",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060003,
+   "place": 11060003,
+   "name_ja": "もいわ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060004,
+   "place": 11060004,
+   "name_ja": "定山渓ネイチャールミナリエ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-01",
+     "end": "2026-10-31",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11163.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060005,
+   "place": 11060005,
+   "name_ja": "定山渓温泉渓流鯉のぼり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-10",
+     "end": "2026-05-10",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11058.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060006,
+   "place": 11060006,
+   "name_ja": "真駒内花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-11",
+     "end": "2026-07-11",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11127.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060007,
+   "place": 11060007,
+   "name_ja": "石山神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-08",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%9f%b3%e5%b1%b1%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060008,
+   "place": 11060008,
+   "name_ja": "花岡神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B2%A1%E7%A5%9E%E7%A4%BE_%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e8%8a%b1%e5%b2%a1%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060009,
+   "place": 11060009,
+   "name_ja": "定山渓神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-10",
+     "end": "2027-09-10",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%ae%9a%e5%b1%b1%e6%b8%93%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060010,
+   "place": 11060010,
+   "name_ja": "豊滝神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:12:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-12",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e8%b1%8a%e6%bb%9d%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11060011,
+   "place": 11060011,
+   "name_ja": "札幌藤野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%9c%ad%e5%b9%8c%e8%97%a4%e9%87%8e%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

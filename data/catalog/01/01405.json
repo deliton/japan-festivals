@@ -1,0 +1,316 @@
+{
+ "places": [
+  {
+   "id": 14050001,
+   "registry": null,
+   "name_ja": "美国神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01405",
+   "address_ja": null,
+   "town_ja": "大字美国町",
+   "town_en": null,
+   "lat": 43.260397,
+   "lon": 140.529642,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14050002,
+   "registry": null,
+   "name_ja": "神威神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01405",
+   "address_ja": null,
+   "town_ja": "大字来岸町",
+   "town_en": null,
+   "lat": 43.290317,
+   "lon": 140.399926,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14050003,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01405",
+   "address_ja": null,
+   "town_ja": "大字幌武意町",
+   "town_en": null,
+   "lat": 43.353647,
+   "lon": 140.508179,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14050004,
+   "registry": null,
+   "name_ja": "積丹神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01405",
+   "address_ja": null,
+   "town_ja": "大字日司町",
+   "town_en": null,
+   "lat": 43.339548,
+   "lon": 140.48869,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 14050005,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01405",
+   "address_ja": null,
+   "town_ja": "大字野塚町",
+   "town_en": null,
+   "lat": 43.302403,
+   "lon": 140.484733,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 14050001,
+   "place": 14050001,
+   "name_ja": "美国神社例大祭 天狗の火渡り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭 天狗の火渡り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:7:4:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-06",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-06",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_12186.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%be%8e%e5%9b%bd%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14050002,
+   "place": 14050002,
+   "name_ja": "神威神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A8%81%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%a5%9e%e5%a8%81%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14050003,
+   "place": 14050003,
+   "name_ja": "稲荷神社例大祭（幌武意町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（幌武意町）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:10:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%a8%b2%e8%8d%b7%e7%a5%9e%e7%a4%be-56/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14050004,
+   "place": 14050004,
+   "name_ja": "積丹神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-02",
+     "end": "2027-07-02",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%a9%8d%e4%b8%b9%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 14050005,
+   "place": 14050005,
+   "name_ja": "稲荷神社例大祭（野塚町）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（野塚町）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-02",
+     "end": "2027-07-02",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%a8%b2%e8%8d%b7%e7%a5%9e%e7%a4%be-55/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

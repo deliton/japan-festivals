@@ -1,0 +1,281 @@
+{
+ "places": [
+  {
+   "id": 15630001,
+   "registry": null,
+   "name_ja": "旭日公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 15630002,
+   "registry": null,
+   "name_ja": "ふるさと100メモリアル広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01563",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 15630003,
+   "registry": null,
+   "name_ja": "雄武神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01563",
+   "address_ja": null,
+   "town_ja": "字雄武",
+   "town_en": null,
+   "lat": 44.584806,
+   "lon": 142.951816,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 15630001,
+   "place": 15630001,
+   "name_ja": "おうむキャンドルナイト",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "SAT:2:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-07",
+     "end": "2026-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/fs/1/2/9/7/2/1/4/3/_/02_2%E6%9C%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1%2820260129%E4%BF%AE%E6%AD%A3%29.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/ss/srk/kanko/index.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/fs/1/2/9/7/2/1/5/5/_/%E3%80%90%E4%BF%AE%E6%AD%A3%E7%89%88%E3%80%91R7.2%E6%9C%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15630002,
+   "place": 15630002,
+   "name_ja": "おうむ産業観光まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:6:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-27",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-26",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/fs/1/3/1/4/3/1/9/9/_/02_6%E6%9C%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/ss/srk/kanko/index.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/fs/1/2/9/7/2/1/5/0/_/02_6%E6%9C%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15630003,
+   "place": 15630002,
+   "name_ja": "雄武の宝うまいもんまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/fs/1/3/2/0/6/3/4/5/_/02_9%E6%9C%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/ss/srk/kanko/index.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.okhotsk.pref.hokkaido.lg.jp/fs/1/2/9/7/2/1/5/2/_/02_9%E6%9C%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15630004,
+   "place": 15630003,
+   "name_ja": "雄武神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e9%9b%84%e6%ad%a6%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

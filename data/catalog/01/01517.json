@@ -1,0 +1,132 @@
+{
+ "places": [
+  {
+   "id": 15170001,
+   "registry": null,
+   "name_ja": "礼文神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01517",
+   "address_ja": null,
+   "town_ja": "大字船泊村",
+   "town_en": null,
+   "lat": 45.391637,
+   "lon": 141.001554,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 15170002,
+   "registry": null,
+   "name_ja": "嚴島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01517",
+   "address_ja": null,
+   "town_ja": "大字香深村",
+   "town_en": null,
+   "lat": 45.334026,
+   "lon": 141.031708,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 15170001,
+   "place": 15170001,
+   "name_ja": "礼文神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:8:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-08",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "rebun-town",
+     "url": "https://www.town.rebun.hokkaido.jp/hotnews/detail_sp/00000196.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%a4%bc%e6%96%87%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 15170002,
+   "place": 15170002,
+   "name_ja": "厳島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:7:14:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "rebun-town",
+     "url": "https://www.town.rebun.hokkaido.jp/hotnews/detail_sp/00000196.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%9a%b4%e5%b3%b6%e7%a5%9e%e7%a4%be-9/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

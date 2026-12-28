@@ -1,0 +1,549 @@
+{
+ "places": [
+  {
+   "id": 16620001,
+   "registry": null,
+   "name_ja": "子野日公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16620002,
+   "registry": null,
+   "name_ja": "原生花園あやめヶ原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16620003,
+   "registry": null,
+   "name_ja": "厚岸町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16620004,
+   "registry": null,
+   "name_ja": "厚岸漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16620005,
+   "registry": null,
+   "name_ja": "厚岸神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": "湾月一丁目",
+   "town_en": "Wangetsu 1",
+   "lat": 43.032841,
+   "lon": 144.838581,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16620006,
+   "registry": null,
+   "name_ja": "豊受神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 16620007,
+   "registry": null,
+   "name_ja": "厚岸真龍神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01662",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 16620001,
+   "place": 16620001,
+   "name_ja": "あっけし桜・牡蠣まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:5:2:5:0:8",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-09",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": "2027-05-15",
+     "alternative_end": "2027-05-23",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11048.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/1/5/6/7/7/5/1/_/%E2%98%85%E2%98%85%E9%87%A7%E8%B7%AF%E5%9C%B0%E6%96%B9%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7(7%E5%B9%B4%E5%BA%A6%E7%89%88).pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620002,
+   "place": 16620002,
+   "name_ja": "あっけしあやめまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:6:3:5:0:8",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-20",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-19",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": "2027-06-26",
+     "alternative_end": "2027-07-04",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_10470.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/1/5/6/7/7/5/1/_/%E2%98%85%E2%98%85%E9%87%A7%E8%B7%AF%E5%9C%B0%E6%96%B9%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7(7%E5%B9%B4%E5%BA%A6%E7%89%88).pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620003,
+   "place": 16620003,
+   "name_ja": "厚岸港まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/1/5/6/7/7/5/1/_/%E2%98%85%E2%98%85%E9%87%A7%E8%B7%AF%E5%9C%B0%E6%96%B9%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7(7%E5%B9%B4%E5%BA%A6%E7%89%88).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/ts/tss/navi/info/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620004,
+   "place": 16620004,
+   "name_ja": "厚岸町民花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/1/5/6/7/7/5/1/_/%E2%98%85%E2%98%85%E9%87%A7%E8%B7%AF%E5%9C%B0%E6%96%B9%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7(7%E5%B9%B4%E5%BA%A6%E7%89%88).pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620005,
+   "place": 16620003,
+   "name_ja": "厚岸夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/1/5/6/7/7/5/1/_/%E2%98%85%E2%98%85%E9%87%A7%E8%B7%AF%E5%9C%B0%E6%96%B9%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7(7%E5%B9%B4%E5%BA%A6%E7%89%88).pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/ts/tss/navi/info/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620006,
+   "place": 16620001,
+   "name_ja": "あっけし牡蠣まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:11:3:6:-1:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-14",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-20",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11016.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/1/5/6/7/7/5/1/_/%E2%98%85%E2%98%85%E9%87%A7%E8%B7%AF%E5%9C%B0%E6%96%B9%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7(7%E5%B9%B4%E5%BA%A6%E7%89%88).pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620007,
+   "place": 16620005,
+   "name_ja": "厚岸神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%8e%9a%e5%b2%b8%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620008,
+   "place": 16620006,
+   "name_ja": "豊受神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e8%b1%8a%e5%8f%97%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16620009,
+   "place": 16620007,
+   "name_ja": "厚岸真龍神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%8e%9a%e5%b2%b8%e7%9c%9f%e9%be%8d%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

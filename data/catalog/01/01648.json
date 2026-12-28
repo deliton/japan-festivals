@@ -1,0 +1,238 @@
+{
+ "places": [
+  {
+   "id": 16480001,
+   "registry": null,
+   "name_ja": "陸別町イベントセンター・イベント広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01648",
+   "address_ja": null,
+   "town_ja": "字陸別",
+   "town_en": null,
+   "lat": 43.521431,
+   "lon": 143.784959,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16480002,
+   "registry": null,
+   "name_ja": "りくべつ鉄道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01648",
+   "address_ja": null,
+   "town_ja": "字陸別",
+   "town_en": null,
+   "lat": 43.521431,
+   "lon": 143.784959,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16480003,
+   "registry": null,
+   "name_ja": "陸別町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01648",
+   "address_ja": null,
+   "town_ja": "字陸別",
+   "town_en": null,
+   "lat": 43.521431,
+   "lon": 143.784959,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 16480004,
+   "registry": null,
+   "name_ja": "陸別神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01648",
+   "address_ja": null,
+   "town_ja": "字陸別",
+   "town_en": null,
+   "lat": 43.521431,
+   "lon": 143.784959,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 16480001,
+   "place": 16480001,
+   "name_ja": "しばれフェスティバル",
+   "name_reading": "しばれフェスティバル",
+   "name_en": "Shibare Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tokachi-tourism",
+     "url": "https://tokachibare.jp/page/3/?post_type=event",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16480002,
+   "place": 16480002,
+   "name_ja": "ふるさと銀河線りくべつ鉄道まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ashoro-town",
+     "url": "https://www.town.ashoro.hokkaido.jp/kurashi/assets/07_18chosonpr.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16480003,
+   "place": 16480003,
+   "name_ja": "りくべつ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-development-bureau",
+     "url": "https://www.hkd.mlit.go.jp/ob/tiiki_sinkou/ctll1r0000002zl2-att/fns6al0000000xwt.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 16480004,
+   "place": 16480004,
+   "name_ja": "陸別神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:21:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e9%99%b8%e5%88%a5%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

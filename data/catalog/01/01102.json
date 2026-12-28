@@ -1,0 +1,316 @@
+{
+ "places": [
+  {
+   "id": 11020001,
+   "registry": null,
+   "name_ja": "麻生緑地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01102",
+   "address_ja": null,
+   "town_ja": "北三十九条西五丁目",
+   "town_en": "Kita39-Jonishi 5",
+   "lat": 43.107221,
+   "lon": 141.337681,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11020002,
+   "registry": null,
+   "name_ja": "篠路神社",
+   "name_reading": "しのろじんじゃ",
+   "name_en": "Shinoro Shrine",
+   "kind": "shrine",
+   "municipality": "01102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 43.146111,
+   "lon": 141.364917,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22118955"
+  },
+  {
+   "id": 11020003,
+   "registry": null,
+   "name_ja": "江南神社",
+   "name_reading": "こうなんじんじゃ",
+   "name_en": "Kōnan Shrine",
+   "kind": "shrine",
+   "municipality": "01102",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 43.137639,
+   "lon": 141.331278,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q20044200"
+  },
+  {
+   "id": 11020004,
+   "registry": null,
+   "name_ja": "新琴似神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01102",
+   "address_ja": null,
+   "town_ja": "新琴似八条三丁目",
+   "town_en": "Shinkotoni 8-Jo 3",
+   "lat": 43.113692,
+   "lon": 141.331937,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11020005,
+   "registry": null,
+   "name_ja": "新川皇大神社",
+   "name_reading": "しんかわこうたいじんじゃ",
+   "name_en": "Shinkawa Kōtai Shrine",
+   "kind": "shrine",
+   "municipality": "01102",
+   "address_ja": null,
+   "town_ja": "新川",
+   "town_en": "Shinkawa",
+   "lat": 43.126961,
+   "lon": 141.288901,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 11020001,
+   "place": 11020001,
+   "name_ja": "あさぶ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11020002,
+   "place": 11020002,
+   "name_ja": "篠路神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-08",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E8%B7%AF%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e7%af%a0%e8%b7%af%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11020003,
+   "place": 11020003,
+   "name_ja": "江南神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%b1%9f%e5%8d%97%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11020004,
+   "place": 11020004,
+   "name_ja": "新琴似神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:20:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-20",
+     "end": "2027-05-20",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%96%b0%e7%90%b4%e4%bc%bc%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11020005,
+   "place": 11020005,
+   "name_ja": "新川皇大神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%96%b0%e5%b7%9d%e7%9a%87%e5%a4%a7%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

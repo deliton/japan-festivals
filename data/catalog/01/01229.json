@@ -1,0 +1,706 @@
+{
+ "places": [
+  {
+   "id": 12290001,
+   "registry": null,
+   "name_ja": "空知川河川運動公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 12290002,
+   "registry": null,
+   "name_ja": "富良野市清水山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "字清水山",
+   "town_en": null,
+   "lat": 43.368724,
+   "lon": 142.363247,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290003,
+   "registry": null,
+   "name_ja": "富良野チーズ工房",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "字中五区",
+   "town_en": null,
+   "lat": 43.312826,
+   "lon": 142.379393,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290004,
+   "registry": null,
+   "name_ja": "新相生通商店街特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "朝日町",
+   "town_en": "Asahimachi",
+   "lat": 43.34972,
+   "lon": 142.38814,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290005,
+   "registry": null,
+   "name_ja": "富良野市生涯学習センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 12290006,
+   "registry": null,
+   "name_ja": "富良野スキー場 北の峰ゾーン",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "北の峰町",
+   "town_en": "Kitanominecho",
+   "lat": 43.344035,
+   "lon": 142.366113,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290007,
+   "registry": null,
+   "name_ja": "新富良野プリンスホテル",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "字中御料",
+   "town_en": null,
+   "lat": 43.32127,
+   "lon": 142.366372,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290008,
+   "registry": null,
+   "name_ja": "富良野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "若松町",
+   "town_en": "Wakamatsucho",
+   "lat": 43.344697,
+   "lon": 142.384366,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290009,
+   "registry": null,
+   "name_ja": "山部神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "山部東町",
+   "town_en": "Yamabe Higashimachi",
+   "lat": 43.247417,
+   "lon": 142.385032,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 12290010,
+   "registry": null,
+   "name_ja": "東山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01229",
+   "address_ja": null,
+   "town_ja": "字東山",
+   "town_en": null,
+   "lat": 43.204668,
+   "lon": 142.458458,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 12290001,
+   "place": 12290001,
+   "name_ja": "ふらの花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/2/0/0/7/5/2/4/_/%E5%A4%A7%E9%9B%AANo.244_merged.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/ss/srk/kankou_daisetsu.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/3/1/8/8/7/8/2/_/%E5%A4%A7%E9%9B%AANo.250.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290002,
+   "place": 12290002,
+   "name_ja": "ふらのワインぶどう祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-06",
+     "end": "2026-09-06",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/2/0/0/7/5/2/4/_/%E5%A4%A7%E9%9B%AANo.244_merged.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/ss/srk/kankou_daisetsu.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/3/1/8/8/7/8/2/_/%E5%A4%A7%E9%9B%AANo.250.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11097.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290003,
+   "place": 12290003,
+   "name_ja": "ふらのチーズ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/2/0/0/7/5/2/4/_/%E5%A4%A7%E9%9B%AANo.244_merged.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/ss/srk/kankou_daisetsu.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/3/1/8/8/7/8/2/_/%E5%A4%A7%E9%9B%AANo.250.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290004,
+   "place": 12290004,
+   "name_ja": "北海へそ祭り",
+   "name_reading": "ほっかいへそまつり",
+   "name_en": "Hokkai Heso Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "bon_dance",
+   "rule": "F:7:28:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-28",
+     "end": "2026-07-29",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-28",
+     "end": "2027-07-29",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/3/1/5/0/6/3/2/_/%E5%A4%A7%E9%9B%AANo.249.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/1/7/6/5/7/5/6/_/%E5%A4%A7%E9%9B%AANo.243.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "visit-hokkaido",
+     "url": "https://www.visit-hokkaido.jp/event/detail_11076.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290005,
+   "place": 12290005,
+   "name_ja": "やまべゆきんこ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-08",
+     "end": "2026-02-08",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/2/8/9/0/4/3/6/_/%E5%A4%A7%E9%9B%AANo.247%E4%BF%AE%E6%AD%A3.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290006,
+   "place": 12290006,
+   "name_ja": "FURANO BONCHI POWDER FESTIVAL",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:1:5",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-31",
+     "end": "2026-02-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-30",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/2/8/9/0/4/3/6/_/%E5%A4%A7%E9%9B%AANo.247%E4%BF%AE%E6%AD%A3.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/3/2/5/6/0/4/5/_/%E5%A4%A7%E9%9B%AANo.252.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290007,
+   "place": 12290007,
+   "name_ja": "ふらの歓寒村",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-23",
+     "end": "2026-12-23",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-prefecture",
+     "url": "https://www.kamikawa.pref.hokkaido.lg.jp/fs/1/3/2/5/6/0/4/5/_/%E5%A4%A7%E9%9B%AANo.252.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290008,
+   "place": 12290008,
+   "name_ja": "富良野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:8:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-25",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%af%8c%e8%89%af%e9%87%8e%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290009,
+   "place": 12290009,
+   "name_ja": "山部神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:9:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-08",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%b1%b1%e9%83%a8%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 12290010,
+   "place": 12290010,
+   "name_ja": "東山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%9d%b1%e5%b1%b1%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

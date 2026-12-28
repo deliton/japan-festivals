@@ -1,5 +1,1706 @@
 [
  {
+  "code": "01100",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市",
+  "name_en": "Sapporo",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "01101",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市中央区",
+  "name_en": "Chuo-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01102",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市北区",
+  "name_en": "Kita-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01103",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市東区",
+  "name_en": "Higashi-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01104",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市白石区",
+  "name_en": "Shiroishi-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01105",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市豊平区",
+  "name_en": "Toyohira-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01106",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市南区",
+  "name_en": "Minami-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01107",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市西区",
+  "name_en": "Nishi-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01108",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市厚別区",
+  "name_en": "Atsubetsu-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01109",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市手稲区",
+  "name_en": "Teine-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01110",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "札幌市清田区",
+  "name_en": "Kiyota-ku, Sapporo",
+  "parent": "01100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01202",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "函館市",
+  "name_en": "Hakodate",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01203",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "小樽市",
+  "name_en": "Otaru",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01204",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "旭川市",
+  "name_en": "Asahikawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01205",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "室蘭市",
+  "name_en": "Muroran",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01206",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "釧路市",
+  "name_en": "Kushiro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01207",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "帯広市",
+  "name_en": "Obihiro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01208",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "北見市",
+  "name_en": "Kitami",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01209",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "夕張市",
+  "name_en": "Yubari",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01210",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "岩見沢市",
+  "name_en": "Iwamizawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01211",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "網走市",
+  "name_en": "Abashiri",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01212",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "留萌市",
+  "name_en": "Rumoi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01213",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "苫小牧市",
+  "name_en": "Tomakomai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01214",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "稚内市",
+  "name_en": "Wakkanai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01215",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "美唄市",
+  "name_en": "Bibai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01216",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "芦別市",
+  "name_en": "Ashibetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01217",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "江別市",
+  "name_en": "Ebetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01218",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "赤平市",
+  "name_en": "Akabira",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01219",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "紋別市",
+  "name_en": "Monbetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01220",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "士別市",
+  "name_en": "Shibetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01221",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "名寄市",
+  "name_en": "Nayoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01222",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "三笠市",
+  "name_en": "Mikasa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01223",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "根室市",
+  "name_en": "Nemuro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01224",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "千歳市",
+  "name_en": "Chitose",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01225",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "滝川市",
+  "name_en": "Takikawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01226",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "砂川市",
+  "name_en": "Sunagawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01227",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "歌志内市",
+  "name_en": "Utashinai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01228",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "深川市",
+  "name_en": "Fukagawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01229",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "富良野市",
+  "name_en": "Furano",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01230",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "登別市",
+  "name_en": "Noboribetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01231",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "恵庭市",
+  "name_en": "Eniwa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01233",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "伊達市",
+  "name_en": "Date",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01234",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "北広島市",
+  "name_en": "Kitahiroshima",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01235",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "石狩市",
+  "name_en": "Ishikari",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01236",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "北斗市",
+  "name_en": "Hokuto",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01303",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "当別町",
+  "name_en": "Tobetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01304",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "新篠津村",
+  "name_en": "Shinshinotsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01331",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "松前町",
+  "name_en": "Matsumae",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01332",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "福島町",
+  "name_en": "Fukushima",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01333",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "知内町",
+  "name_en": "Shiriuchi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01334",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "木古内町",
+  "name_en": "Kikonai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01337",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "七飯町",
+  "name_en": "Nanae",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01343",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "鹿部町",
+  "name_en": "Shikabe",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01345",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "森町",
+  "name_en": "Mori",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01346",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "八雲町",
+  "name_en": "Yakumo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01347",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "長万部町",
+  "name_en": "Oshamambe",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01361",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "江差町",
+  "name_en": "Esashi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01362",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "上ノ国町",
+  "name_en": "Kaminokuni",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01363",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "厚沢部町",
+  "name_en": "Assabu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01364",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "乙部町",
+  "name_en": "Otobe",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01367",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "奥尻町",
+  "name_en": "Okushiri",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01370",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "今金町",
+  "name_en": "Imakane",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01371",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "せたな町",
+  "name_en": "Setana",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01391",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "島牧村",
+  "name_en": "Shimamaki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01392",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "寿都町",
+  "name_en": "Suttsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01393",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "黒松内町",
+  "name_en": "Kuromatsunai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01394",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "蘭越町",
+  "name_en": "Rankoshi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01395",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "ニセコ町",
+  "name_en": "Niseko",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01396",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "真狩村",
+  "name_en": "Makkari",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01397",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "留寿都村",
+  "name_en": "Rusutsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01398",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "喜茂別町",
+  "name_en": "Kimobetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01399",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "京極町",
+  "name_en": "Kyogoku",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01400",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "倶知安町",
+  "name_en": "Kutchan",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01401",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "共和町",
+  "name_en": "Kyowa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01402",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "岩内町",
+  "name_en": "Iwanai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01403",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "泊村",
+  "name_en": "Tomari",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01404",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "神恵内村",
+  "name_en": "Kamoenai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01405",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "積丹町",
+  "name_en": "Shakotan",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01406",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "古平町",
+  "name_en": "Furubira",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01407",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "仁木町",
+  "name_en": "Niki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01408",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "余市町",
+  "name_en": "Yoichi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01409",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "赤井川村",
+  "name_en": "Akaigawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01423",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "南幌町",
+  "name_en": "Nanporo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01424",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "奈井江町",
+  "name_en": "Naie",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01425",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "上砂川町",
+  "name_en": "Kamisunagawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01427",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "由仁町",
+  "name_en": "Yuni",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01428",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "長沼町",
+  "name_en": "Naganuma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01429",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "栗山町",
+  "name_en": "Kuriyama",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01430",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "月形町",
+  "name_en": "Tsukigata",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01431",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "浦臼町",
+  "name_en": "Urausu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01432",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "新十津川町",
+  "name_en": "Shintotsukawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01433",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "妹背牛町",
+  "name_en": "Moseushi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01434",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "秩父別町",
+  "name_en": "Chippubetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01436",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "雨竜町",
+  "name_en": "Uryu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01437",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "北竜町",
+  "name_en": "Hokuryu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01438",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "沼田町",
+  "name_en": "Numata",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01452",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "鷹栖町",
+  "name_en": "Takasu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01453",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "東神楽町",
+  "name_en": "Higashikagura",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01454",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "当麻町",
+  "name_en": "Toma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01455",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "比布町",
+  "name_en": "Pippu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01456",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "愛別町",
+  "name_en": "Aibetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01457",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "上川町",
+  "name_en": "Kamikawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01458",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "東川町",
+  "name_en": "Higashikawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01459",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "美瑛町",
+  "name_en": "Biei",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01460",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "上富良野町",
+  "name_en": "Kamifurano",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01461",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "中富良野町",
+  "name_en": "Nakafurano",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01462",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "南富良野町",
+  "name_en": "Minamifurano",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01463",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "占冠村",
+  "name_en": "Shimukappu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01464",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "和寒町",
+  "name_en": "Wassamu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01465",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "剣淵町",
+  "name_en": "Kenbuchi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01468",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "下川町",
+  "name_en": "Shimokawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01469",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "美深町",
+  "name_en": "Bifuka",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01470",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "音威子府村",
+  "name_en": "Otoineppu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01471",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "中川町",
+  "name_en": "Nakagawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01472",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "幌加内町",
+  "name_en": "Horokanai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01481",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "増毛町",
+  "name_en": "Mashike",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01482",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "小平町",
+  "name_en": "Obira",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01483",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "苫前町",
+  "name_en": "Tomamae",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01484",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "羽幌町",
+  "name_en": "Haboro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01485",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "初山別村",
+  "name_en": "Shosanbetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01486",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "遠別町",
+  "name_en": "Embetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01487",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "天塩町",
+  "name_en": "Teshio",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01511",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "猿払村",
+  "name_en": "Sarufutsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01512",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "浜頓別町",
+  "name_en": "Hamatonbetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01513",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "中頓別町",
+  "name_en": "Nakatonbetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01514",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "枝幸町",
+  "name_en": "Esashi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01516",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "豊富町",
+  "name_en": "Toyotomi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01517",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "礼文町",
+  "name_en": "Rebun",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01518",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "利尻町",
+  "name_en": "Rishiri",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01519",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "利尻富士町",
+  "name_en": "Rishirifuji",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01520",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "幌延町",
+  "name_en": "Horonobe",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01543",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "美幌町",
+  "name_en": "Bihoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01544",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "津別町",
+  "name_en": "Tsubetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01545",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "斜里町",
+  "name_en": "Shari",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01546",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "清里町",
+  "name_en": "Kiyosato",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01547",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "小清水町",
+  "name_en": "Koshimizu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01549",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "訓子府町",
+  "name_en": "Kunneppu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01550",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "置戸町",
+  "name_en": "Oketo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01552",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "佐呂間町",
+  "name_en": "Saroma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01555",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "遠軽町",
+  "name_en": "Engaru",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01559",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "湧別町",
+  "name_en": "Yubetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01560",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "滝上町",
+  "name_en": "Takinoue",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01561",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "興部町",
+  "name_en": "Okoppe",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01562",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "西興部村",
+  "name_en": "Nishiokoppe",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01563",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "雄武町",
+  "name_en": "Omu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01564",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "大空町",
+  "name_en": "Ozora",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01571",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "豊浦町",
+  "name_en": "Toyoura",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01575",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "壮瞥町",
+  "name_en": "Sobetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01578",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "白老町",
+  "name_en": "Shiraoi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01581",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "厚真町",
+  "name_en": "Atsuma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01584",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "洞爺湖町",
+  "name_en": "Toyako",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01585",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "安平町",
+  "name_en": "Abira",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01586",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "むかわ町",
+  "name_en": "Mukawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01601",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "日高町",
+  "name_en": "Hidaka",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01602",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "平取町",
+  "name_en": "Biratori",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01604",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "新冠町",
+  "name_en": "Niikappu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01607",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "浦河町",
+  "name_en": "Urakawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01608",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "様似町",
+  "name_en": "Samani",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01609",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "えりも町",
+  "name_en": "Erimo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01610",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "新ひだか町",
+  "name_en": "Shinhidaka",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01631",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "音更町",
+  "name_en": "Otofuke",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01632",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "士幌町",
+  "name_en": "Shihoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01633",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "上士幌町",
+  "name_en": "Kamishihoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01634",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "鹿追町",
+  "name_en": "Shikaoi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01635",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "新得町",
+  "name_en": "Shintoku",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01636",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "清水町",
+  "name_en": "Shimizu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01637",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "芽室町",
+  "name_en": "Memuro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01638",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "中札内村",
+  "name_en": "Nakasatsunai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01639",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "更別村",
+  "name_en": "Sarabetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01641",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "大樹町",
+  "name_en": "Taiki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01642",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "広尾町",
+  "name_en": "Hiroo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01643",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "幕別町",
+  "name_en": "Makubetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01644",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "池田町",
+  "name_en": "Ikeda",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01645",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "豊頃町",
+  "name_en": "Toyokoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01646",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "本別町",
+  "name_en": "Hombetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01647",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "足寄町",
+  "name_en": "Ashoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01648",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "陸別町",
+  "name_en": "Rikubetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01649",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "浦幌町",
+  "name_en": "Urahoro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01661",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "釧路町",
+  "name_en": "Kushiro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01662",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "厚岸町",
+  "name_en": "Akkeshi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01663",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "浜中町",
+  "name_en": "Hamanaka",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01664",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "標茶町",
+  "name_en": "Shibecha",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01665",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "弟子屈町",
+  "name_en": "Teshikaga",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01667",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "鶴居村",
+  "name_en": "Tsurui",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01668",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "白糠町",
+  "name_en": "Shiranuka",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01691",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "別海町",
+  "name_en": "Betsukai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01692",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "中標津町",
+  "name_en": "Nakashibetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01693",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "標津町",
+  "name_en": "Shibetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "01694",
+  "prefecture_ja": "北海道",
+  "prefecture_en": "Hokkaido",
+  "name_ja": "羅臼町",
+  "name_en": "Rausu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
   "code": "02201",
   "prefecture_ja": "青森県",
   "prefecture_en": "Aomori",

@@ -1,0 +1,568 @@
+{
+ "places": [
+  {
+   "id": 11090001,
+   "registry": null,
+   "name_ja": "JR星置駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 43.133851,
+   "lon": 141.204753,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11090002,
+   "registry": null,
+   "name_ja": "手稲神社駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "手稲本町",
+   "town_en": "Teinehoncho",
+   "lat": 43.104316,
+   "lon": 141.217527,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11090003,
+   "registry": null,
+   "name_ja": "前田公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "前田七条十一丁目",
+   "town_en": "Maeda 7-Jo 11",
+   "lat": 43.129018,
+   "lon": 141.255316,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11090004,
+   "registry": null,
+   "name_ja": "稲穂会館駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "稲穂三条五丁目",
+   "town_en": "Inaho 3-Jo 5",
+   "lat": 43.124422,
+   "lon": 141.220399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11090005,
+   "registry": null,
+   "name_ja": "金山みはらし公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "金山一条四丁目",
+   "town_en": "Kanayama 1-Jo 4",
+   "lat": 43.129759,
+   "lon": 141.199914,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11090006,
+   "registry": null,
+   "name_ja": "滝見公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "金山二条三丁目",
+   "town_en": "Kanayama 2-Jo 3",
+   "lat": 43.126907,
+   "lon": 141.202676,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 11090007,
+   "registry": null,
+   "name_ja": "手稲神社",
+   "name_reading": "ていねじんじゃ",
+   "name_en": "Teine Shrine",
+   "kind": "shrine",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 43.118667,
+   "lon": 141.240694,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q22119495"
+  },
+  {
+   "id": 11090008,
+   "registry": null,
+   "name_ja": "山口神社",
+   "name_reading": "やまぐちじんじゃ",
+   "name_en": "Yamaguchi Shrine",
+   "kind": "shrine",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "手稲山口",
+   "town_en": "Teine Yamaguchi",
+   "lat": 43.143722,
+   "lon": 141.210333,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24859420"
+  },
+  {
+   "id": 11090009,
+   "registry": null,
+   "name_ja": "星置神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "01109",
+   "address_ja": null,
+   "town_ja": "星置南一丁目",
+   "town_en": "Hoshiokiminami 1",
+   "lat": 43.130396,
+   "lon": 141.198002,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 11090001,
+   "place": 11090001,
+   "name_ja": "星まつり（星置）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-04",
+     "end": "2026-07-04",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090002,
+   "place": 11090002,
+   "name_ja": "ていねっていいね！夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-05",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090003,
+   "place": 11090003,
+   "name_ja": "前田ふれあい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/keizai/shotengai/kanren.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090004,
+   "place": 11090004,
+   "name_ja": "稲穂 納涼盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/teine/machi_center/inahokanayama/kiji/250803.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090005,
+   "place": 11090005,
+   "name_ja": "手稲金山公社団地町内会 夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/teine/machi_center/inahokanayama/kiji/250803.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090006,
+   "place": 11090006,
+   "name_ja": "滝見町町内会 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sapporo-city",
+     "url": "https://www.city.sapporo.jp/teine/machi_center/inahokanayama/kiji/250803.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090007,
+   "place": 11090007,
+   "name_ja": "手稲神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:9:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E7%A8%B2%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%89%8b%e7%a8%b2%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090008,
+   "place": 11090008,
+   "name_ja": "山口神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%A5%9E%E7%A4%BE_%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e5%b1%b1%e5%8f%a3%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 11090009,
+   "place": 11090009,
+   "name_ja": "星置神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:23:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-23",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hokkaido-shrine-agency",
+     "url": "https://hokkaidojinjacho.jp/%e6%98%9f%e7%bd%ae%e7%a5%9e%e7%a4%be/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

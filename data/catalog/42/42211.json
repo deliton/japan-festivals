@@ -766,23 +766,6 @@
    "wikidata": null
   },
   {
-   "id": 422110047,
-   "registry": null,
-   "name_ja": "赤島神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "42211",
-   "address_ja": null,
-   "town_ja": "赤島町",
-   "town_en": "Akashimacho",
-   "lat": 32.595054,
-   "lon": 128.920721,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 422110048,
    "registry": null,
    "name_ja": "黄島神社",
@@ -914,23 +897,6 @@
    "town_en": "Tomiemachi Take",
    "lat": 32.589523,
    "lon": 128.773356,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
-   "id": 422110057,
-   "registry": null,
-   "name_ja": "鴨神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "42211",
-   "address_ja": null,
-   "town_ja": "富江町黒島",
-   "town_en": "Tomiemachi Kuroshima",
-   "lat": 32.600481,
-   "lon": 128.833889,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -3208,47 +3174,6 @@
    ]
   },
   {
-   "id": 422110047,
-   "place": 422110047,
-   "name_ja": "赤島神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:2:17",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-02-17",
-     "end": "2027-02-17",
-     "month": 2,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-goto.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
    "id": 422110048,
    "place": 422110048,
    "name_ja": "黄島神社例大祭",
@@ -3561,47 +3486,6 @@
      "start": "2027-02-25",
      "end": "2027-02-25",
      "month": 2,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagasaki-goto.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 422110057,
-   "place": 422110057,
-   "name_ja": "鴨神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "kagura",
-   "rule": "F:5:6",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-05-06",
-     "end": "2027-05-06",
-     "month": 5,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

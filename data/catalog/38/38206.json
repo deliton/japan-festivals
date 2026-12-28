@@ -562,23 +562,6 @@
    "wikidata": null
   },
   {
-   "id": 382060036,
-   "registry": null,
-   "name_ja": "森岡神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "38206",
-   "address_ja": null,
-   "town_ja": "黒瀬",
-   "town_en": "Kurose",
-   "lat": 33.857611,
-   "lon": 133.157457,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 382060037,
    "registry": null,
    "name_ja": "東宮神社",
@@ -3073,47 +3056,6 @@
      "year": 2027,
      "start": "2027-10-14",
      "end": "2027-10-14",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/ehime-saijo.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 382060038,
-   "place": 382060036,
-   "name_ja": "森岡神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "lion_dance",
-   "rule": "F:10:14:2",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-14",
-     "end": "2027-10-15",
      "month": 10,
      "state": "uncertain",
      "alternative_start": null,

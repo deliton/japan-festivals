@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 413450001,
+   "registry": null,
+   "name_ja": "老松神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41345",
+   "address_ja": null,
+   "town_ja": "大字前牟田",
+   "town_en": null,
+   "lat": 33.306176,
+   "lon": 130.416207,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 413450001,
+   "place": 413450001,
+   "name_ja": "米多浮立",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NW:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-sanshin.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

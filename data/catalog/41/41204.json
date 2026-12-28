@@ -1,0 +1,698 @@
+{
+ "places": [
+  {
+   "id": 412040001,
+   "registry": null,
+   "name_ja": "JR多久駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "北多久町大字小侍",
+   "town_en": null,
+   "lat": 33.288014,
+   "lon": 130.096039,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 412040002,
+   "registry": null,
+   "name_ja": "多久聖廟",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "多久町",
+   "town_en": "Takumachi",
+   "lat": 33.2597,
+   "lon": 130.098,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 412040003,
+   "registry": null,
+   "name_ja": "多久市",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 412040004,
+   "registry": null,
+   "name_ja": "二十三夜祭塔前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 412040005,
+   "registry": null,
+   "name_ja": "七郎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "西多久町大字板屋",
+   "town_en": null,
+   "lat": 33.267002,
+   "lon": 130.05107,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 412040007,
+   "registry": null,
+   "name_ja": "中尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "北多久町大字多久原",
+   "town_en": null,
+   "lat": 33.311969,
+   "lon": 130.123217,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 412040008,
+   "registry": null,
+   "name_ja": "多久天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "北多久町大字多久原",
+   "town_en": null,
+   "lat": 33.311969,
+   "lon": 130.123217,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 412040009,
+   "registry": null,
+   "name_ja": "両子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "東多久町大字納所",
+   "town_en": null,
+   "lat": 33.260201,
+   "lon": 130.164483,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 412040010,
+   "registry": null,
+   "name_ja": "別府八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "東多久町大字別府",
+   "town_en": null,
+   "lat": 33.28733,
+   "lon": 130.151197,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 412040011,
+   "registry": null,
+   "name_ja": "高野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "41204",
+   "address_ja": null,
+   "town_ja": "南多久町大字下多久",
+   "town_en": null,
+   "lat": 33.267159,
+   "lon": 130.13081,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 412040001,
+   "place": 412040001,
+   "name_ja": "多久山笠",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:8:15:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/events/detail/33a722c0-2338-4fde-b401-83cdc5d4acd0",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040002,
+   "place": 412040002,
+   "name_ja": "多久聖廟 春季釈菜",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季釈菜",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:18",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "saga-prefecture",
+     "url": "https://www.pref.saga.lg.jp/kiji0031581/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040003,
+   "place": 412040002,
+   "name_ja": "多久聖廟 秋季釈菜",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季釈菜",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:10:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "saga-prefecture",
+     "url": "https://www.pref.saga.lg.jp/kiji0031581/index.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040004,
+   "place": 412040002,
+   "name_ja": "多久聖廟 お火たき",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お火たき",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:12:31",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-12-31",
+     "end": "2027-12-31",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "asobo-saga",
+     "url": "https://www.asobo-saga.jp/files/download/news_blocks/be4e006a-91dc-4da1-9b1b-850d85511ef0/value01/value02",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040005,
+   "place": 412040003,
+   "name_ja": "多久まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040006,
+   "place": 412040004,
+   "name_ja": "砂原二十三夜祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:7:23",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-23",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040007,
+   "place": 412040005,
+   "name_ja": "七郎神社祇園祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祇園祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "taku-city",
+     "url": "https://www.city.taku.lg.jp/soshiki/5/1994.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040008,
+   "place": 412040007,
+   "name_ja": "中尾神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:14",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-sajyo.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040009,
+   "place": 412040008,
+   "name_ja": "多久天満宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-sajyo.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040010,
+   "place": 412040009,
+   "name_ja": "両子神社の鉦浮立",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "鉦浮立",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-sajyo.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040011,
+   "place": 412040010,
+   "name_ja": "別府八幡神社の面浮立",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "面浮立",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "NS:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-sajyo.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 412040012,
+   "place": 412040011,
+   "name_ja": "高野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:19",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-19",
+     "end": "2027-10-19",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/saga-saga-sajyo.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "places": [
+  {
+   "id": 75050001,
+   "registry": null,
+   "name_ja": "古殿町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75050002,
+   "registry": null,
+   "name_ja": "越代のサクラ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75050003,
+   "registry": null,
+   "name_ja": "古殿八幡神社",
+   "name_reading": "ふるどのはちまんじんじゃ",
+   "name_en": "Furudonohachiman Shrine",
+   "kind": "shrine",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.098194,
+   "lon": 140.565139,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q131301933"
+  },
+  {
+   "id": 75050004,
+   "registry": null,
+   "name_ja": "道の駅ふるどの",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.093111,
+   "lon": 140.529778,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11640920"
+  },
+  {
+   "id": 75050005,
+   "registry": null,
+   "name_ja": "三株山 流鏑馬馬場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75050006,
+   "registry": null,
+   "name_ja": "やぶさめアリーナ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75050007,
+   "registry": null,
+   "name_ja": "伊波止和気神社",
+   "name_reading": "いわとわけじんじゃ",
+   "name_en": "Iwato Wake Shrine",
+   "kind": "shrine",
+   "municipality": "07505",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.101403,
+   "lon": 140.528311,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q48754475"
+  }
+ ],
+ "events": [
+  {
+   "id": 75050008,
+   "place": 75050001,
+   "name_ja": "憩いの森フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/642541.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/kanko-dentou-bunka/see/event/942",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75050009,
+   "place": 75050002,
+   "name_ja": "越代のサクラまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tenei-village",
+     "url": "https://www.vill.tenei.fukushima.jp/uploaded/attachment/1124.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/kanko-dentou-bunka/see/event/942",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75050010,
+   "place": 75050003,
+   "name_ja": "古殿八幡神社例大祭 流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭 流鏑馬",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "WD:10:2:6:-1:0",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/kanko-dentou-bunka/see/event/hachiman/249",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/news-topikkusu/event/3434",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/763215.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75050011,
+   "place": 75050004,
+   "name_ja": "おふくろの駅感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/kanko-dentou-bunka/see/event/942",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75050012,
+   "place": 75050005,
+   "name_ja": "流鏑馬大会春の陣",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/kanko-dentou-bunka/see/event/942",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/690884.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75050013,
+   "place": 75050006,
+   "name_ja": "チェンソーアート文化祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "furudono-town",
+     "url": "https://www.town.furudono.fukushima.jp/kanko-dentou-bunka/see/event/942",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75050014,
+   "place": 75050007,
+   "name_ja": "伊波止和気神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-15",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%B3%A2%E6%AD%A2%E5%92%8C%E6%B0%97%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "places": [
+  {
+   "id": 73640001,
+   "registry": null,
+   "name_ja": "檜枝岐の舞台",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07364",
+   "address_ja": null,
+   "town_ja": "字居平",
+   "town_en": null,
+   "lat": 37.021566,
+   "lon": 139.386141,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 73640002,
+   "registry": null,
+   "name_ja": "馬坂峠",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73640003,
+   "registry": null,
+   "name_ja": "尾瀬檜枝岐温泉スキー場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73640004,
+   "registry": null,
+   "name_ja": "檜枝岐村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 73640006,
+   "place": 73640001,
+   "name_ja": "檜枝岐歌舞伎",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:5:12:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-12",
+     "end": "2026-05-12",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-08-18",
+     "end": "2026-08-18",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-12",
+     "end": "2027-05-12",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-18",
+     "end": "2027-08-18",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/w4/minamiaizu-kanko/events.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oze-hinoemata",
+     "url": "https://www.oze-info.jp/news/2026atagokabuki/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oze-hinoemata",
+     "url": "https://www.oze-info.jp/news/kabuki2026-8/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21724/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73640007,
+   "place": 73640002,
+   "name_ja": "オサバ草祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-south",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73640008,
+   "place": 73640003,
+   "name_ja": "真夏の雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-south",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/642541.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73640009,
+   "place": 73640004,
+   "name_ja": "檜枝岐秋彩まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-17",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-south",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73640010,
+   "place": 73640004,
+   "name_ja": "山人秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-13",
+     "end": "2026-11-03",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-south",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

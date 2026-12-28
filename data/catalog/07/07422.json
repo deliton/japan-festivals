@@ -1,0 +1,245 @@
+{
+ "places": [
+  {
+   "id": 74220001,
+   "registry": null,
+   "name_ja": "勝常寺",
+   "name_reading": null,
+   "name_en": "Shōjō-ji Temple",
+   "kind": "temple",
+   "municipality": "07422",
+   "address_ja": null,
+   "town_ja": "大字勝常",
+   "town_en": null,
+   "lat": 37.563333,
+   "lon": 139.870078,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q3482783"
+  },
+  {
+   "id": 74220002,
+   "registry": null,
+   "name_ja": "湯川村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07422",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 74220003,
+   "registry": null,
+   "name_ja": "ユースピア湯川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07422",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 74220004,
+   "place": 74220001,
+   "name_ja": "勝常念仏踊り供養祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-19",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/733167.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/678285.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74220005,
+   "place": 74220002,
+   "name_ja": "湯川村新米祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新米祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-04",
+     "end": "2026-10-04",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/20959/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/autumn2024",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/708834.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/763215.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74220006,
+   "place": 74220003,
+   "name_ja": "ゆがわ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/22206",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/23324",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

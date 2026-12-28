@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 74610001,
+   "registry": null,
+   "name_ja": "永倉神社",
+   "name_reading": "ながくらじんじゃ",
+   "name_en": "Nagakura Shrine",
+   "kind": "shrine",
+   "municipality": "07461",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.147761,
+   "lon": 140.196576,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q59282584"
+  }
+ ],
+ "events": [
+  {
+   "id": 74610002,
+   "place": 74610001,
+   "name_ja": "永倉神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-16",
+     "end": "2027-09-16",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%80%89%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4581 @@
+{
+ "places": [
+  {
+   "id": 72020001,
+   "registry": null,
+   "name_ja": "会津若松市内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "追手町",
+   "town_en": "Otemachi",
+   "lat": 37.488529,
+   "lon": 139.930187,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020002,
+   "registry": null,
+   "name_ja": "鶴ヶ城",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "追手町",
+   "town_en": "Otemachi",
+   "lat": 37.487778,
+   "lon": 139.929722,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q1365061"
+  },
+  {
+   "id": 72020003,
+   "registry": null,
+   "name_ja": "鶴ヶ城本丸",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "追手町",
+   "town_en": "Otemachi",
+   "lat": 37.488529,
+   "lon": 139.930187,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020004,
+   "registry": null,
+   "name_ja": "白虎隊士の墓",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "一箕町大字八幡",
+   "town_en": null,
+   "lat": 37.506147,
+   "lon": 139.952243,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020005,
+   "registry": null,
+   "name_ja": "天寧寺",
+   "name_reading": "てんねいじ",
+   "name_en": "Tennei-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東山町大字石山",
+   "town_en": null,
+   "lat": 37.490222,
+   "lon": 139.953028,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11442547"
+  },
+  {
+   "id": 72020006,
+   "registry": null,
+   "name_ja": "強清水",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "河東町八田",
+   "town_en": "Kawahigashimachi Hatta",
+   "lat": 37.53896,
+   "lon": 139.979064,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020007,
+   "registry": null,
+   "name_ja": "大町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大町一丁目",
+   "town_en": "Omachi 1",
+   "lat": 37.499911,
+   "lon": 139.927373,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020008,
+   "registry": null,
+   "name_ja": "北会津地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72020009,
+   "registry": null,
+   "name_ja": "東山温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東山町大字湯本",
+   "town_en": null,
+   "lat": 37.479722,
+   "lon": 139.960833,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72020010,
+   "registry": null,
+   "name_ja": "芦ノ牧温泉",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大戸町大字芦牧",
+   "town_en": null,
+   "lat": 37.363983,
+   "lon": 139.909354,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020011,
+   "registry": null,
+   "name_ja": "鶴ヶ城・市内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "追手町",
+   "town_en": "Otemachi",
+   "lat": 37.487778,
+   "lon": 139.929722,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q1365061"
+  },
+  {
+   "id": 72020012,
+   "registry": null,
+   "name_ja": "神明通り・大町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大町一丁目",
+   "town_en": "Omachi 1",
+   "lat": 37.499911,
+   "lon": 139.927373,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020013,
+   "registry": null,
+   "name_ja": "鶴ヶ城・御薬園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "追手町",
+   "town_en": "Otemachi",
+   "lat": 37.487778,
+   "lon": 139.929722,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q1365061"
+  },
+  {
+   "id": 72020014,
+   "registry": null,
+   "name_ja": "阿弥陀寺",
+   "name_reading": null,
+   "name_en": "Amida-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.500639,
+   "lon": 139.919,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11657422"
+  },
+  {
+   "id": 72020015,
+   "registry": null,
+   "name_ja": "飯盛山白虎隊士墓前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "一箕町大字八幡",
+   "town_en": null,
+   "lat": 37.506147,
+   "lon": 139.952243,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020016,
+   "registry": null,
+   "name_ja": "東山温泉の温泉街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東山町大字湯本",
+   "town_en": null,
+   "lat": 37.476474,
+   "lon": 139.963858,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020017,
+   "registry": null,
+   "name_ja": "河東町広田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "河東町広田",
+   "town_en": "Kawahigashimachi Hirota",
+   "lat": 37.545888,
+   "lon": 139.928158,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020018,
+   "registry": null,
+   "name_ja": "神明神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72020019,
+   "registry": null,
+   "name_ja": "大町四ツ角",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大町一丁目",
+   "town_en": "Omachi 1",
+   "lat": 37.499911,
+   "lon": 139.927373,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020020,
+   "registry": null,
+   "name_ja": "本町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 37.49352,
+   "lon": 139.918832,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020021,
+   "registry": null,
+   "name_ja": "長福寺",
+   "name_reading": "ちょうふくじ",
+   "name_en": "Chofuku-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "日新町",
+   "town_en": "Nisshimmachi",
+   "lat": 37.499512,
+   "lon": 139.921249,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135708074"
+  },
+  {
+   "id": 72020022,
+   "registry": null,
+   "name_ja": "藤森稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "新横町",
+   "town_en": "Shinyokomachi",
+   "lat": 37.491511,
+   "lon": 139.916117,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020023,
+   "registry": null,
+   "name_ja": "安光賀稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大町二丁目",
+   "town_en": "Omachi 2",
+   "lat": 37.5031,
+   "lon": 139.928766,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020024,
+   "registry": null,
+   "name_ja": "三寶胞衣荒神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "七日町",
+   "town_en": "Nanokamachi",
+   "lat": 37.500799,
+   "lon": 139.922182,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020025,
+   "registry": null,
+   "name_ja": "弥勒寺",
+   "name_reading": "みろくじ",
+   "name_en": "Miroku-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大町一丁目",
+   "town_en": "Omachi 1",
+   "lat": 37.501228,
+   "lon": 139.928711,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135707432"
+  },
+  {
+   "id": 72020026,
+   "registry": null,
+   "name_ja": "興徳寺",
+   "name_reading": null,
+   "name_en": "Kōtoku-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "栄町",
+   "town_en": "Sakaemachi",
+   "lat": 37.496389,
+   "lon": 139.928944,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11613391"
+  },
+  {
+   "id": 72020027,
+   "registry": null,
+   "name_ja": "天光稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "西七日町",
+   "town_en": "Nishinanokamachi",
+   "lat": 37.503507,
+   "lon": 139.916305,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020028,
+   "registry": null,
+   "name_ja": "鶴ヶ城稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "馬場町",
+   "town_en": "Babamachi",
+   "lat": 37.498665,
+   "lon": 139.932032,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020029,
+   "registry": null,
+   "name_ja": "荒神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "馬場町",
+   "town_en": "Babamachi",
+   "lat": 37.498665,
+   "lon": 139.932032,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020030,
+   "registry": null,
+   "name_ja": "石塚観世音菩薩",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "川原町",
+   "town_en": "Kawaramachi",
+   "lat": 37.488574,
+   "lon": 139.915687,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020031,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大町二丁目",
+   "town_en": "Omachi 2",
+   "lat": 37.5031,
+   "lon": 139.928766,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020032,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72020033,
+   "registry": null,
+   "name_ja": "笠間稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "七日町",
+   "town_en": "Nanokamachi",
+   "lat": 37.500799,
+   "lon": 139.922182,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020034,
+   "registry": null,
+   "name_ja": "鬼渡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "石堂町",
+   "town_en": "Ishidomachi",
+   "lat": 37.50798,
+   "lon": 139.927823,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020035,
+   "registry": null,
+   "name_ja": "赤沼稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "旭町",
+   "town_en": "Asahimachi",
+   "lat": 37.501086,
+   "lon": 139.938821,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020036,
+   "registry": null,
+   "name_ja": "豆腐地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "中央二丁目",
+   "town_en": "Chuo 2",
+   "lat": 37.502217,
+   "lon": 139.931423,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020037,
+   "registry": null,
+   "name_ja": "櫻ヶ岡出世地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東栄町",
+   "town_en": "Higashisakaemachi",
+   "lat": 37.493281,
+   "lon": 139.93069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020038,
+   "registry": null,
+   "name_ja": "柿本稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "西七日町",
+   "town_en": "Nishinanokamachi",
+   "lat": 37.503507,
+   "lon": 139.916305,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020039,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東山町大字湯本",
+   "town_en": null,
+   "lat": 37.476474,
+   "lon": 139.963858,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020040,
+   "registry": null,
+   "name_ja": "自在院",
+   "name_reading": null,
+   "name_en": "Jizai-in Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "相生町",
+   "town_en": "Aioimachi",
+   "lat": 37.500992,
+   "lon": 139.935318,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135707527"
+  },
+  {
+   "id": 72020041,
+   "registry": null,
+   "name_ja": "柳原天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.4944,
+   "lon": 139.905505,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020042,
+   "registry": null,
+   "name_ja": "子育地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "金川町",
+   "town_en": "Kanagawamachi",
+   "lat": 37.504675,
+   "lon": 139.921968,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020043,
+   "registry": null,
+   "name_ja": "諏方神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 37.49352,
+   "lon": 139.918832,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020044,
+   "registry": null,
+   "name_ja": "鶴ヶ丘稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "城前",
+   "town_en": "Shiromae",
+   "lat": 37.490799,
+   "lon": 139.936124,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020045,
+   "registry": null,
+   "name_ja": "津島天皇社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "宮町",
+   "town_en": "Miyamachi",
+   "lat": 37.494346,
+   "lon": 139.937235,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020046,
+   "registry": null,
+   "name_ja": "八角天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "宮町",
+   "town_en": "Miyamachi",
+   "lat": 37.494346,
+   "lon": 139.937235,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020047,
+   "registry": null,
+   "name_ja": "八角神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "宮町",
+   "town_en": "Miyamachi",
+   "lat": 37.494346,
+   "lon": 139.937235,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020048,
+   "registry": null,
+   "name_ja": "住吉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "材木町一丁目",
+   "town_en": "Zaimokumachi 1",
+   "lat": 37.487745,
+   "lon": 139.911834,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020049,
+   "registry": null,
+   "name_ja": "蚕養國神社",
+   "name_reading": "こがいくにじんじゃ",
+   "name_en": "Kogaikuni Shrine",
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "蚕養町",
+   "town_en": "Kogaimachi",
+   "lat": 37.504155,
+   "lon": 139.939297,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11625493"
+  },
+  {
+   "id": 72020050,
+   "registry": null,
+   "name_ja": "崖薬師如来",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "新横町",
+   "town_en": "Shinyokomachi",
+   "lat": 37.491511,
+   "lon": 139.916117,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020051,
+   "registry": null,
+   "name_ja": "中川原大日如来",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "湯川町",
+   "town_en": "Yugawamachi",
+   "lat": 37.488795,
+   "lon": 139.918804,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020052,
+   "registry": null,
+   "name_ja": "小舘稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "本町",
+   "town_en": "Hommachi",
+   "lat": 37.49352,
+   "lon": 139.918832,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020053,
+   "registry": null,
+   "name_ja": "大日堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "花春町",
+   "town_en": "Hanaharumachi",
+   "lat": 37.49041,
+   "lon": 139.943374,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020054,
+   "registry": null,
+   "name_ja": "常光寺",
+   "name_reading": null,
+   "name_en": "Jōkō-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "七日町",
+   "town_en": "Nanokamachi",
+   "lat": 37.500805,
+   "lon": 139.922562,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135708012"
+  },
+  {
+   "id": 72020055,
+   "registry": null,
+   "name_ja": "六地蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "門田町大字一ノ堰",
+   "town_en": null,
+   "lat": 37.455974,
+   "lon": 139.913461,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020056,
+   "registry": null,
+   "name_ja": "弘真院",
+   "name_reading": "こうしんいん",
+   "name_en": "Koshin-in Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "門田町大字年貢町",
+   "town_en": null,
+   "lat": 37.481167,
+   "lon": 139.921707,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135708120"
+  },
+  {
+   "id": 72020057,
+   "registry": null,
+   "name_ja": "東山温泉駐車場内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東山町大字湯本",
+   "town_en": null,
+   "lat": 37.476474,
+   "lon": 139.963858,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020058,
+   "registry": null,
+   "name_ja": "八葉寺",
+   "name_reading": "はちようじ",
+   "name_en": "Hachiyō-ji Temple",
+   "kind": "temple",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "河東町広野",
+   "town_en": "Kawahigashimachi Koya",
+   "lat": 37.5625,
+   "lon": 139.933056,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11391738"
+  },
+  {
+   "id": 72020059,
+   "registry": null,
+   "name_ja": "芦ノ牧ふれあい広場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "大戸町大字芦牧",
+   "town_en": null,
+   "lat": 37.363983,
+   "lon": 139.909354,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020060,
+   "registry": null,
+   "name_ja": "スマートシティAiCT・北出丸大通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "東栄町",
+   "town_en": "Higashisakaemachi",
+   "lat": 37.493281,
+   "lon": 139.93069,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72020061,
+   "registry": null,
+   "name_ja": "広田西公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72020062,
+   "registry": null,
+   "name_ja": "鶴ヶ城体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07202",
+   "address_ja": null,
+   "town_ja": "城東町",
+   "town_en": "Jotomachi",
+   "lat": 37.486765,
+   "lon": 139.936073,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 72020072,
+   "place": 72020001,
+   "name_ja": "会津彼岸獅子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "lion_dance",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-03-21",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/image/resource/Attraction/document/82",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/kk/festival/wp-content/uploads/2023/02/ea1488bc356ce5b2c38cb392e8423e2c.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/higanjishi",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020073,
+   "place": 72020002,
+   "name_ja": "鶴ヶ城さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さくらまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-01",
+     "end": "2026-05-06",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/spring",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020074,
+   "place": 72020003,
+   "name_ja": "會津十楽inサムライシティあいづ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020075,
+   "place": 72020002,
+   "name_ja": "会津清酒屋台村",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020076,
+   "place": 72020004,
+   "name_ja": "白虎隊慰霊祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:4:24:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-24",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020077,
+   "place": 72020005,
+   "name_ja": "近藤勇墓前祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020078,
+   "place": 72020002,
+   "name_ja": "会津若松市子どもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020079,
+   "place": 72020006,
+   "name_ja": "強清水 春のそばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春のそばまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020080,
+   "place": 72020007,
+   "name_ja": "大町ふれあいこどもまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-05",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020081,
+   "place": 72020008,
+   "name_ja": "ホタル祭りinきたあいづ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-20",
+     "end": "2026-06-20",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21775/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020082,
+   "place": 72020009,
+   "name_ja": "東山盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-08-02",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/79",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020083,
+   "place": 72020010,
+   "name_ja": "芦ノ牧温泉盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020084,
+   "place": 72020011,
+   "name_ja": "会津まつり",
+   "name_reading": "あいづまつり",
+   "name_en": "Aizu Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "WD:9:3:5:0:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-21",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/autumn",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/kk/festival/wp-content/uploads/2024/08/978dfe46f4370a2e357b66f9d165d9dd.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/autumn2024",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020085,
+   "place": 72020002,
+   "name_ja": "鶴ヶ城大茶会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大茶会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020086,
+   "place": 72020012,
+   "name_ja": "会津十日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:1:10:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020087,
+   "place": 72020013,
+   "name_ja": "会津絵ろうそくまつり",
+   "name_reading": "あいづえろうそくまつり",
+   "name_en": "Aizu Painted Candle Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "WD:2:2:5:-1:0",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-13",
+     "end": "2026-02-14",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-12",
+     "end": "2027-02-13",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-middle",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/83",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/winter",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/722336.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/kk/festival/wp-content/uploads/2025/01/3e09bea7de402e15d4f27b989d845b2e.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020088,
+   "place": 72020003,
+   "name_ja": "會津十楽 秋の陣",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/kk/festival/wp-content/uploads/2024/08/978dfe46f4370a2e357b66f9d165d9dd.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020089,
+   "place": 72020014,
+   "name_ja": "会津新選組まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/kk/festival/wp-content/uploads/2024/08/978dfe46f4370a2e357b66f9d165d9dd.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020090,
+   "place": 72020015,
+   "name_ja": "戊辰殉難者秋季祭典",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/kk/festival/wp-content/uploads/2024/08/978dfe46f4370a2e357b66f9d165d9dd.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020091,
+   "place": 72020016,
+   "name_ja": "東山温泉お湯かけまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/80",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020092,
+   "place": 72020002,
+   "name_ja": "鶴ヶ城元旦登閣",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "元旦登閣",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020093,
+   "place": 72020017,
+   "name_ja": "会津かわひがし八日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020094,
+   "place": 72020018,
+   "name_ja": "神明神社 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020095,
+   "place": 72020019,
+   "name_ja": "田中稲荷神社祭礼 ほおずき市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:10:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-10",
+     "end": "2026-07-10",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-city",
+     "url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2023060100013/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21015/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020096,
+   "place": 72020020,
+   "name_ja": "本町まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-city",
+     "url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2023060100013/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020097,
+   "place": 72020021,
+   "name_ja": "御姥尊・長福寺のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:1:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-01",
+     "end": "2026-07-01",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-01",
+     "end": "2027-07-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/34046.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020098,
+   "place": 72020022,
+   "name_ja": "藤森稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-05",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020099,
+   "place": 72020023,
+   "name_ja": "安光賀稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-05",
+     "end": "2026-07-05",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020100,
+   "place": 72020024,
+   "name_ja": "三寶胞衣荒神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:7:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-07",
+     "end": "2026-07-07",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-07",
+     "end": "2027-07-07",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/34046.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020101,
+   "place": 72020025,
+   "name_ja": "大日如来・弥勒寺のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:8:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-08",
+     "end": "2026-07-08",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-08",
+     "end": "2027-07-08",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/34046.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020102,
+   "place": 72020026,
+   "name_ja": "福満虚空蔵尊・興徳寺のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-12",
+     "end": "2026-07-12",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020103,
+   "place": 72020027,
+   "name_ja": "天光稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-12",
+     "end": "2026-07-12",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020104,
+   "place": 72020028,
+   "name_ja": "鶴ヶ城稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-13",
+     "end": "2026-07-13",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020105,
+   "place": 72020029,
+   "name_ja": "荒神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-14",
+     "end": "2026-07-14",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020106,
+   "place": 72020030,
+   "name_ja": "石塚観世音菩薩のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-16",
+     "end": "2026-07-16",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020107,
+   "place": 72020031,
+   "name_ja": "熊野神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:18:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/34046.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020108,
+   "place": 72020032,
+   "name_ja": "八幡神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020109,
+   "place": 72020033,
+   "name_ja": "笠間稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020110,
+   "place": 72020034,
+   "name_ja": "鬼渡神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020111,
+   "place": 72020035,
+   "name_ja": "赤沼稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-20",
+     "end": "2026-07-20",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020112,
+   "place": 72020036,
+   "name_ja": "豆腐地蔵尊のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-22",
+     "end": "2026-07-22",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020113,
+   "place": 72020037,
+   "name_ja": "櫻ヶ岡出世地蔵尊のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-23",
+     "end": "2026-07-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020114,
+   "place": 72020038,
+   "name_ja": "柿本稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-23",
+     "end": "2026-07-23",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020115,
+   "place": 72020039,
+   "name_ja": "愛宕神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-23",
+     "end": "2026-07-24",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020116,
+   "place": 72020040,
+   "name_ja": "文殊菩薩・自在院のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-24",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020117,
+   "place": 72020041,
+   "name_ja": "柳原天満宮のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020118,
+   "place": 72020042,
+   "name_ja": "子育地蔵尊のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020119,
+   "place": 72020043,
+   "name_ja": "諏方神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-27",
+     "end": "2026-07-27",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020120,
+   "place": 72020044,
+   "name_ja": "鶴ヶ丘稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-28",
+     "end": "2026-07-28",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020121,
+   "place": 72020045,
+   "name_ja": "津島天皇社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-30",
+     "end": "2026-07-30",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020122,
+   "place": 72020046,
+   "name_ja": "八角天満宮のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-30",
+     "end": "2026-07-30",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020123,
+   "place": 72020047,
+   "name_ja": "八角神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-30",
+     "end": "2026-07-30",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020124,
+   "place": 72020048,
+   "name_ja": "住吉神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-07-31",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020125,
+   "place": 72020049,
+   "name_ja": "蚕養國神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020126,
+   "place": 72020050,
+   "name_ja": "崖薬師如来のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020127,
+   "place": 72020051,
+   "name_ja": "中川原大日如来のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-02",
+     "end": "2026-08-02",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020128,
+   "place": 72020052,
+   "name_ja": "小舘稲荷神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-03",
+     "end": "2026-08-03",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020129,
+   "place": 72020018,
+   "name_ja": "神明神社のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:4:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-04",
+     "end": "2026-08-04",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-04",
+     "end": "2027-08-04",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/34046.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020130,
+   "place": 72020053,
+   "name_ja": "大日如来・大日堂のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020131,
+   "place": 72020054,
+   "name_ja": "福満虚空蔵菩薩・常光寺のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:12:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-12",
+     "end": "2026-08-12",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-12",
+     "end": "2027-08-12",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/34046.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020132,
+   "place": 72020055,
+   "name_ja": "六地蔵尊のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "お日市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020133,
+   "place": 72020056,
+   "name_ja": "館薬師堂・弘真院のお日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-08",
+     "end": "2026-09-08",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/wp-content/uploads/2026/05/b13e693daf5e63dcf97ec3dc931b6ea4.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020134,
+   "place": 72020002,
+   "name_ja": "会津清酒で花見酒in鶴ヶ城",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-17",
+     "end": "2026-04-18",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/spring",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020135,
+   "place": 72020057,
+   "name_ja": "東山温泉 歳の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizu-matsuri",
+     "url": "https://aizumatsuri.jp/winter",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020136,
+   "place": 72020058,
+   "name_ja": "冬木沢の空也念仏踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-05",
+     "end": "2027-08-05",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/171",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020137,
+   "place": 72020007,
+   "name_ja": "赤枝彼岸獅子 市内巡行",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-17",
+     "end": "2026-03-17",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/1135",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020138,
+   "place": 72020059,
+   "name_ja": "芦ノ牧温泉 歳の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-11",
+     "end": "2026-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/848",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020139,
+   "place": 72020060,
+   "name_ja": "会津じものまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-city",
+     "url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2025031400016/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020140,
+   "place": 72020061,
+   "name_ja": "会津若松皆鶴姫まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "aizuwakamatsu-city",
+     "url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2014080500037/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020141,
+   "place": 72020062,
+   "name_ja": "会津若松市地産地消まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/708834.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72020142,
+   "place": 72020049,
+   "name_ja": "蚕養國神社 春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:19:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-19",
+     "end": "2027-04-19",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9A%95%E9%A4%8A%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

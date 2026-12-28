@@ -1,0 +1,64 @@
+{
+ "places": [
+  {
+   "id": 74020002,
+   "registry": null,
+   "name_ja": "裏磐梯サイトステーション",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07402",
+   "address_ja": null,
+   "town_ja": "大字桧原",
+   "town_en": null,
+   "lat": 37.691697,
+   "lon": 140.084767,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 74020004,
+   "place": 74020002,
+   "name_ja": "裏磐梯雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-east",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

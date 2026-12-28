@@ -1,0 +1,616 @@
+{
+ "places": [
+  {
+   "id": 75420001,
+   "registry": null,
+   "name_ja": "楢葉町総合グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字大谷",
+   "town_en": null,
+   "lat": 37.282991,
+   "lon": 140.977302,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420002,
+   "registry": null,
+   "name_ja": "天神岬スポーツ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字北田",
+   "town_en": null,
+   "lat": 37.275122,
+   "lon": 141.00043,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420003,
+   "registry": null,
+   "name_ja": "清神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字前原",
+   "town_en": null,
+   "lat": 37.265702,
+   "lon": 141.006613,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420004,
+   "registry": null,
+   "name_ja": "出羽神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字山田岡",
+   "town_en": null,
+   "lat": 37.250943,
+   "lon": 140.990574,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420005,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字下小塙",
+   "town_en": null,
+   "lat": 37.263041,
+   "lon": 140.989717,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420006,
+   "registry": null,
+   "name_ja": "北田天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字北田",
+   "town_en": null,
+   "lat": 37.275122,
+   "lon": 141.00043,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420007,
+   "registry": null,
+   "name_ja": "龍田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字井出",
+   "town_en": null,
+   "lat": 37.293962,
+   "lon": 140.987306,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420008,
+   "registry": null,
+   "name_ja": "立石不動尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75420009,
+   "registry": null,
+   "name_ja": "上繁岡集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字上繁岡",
+   "town_en": null,
+   "lat": 37.307608,
+   "lon": 140.984242,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75420010,
+   "registry": null,
+   "name_ja": "木戸八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07542",
+   "address_ja": null,
+   "town_ja": "大字上小塙",
+   "town_en": null,
+   "lat": 37.270716,
+   "lon": 140.96868,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 75420011,
+   "place": 75420001,
+   "name_ja": "ふたばワールド",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-24",
+     "end": "2026-10-24",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2425/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420012,
+   "place": 75420002,
+   "name_ja": "楢葉町サマーフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/cat426/009908.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/764049.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/690884.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420013,
+   "place": 75420003,
+   "name_ja": "清神社夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り",
+   "title_en": "Summer Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420014,
+   "place": 75420004,
+   "name_ja": "出羽神社夏の例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏の例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420015,
+   "place": 75420005,
+   "name_ja": "下小塙稲荷神社盆踊り大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420016,
+   "place": 75420006,
+   "name_ja": "北田天満宮盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420017,
+   "place": 75420007,
+   "name_ja": "龍田神社手作り盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "手作り盆踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420018,
+   "place": 75420008,
+   "name_ja": "立石不動尊祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420019,
+   "place": 75420009,
+   "name_ja": "上繁岡八幡神社祭禮",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75420020,
+   "place": 75420010,
+   "name_ja": "木戸八幡神社やぐら踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "やぐら踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "naraha-town",
+     "url": "https://www.town.naraha.lg.jp/Files/2025/L%E7%AC%AC%E5%9B%9B%E5%9B%9E%E3%81%AA%E3%82%89%E3%81%AF%E7%99%BE%E5%B9%B4%E7%A5%AD%E3%83%81%E3%83%A9%E3%82%B70717.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

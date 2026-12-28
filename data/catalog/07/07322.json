@@ -1,0 +1,664 @@
+{
+ "places": [
+  {
+   "id": 73220001,
+   "registry": null,
+   "name_ja": "玉井神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": "玉井",
+   "town_en": "Tamanoi",
+   "lat": 37.552145,
+   "lon": 140.318782,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 73220002,
+   "registry": null,
+   "name_ja": "村内各地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73220003,
+   "registry": null,
+   "name_ja": "本揃",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73220004,
+   "registry": null,
+   "name_ja": "神原田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73220005,
+   "registry": null,
+   "name_ja": "馬場桜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73220006,
+   "registry": null,
+   "name_ja": "遠藤ヶ滝不動尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73220007,
+   "registry": null,
+   "name_ja": "大玉村ふれあい広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73220008,
+   "registry": null,
+   "name_ja": "大玉村農村環境改善センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07322",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 73220013,
+   "place": 73220001,
+   "name_ja": "玉井神社・神原田神社元朝参り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "・神原田神社元朝参り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/january/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220014,
+   "place": 73220002,
+   "name_ja": "歳の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/january/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220015,
+   "place": 73220003,
+   "name_ja": "本揃の田植え踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "田植え踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/january/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220016,
+   "place": 73220004,
+   "name_ja": "神原田神社春の祭礼と十二神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の祭礼と十二神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/april/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220017,
+   "place": 73220005,
+   "name_ja": "馬場桜さくら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "さくら祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/april/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220018,
+   "place": 73220006,
+   "name_ja": "遠藤ヶ滝不動尊春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-04",
+     "end": "2027-05-06",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/may/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/september/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220019,
+   "place": 73220006,
+   "name_ja": "遠藤ヶ滝不動尊秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:9:3:5:0:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-20",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/may/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/september/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220020,
+   "place": 73220007,
+   "name_ja": "おおたま夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/august/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220021,
+   "place": 73220007,
+   "name_ja": "うまいもの祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/october/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/708834.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/763215.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220022,
+   "place": 73220001,
+   "name_ja": "玉井神社秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/october/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220023,
+   "place": 73220004,
+   "name_ja": "神原田神社秋の祭礼と十二神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の祭礼と十二神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:10:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/october/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73220024,
+   "place": 73220008,
+   "name_ja": "大玉そば祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "otama-village",
+     "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/ibent_maturi/november/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

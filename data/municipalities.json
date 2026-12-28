@@ -2061,6 +2061,366 @@
   "surveyed_on": null
  },
  {
+  "code": "04100",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "仙台市",
+  "name_en": "Sendai",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "04101",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "仙台市青葉区",
+  "name_en": "Aoba-ku, Sendai",
+  "parent": "04100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04102",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "仙台市宮城野区",
+  "name_en": "Miyagino-ku, Sendai",
+  "parent": "04100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04103",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "仙台市若林区",
+  "name_en": "Wakabayashi-ku, Sendai",
+  "parent": "04100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04104",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "仙台市太白区",
+  "name_en": "Taihaku-ku, Sendai",
+  "parent": "04100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04105",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "仙台市泉区",
+  "name_en": "Izumi-ku, Sendai",
+  "parent": "04100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04202",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "石巻市",
+  "name_en": "Ishinomaki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04203",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "塩竈市",
+  "name_en": "Shiogama",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04205",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "気仙沼市",
+  "name_en": "Kesennuma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04206",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "白石市",
+  "name_en": "Shiroishi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04207",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "名取市",
+  "name_en": "Natori",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04208",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "角田市",
+  "name_en": "Kakuda",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04209",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "多賀城市",
+  "name_en": "Tagajo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04211",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "岩沼市",
+  "name_en": "Iwanuma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04212",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "登米市",
+  "name_en": "Tome",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04213",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "栗原市",
+  "name_en": "Kurihara",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04214",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "東松島市",
+  "name_en": "Higashimatsushima",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04215",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "大崎市",
+  "name_en": "Osaki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04216",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "富谷市",
+  "name_en": "Tomiya",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04301",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "蔵王町",
+  "name_en": "Zao",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04302",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "七ヶ宿町",
+  "name_en": "Shichikashuku",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04321",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "大河原町",
+  "name_en": "Ogawara",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04322",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "村田町",
+  "name_en": "Murata",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04323",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "柴田町",
+  "name_en": "Shibata",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04324",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "川崎町",
+  "name_en": "Kawasaki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04341",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "丸森町",
+  "name_en": "Marumori",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04361",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "亘理町",
+  "name_en": "Watari",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04362",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "山元町",
+  "name_en": "Yamamoto",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04401",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "松島町",
+  "name_en": "Matsushima",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04404",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "七ヶ浜町",
+  "name_en": "Shichigahama",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04406",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "利府町",
+  "name_en": "Rifu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04421",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "大和町",
+  "name_en": "Taiwa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04422",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "大郷町",
+  "name_en": "Osato",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04424",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "大衡村",
+  "name_en": "Ohira",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04444",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "色麻町",
+  "name_en": "Shikama",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04445",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "加美町",
+  "name_en": "Kami",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04501",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "涌谷町",
+  "name_en": "Wakuya",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04505",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "美里町",
+  "name_en": "Misato",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04581",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "女川町",
+  "name_en": "Onagawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "04606",
+  "prefecture_ja": "宮城県",
+  "prefecture_en": "Miyagi",
+  "name_ja": "南三陸町",
+  "name_en": "Minamisanriku",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
   "code": "05201",
   "prefecture_ja": "秋田県",
   "prefecture_en": "Akita",

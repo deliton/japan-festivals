@@ -136,18 +136,24 @@ struct RankFrame: ViewModifier {
         if let rank {
             content
                 .padding(Self.width)
-                .background(Color(uiColor: rank.fill), in: .rect(cornerRadius: 13))
-                .overlay {
-                    RoundedRectangle(cornerRadius: 13).strokeBorder(Color(uiColor: rank.line), lineWidth: 1)
+                .background {
+                    plate.fill(Color(uiColor: rank.fill)).shadow(color: Color(uiColor: rank.glow), radius: 3)
                 }
-                .shadow(color: Color(uiColor: rank.glow), radius: isBright ? 7 : 3)
+                .background { if rank == .gold { halo(Color(uiColor: rank.glow)) } }
+                .overlay { plate.strokeBorder(Color(uiColor: rank.line), lineWidth: 1) }
                 .overlay(alignment: .top) { RankMedal(rank, size: 24).offset(y: -12) }
                 .onAppear {
                     guard rank == .gold, !reducesMotion else { return }
-                    withAnimation(.easeInOut(duration: 1.2).repeatForever(autoreverses: true)) { isBright = true }
+                    withAnimation(.easeInOut(duration: 1.2).repeatCount(5, autoreverses: true)) { isBright = true }
                 }
         } else {
             content
         }
+    }
+
+    private var plate: RoundedRectangle { RoundedRectangle(cornerRadius: 13) }
+
+    private func halo(_ color: Color) -> some View {
+        plate.fill(color).blur(radius: 5).padding(14).drawingGroup().padding(-14).opacity(isBright ? 0.9 : 0)
     }
 }

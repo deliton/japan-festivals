@@ -4,7 +4,7 @@ import YoibiCore
 struct PinStyle: Hashable {
     let type: EventType
     let isUnsure: Bool
-    let isPlatinum: Bool
+    let rank: Rank?
     let isApproximate: Bool
     let count: Int
     var isSelected = false
@@ -12,7 +12,7 @@ struct PinStyle: Hashable {
     init(_ first: EventSummary, among events: [EventSummary]) {
         type = first.type
         isUnsure = events.contains { $0.state != .confirmed }
-        isPlatinum = events.contains(where: \.isPlatinum)
+        rank = events.compactMap(\.rank).max()
         isApproximate = events.contains { $0.place.precision.isApproximate }
         count = events.count
     }
@@ -22,12 +22,12 @@ struct ClusterStyle: Hashable {
     let label: String
     let count: Int
     let share: Int
-    let isPlatinum: Bool
+    let rank: Rank?
 
-    init(matsuri: Int, fireworks: Int, isPlatinum: Bool, language: Language) {
+    init(matsuri: Int, fireworks: Int, rank: Rank?, language: Language) {
         count = matsuri + fireworks
         share = matsuri == 0 ? 0 : fireworks == 0 ? 24 : min(23, max(1, 24 * matsuri / (matsuri + fireworks)))
-        self.isPlatinum = isPlatinum
+        self.rank = rank
         label = Self.label(count, language)
     }
 
@@ -63,7 +63,7 @@ final class PinImages {
 
     func cluster(_ style: ClusterStyle) -> UIImage {
         if let known = clusters[style] { return known }
-        let image = style.isPlatinum ? Self.platinumCluster(style) : Self.ring(style)
+        let image = style.rank.map { Self.rankCluster(style, $0) } ?? Self.ring(style)
         clusters[style] = image
         return image
     }
@@ -83,7 +83,7 @@ final class PinImages {
         let glyph = UIImage(named: style.type.rawValue)?.withTintColor(.white)
         let size = 25.2 * scale
         glyph?.draw(in: CGRect(x: middle.x - size / 2, y: middle.y - size / 2, width: size, height: size))
-        if style.isPlatinum { platinumRing(context, scale: scale) }
+        if let rank = style.rank { rankRing(context, rank, scale: scale) }
         if style.isUnsure { questionBadge(context, scale: scale) }
         if style.count > 1 { countBadge(context, "\(style.count)", scale: scale) }
     }
@@ -97,28 +97,25 @@ final class PinImages {
         CGRect(x: center.x - radius, y: center.y - radius, width: 2 * radius, height: 2 * radius)
     }
 
-    private static func platinumRing(_ context: CGContext, scale: CGFloat) {
-        for (color, width) in [(Palette.platinumEdge, 4.2), (Palette.platinum, 2.6)] {
+    private static func rankRing(_ context: CGContext, _ rank: Rank, scale: CGFloat) {
+        let metal: CGFloat = [Rank.bronze: 2.2, .silver: 2.6, .gold: 2.8][rank] ?? 2.8
+        context.saveGState()
+        context.setShadow(offset: .zero, blur: 5, color: rank.glow.cgColor)
+        for (color, width) in [(rank.line, metal + 1.6), (rank.fill, metal)] {
             context.setStrokeColor(color.cgColor)
             context.setLineWidth(width * scale)
             context.strokeEllipse(in: square(middle, 20.5 * scale))
+            context.setShadow(offset: .zero, blur: 0, color: nil)
         }
-        let points = [(-7, -18), (-9, -29), (-3.5, -24.5), (0, -31), (3.5, -24.5), (9, -29), (7, -18)]
-        let crown = UIBezierPath()
-        for (index, point) in points.enumerated() {
-            let place = CGPoint(x: middle.x + point.0 * scale, y: middle.y + point.1 * scale)
-            if index == 0 { crown.move(to: place) } else { crown.addLine(to: place) }
-        }
-        crown.addQuadCurve(
-            to: CGPoint(x: middle.x - 7 * scale, y: middle.y - 18 * scale),
-            controlPoint: CGPoint(x: middle.x, y: middle.y - 20.5 * scale)
-        )
-        crown.lineWidth = 1.4
-        crown.lineJoinStyle = .round
-        Palette.platinum.setFill()
-        UIColor(hex: 0x566476).setStroke()
-        crown.fill()
-        crown.stroke()
+        context.translateBy(x: middle.x, y: middle.y)
+        context.scaleBy(x: scale, y: scale)
+        context.addPath(rank.crest)
+        context.setFillColor(rank.fill.cgColor)
+        context.setStrokeColor(rank.line.cgColor)
+        context.setLineWidth(1.4)
+        context.setLineJoin(.round)
+        context.drawPath(using: .fillStroke)
+        context.restoreGState()
     }
 
     private static func questionBadge(_ context: CGContext, scale: CGFloat) {
@@ -147,10 +144,10 @@ final class PinImages {
         words.draw(at: CGPoint(x: center.x - area.width / 2, y: center.y - area.height / 2))
     }
 
-    private static func platinumCluster(_ style: ClusterStyle) -> UIImage {
+    private static func rankCluster(_ style: ClusterStyle, _ rank: Rank) -> UIImage {
         UIGraphicsImageRenderer(size: canvas).image { drawing in
             disc(drawing.cgContext, radius: 19, fill: Palette.night)
-            platinumRing(drawing.cgContext, scale: 1)
+            rankRing(drawing.cgContext, rank, scale: 1)
             text(style.label, size: 15, color: .white, at: middle)
         }
     }

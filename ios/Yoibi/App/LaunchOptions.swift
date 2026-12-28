@@ -3,11 +3,11 @@ import YoibiCore
 
 struct LaunchOptions {
     enum Screen: String {
-        case list, map, calendar, event, basis, platinum, filter, save, settings, places, editPlace, chips
+        case list, map, calendar, event, basis, ranks, filter, save, settings, places, editPlace, chips
         case removeAds, about, credits, privacy, send, report, legend, pageCredits
 
         var showsEvent: Bool {
-            [.event, .basis, .platinum, .send, .report, .pageCredits].contains(self)
+            [.event, .basis, .ranks, .send, .report, .pageCredits].contains(self)
         }
 
         var settingsPage: Route? {
@@ -36,6 +36,7 @@ struct LaunchOptions {
     var mapPeriod: MapPeriod?
     var language: LanguageChoice?
     var chips: [FilterChip.Preset] = []
+    var rank: Rank?
     var pick: Int?
     var showsJapan = false
     var search: String?
@@ -61,6 +62,7 @@ struct LaunchOptions {
             options.language = defaults.string(forKey: "yoibiLanguage").flatMap(LanguageChoice.init)
             options.chips = (defaults.string(forKey: "chips") ?? "").split(separator: ",")
                 .compactMap { FilterChip.Preset(rawValue: String($0)) }
+            options.rank = defaults.string(forKey: "rank").flatMap { Int($0) }.flatMap(Rank.init(rawValue:))
             options.pick = defaults.string(forKey: "pick").flatMap { Int($0) }
             options.showsJapan = defaults.bool(forKey: "japan")
             options.search = defaults.string(forKey: "search")

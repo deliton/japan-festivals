@@ -152,6 +152,7 @@ struct CalendarHeader: View {
                 RoundIconButton(icon: .info, title: language("凡例", "Legend")) { perform(.explain) }
             }
             StatusLine()
+            RankNotice()
         }
         .padding(.horizontal, 16)
         .padding(.top, 10)

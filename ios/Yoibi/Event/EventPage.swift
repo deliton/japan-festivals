@@ -74,7 +74,7 @@ struct EventPage: View {
         guard sheet == nil, let screen = model.options.screen else { return }
         switch screen {
         case .basis: sheet = .basis
-        case .platinum: sheet = .platinum
+        case .ranks: sheet = .ranks
         case .send: sheet = .send
         case .report: sheet = detail?.photos.first.map { .report($0) }
         case .pageCredits: sheet = .photos
@@ -85,7 +85,7 @@ struct EventPage: View {
 
 enum EventSheet: Identifiable {
     case basis
-    case platinum
+    case ranks
     case photos
     case send
     case report(EventPhoto)
@@ -93,7 +93,7 @@ enum EventSheet: Identifiable {
     var id: String {
         switch self {
         case .basis: "basis"
-        case .platinum: "platinum"
+        case .ranks: "ranks"
         case .photos: "photos"
         case .send: "send"
         case .report(let photo): "report-\(photo.id)"
@@ -108,7 +108,7 @@ struct EventSheetView: View {
     var body: some View {
         switch sheet {
         case .basis: DateBasisSheet(detail: detail)
-        case .platinum: PlatinumSheet(criteria: detail.platinum)
+        case .ranks: RankSheet(rank: detail.summary.rank, reasons: detail.rankReasons)
         case .photos: PagePhotosSheet(detail: detail)
         case .send: SendPhotoSheet(event: detail.summary)
         case .report(let photo): ReportPhotoSheet(photo: photo)
@@ -129,7 +129,7 @@ struct EventContent: View {
         VStack(alignment: .leading, spacing: 0) {
             EventCarousel(detail: detail, selection: $picture, sheet: $sheet)
             VStack(alignment: .leading, spacing: 18) {
-                EventTitle(event: event, today: model.today) { sheet = .platinum }
+                EventTitle(event: event, today: model.today) { sheet = .ranks }
                 EventDateBlock(detail: detail, today: model.today) { sheet = .basis }
                 if event.state != .cancelled || event.officialURL != nil { EventActions(event: event) }
                 EventFacts(detail: detail, today: model.today)

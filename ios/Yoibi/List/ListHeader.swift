@@ -24,6 +24,7 @@ struct ListHeader: View {
             PlaceNames()
             StatusLine()
             ChipBar { path.append($0) }.padding(.vertical, 4)
+            RankChoice(rank: $model.rank)
             Segments(options: EventOrder.allCases, selection: $model.sort) { $0.title(language) }
         }
         .padding(.horizontal, 16)

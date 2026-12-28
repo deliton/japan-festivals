@@ -40,7 +40,7 @@ enum Fixture {
             id: id, eventID: draft.event ?? id, nameJa: draft.nameJa, reading: draft.reading, nameEn: draft.nameEn,
             titleJa: "秋祭り",
             titleEn: "Autumn Festival", type: draft.type, hasFireworks: draft.type == .fireworks,
-            scale: draft.scale, motif: draft.motif, isPlatinum: draft.isPlatinum,
+            scale: draft.scale, motif: draft.motif, rank: draft.rank,
             place: place(coordinate), year: first?.year ?? draft.year, start: first,
             end: draft.end.flatMap { Day($0) } ?? first, month: first?.month ?? draft.month, state: state, photo: nil,
             officialURL: nil
@@ -56,7 +56,7 @@ enum Fixture {
         var type = EventType.matsuri
         var scale = EventScale.neighbourhood
         var motif = Motif.general
-        var isPlatinum = false
+        var rank: Rank?
         var year = 2027
         var month: Int?
     }

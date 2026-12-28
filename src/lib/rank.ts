@@ -7,9 +7,9 @@ export function rankOf(name: RankName | undefined): Rank | undefined {
   return name && ((RANK_NAMES.indexOf(name) + 1) as Rank);
 }
 
-const HALF_A_MONTH = 15;
+const LONGEST = 14;
 
 type Dated = Pick<EventSummary, "start_date" | "end_date" | "tier">;
 
 export const tierOfItsDays = ({ start_date, end_date, tier }: Dated): Tier =>
-  start_date && end_date && daysBetween(start_date, end_date) < HALF_A_MONTH ? tier : 0;
+  start_date && end_date && daysBetween(start_date, end_date) < LONGEST ? tier : 0;

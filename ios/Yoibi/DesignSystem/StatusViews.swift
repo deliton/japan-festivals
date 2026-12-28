@@ -68,34 +68,6 @@ extension DateState {
     }
 }
 
-struct PlatinumPill: View {
-    @Environment(\.language) private var language
-
-    var body: some View {
-        HStack(spacing: 6) {
-            PlatinumMark(size: 20)
-            Text(language("プラチナ", "Platinum")).font(.footnote.weight(.bold))
-        }
-        .foregroundStyle(Color.night)
-        .padding(.leading, 4).padding(.trailing, 10).padding(.vertical, 3)
-        .background(Color.platinum, in: .capsule)
-        .overlay { Capsule().strokeBorder(Color.platinumEdge, lineWidth: 1) }
-        .accessibilityElement(children: .combine)
-    }
-}
-
-struct PlatinumMark: View {
-    @ScaledMetric private var size: CGFloat
-
-    init(size: CGFloat) {
-        _size = ScaledMetric(wrappedValue: size, relativeTo: .footnote)
-    }
-
-    var body: some View {
-        Image(decorative: "platinum").resizable().scaledToFit().frame(width: size, height: size)
-    }
-}
-
 struct IllustrationTag: View {
     @Environment(\.language) private var language
 

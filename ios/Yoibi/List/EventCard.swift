@@ -15,7 +15,7 @@ struct EventCard: View {
         NavigationLink(value: Route.event(event.id)) {
             VStack(alignment: .leading, spacing: 10) {
                 AdaptiveStack(spacing: 12) {
-                    EventThumb(event: event, size: event.isPlatinum ? 120 : 88, fillsWidth: isLargeText)
+                    EventThumb(event: event, size: event.rank == .gold ? 120 : 88, fillsWidth: isLargeText)
                     details
                 }
                 if showsReason, let reason = text.reason(ranked) {
@@ -35,7 +35,7 @@ struct EventCard: View {
 
     private var details: some View {
         VStack(alignment: .leading, spacing: 5) {
-            if event.isPlatinum { PlatinumPill() }
+            if let rank = event.rank { RankPill(rank: rank) }
             HStack(alignment: .top, spacing: 6) {
                 YoibiIcon(YoibiIcon.Name(event.type), size: 17).foregroundStyle(event.type.color).padding(.top, 3)
                 VStack(alignment: .leading, spacing: 1) {
@@ -48,7 +48,7 @@ struct EventCard: View {
             WhenText(event: event, today: today)
             StatusPill(state: event.state)
             FlowLayout(spacing: 10, lineSpacing: 2) {
-                Text(text.area(event.place, withPrefecture: event.isPlatinum))
+                Text(text.area(event.place, withPrefecture: event.rank != nil))
                 if let nearest = ranked.nearest { DistanceLabel(nearest: nearest, today: today) }
             }
             .font(.footnote).foregroundStyle(Color.inkSecondary)
@@ -105,7 +105,7 @@ struct EventThumb: View {
                 .font(.caption).foregroundStyle(Color.inkSecondary).multilineTextAlignment(.center)
                 .accessibilitySortPriority(-1)
             }
-            .frame(width: size)
+            .frame(width: size + (event.rank == nil ? 0 : 2 * RankFrame.width))
         } else {
             cover
         }
@@ -115,6 +115,7 @@ struct EventThumb: View {
         CoverView(art: CoverArt(event))
             .frame(maxWidth: fillsWidth ? .infinity : size, minHeight: height, maxHeight: height)
             .clipShape(.rect(cornerRadius: 10))
+            .modifier(RankFrame(rank: event.rank))
             .accessibilityHidden(true)
     }
 
@@ -124,6 +125,7 @@ struct EventThumb: View {
         RemotePhoto(url: photo.url, size: .small, focus: photo.focus) { CoverView(art: CoverArt(event)) }
             .frame(width: size, height: size)
             .clipShape(.rect(cornerRadius: 10))
+            .modifier(RankFrame(rank: event.rank))
             .accessibilityHidden(true)
     }
 }

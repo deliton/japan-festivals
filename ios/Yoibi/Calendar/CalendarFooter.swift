@@ -143,6 +143,7 @@ struct DayRow: View {
                         YoibiIcon(YoibiIcon.Name(event.type), size: 16).foregroundStyle(event.type.color)
                             .padding(.top, 3)
                         Text(EventText(language: language, today: today).name(event)).font(.zenBlack(15))
+                            .accessibilityValue(event.rank?.title(language) ?? "")
                     }
                     FlowLayout(spacing: 6) {
                         StatusPill(state: event.state, size: .small)
@@ -151,10 +152,6 @@ struct DayRow: View {
                     .font(.footnote).foregroundStyle(Color.inkSecondary)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                if event.isPlatinum {
-                    PlatinumMark(size: 20).accessibilityElement()
-                        .accessibilityLabel(language("プラチナ", "Platinum"))
-                }
             }
             .multilineTextAlignment(.leading).foregroundStyle(Color.ink)
             .padding(10)
@@ -186,14 +183,14 @@ struct LegendSheet: View {
                 row(language("開いた花：花火あり", "Burst: fireworks")) {
                     YoibiIcon(.fireworks, size: 20).foregroundStyle(Color.nightFireworks)
                 }
-                row(language("プラチナあり（全国）", "Platinum event (all Japan)")) {
-                    Image(decorative: "platinum").resizable().frame(width: 24, height: 24)
-                }
+                row(language("金の額と冠：ゴールドの行事あり", "Gold frame and crown: a gold event")) { ornament(.gold) }
+                row(language("銀の輪とひし形2つ：シルバーあり", "Silver ring and two diamonds: a silver event")) { ornament(.silver) }
+                row(language("銅の金具とひし形1つ：ブロンズあり", "Bronze caps and one diamond: a bronze event")) { ornament(.bronze) }
                 row(language("祝日。日曜は左端の列", "National holiday. Sundays are the first column")) {
                     Text(language("祝", "H")).font(.system(size: 15, weight: .bold)).foregroundStyle(Color.holiday)
                 }
             }
-            Text(note).font(.footnote).lineSpacing(3).foregroundStyle(Color.inkSecondary)
+            Text(note + ornaments).font(.footnote).lineSpacing(3).foregroundStyle(Color.inkSecondary)
         }
     }
 
@@ -201,6 +198,18 @@ struct LegendSheet: View {
         CalendarLimit(model).isNear
             ? language("灯りの高さは、設定した場所の近くの件数です。", "The height of the light is the number of events near your places.")
             : language("灯りの高さは、分かっている予定すべての件数です。", "The height of the light is the number of all known events.")
+    }
+
+    private var ornaments: String {
+        language(
+            "飾りは、その日のいちばん高いランクを示します。ゴールドの行事は、遠くにあっても飾ります。14日より長く続く行事は、飾りに数えません。",
+            " The ornament shows the highest rank of the day, with gold events from all of Japan. Events that go on "
+                + "for more than 14 days do not count for it."
+        )
+    }
+
+    private func ornament(_ rank: Rank) -> some View {
+        Lantern(level: 3, rank: rank, isTall: true).frame(width: 36, height: 44)
     }
 
     private func row(_ text: String, @ViewBuilder mark: () -> some View) -> some View {

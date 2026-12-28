@@ -49,7 +49,17 @@ struct FilterSheet: View {
                 PeriodChoice(period: $filter.period, today: model.today)
             }
             FilterSection(title: language("どこ", "Where")) { WhereChoice(filter: $filter) }
-            FilterSection(title: language("規模", "Scale")) { ScaleChoice(scales: $filter.scales) }
+            FilterSection(title: language("ランク", "Rank")) {
+                RankChoice(rank: $filter.rank)
+                Text(
+                    language(
+                        "上げるほど、近所の小さな祭りが隠れます。地図とカレンダーにも効きます。",
+                        "The higher you go, the more small festivals nearby are hidden. The map and the calendar "
+                            + "follow it too."
+                    )
+                )
+                .font(.footnote).lineSpacing(3).foregroundStyle(Color.inkSecondary)
+            }
             FilterSection(title: language("日程の状態", "Date status")) {
                 Toggle(language("日程が未確認のものも表示", "Include unconfirmed dates"), isOn: $filter.includesUncertain)
                     .font(.subheadline).tint(Color.ink).frame(minHeight: 44)
@@ -230,31 +240,5 @@ struct WhereChoice: View {
     private func toggle(_ slot: PlaceSlot) {
         let changed = (filter.places ?? []).symmetricDifference([slot])
         filter.places = changed.isEmpty ? nil : changed
-    }
-}
-
-struct ScaleChoice: View {
-    @Environment(\.language) private var language
-    @Binding var scales: Set<ScaleTier>
-
-    var body: some View {
-        FlowLayout(spacing: 8) {
-            ForEach(ScaleTier.allCases, id: \.self) { tier in
-                ChipButton(title: tier.title(language), isOn: scales.contains(tier), offFill: .sunk) {
-                    let changed = scales.symmetricDifference([tier])
-                    if !changed.isEmpty { scales = changed }
-                }
-            }
-        }
-    }
-}
-
-extension ScaleTier {
-    func title(_ language: Language) -> String {
-        switch self {
-        case .neighbourhood: language("地域の小さな祭り", "Neighbourhood")
-        case .regional: language("地域の行事", "Regional")
-        case .platinum: language("プラチナ", "Platinum")
-        }
     }
 }

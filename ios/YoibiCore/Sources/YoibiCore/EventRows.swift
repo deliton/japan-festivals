@@ -37,7 +37,7 @@ extension EventDatabase {
             titleJa: row.optionalText(4), titleEn: row.optionalText(5),
             type: EventType(rawValue: row.text(6)) ?? .matsuri, hasFireworks: row.integer(7) == 1,
             scale: EventScale(rawValue: row.text(9)) ?? .neighbourhood,
-            motif: Motif(rawValue: row.text(10)) ?? .general, isPlatinum: row.integer(11) == EventDatabase.gold,
+            motif: Motif(rawValue: row.text(10)) ?? .general, rank: Rank(rawValue: row.integer(11)),
             place: place(from: row), year: row.integer(12), start: row.optionalText(13).flatMap { Day($0) },
             end: row.optionalText(14).flatMap { Day($0) }, month: row.optionalInteger(15),
             state: DateState(rawValue: row.text(16)) ?? .uncertain, photo: photos[row.integer(1)],

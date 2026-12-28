@@ -2,7 +2,6 @@ import Foundation
 
 public final class EventDatabase {
     public static let schema = 4
-    static let gold = 3
     let connection: SQLiteDatabase
 
     public init(url: URL) throws {
@@ -43,7 +42,7 @@ public final class EventDatabase {
             placeTexts: try placeTexts(of: event),
             kind: try kind(of: event),
             photos: try photosOf(event: event),
-            platinum: try platinum(of: event),
+            rankReasons: try rankReasons(of: event),
             facts: try facts(of: event),
             alternative: dates.alternative,
             checkedOn: dates.checkedOn
@@ -157,25 +156,26 @@ public final class EventDatabase {
             [.init(event)]
         ) { Self.photo(from: $0) }.compactMap { $0 }
     }
+}
 
-    private func platinum(of event: Int) throws -> [PlatinumCriterion] {
+extension EventDatabase {
+    private func rankReasons(of event: Int) throws -> [RankReason] {
         try connection.rows(
             """
-            SELECT criterion, statement_ja, statement_en, source_url FROM tier_reason
-            WHERE event_id = ? AND counts = 1 ORDER BY id
+            SELECT criterion, counts, statement_ja, statement_en, source_ja, source_en, source_url FROM tier_reason
+            WHERE event_id = ? ORDER BY id
             """,
             [.init(event)]
         ) { row in
-            PlatinumCriterion.Kind(rawValue: row.text(0)).map {
-                PlatinumCriterion(
-                    kind: $0, statementJa: row.text(1), statementEn: row.text(2), sourceURL: URL(string: row.text(3))
+            RankReason.Kind(rawValue: row.text(0)).map {
+                RankReason(
+                    kind: $0, counts: row.integer(1) == 1, statement: row.text(2), statementEn: row.text(3),
+                    source: row.text(4), sourceEn: row.text(5), url: URL(string: row.text(6))
                 )
             }
         }.compactMap { $0 }
     }
-}
 
-extension EventDatabase {
     private func facts(of event: Int) throws -> [EventFact] {
         try connection.rows(
             """

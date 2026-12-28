@@ -8,6 +8,8 @@ list-offline|light|large|4|-screen list -offline YES
 list-checking|light|large|4|-screen list -checking YES
 list-no-places|light|large|4|-screen list -places none
 list-quiet|light|large|4|-screen list -today 2027-03-01
+list-silver|light|large|4|-screen list -rank 2
+list-gold-english|dark|large|4|-screen list -rank 3 -yoibiLanguage en
 list-no-result|light|large|4|-screen list -today 2027-10-05 -chips fireworks,weekend,nearby
 event|light|large|4|-screen event -event 900001 -database sample
 event-cover-edge|light|large|4|-screen event -event 900001 -scroll 155 -database sample
@@ -15,7 +17,7 @@ event-middle|light|large|4|-screen event -event 900001 -scroll 620 -database sam
 event-below|light|large|4|-screen event -event 900001 -scroll 1300 -database sample
 event-dark|dark|large|4|-screen event -event 900001 -database sample
 event-large-text|light|accessibility-extra-large|4|-screen event -event 900001 -database sample
-event-platinum|light|large|4|-screen event -event 900004 -database sample
+event-gold|light|large|4|-screen event -event 900004 -database sample
 event-fireworks|light|large|4|-screen event -event 900005 -database sample
 event-month-only|light|large|4|-screen event -event 900006 -database sample
 event-cancelled|light|large|4|-screen event -event 900007 -database sample
@@ -29,7 +31,7 @@ event-reading|light|large|12|-screen event -event 271090001020270 -today 2027-01
 event-reading-dark|dark|large|12|-screen event -event 271090001020270 -today 2027-01-02
 event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en -database sample
 basis|light|large|5|-screen basis -event 900001 -database sample
-platinum|light|large|5|-screen platinum -event 900004 -database sample
+ranks|light|large|5|-screen ranks -event 900004 -database sample
 send|light|large|5|-screen send -event 900001 -photoSharing YES -database sample
 report|light|large|12|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
 calendar|light|large|5|-screen calendar
@@ -40,10 +42,13 @@ calendar-march|light|large|5|-screen calendar -day 2027-03-01
 calendar-english|light|large|5|-screen calendar -yoibiLanguage en
 calendar-year|light|large|5|-screen calendar -today 2027-01-05
 calendar-large-text|light|accessibility-extra-large|5|-screen calendar
+calendar-silver|light|large|5|-screen calendar -rank 2
 legend|light|large|5|-screen legend
 map|light|large|14|-screen map
 map-japan|light|large|14|-screen map -japan YES
 map-japan-dark|dark|large|14|-screen map -japan YES
+map-gold|light|large|14|-screen map -japan YES -rank 3
+map-silver-dark|dark|large|14|-screen map -japan YES -rank 2
 map-pin|light|large|14|-screen map -pick 1349
 map-same-spot|light|large|14|-screen map -pick 900002 -database sample
 map-empty|light|large|14|-screen map -today 2027-12-20 -mapPeriod weekend

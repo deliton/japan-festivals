@@ -27,7 +27,7 @@ struct EventTextTests {
         #expect(reasons(near) == ["自宅から約1km・3日後", "About 1 km from home, in 3 days"])
         let weekend = Fixture.event(2, at: Fixture.coordinate(0.4, southOf: Fixture.home))
         #expect(reasons(weekend) == ["自宅から1km以内・今週末", "Under 1 km from home, this weekend"])
-        let famous = Fixture.event(3, at: Coordinate(latitude: 36.14, longitude: 137.26)) { $0.isPlatinum = true }
+        let famous = Fixture.event(3, at: Coordinate(latitude: 36.14, longitude: 137.26)) { $0.rank = .gold }
         #expect(reasons(famous) == ["全国的に有名・京都から約190km", "Famous nationwide, about 190 km from 京都"])
         #expect(japanese.reason(RankedEvent(event: near, score: 0, nearest: nil)) == "3日後")
         #expect(english.reason(RankedEvent(event: near, score: 0, nearest: nil)) == "In 3 days")

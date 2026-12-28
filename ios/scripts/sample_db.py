@@ -135,7 +135,7 @@ def confirmed(sample: Sample) -> None:
     sample.rule(event, kind="nth_weekday", month=10, nth=3, weekday=5, length=1, basis="announcement")
 
 
-def platinum(sample: Sample) -> None:
+def ranked(sample: Sample) -> None:
     event = sample.event(
         ("見本八幡宮", "Mihon Hachimangu"),
         {"start_date": "2027-10-09", "end_date": "2027-10-10", "month": 10, "state": "expected"},
@@ -177,7 +177,7 @@ def undated(sample: Sample) -> None:
         has_fireworks=1,
         scale="national",
         motif="fireworks",
-        tier=3,
+        tier=2,
     )
 
 
@@ -235,7 +235,7 @@ def main() -> None:
             name_ja=city[0],
             name_en=city[1],
         )
-    for fill in (detailed, platinum, confirmed, undated, cancelled):
+    for fill in (detailed, ranked, confirmed, undated, cancelled):
         fill(sample)
     sample.db.execute("UPDATE meta SET value = ? WHERE key = 'updated_on'", (CHECKED,))
     sample.db.execute("UPDATE meta SET value = 'ios screens' WHERE key = 'synthetic'")

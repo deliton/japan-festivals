@@ -100,20 +100,6 @@ public struct EventPhoto: Identifiable, Hashable, Sendable {
     public let takenOn: Day?
 }
 
-public struct PlatinumCriterion: Hashable, Sendable {
-    public enum Kind: String, Sendable, CaseIterable {
-        case heritage
-        case nationalList = "list"
-        case attendance = "visitors"
-        case broadcast = "television"
-    }
-
-    public let kind: Kind
-    public let statementJa: String
-    public let statementEn: String
-    public let sourceURL: URL?
-}
-
 public struct EventDetail: Sendable {
     public let summary: EventSummary
     public let rule: DateRule?
@@ -123,7 +109,7 @@ public struct EventDetail: Sendable {
     public let placeTexts: [Language: SourcedText]
     public let kind: FestivalKind?
     public let photos: [EventPhoto]
-    public let platinum: [PlatinumCriterion]
+    public let rankReasons: [RankReason]
     public let facts: [EventFact]
     public let alternative: ClosedRange<Day>?
     public let checkedOn: Day?

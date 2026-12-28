@@ -47,8 +47,10 @@ struct MapScreen: View {
     }
 
     private var top: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        @Bindable var model = model
+        return VStack(alignment: .leading, spacing: 8) {
             ChipBar(isWrapping: false) { path.append($0) }
+            RankChoice(rank: $model.rank, fill: .surface).padding(.horizontal, 16)
             MapBanner(isLocationMissing: isLocationMissing).padding(.horizontal, 16)
         }
         .padding(.top, 6)

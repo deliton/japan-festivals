@@ -22,7 +22,7 @@ struct MonthPanel: View {
                     .frame(height: 20).accessibilityHidden(true)
             }
             ForEach(0..<month.first.weekday, id: \.self) { blank in
-                Color.clear.frame(height: 78).id("blank-\(blank)")
+                Color.clear.frame(height: DayCellView.height).id("blank-\(blank)")
             }
             ForEach(cells) { cell in
                 Button {
@@ -72,6 +72,7 @@ struct DayCellView: View {
     let cell: DayCell
     let isSelected: Bool
     let isLit: Bool
+    static let height: CGFloat = 86
 
     var body: some View {
         VStack(spacing: 0) {
@@ -83,21 +84,21 @@ struct DayCellView: View {
             Text("\(cell.day.day)").font(.posterFixed(20)).frame(height: 22)
                 .foregroundStyle(cell.isHoliday || cell.day.weekday == 0 ? Color.holiday : Color.snow)
             Circle().fill(cell.hasConfirmed ? Color.nightConfirmed : Color.clear).frame(width: 5, height: 5)
-            Lantern(level: cell.level, isOutline: cell.isAllUncertain).frame(width: 36, height: 32).padding(.top, 2)
+            Lantern(level: cell.level, isOutline: cell.isAllUncertain, rank: cell.rank, isTall: true)
+                .frame(width: 36, height: 44)
                 .opacity(isLit ? 1 : 0.2)
         }
-        .frame(maxWidth: 46, minHeight: 78, maxHeight: 78, alignment: .top)
-        .background(isSelected ? Color.nightRaised : Color.clear, in: .rect(cornerRadius: 10))
-        .overlay { if isSelected { RoundedRectangle(cornerRadius: 10).strokeBorder(Color.snow, lineWidth: 2) } }
+        .frame(maxWidth: 46, minHeight: Self.height, maxHeight: Self.height, alignment: .top)
+        .background {
+            if isSelected {
+                RoundedRectangle(cornerRadius: 10).fill(Color.nightRaised).strokeBorder(Color.snow, lineWidth: 2)
+                    .padding(.vertical, -3)
+            }
+        }
         .overlay(alignment: .topLeading) {
             if cell.isHoliday {
                 Text(language("祝", "H")).font(.system(size: 12, weight: .bold)).foregroundStyle(Color.holiday)
                     .offset(x: 1)
-            }
-        }
-        .overlay(alignment: .topTrailing) {
-            if cell.platinum > 0 {
-                Image(decorative: "platinum").resizable().frame(width: 16, height: 16).offset(x: 1, y: -1)
             }
         }
         .frame(maxWidth: .infinity)
@@ -116,7 +117,10 @@ struct DayCellText {
         if cell.isAllUncertain { parts.append(language("すべて日程未確認", "all dates unconfirmed")) }
         if cell.hasConfirmed { parts.append(language("日程確定あり", "some dates confirmed")) }
         if cell.hasFireworks { parts.append(language("花火あり", "with fireworks")) }
-        if cell.platinum > 0 { parts.append(language("プラチナ\(cell.platinum)件", "\(cell.platinum) Platinum")) }
+        if let rank = cell.rank {
+            let title = rank.title(language)
+            parts.append(language("\(title)の行事あり", "\(title.lowercased()) event"))
+        }
         if cell.isHoliday { parts.append(language("祝日", "national holiday")) }
         return parts.joined(separator: language("、", ", "))
     }

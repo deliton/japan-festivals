@@ -1,0 +1,828 @@
+{
+ "places": [
+  {
+   "id": 203240001,
+   "registry": null,
+   "name_ja": "女神湖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 203240002,
+   "registry": null,
+   "name_ja": "蓼科神社里宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字芦田",
+   "town_en": null,
+   "lat": 36.236881,
+   "lon": 138.299684,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240003,
+   "registry": null,
+   "name_ja": "蓼科神社奥社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字芦田",
+   "town_en": null,
+   "lat": 36.236881,
+   "lon": 138.299684,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240004,
+   "registry": null,
+   "name_ja": "伊勢社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字芦田",
+   "town_en": null,
+   "lat": 36.236881,
+   "lon": 138.299684,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240006,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字茂田井",
+   "town_en": null,
+   "lat": 36.261872,
+   "lon": 138.326809,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240007,
+   "registry": null,
+   "name_ja": "駒形神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字藤沢",
+   "town_en": null,
+   "lat": 36.307255,
+   "lon": 138.330404,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240008,
+   "registry": null,
+   "name_ja": "神明社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字桐原",
+   "town_en": null,
+   "lat": 36.297479,
+   "lon": 138.315659,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240009,
+   "registry": null,
+   "name_ja": "衣笠神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字牛鹿",
+   "town_en": null,
+   "lat": 36.305595,
+   "lon": 138.294422,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240010,
+   "registry": null,
+   "name_ja": "諏訪社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字牛鹿",
+   "town_en": null,
+   "lat": 36.305595,
+   "lon": 138.294422,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240011,
+   "registry": null,
+   "name_ja": "諏訪社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字宇山",
+   "town_en": null,
+   "lat": 36.27862,
+   "lon": 138.290507,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240012,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字山部",
+   "town_en": null,
+   "lat": 36.284,
+   "lon": 138.303442,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240013,
+   "registry": null,
+   "name_ja": "伊勢社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字桐原",
+   "town_en": null,
+   "lat": 36.297479,
+   "lon": 138.315659,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240014,
+   "registry": null,
+   "name_ja": "諏訪社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字塩沢",
+   "town_en": null,
+   "lat": 36.293302,
+   "lon": 138.331845,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203240015,
+   "registry": null,
+   "name_ja": "豊受社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20324",
+   "address_ja": null,
+   "town_ja": "大字塩沢",
+   "town_en": null,
+   "lat": 36.293302,
+   "lon": 138.331845,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 203240001,
+   "place": 203240001,
+   "name_ja": "白樺高原花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-somu/documents/kanko8.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240002,
+   "place": 203240002,
+   "name_ja": "蓼科神社里宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240003,
+   "place": 203240003,
+   "name_ja": "蓼科神社奥社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:20",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-20",
+     "end": "2027-07-20",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240006,
+   "place": 203240006,
+   "name_ja": "茂田井の諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240007,
+   "place": 203240007,
+   "name_ja": "駒形神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:22:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-22",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240008,
+   "place": 203240008,
+   "name_ja": "神明社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:22:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-22",
+     "end": "2027-09-23",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240009,
+   "place": 203240009,
+   "name_ja": "衣笠神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240010,
+   "place": 203240010,
+   "name_ja": "牛鹿の諏訪社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240011,
+   "place": 203240011,
+   "name_ja": "宇山の諏訪社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:26:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-27",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240012,
+   "place": 203240012,
+   "name_ja": "山部の諏訪神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-24",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240013,
+   "place": 203240013,
+   "name_ja": "桐原の伊勢社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:28",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-28",
+     "end": "2027-09-28",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240014,
+   "place": 203240014,
+   "name_ja": "塩沢の諏訪社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240015,
+   "place": 203240015,
+   "name_ja": "豊受社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:18",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203240016,
+   "place": 203240004,
+   "name_ja": "芦田の伊勢社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:21",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-21",
+     "end": "2027-09-21",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "places": [
+  {
+   "id": 204100001,
+   "registry": null,
+   "name_ja": "ネバーランド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20410",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 204100002,
+   "registry": null,
+   "name_ja": "上町村営駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20410",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 204100003,
+   "registry": null,
+   "name_ja": "根羽村山村広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20410",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 204100001,
+   "place": 204100001,
+   "name_ja": "ねばーらんどのひな祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r401.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204100002,
+   "place": 204100002,
+   "name_ja": "根羽村盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:8:14",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r708.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204100003,
+   "place": 204100003,
+   "name_ja": "やまあいフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r710.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

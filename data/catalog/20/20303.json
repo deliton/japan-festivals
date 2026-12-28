@@ -1,0 +1,205 @@
+{
+ "places": [
+  {
+   "id": 203030001,
+   "registry": null,
+   "name_ja": "親沢諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20303",
+   "address_ja": null,
+   "town_ja": "大字小海",
+   "town_en": null,
+   "lat": 36.075957,
+   "lon": 138.510516,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 203030002,
+   "registry": null,
+   "name_ja": "松原湖",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20303",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.053055555,
+   "lon": 138.456944444,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 203030003,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20303",
+   "address_ja": null,
+   "town_ja": "大字小海",
+   "town_en": null,
+   "lat": 36.075957,
+   "lon": 138.510516,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 203030001,
+   "place": 203030001,
+   "name_ja": "親沢の人形三番叟・川平の鹿舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-somu/documents/2025-4event.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-shokan/kanko/documents/2018-4event.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/bunkashinko/bunkazai/documents/11ken-minzoku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203030002,
+   "place": 203030002,
+   "name_ja": "松原湖灯籠流し花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "灯籠流し花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:16",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/sakuchi/sakuchi-somu/documents/kanko8.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "go-nagano",
+     "url": "https://www.go-nagano.net/tradition-and-culture/id21175",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203030003,
+   "place": 203030003,
+   "name_ja": "親沢の諏訪神社 春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ueda.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

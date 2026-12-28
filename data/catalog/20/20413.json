@@ -1,0 +1,522 @@
+{
+ "places": [
+  {
+   "id": 204130001,
+   "registry": null,
+   "name_ja": "天照大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "神原",
+   "town_en": "Kamihara",
+   "lat": 35.251689,
+   "lon": 137.798037,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 204130002,
+   "registry": null,
+   "name_ja": "大森山諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "神原",
+   "town_en": "Kamihara",
+   "lat": 35.251689,
+   "lon": 137.798037,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 204130003,
+   "registry": null,
+   "name_ja": "池大神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "神原",
+   "town_en": "Kamihara",
+   "lat": 35.251689,
+   "lon": 137.798037,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 204130004,
+   "registry": null,
+   "name_ja": "平岡駅前村営駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "平岡",
+   "town_en": "Hiraoka",
+   "lat": 35.264709,
+   "lon": 137.860817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 204130005,
+   "registry": null,
+   "name_ja": "天竜川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "平岡",
+   "town_en": "Hiraoka",
+   "lat": 35.264709,
+   "lon": 137.860817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 204130006,
+   "registry": null,
+   "name_ja": "満島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "平岡",
+   "town_en": "Hiraoka",
+   "lat": 35.264709,
+   "lon": 137.860817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 204130007,
+   "registry": null,
+   "name_ja": "白山社小高神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20413",
+   "address_ja": null,
+   "town_ja": "平岡",
+   "town_en": "Hiraoka",
+   "lat": 35.264709,
+   "lon": 137.860817,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 204130001,
+   "place": 204130001,
+   "name_ja": "向方のお潔め祭り",
+   "name_reading": "むかがたおきよめまつり",
+   "name_en": "Okiyome Festival of Mukagata",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:1:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-03",
+     "end": "2026-01-03",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenryu-tourism",
+     "url": "https://www.vill-tenryu.jp/tourism/festival_heritage/festival/sakabefuyumatsuri/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "mlit-chubu",
+     "url": "https://www.cbr.mlit.go.jp/tenjyo/think/heritage/pdf/077.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r201.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "go-nagano",
+     "url": "https://www.go-nagano.net/tradition-and-culture/id22634",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenryu-tourism",
+     "url": "https://www.vill-tenryu.jp/notice/simotukibus/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E6%9D%91%E3%81%AE%E9%9C%9C%E6%9C%88%E7%A5%9E%E6%A5%BD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204130002,
+   "place": 204130002,
+   "name_ja": "坂部の冬祭り",
+   "name_reading": "さかんべのふゆまつり",
+   "name_en": "Winter Festival of Sakabe",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:1:4:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-04",
+     "end": "2026-01-05",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-04",
+     "end": "2027-01-05",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenryu-tourism",
+     "url": "https://www.vill-tenryu.jp/tourism/festival_heritage/festival/sakabefuyumatsuri/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "mlit-chubu",
+     "url": "https://www.cbr.mlit.go.jp/tenjyo/think/heritage/pdf/077.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "go-nagano",
+     "url": "https://www.go-nagano.net/tradition-and-culture/id22634",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenryu-tourism",
+     "url": "https://www.vill-tenryu.jp/notice/simotukibus/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E6%9D%91%E3%81%AE%E9%9C%9C%E6%9C%88%E7%A5%9E%E6%A5%BD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204130003,
+   "place": 204130003,
+   "name_ja": "大河内池大神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "F:1:5:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-05",
+     "end": "2026-01-06",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-05",
+     "end": "2027-01-06",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r801.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenryu-tourism",
+     "url": "https://www.vill-tenryu.jp/tourism/festival_heritage/festival/sakabefuyumatsuri/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "mlit-chubu",
+     "url": "https://www.cbr.mlit.go.jp/tenjyo/think/heritage/pdf/077.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r201.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "go-nagano",
+     "url": "https://www.go-nagano.net/tradition-and-culture/id22634",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tenryu-tourism",
+     "url": "https://www.vill-tenryu.jp/notice/simotukibus/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204130004,
+   "place": 204130004,
+   "name_ja": "天龍村 ふるさと夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r708.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204130005,
+   "place": 204130005,
+   "name_ja": "平岡の秋祭り 奉納花火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nagano-prefecture",
+     "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-shokan/event/event/documents/r710.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204130006,
+   "place": 204130006,
+   "name_ja": "満島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-iida.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 204130007,
+   "place": 204130007,
+   "name_ja": "白山社小高神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:11:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-27",
+     "end": "2027-11-28",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-iida.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

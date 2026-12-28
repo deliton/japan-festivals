@@ -1,0 +1,873 @@
+{
+ "places": [
+  {
+   "id": 74050001,
+   "registry": null,
+   "name_ja": "如法寺（鳥追観音）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "野沢",
+   "town_en": "Nozawa",
+   "lat": 37.559128,
+   "lon": 139.612725,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050002,
+   "registry": null,
+   "name_ja": "大山祇神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "野沢",
+   "town_en": "Nozawa",
+   "lat": 37.559128,
+   "lon": 139.612725,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050003,
+   "registry": null,
+   "name_ja": "安座地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "野沢",
+   "town_en": "Nozawa",
+   "lat": 37.559128,
+   "lon": 139.612725,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050005,
+   "registry": null,
+   "name_ja": "奥川みらい交流館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 74050006,
+   "registry": null,
+   "name_ja": "さゆり公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "登世島",
+   "town_en": "Tosejima",
+   "lat": 37.60448,
+   "lon": 139.691413,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050007,
+   "registry": null,
+   "name_ja": "安座集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "野沢",
+   "town_en": "Nozawa",
+   "lat": 37.559128,
+   "lon": 139.612725,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050008,
+   "registry": null,
+   "name_ja": "橋屋集会所",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "睦合",
+   "town_en": "Mutsuai",
+   "lat": 37.559806,
+   "lon": 139.683795,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050009,
+   "registry": null,
+   "name_ja": "松尾神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "尾野本",
+   "town_en": "Onomoto",
+   "lat": 37.590005,
+   "lon": 139.678836,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050010,
+   "registry": null,
+   "name_ja": "円満寺観音堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "下谷",
+   "town_en": "Shitatani",
+   "lat": 37.540092,
+   "lon": 139.658802,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74050011,
+   "registry": null,
+   "name_ja": "出戸の岩屋虚空蔵尊",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 74050012,
+   "registry": null,
+   "name_ja": "野沢中央通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07405",
+   "address_ja": null,
+   "town_ja": "野沢",
+   "town_en": "Nozawa",
+   "lat": 37.559128,
+   "lon": 139.612725,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 74050017,
+   "place": 74050001,
+   "name_ja": "鳥追観音如法寺 初詣",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-12-31",
+     "end": "2027-01-03",
+     "month": 12,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050018,
+   "place": 74050001,
+   "name_ja": "鳥追観音若葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:1:61",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-06-30",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050019,
+   "place": 74050002,
+   "name_ja": "大山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:6:1:30",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-01",
+     "end": "2027-06-30",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745030.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050020,
+   "place": 74050003,
+   "name_ja": "安座乙女ゆり祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050022,
+   "place": 74050005,
+   "name_ja": "奥川新そばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050023,
+   "place": 74050006,
+   "name_ja": "西会津ふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/20886/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050024,
+   "place": 74050007,
+   "name_ja": "安座乙女ゆり新そばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050025,
+   "place": 74050008,
+   "name_ja": "橋屋そばまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050026,
+   "place": 74050006,
+   "name_ja": "にしあいづ雪国まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-07",
+     "end": "2026-02-08",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-north",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/eventinfo/21336/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/722336.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050027,
+   "place": 74050009,
+   "name_ja": "松尾神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/pdf/nishiaizu-guide.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050028,
+   "place": 74050010,
+   "name_ja": "円満寺出ヶ原観音例祭 御開帳",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-17",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/pdf/nishiaizu-guide.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050029,
+   "place": 74050011,
+   "name_ja": "出戸岩屋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:13:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-13",
+     "end": "2027-09-13",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/pdf/nishiaizu-guide.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050030,
+   "place": 74050001,
+   "name_ja": "鳥追観音 紅葉祭 御開帳",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/pdf/nishiaizu-guide.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050031,
+   "place": 74050009,
+   "name_ja": "松尾神社 上卯祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "上卯祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/pdf/nishiaizu-guide.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74050032,
+   "place": 74050012,
+   "name_ja": "野沢初市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:13",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-13",
+     "end": "2026-01-13",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-13",
+     "end": "2027-01-13",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/771058.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/715736.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

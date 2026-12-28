@@ -1,0 +1,377 @@
+{
+ "places": [
+  {
+   "id": 75610001,
+   "registry": null,
+   "name_ja": "新地町役場駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07561",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75610002,
+   "registry": null,
+   "name_ja": "釣師浜海水浴場・釣師浜漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07561",
+   "address_ja": null,
+   "town_ja": "谷地小屋",
+   "town_en": "Yachigoya",
+   "lat": 37.874529,
+   "lon": 140.889726,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75610003,
+   "registry": null,
+   "name_ja": "舘前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07561",
+   "address_ja": null,
+   "town_ja": "谷地小屋",
+   "town_en": "Yachigoya",
+   "lat": 37.874529,
+   "lon": 140.889726,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75610004,
+   "registry": null,
+   "name_ja": "福田諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07561",
+   "address_ja": null,
+   "town_ja": "大字福田",
+   "town_en": null,
+   "lat": 37.891308,
+   "lon": 140.884085,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75610005,
+   "registry": null,
+   "name_ja": "子眉嶺神社",
+   "name_reading": "こびみねじんじゃ",
+   "name_en": "Kobimine Shrine",
+   "kind": "shrine",
+   "municipality": "07561",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.852316,
+   "lon": 140.896131,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11447922"
+  }
+ ],
+ "events": [
+  {
+   "id": 75610007,
+   "place": 75610001,
+   "name_ja": "ふるさと産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2447/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/708834.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/763215.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75610008,
+   "place": 75610002,
+   "name_ja": "遊海しんち",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:8:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2356/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/1649/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/1404/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75610009,
+   "place": 75610003,
+   "name_ja": "チューリップ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2235/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75610010,
+   "place": 75610004,
+   "name_ja": "福田諏訪神社 春の例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-03",
+     "end": "2027-05-03",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.shinchi-town.jp/soshiki/3/fukudasuwa-jinja.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75610011,
+   "place": 75610004,
+   "name_ja": "福田諏訪神社 秋の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.shinchi-town.jp/soshiki/3/fukudasuwa-jinja.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75610012,
+   "place": 75610005,
+   "name_ja": "子眉嶺神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:7:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AD%90%E7%9C%89%E5%B6%BA%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

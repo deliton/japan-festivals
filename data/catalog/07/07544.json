@@ -1,0 +1,367 @@
+{
+ "places": [
+  {
+   "id": 75440001,
+   "registry": null,
+   "name_ja": "旧川内中学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07544",
+   "address_ja": null,
+   "town_ja": "大字下川内",
+   "town_en": null,
+   "lat": 37.319005,
+   "lon": 140.850883,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75440002,
+   "registry": null,
+   "name_ja": "川内村ヘリポート",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07544",
+   "address_ja": null,
+   "town_ja": "大字上川内",
+   "town_en": null,
+   "lat": 37.346073,
+   "lon": 140.769743,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75440003,
+   "registry": null,
+   "name_ja": "下川内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07544",
+   "address_ja": null,
+   "town_ja": "大字下川内",
+   "town_en": null,
+   "lat": 37.319005,
+   "lon": 140.850883,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75440004,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07544",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75440005,
+   "registry": null,
+   "name_ja": "天山文庫の前庭",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07544",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 75440007,
+   "place": 75440001,
+   "name_ja": "かわうち祭り～秋の陣～",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2466/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75440008,
+   "place": 75440002,
+   "name_ja": "BON・DANCE",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-15",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2357/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75440009,
+   "place": 75440003,
+   "name_ja": "かえるかわうちモリタロウ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-31",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-hamakaido",
+     "url": "https://fukushima-hamakaido.com/event_info/2279/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75440010,
+   "place": 75440004,
+   "name_ja": "川内 諏訪神社の獅子舞 秋",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.kawauchimura.jp/kanko/bunka/page000192.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75440011,
+   "place": 75440005,
+   "name_ja": "天山祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:7:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-10",
+     "end": "2027-07-10",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.kawauchimura.jp/kanko/omatsuri-event/page000187.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75440012,
+   "place": 75440004,
+   "name_ja": "川内 諏訪神社の獅子舞 春",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.kawauchimura.jp/kanko/bunka/page000192.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

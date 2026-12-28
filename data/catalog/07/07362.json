@@ -1,0 +1,642 @@
+{
+ "places": [
+  {
+   "id": 73620001,
+   "registry": null,
+   "name_ja": "大内宿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": "大字大内",
+   "town_en": null,
+   "lat": 37.334173,
+   "lon": 139.860778,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q3594058"
+  },
+  {
+   "id": 73620002,
+   "registry": null,
+   "name_ja": "戸赤地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": "大字戸赤",
+   "town_en": null,
+   "lat": 37.262207,
+   "lon": 139.745969,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 73620003,
+   "registry": null,
+   "name_ja": "中山区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": "大字中山",
+   "town_en": null,
+   "lat": 37.298814,
+   "lon": 139.835384,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 73620004,
+   "registry": null,
+   "name_ja": "塔のへつり",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.273694,
+   "lon": 139.905889,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11428345"
+  },
+  {
+   "id": 73620005,
+   "registry": null,
+   "name_ja": "しもごうようそん公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 73620006,
+   "registry": null,
+   "name_ja": "大内宿 子安観音",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": "大字大内",
+   "town_en": null,
+   "lat": 37.334475,
+   "lon": 139.857736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 73620007,
+   "registry": null,
+   "name_ja": "大内宿 三仏堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07362",
+   "address_ja": null,
+   "town_ja": "大字大内",
+   "town_en": null,
+   "lat": 37.334475,
+   "lon": 139.857736,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 73620013,
+   "place": 73620001,
+   "name_ja": "大内宿半夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "半夏まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:7:2:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-02",
+     "end": "2027-07-02",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/w4/minamiaizu-kanko/events.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimogo-tourism",
+     "url": "https://shimogo.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620014,
+   "place": 73620001,
+   "name_ja": "大内宿雪まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "雪まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SATSUN:2:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-14",
+     "end": "2026-02-15",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-13",
+     "end": "2027-02-14",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/w4/minamiaizu-kanko/events.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimogo-tourism",
+     "url": "https://shimogo.jp/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event/1120",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620015,
+   "place": 73620002,
+   "name_ja": "戸赤やまざくら祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-south",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620016,
+   "place": 73620003,
+   "name_ja": "なかやま雪月火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:2:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-south",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620017,
+   "place": 73620004,
+   "name_ja": "塔のへつり藤まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "藤まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimogo-tourism",
+     "url": "https://shimogo.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620018,
+   "place": 73620005,
+   "name_ja": "しもごうようそん公園感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "感謝祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimogo-tourism",
+     "url": "https://shimogo.jp/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620019,
+   "place": 73620006,
+   "name_ja": "大内宿 子安観音 御開帳祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "御開帳祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ouchi-juku",
+     "url": "https://ouchi-juku.com/detail/622/freepage-2.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620020,
+   "place": 73620007,
+   "name_ja": "大内宿 三仏堂祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ouchi-juku",
+     "url": "https://ouchi-juku.com/detail/622/freepage-2.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620021,
+   "place": 73620001,
+   "name_ja": "大内宿 眠った流し",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "眠った流し",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ouchi-juku",
+     "url": "https://ouchi-juku.com/detail/622/freepage-2.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620022,
+   "place": 73620001,
+   "name_ja": "大内宿 盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "盆踊り",
+   "title_en": "Bon Dance",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ouchi-juku",
+     "url": "https://ouchi-juku.com/detail/622/freepage-2.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620023,
+   "place": 73620001,
+   "name_ja": "大内宿 二百十日祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "二百十日祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ouchi-juku",
+     "url": "https://ouchi-juku.com/detail/622/freepage-2.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 73620024,
+   "place": 73620001,
+   "name_ja": "大内宿 団子さし・年の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "団子さし・年の神",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ouchi-juku",
+     "url": "https://ouchi-juku.com/detail/622/freepage-2.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

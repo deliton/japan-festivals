@@ -1,0 +1,755 @@
+{
+ "places": [
+  {
+   "id": 72070001,
+   "registry": null,
+   "name_ja": "五老山 翠ヶ丘公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.291583,
+   "lon": 140.381167,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q60988274"
+  },
+  {
+   "id": 72070002,
+   "registry": null,
+   "name_ja": "南町・大町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": "南町",
+   "town_en": "Minamimachi",
+   "lat": 37.281499,
+   "lon": 140.372584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72070003,
+   "registry": null,
+   "name_ja": "松明通りほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72070004,
+   "registry": null,
+   "name_ja": "守屋字里",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": "守屋",
+   "town_en": "Moriya",
+   "lat": 37.346527,
+   "lon": 140.205385,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72070005,
+   "registry": null,
+   "name_ja": "長松院",
+   "name_reading": null,
+   "name_en": "Chosho-in Temple",
+   "kind": "temple",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": "諏訪町",
+   "town_en": "Suwamachi",
+   "lat": 37.28933,
+   "lon": 140.373032,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135708600"
+  },
+  {
+   "id": 72070006,
+   "registry": null,
+   "name_ja": "須賀川牡丹園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.273333,
+   "lon": 140.389444,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q24871474"
+  },
+  {
+   "id": 72070007,
+   "registry": null,
+   "name_ja": "須賀川牡丹園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": "仁井田",
+   "town_en": "Niida",
+   "lat": 37.273333,
+   "lon": 140.389444,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q24871474"
+  },
+  {
+   "id": 72070008,
+   "registry": null,
+   "name_ja": "須賀川市民スポーツ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.304137,
+   "lon": 140.381965,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 72070009,
+   "registry": null,
+   "name_ja": "長沼 金町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": "長沼",
+   "town_en": "Naganuma",
+   "lat": 37.289875,
+   "lon": 140.220254,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 72070010,
+   "registry": null,
+   "name_ja": "釈迦堂川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 72070011,
+   "registry": null,
+   "name_ja": "桙衝神社",
+   "name_reading": null,
+   "name_en": "Hokotsuki Shrine",
+   "kind": "shrine",
+   "municipality": "07207",
+   "address_ja": null,
+   "town_ja": "桙衝",
+   "town_en": "Hokotsuki",
+   "lat": 37.270931,
+   "lon": 140.261501,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q59282636"
+  }
+ ],
+ "events": [
+  {
+   "id": 72070013,
+   "place": 72070001,
+   "name_ja": "松明あかし",
+   "name_reading": "たいまつあかし",
+   "name_en": "Taimatsu Akashi Fire Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "fire",
+   "rule": "SAT:11:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-14",
+     "end": "2026-11-14",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-13",
+     "end": "2027-11-13",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/taimatsu_akashi/1015028.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/708834.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.tohokukanko.jp/festivals/index_1_2_12.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070014,
+   "place": 72070002,
+   "name_ja": "きうり天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:7:14:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-14",
+     "end": "2026-07-14",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-14",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/1003546.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070015,
+   "place": 72070003,
+   "name_ja": "須賀川秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:9:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-12",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/1003551.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070016,
+   "place": 72070004,
+   "name_ja": "里守屋三匹獅子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SATSUN:7:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-31",
+     "end": "2027-08-01",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/1013435/1016436/1016442.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070017,
+   "place": 72070005,
+   "name_ja": "初寅大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/1003556.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070018,
+   "place": 72070006,
+   "name_ja": "牡丹焚火",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "SAT:11:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-21",
+     "end": "2026-11-21",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-20",
+     "end": "2027-11-20",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/1006178.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070019,
+   "place": 72070007,
+   "name_ja": "仁井田田植踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/1005414.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070020,
+   "place": 72070006,
+   "name_ja": "古寺山自奉楽 御田植踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-05",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/1005414.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070021,
+   "place": 72070008,
+   "name_ja": "須賀川市釈迦堂川花火大会",
+   "name_reading": "すかがわししゃかどうがわはなびたいかい",
+   "name_en": "Sukagawa Shakadogawa Fireworks",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sukagawa-city",
+     "url": "https://www.city.sukagawa.fukushima.jp/kanko_sukagawa/event/hanabitaikai/9865.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070022,
+   "place": 72070009,
+   "name_ja": "ニューナガヌマフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/756241.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070023,
+   "place": 72070010,
+   "name_ja": "須賀川夜桜ライトアップ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/678285.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 72070024,
+   "place": 72070011,
+   "name_ja": "桙衝神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:30:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-30",
+     "end": "2027-09-30",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A1%99%E8%A1%9D%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

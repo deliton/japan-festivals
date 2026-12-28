@@ -1,0 +1,505 @@
+{
+ "places": [
+  {
+   "id": 74070001,
+   "registry": null,
+   "name_ja": "磐梯町ショッピングセンター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字磐梯",
+   "town_en": null,
+   "lat": 37.582137,
+   "lon": 139.997738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74070002,
+   "registry": null,
+   "name_ja": "赤枝・大寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字赤枝",
+   "town_en": null,
+   "lat": 37.587014,
+   "lon": 139.950833,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74070003,
+   "registry": null,
+   "name_ja": "磐梯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字磐梯",
+   "town_en": null,
+   "lat": 37.582137,
+   "lon": 139.997738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74070004,
+   "registry": null,
+   "name_ja": "厩嶽山馬頭観音堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字磐梯",
+   "town_en": null,
+   "lat": 37.582137,
+   "lon": 139.997738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74070005,
+   "registry": null,
+   "name_ja": "山神社（大寺地区）",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字磐梯",
+   "town_en": null,
+   "lat": 37.582137,
+   "lon": 139.997738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74070006,
+   "registry": null,
+   "name_ja": "布藤地区の公民館・山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 74070007,
+   "registry": null,
+   "name_ja": "恵日寺",
+   "name_reading": null,
+   "name_en": "Enichi-ji Temple",
+   "kind": "temple",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字磐梯",
+   "town_en": null,
+   "lat": 37.582137,
+   "lon": 139.997738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 74070008,
+   "registry": null,
+   "name_ja": "史跡慧日寺跡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07407",
+   "address_ja": null,
+   "town_ja": "大字磐梯",
+   "town_en": null,
+   "lat": 37.582137,
+   "lon": 139.997738,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 74070009,
+   "place": 74070001,
+   "name_ja": "磐梯町初市 七日市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-east",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "aizuwakamatsu-tourism",
+     "url": "https://www.aizukanko.com/event",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070010,
+   "place": 74070002,
+   "name_ja": "赤枝彼岸獅子",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-east",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "bandai-town",
+     "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/962.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070011,
+   "place": 74070003,
+   "name_ja": "磐梯神社の舟引き祭りと巫女舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "舟引き祭りと巫女舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-east",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "bandai-town",
+     "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/962.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070012,
+   "place": 74070004,
+   "name_ja": "厩嶽山祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-20",
+     "end": "2027-06-20",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gokujo-aizu",
+     "url": "https://gokujo-aizu.com/event-info/event-east",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "bandai-town",
+     "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/962.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070013,
+   "place": 74070005,
+   "name_ja": "磐梯町 山神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:9:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bandai-town",
+     "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/962.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070014,
+   "place": 74070006,
+   "name_ja": "布藤の山の神祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bandai-town",
+     "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/962.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070015,
+   "place": 74070007,
+   "name_ja": "徳一忌法要",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-09",
+     "end": "2027-11-09",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "bandai-town",
+     "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/962.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74070016,
+   "place": 74070008,
+   "name_ja": "史跡慧日寺跡ライトアップ「月待ちの灯り」",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ライトアップ「月待ちの灯り」",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-30",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/733167.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

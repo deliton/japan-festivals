@@ -1,0 +1,105 @@
+{
+ "places": [
+  {
+   "id": 74820001,
+   "registry": null,
+   "name_ja": "矢祭山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07482",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.854694,
+   "lon": 140.393639,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11584233"
+  }
+ ],
+ "events": [
+  {
+   "id": 74820004,
+   "place": 74820001,
+   "name_ja": "矢祭山 紅葉ライトアップ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "紅葉ライトアップ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamatsuri-tourism",
+     "url": "https://yamatsuri-kanko.com/news/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 74820006,
+   "place": 74820001,
+   "name_ja": "矢祭山 花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamatsuri-town",
+     "url": "https://www.town.yamatsuri.fukushima.jp/data/doc/1454038489_doc_8_0.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

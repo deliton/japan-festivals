@@ -1,0 +1,2531 @@
+{
+ "places": [
+  {
+   "id": 75210001,
+   "registry": null,
+   "name_ja": "三春町のまちなか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75210002,
+   "registry": null,
+   "name_ja": "三春の里田園生活館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字西方",
+   "town_en": null,
+   "lat": 37.405357,
+   "lon": 140.472579,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210003,
+   "registry": null,
+   "name_ja": "三春大神宮・真照寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75210004,
+   "registry": null,
+   "name_ja": "三春町大町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字大町",
+   "town_en": null,
+   "lat": 37.442335,
+   "lon": 140.492584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210005,
+   "registry": null,
+   "name_ja": "塩竃神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字西方",
+   "town_en": null,
+   "lat": 37.405357,
+   "lon": 140.472579,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210006,
+   "registry": null,
+   "name_ja": "旧町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75210007,
+   "registry": null,
+   "name_ja": "真照寺",
+   "name_reading": null,
+   "name_en": "Shinshō-ji Temple",
+   "kind": "temple",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字新町",
+   "town_en": null,
+   "lat": 37.435493,
+   "lon": 140.496155,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135708243"
+  },
+  {
+   "id": 75210008,
+   "registry": null,
+   "name_ja": "直毘神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字上舞木",
+   "town_en": null,
+   "lat": 37.416737,
+   "lon": 140.446377,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210009,
+   "registry": null,
+   "name_ja": "馬頭観音堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字荒町",
+   "town_en": null,
+   "lat": 37.444092,
+   "lon": 140.486722,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210010,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字八幡町",
+   "town_en": null,
+   "lat": 37.439282,
+   "lon": 140.484819,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210011,
+   "registry": null,
+   "name_ja": "王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字大町",
+   "town_en": null,
+   "lat": 37.442335,
+   "lon": 140.492584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210012,
+   "registry": null,
+   "name_ja": "愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字中町",
+   "town_en": null,
+   "lat": 37.441211,
+   "lon": 140.487833,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210013,
+   "registry": null,
+   "name_ja": "北野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字北町",
+   "town_en": null,
+   "lat": 37.444281,
+   "lon": 140.49343,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210014,
+   "registry": null,
+   "name_ja": "守城稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字大町",
+   "town_en": null,
+   "lat": 37.442335,
+   "lon": 140.492584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210015,
+   "registry": null,
+   "name_ja": "田村大元神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字新町",
+   "town_en": null,
+   "lat": 37.4371,
+   "lon": 140.495735,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210016,
+   "registry": null,
+   "name_ja": "法蔵寺",
+   "name_reading": "ほうぞうじ",
+   "name_en": "Hozo-ji Temple",
+   "kind": "temple",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字荒町",
+   "town_en": null,
+   "lat": 37.442944,
+   "lon": 140.486889,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11555342"
+  },
+  {
+   "id": 75210017,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字荒町",
+   "town_en": null,
+   "lat": 37.444092,
+   "lon": 140.486722,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210018,
+   "registry": null,
+   "name_ja": "八幡町遊園地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字八幡町",
+   "town_en": null,
+   "lat": 37.439282,
+   "lon": 140.484819,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210019,
+   "registry": null,
+   "name_ja": "中町公民館前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字中町",
+   "town_en": null,
+   "lat": 37.441211,
+   "lon": 140.487833,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210020,
+   "registry": null,
+   "name_ja": "大町おまつり道路",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字大町",
+   "town_en": null,
+   "lat": 37.442335,
+   "lon": 140.492584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210021,
+   "registry": null,
+   "name_ja": "州伝寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字新町",
+   "town_en": null,
+   "lat": 37.4371,
+   "lon": 140.495735,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210022,
+   "registry": null,
+   "name_ja": "天沢寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字新町",
+   "town_en": null,
+   "lat": 37.4371,
+   "lon": 140.495735,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210023,
+   "registry": null,
+   "name_ja": "新町 セリ場跡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字新町",
+   "town_en": null,
+   "lat": 37.4371,
+   "lon": 140.495735,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210024,
+   "registry": null,
+   "name_ja": "まほら駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字大町",
+   "town_en": null,
+   "lat": 37.442335,
+   "lon": 140.492584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210025,
+   "registry": null,
+   "name_ja": "三春大神宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75210026,
+   "registry": null,
+   "name_ja": "三春交流館まほら周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "字大町",
+   "town_en": null,
+   "lat": 37.442335,
+   "lon": 140.492584,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210027,
+   "registry": null,
+   "name_ja": "天日鷲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字富沢",
+   "town_en": null,
+   "lat": 37.493218,
+   "lon": 140.531907,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210028,
+   "registry": null,
+   "name_ja": "火雷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字富沢",
+   "town_en": null,
+   "lat": 37.493218,
+   "lon": 140.531907,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210029,
+   "registry": null,
+   "name_ja": "高木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字実沢",
+   "town_en": null,
+   "lat": 37.483372,
+   "lon": 140.547644,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210030,
+   "registry": null,
+   "name_ja": "樋渡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字樋渡",
+   "town_en": null,
+   "lat": 37.395233,
+   "lon": 140.510648,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210031,
+   "registry": null,
+   "name_ja": "王子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字蛇石",
+   "town_en": null,
+   "lat": 37.399905,
+   "lon": 140.512274,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210032,
+   "registry": null,
+   "name_ja": "見渡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": "大字斎藤",
+   "town_en": null,
+   "lat": 37.395019,
+   "lon": 140.456651,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75210033,
+   "registry": null,
+   "name_ja": "三春滝桜",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07521",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.40778,
+   "lon": 140.50029,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q3132219"
+  }
+ ],
+ "events": [
+  {
+   "id": 75210040,
+   "place": 75210001,
+   "name_ja": "愛姫行列",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:4:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-04-11",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/wp-content/uploads/2026/03/findmiharu2026.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210041,
+   "place": 75210002,
+   "name_ja": "三春の里 収穫祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/wp-content/uploads/2026/03/findmiharu2026.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210042,
+   "place": 75210003,
+   "name_ja": "紅葉ライトアップ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/708834.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210043,
+   "place": 75210004,
+   "name_ja": "三春だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "national",
+   "motif": "general",
+   "rule": "S:1:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-18",
+     "end": "2026-01-18",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/659290.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/event/104",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/771058.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210044,
+   "place": 75210005,
+   "name_ja": "西方水かけまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:1:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-01",
+     "end": "2026-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210045,
+   "place": 75210006,
+   "name_ja": "初市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-02",
+     "end": "2026-01-02",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210046,
+   "place": 75210007,
+   "name_ja": "真照寺節分会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-02",
+     "end": "2026-02-02",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210047,
+   "place": 75210008,
+   "name_ja": "直毘神社祭礼 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210048,
+   "place": 75210009,
+   "name_ja": "馬頭観音祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-17",
+     "end": "2026-04-17",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210049,
+   "place": 75210010,
+   "name_ja": "八幡神社祭礼 長獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 長獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:4:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210050,
+   "place": 75210011,
+   "name_ja": "王子神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-19",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210051,
+   "place": 75210012,
+   "name_ja": "愛宕神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-24",
+     "end": "2026-04-24",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210052,
+   "place": 75210013,
+   "name_ja": "北野神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210053,
+   "place": 75210006,
+   "name_ja": "花祭り・稚児行列",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-05",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210054,
+   "place": 75210014,
+   "name_ja": "守城稲荷春季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-09",
+     "end": "2026-05-09",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210055,
+   "place": 75210015,
+   "name_ja": "田村大元神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210056,
+   "place": 75210016,
+   "name_ja": "法蔵寺蓮まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "蓮まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210057,
+   "place": 75210017,
+   "name_ja": "八雲神社祭礼 荒獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 荒獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210058,
+   "place": 75210002,
+   "name_ja": "三春の里夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-26",
+     "end": "2026-07-26",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/690884.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210059,
+   "place": 75210018,
+   "name_ja": "八幡町盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210060,
+   "place": 75210019,
+   "name_ja": "中町盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210061,
+   "place": 75210020,
+   "name_ja": "三春盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:8:15:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "fukushima-prefecture",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/756241.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210062,
+   "place": 75210021,
+   "name_ja": "州伝寺一時地蔵尊みたま祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "一時地蔵尊みたま祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210063,
+   "place": 75210022,
+   "name_ja": "天沢寺身代地蔵尊祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "身代地蔵尊祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210064,
+   "place": 75210023,
+   "name_ja": "新町盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210065,
+   "place": 75210024,
+   "name_ja": "晦日盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-30",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210066,
+   "place": 75210011,
+   "name_ja": "王子神社秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-19",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210067,
+   "place": 75210012,
+   "name_ja": "愛宕神社秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-24",
+     "end": "2026-09-24",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210068,
+   "place": 75210010,
+   "name_ja": "八幡神社秋季例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210069,
+   "place": 75210025,
+   "name_ja": "三春大神宮秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210070,
+   "place": 75210014,
+   "name_ja": "守城稲荷神社祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-19",
+     "end": "2026-10-19",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210071,
+   "place": 75210026,
+   "name_ja": "三春秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-07",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210072,
+   "place": 75210027,
+   "name_ja": "天日鷲神社祭礼 三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 三匹獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210073,
+   "place": 75210028,
+   "name_ja": "火雷神社祭礼 三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 三匹獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210074,
+   "place": 75210029,
+   "name_ja": "高木神社祭礼 三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 三匹獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210075,
+   "place": 75210030,
+   "name_ja": "樋渡神社祭礼 三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 三匹獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210076,
+   "place": 75210031,
+   "name_ja": "蛇石 王子神社祭礼 三匹獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210077,
+   "place": 75210032,
+   "name_ja": "見渡神社祭礼 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼 太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-03",
+     "end": "2026-11-03",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/calendar",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75210078,
+   "place": 75210033,
+   "name_ja": "三春滝桜ライトアップ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ライトアップ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-03",
+     "end": "2026-04-15",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "miharu-tourism",
+     "url": "https://miharukoma.com/pickuplist",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

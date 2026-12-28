@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": 75010001,
+   "registry": null,
+   "name_ja": "モトガッコ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07501",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 75010002,
+   "registry": null,
+   "name_ja": "赤羽",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "07501",
+   "address_ja": null,
+   "town_ja": "大字赤羽",
+   "town_en": null,
+   "lat": 37.136838,
+   "lon": 140.378016,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 75010003,
+   "registry": null,
+   "name_ja": "石都々古和気神社",
+   "name_reading": "いわつつこわけじんじゃ",
+   "name_en": "Iwatsutsukowake Shrine",
+   "kind": "shrine",
+   "municipality": "07501",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.145054,
+   "lon": 140.451019,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11587235"
+  }
+ ],
+ "events": [
+  {
+   "id": 75010004,
+   "place": 75010001,
+   "name_ja": "石川きらら夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ishikawa-town",
+     "url": "https://www.town.ishikawa.fukushima.jp/admin/ishikawa/info/010522.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75010005,
+   "place": 75010002,
+   "name_ja": "赤羽天道念仏踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天道念仏踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ishikawa-town",
+     "url": "https://www.town.ishikawa.fukushima.jp/admin/files/b005418f3dca8e515d428afe365537e0.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 75010006,
+   "place": 75010003,
+   "name_ja": "石都々古和気神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E9%83%BD%E3%80%85%E5%8F%A4%E5%92%8C%E6%B0%97%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

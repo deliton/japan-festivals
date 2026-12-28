@@ -1,0 +1,299 @@
+{
+ "places": [
+  {
+   "id": 473500001,
+   "registry": null,
+   "name_ja": "津嘉山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47350",
+   "address_ja": null,
+   "town_ja": "字津嘉山",
+   "town_en": null,
+   "lat": 26.187603,
+   "lon": 127.715418,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473500010,
+   "registry": null,
+   "name_ja": "南風原町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47350",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 473500011,
+   "registry": null,
+   "name_ja": "兼城",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47350",
+   "address_ja": null,
+   "town_ja": "字兼城",
+   "town_en": null,
+   "lat": 26.195835,
+   "lon": 127.724693,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473500012,
+   "registry": null,
+   "name_ja": "南風原町中央公民館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47350",
+   "address_ja": null,
+   "town_ja": "字喜屋武",
+   "town_en": null,
+   "lat": 26.184001,
+   "lon": 127.73185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473500001,
+   "place": 473500001,
+   "name_ja": "津嘉山大綱曳き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大綱曳き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017153",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-3346715.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/national/entry-3315988.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473500002,
+   "place": 473500001,
+   "name_ja": "津嘉山のウスデーク",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ウスデーク",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4661187.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473500011,
+   "place": 473500012,
+   "name_ja": "飛び安里まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019827",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473500012,
+   "place": 473500011,
+   "name_ja": "兼城納涼祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "納涼祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020177",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473500013,
+   "place": 473500010,
+   "name_ja": "はえばるフェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-24",
+     "end": "2026-01-25",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021449",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

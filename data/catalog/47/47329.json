@@ -1,0 +1,306 @@
+{
+ "places": [
+  {
+   "id": 473290002,
+   "registry": null,
+   "name_ja": "東崎都市緑地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47329",
+   "address_ja": null,
+   "town_ja": "字東崎",
+   "town_en": null,
+   "lat": 26.214068,
+   "lon": 127.772889,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473290003,
+   "registry": null,
+   "name_ja": "字我謝",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47329",
+   "address_ja": null,
+   "town_ja": "字我謝",
+   "town_en": null,
+   "lat": 26.215469,
+   "lon": 127.758083,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473290005,
+   "registry": null,
+   "name_ja": "字棚原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47329",
+   "address_ja": null,
+   "town_ja": "字棚原",
+   "town_en": null,
+   "lat": 26.245747,
+   "lon": 127.754968,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473290006,
+   "registry": null,
+   "name_ja": "東崎公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47329",
+   "address_ja": null,
+   "town_ja": "字東崎",
+   "town_en": null,
+   "lat": 26.214068,
+   "lon": 127.772889,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473290007,
+   "registry": null,
+   "name_ja": "さわふじ未来ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47329",
+   "address_ja": null,
+   "town_ja": "字小波津",
+   "town_en": null,
+   "lat": 26.224506,
+   "lon": 127.755201,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473290001,
+   "place": 473290006,
+   "name_ja": "西原まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020594",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473290002,
+   "place": 473290002,
+   "name_ja": "さわふじ青年エイサー祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5594149.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473290003,
+   "place": 473290003,
+   "name_ja": "我謝大綱曳",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-3428111.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473290006,
+   "place": 473290005,
+   "name_ja": "棚原のウマリトゥイタティ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5101304.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-3916289.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-2812338.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473290007,
+   "place": 473290007,
+   "name_ja": "西原町文化祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017845",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

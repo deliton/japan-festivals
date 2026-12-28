@@ -1,0 +1,404 @@
+{
+ "places": [
+  {
+   "id": 473270001,
+   "registry": null,
+   "name_ja": "北中城村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47327",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 473270002,
+   "registry": null,
+   "name_ja": "中城城跡",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47327",
+   "address_ja": null,
+   "town_ja": "字大城",
+   "town_en": null,
+   "lat": 26.290114,
+   "lon": 127.800121,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473270003,
+   "registry": null,
+   "name_ja": "字喜舎場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47327",
+   "address_ja": null,
+   "town_ja": "字喜舎場",
+   "town_en": null,
+   "lat": 26.303253,
+   "lon": 127.792088,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473270004,
+   "registry": null,
+   "name_ja": "北中城小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47327",
+   "address_ja": null,
+   "town_ja": "字喜舎場",
+   "town_en": null,
+   "lat": 26.303253,
+   "lon": 127.792088,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473270005,
+   "registry": null,
+   "name_ja": "しおさい公苑",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47327",
+   "address_ja": null,
+   "town_ja": "字熱田",
+   "town_en": null,
+   "lat": 26.292314,
+   "lon": 127.807247,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473270006,
+   "registry": null,
+   "name_ja": "石平地区の特設会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47327",
+   "address_ja": null,
+   "town_ja": "字安谷屋",
+   "town_en": null,
+   "lat": 26.296118,
+   "lon": 127.787601,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473270001,
+   "place": 473270005,
+   "name_ja": "北中城まつり・青年エイサーまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020325",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017702",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473270002,
+   "place": 473270001,
+   "name_ja": "北中城村の旧盆 道ジュネー",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "旧盆 道ジュネー",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-27",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022828",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020156",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473270003,
+   "place": 473270004,
+   "name_ja": "北中城村青年連合会エイサー祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022914",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473270004,
+   "place": 473270002,
+   "name_ja": "中城城跡ツワブキまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ツワブキまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-18",
+     "end": "2026-01-18",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021227",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473270005,
+   "place": 473270003,
+   "name_ja": "喜舎場の獅子舞パレード",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600015530",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473270006,
+   "place": 473270006,
+   "name_ja": "桜小路まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-01",
+     "end": "2026-02-01",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021361",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

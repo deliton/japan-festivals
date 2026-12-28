@@ -1,0 +1,314 @@
+{
+ "places": [
+  {
+   "id": 473110002,
+   "registry": null,
+   "name_ja": "前兼久漁港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47311",
+   "address_ja": null,
+   "town_ja": "字前兼久",
+   "town_en": null,
+   "lat": 26.447528,
+   "lon": 127.807698,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473110004,
+   "registry": null,
+   "name_ja": "公民館前パンダ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47311",
+   "address_ja": null,
+   "town_ja": "字山田",
+   "town_en": null,
+   "lat": 26.428754,
+   "lon": 127.781438,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473110005,
+   "registry": null,
+   "name_ja": "恩納村コミュニティ広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47311",
+   "address_ja": null,
+   "town_ja": "字恩納",
+   "town_en": null,
+   "lat": 26.485385,
+   "lon": 127.858389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473110006,
+   "registry": null,
+   "name_ja": "赤間多目的運動場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47311",
+   "address_ja": null,
+   "town_ja": "字恩納",
+   "town_en": null,
+   "lat": 26.485385,
+   "lon": 127.858389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473110001,
+   "place": 473110005,
+   "name_ja": "うんなまつり・美ら海花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020385",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473110002,
+   "place": 473110002,
+   "name_ja": "前兼久ハーリー",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "sea_procession",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5341330.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4311930.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawa-pref",
+     "url": "https://www.pref.okinawa.jp/muradukuri/tamentekikinou/kouryu/chura/pdf/062-063.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473110004,
+   "place": 473110004,
+   "name_ja": "山田夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5502671.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473110005,
+   "place": 473110006,
+   "name_ja": "恩納村産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SATSUN:1:4",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-23",
+     "end": "2027-01-24",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2026,
+     "start": "2026-01-24",
+     "end": "2026-01-25",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600023746",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021333",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473110006,
+   "place": 473110006,
+   "name_ja": "恩納村サンゴの村フェスタ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-01-24",
+     "end": "2026-01-24",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021418",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

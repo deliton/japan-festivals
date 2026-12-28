@@ -1,0 +1,122 @@
+{
+ "places": [
+  {
+   "id": 473550001,
+   "registry": null,
+   "name_ja": "粟国島",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47355",
+   "address_ja": null,
+   "town_ja": "字西",
+   "town_en": null,
+   "lat": 26.585824,
+   "lon": 127.21845,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 473550003,
+   "registry": null,
+   "name_ja": "粟国港内特設ステージ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47355",
+   "address_ja": null,
+   "town_ja": "字浜",
+   "town_en": null,
+   "lat": 26.586506,
+   "lon": 127.243133,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 473550001,
+   "place": 473550001,
+   "name_ja": "粟国島のヤガン折目",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ヤガン折目",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017253",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 473550003,
+   "place": 473550003,
+   "name_ja": "アの国まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020695",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

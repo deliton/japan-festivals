@@ -1,0 +1,749 @@
+{
+ "places": [
+  {
+   "id": 472080001,
+   "registry": null,
+   "name_ja": "浦添カルチャーパーク",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "仲間一丁目",
+   "town_en": "Nakama 1",
+   "lat": 26.250949,
+   "lon": 127.722562,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080002,
+   "registry": null,
+   "name_ja": "城間",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "字城間",
+   "town_en": null,
+   "lat": 26.26212,
+   "lon": 127.706165,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080004,
+   "registry": null,
+   "name_ja": "内間",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 472080005,
+   "registry": null,
+   "name_ja": "仲西",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "字仲西",
+   "town_en": null,
+   "lat": 26.251113,
+   "lon": 127.695914,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080006,
+   "registry": null,
+   "name_ja": "勢理客",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 26.242618,
+   "lon": 127.693893,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080007,
+   "registry": null,
+   "name_ja": "前田",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "字前田",
+   "town_en": null,
+   "lat": 26.239714,
+   "lon": 127.730903,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080008,
+   "registry": null,
+   "name_ja": "屋富祖通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 26.252034,
+   "lon": 127.708967,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080009,
+   "registry": null,
+   "name_ja": "沢岻",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "字沢岻",
+   "town_en": null,
+   "lat": 26.23905,
+   "lon": 127.714197,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080010,
+   "registry": null,
+   "name_ja": "県営港川市街地住宅",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "字港川",
+   "town_en": null,
+   "lat": 26.269027,
+   "lon": 127.711922,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080011,
+   "registry": null,
+   "name_ja": "浦添市立宮城小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "宮城三丁目",
+   "town_en": "Miyagi 3",
+   "lat": 26.246453,
+   "lon": 127.70447,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 472080012,
+   "registry": null,
+   "name_ja": "アイム・ユニバースてだこ大ホール",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "47208",
+   "address_ja": null,
+   "town_ja": "仲間一丁目",
+   "town_en": "Nakama 1",
+   "lat": 26.250949,
+   "lon": 127.722562,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 472080001,
+   "place": 472080001,
+   "name_ja": "浦添てだこまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020425",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080002,
+   "place": 472080002,
+   "name_ja": "城間松明大綱引（グスクマテービー）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "松明大綱引（グスクマテービー）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600020581",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4756056.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080003,
+   "place": 472080011,
+   "name_ja": "浦添獅子舞フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-15",
+     "end": "2026-11-15",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600023452",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "urasoe-city",
+     "url": "https://cms.city.urasoe.lg.jp/doc/2026082400055/file_contents/file_20268241145410_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-4733159.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017528",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080004,
+   "place": 472080004,
+   "name_ja": "内間の十五夜祭（獅子舞・棒）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十五夜祭（獅子舞・棒）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-25",
+     "end": "2026-09-25",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "urasoe-city",
+     "url": "https://cms.city.urasoe.lg.jp/doc/2026082400055/file_contents/file_20268241145410_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/local/entry-3505882.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/news/entry-1398969.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080005,
+   "place": 472080005,
+   "name_ja": "仲西の十五夜祭（獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十五夜祭（獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-25",
+     "end": "2026-09-25",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "urasoe-city",
+     "url": "https://cms.city.urasoe.lg.jp/doc/2026082400055/file_contents/file_20268241145410_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/local/entry-3505882.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080006,
+   "place": 472080006,
+   "name_ja": "勢理客の十五夜祭（獅子舞）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "十五夜祭（獅子舞）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-25",
+     "end": "2026-09-25",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "urasoe-city",
+     "url": "https://cms.city.urasoe.lg.jp/doc/2026082400055/file_contents/file_20268241145410_1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/local/entry-3505882.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080007,
+   "place": 472080007,
+   "name_ja": "前田の綱曳き盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "綱曳き盆踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "urasoe-city",
+     "url": "https://cms.city.urasoe.lg.jp/doc/2026082400055/file_contents/file_20268241145410_1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080008,
+   "place": 472080012,
+   "name_ja": "藝能まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-19",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600021643",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080009,
+   "place": 472080008,
+   "name_ja": "ハッピーやふそ祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600022648",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600019868",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080010,
+   "place": 472080009,
+   "name_ja": "沢岻秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "okinawastory",
+     "url": "https://www.okinawastory.jp/event/600017688",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 472080011,
+   "place": 472080010,
+   "name_ja": "港川団地祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "ryukyushimpo",
+     "url": "https://ryukyushimpo.jp/region/entry-5448294.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

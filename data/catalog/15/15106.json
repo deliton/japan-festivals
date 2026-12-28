@@ -1,0 +1,722 @@
+{
+ "places": [
+  {
+   "id": 151060001,
+   "registry": null,
+   "name_ja": "中ノ口川堤防凧合戦会場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "白根",
+   "town_en": "Shirone",
+   "lat": 37.765284,
+   "lon": 139.039993,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060002,
+   "registry": null,
+   "name_ja": "新飯田商店街一円",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "新飯田",
+   "town_en": "Niida",
+   "lat": 37.692959,
+   "lon": 138.984673,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060003,
+   "registry": null,
+   "name_ja": "月潟白山神社・月潟商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "月潟",
+   "town_en": "Tsukigata",
+   "lat": 37.728614,
+   "lon": 138.992812,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060004,
+   "registry": null,
+   "name_ja": "味方体育館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "西白根",
+   "town_en": "Nishishirone",
+   "lat": 37.763532,
+   "lon": 139.00265,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060005,
+   "registry": null,
+   "name_ja": "味方地区野球場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "味方",
+   "town_en": "Ajikata",
+   "lat": 37.786665,
+   "lon": 138.998625,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060006,
+   "registry": null,
+   "name_ja": "白根本町通商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "白根",
+   "town_en": "Shirone",
+   "lat": 37.765284,
+   "lon": 139.039993,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060007,
+   "registry": null,
+   "name_ja": "月潟地区商店街・月潟農村環境改善センター",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "月潟",
+   "town_en": "Tsukigata",
+   "lat": 37.728614,
+   "lon": 138.992812,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060008,
+   "registry": null,
+   "name_ja": "白根神社",
+   "name_reading": "しらねじんじゃ",
+   "name_en": "Shirane Shrine",
+   "kind": "shrine",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "白根",
+   "town_en": "Shirone",
+   "lat": 37.765284,
+   "lon": 139.039993,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151060009,
+   "registry": null,
+   "name_ja": "金玉神社",
+   "name_reading": "きんぎょくじんじゃ",
+   "name_en": "Kingyoku Shrine",
+   "kind": "shrine",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "鷲ノ木新田",
+   "town_en": "Washinokishinden",
+   "lat": 37.844056,
+   "lon": 139.021972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24863558"
+  },
+  {
+   "id": 151060010,
+   "registry": null,
+   "name_ja": "金玉稲荷神社",
+   "name_reading": null,
+   "name_en": "Kingyoku Inari Shrine",
+   "kind": "shrine",
+   "municipality": "15106",
+   "address_ja": null,
+   "town_ja": "鷲ノ木新田",
+   "town_en": "Washinokishinden",
+   "lat": 37.844806,
+   "lon": 139.023722,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q24863896"
+  }
+ ],
+ "events": [
+  {
+   "id": 151060001,
+   "place": 151060001,
+   "name_ja": "白根大凧合戦",
+   "name_reading": "しろねおおだこがっせん",
+   "name_en": "Shirone Giant Kite Battle",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "WD:6:1:3:0:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-04",
+     "end": "2026-06-08",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-03",
+     "end": "2027-06-07",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": "2027-06-10",
+     "alternative_end": "2027-06-14",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1885.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/minamiku.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/minami/kohoshi/minamikaze/r07/minami_0518/minami_435_1.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060002,
+   "place": 151060002,
+   "name_ja": "新飯田まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-12",
+     "end": "2026-06-13",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1836.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060003,
+   "place": 151060001,
+   "name_ja": "子ども大凧合戦大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "WD:6:1:2:0:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-03",
+     "end": "2026-06-03",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-02",
+     "end": "2027-06-02",
+     "month": 6,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1831.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/minami/kohoshi/minamikaze/r07/minami_0518/minami_435_1.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060004,
+   "place": 151060003,
+   "name_ja": "月潟まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "WD:6:4:6:-1:0",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-27",
+     "end": "2026-06-28",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-26",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1888.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060005,
+   "place": 151060004,
+   "name_ja": "味方穀倉祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-08",
+     "end": "2026-11-08",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_15489.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060006,
+   "place": 151060005,
+   "name_ja": "味方地区ふるさと納涼まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060007,
+   "place": 151060006,
+   "name_ja": "しろね祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-08",
+     "end": "2026-08-08",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060008,
+   "place": 151060007,
+   "name_ja": "月潟大道芸フェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060009,
+   "place": 151060008,
+   "name_ja": "白根神社秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:8:26:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-26",
+     "end": "2027-08-28",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/minamiku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060010,
+   "place": 151060009,
+   "name_ja": "金玉神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%8E%89%E7%A5%9E%E7%A4%BE_%28%E6%96%B0%E6%BD%9F%E5%B8%82%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151060011,
+   "place": 151060010,
+   "name_ja": "金玉稲荷神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:6:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-06",
+     "end": "2027-09-06",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%8E%89%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

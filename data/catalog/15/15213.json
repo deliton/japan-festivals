@@ -1,0 +1,885 @@
+{
+ "places": [
+  {
+   "id": 152130001,
+   "registry": null,
+   "name_ja": "戸隠神社周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "宮町",
+   "town_en": "Miyacho",
+   "lat": 37.663722,
+   "lon": 138.926721,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130002,
+   "registry": null,
+   "name_ja": "吉田天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "吉田",
+   "town_en": "Yoshida ",
+   "lat": 37.69432,
+   "lon": 138.885549,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130003,
+   "registry": null,
+   "name_ja": "大河津分水桜並木・分水地蔵堂本町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "五千石",
+   "town_en": "Gosengoku",
+   "lat": 37.612537,
+   "lon": 138.831672,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130004,
+   "registry": null,
+   "name_ja": "道の駅国上",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "国上",
+   "town_en": "Kugami",
+   "lat": 37.662758,
+   "lon": 138.809425,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130005,
+   "registry": null,
+   "name_ja": "酒呑童子神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "国上",
+   "town_en": "Kugami",
+   "lat": 37.662758,
+   "lon": 138.809425,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130006,
+   "registry": null,
+   "name_ja": "吉田駅前周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "吉田",
+   "town_en": "Yoshida ",
+   "lat": 37.69432,
+   "lon": 138.885549,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130007,
+   "registry": null,
+   "name_ja": "燕 商店街エリア",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "宮町",
+   "town_en": "Miyacho",
+   "lat": 37.663722,
+   "lon": 138.926721,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130008,
+   "registry": null,
+   "name_ja": "地蔵堂本町通り周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "地蔵堂",
+   "town_en": "Jizodo",
+   "lat": 37.632481,
+   "lon": 138.83803,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130009,
+   "registry": null,
+   "name_ja": "戸隠神社",
+   "name_reading": "とがくしじんじゃ",
+   "name_en": "Togakushi Shrine",
+   "kind": "shrine",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "宮町",
+   "town_en": "Miyacho",
+   "lat": 37.664219,
+   "lon": 138.92691,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135459691"
+  },
+  {
+   "id": 152130010,
+   "registry": null,
+   "name_ja": "燕市役所庁舎南側",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "吉田西太田",
+   "town_en": "Yoshidanishiota",
+   "lat": 37.670843,
+   "lon": 138.878112,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130011,
+   "registry": null,
+   "name_ja": "粟生津小学校グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "粟生津",
+   "town_en": "Aozu",
+   "lat": 37.646584,
+   "lon": 138.866857,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130012,
+   "registry": null,
+   "name_ja": "渡部 旧雪中校跡地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "渡部",
+   "town_en": "Watabe",
+   "lat": 37.651227,
+   "lon": 138.797658,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152130013,
+   "registry": null,
+   "name_ja": "大田ふれあい館となり 旧国上小学校",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15213",
+   "address_ja": null,
+   "town_ja": "太田",
+   "town_en": "Ota",
+   "lat": 37.651749,
+   "lon": 138.820051,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 152130001,
+   "place": 152130001,
+   "name_ja": "燕戸隠神社春季祭礼 萬燈",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "WD:5:3:6:-1:0",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-16",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsubame-tourism",
+     "url": "https://tsubame-kankou.jp/news/2026_togakusi/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/70/22382.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130002,
+   "place": 152130002,
+   "name_ja": "吉田天満宮祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-24",
+     "end": "2026-05-25",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/70/22382.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130003,
+   "place": 152130003,
+   "name_ja": "分水おいらん道中",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-12",
+     "end": "2026-04-12",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/spot/detail_1935.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-tourism",
+     "url": "https://tsubame-kankou.jp/oiran/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130004,
+   "place": 152130004,
+   "name_ja": "国上塞の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/spot/detail_3326.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-tourism",
+     "url": "https://tsubame-kankou.jp/news/%E3%80%8C%E7%AC%AC20%E5%9B%9E-%E5%9B%BD%E4%B8%8A%E5%A1%9E%E3%81%AE%E7%A5%9E%E3%80%8D%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%80%E3%80%80%E3%80%80%EF%BC%88%E7%B5%82/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130005,
+   "place": 152130005,
+   "name_ja": "越後くがみ山酒呑童子行列",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1934.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130006,
+   "place": 152130006,
+   "name_ja": "吉田まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "WD:7:4:4:0:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-24",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2433.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/3/14427.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130007,
+   "place": 152130007,
+   "name_ja": "飛燕夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-20",
+     "end": "2026-06-21",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2170.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/3/14427.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130008,
+   "place": 152130008,
+   "name_ja": "分水まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2171.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/3/14427.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130009,
+   "place": 152130009,
+   "name_ja": "燕戸隠神社秋季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2173.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130010,
+   "place": 152130010,
+   "name_ja": "みんなでつくろう燕大花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-09",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/3/14427.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tsubame-city",
+     "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20260327_hodo10.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130011,
+   "place": 152130011,
+   "name_ja": "粟生津 塞の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsubame-tourism",
+     "url": "https://tsubame-kankou.jp/news/%E3%80%8C%E7%AC%AC20%E5%9B%9E-%E5%9B%BD%E4%B8%8A%E5%A1%9E%E3%81%AE%E7%A5%9E%E3%80%8D%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%80%E3%80%80%E3%80%80%EF%BC%88%E7%B5%82/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130012,
+   "place": 152130012,
+   "name_ja": "渡部地区 塞の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsubame-tourism",
+     "url": "https://tsubame-kankou.jp/news/%E3%80%8C%E7%AC%AC20%E5%9B%9E-%E5%9B%BD%E4%B8%8A%E5%A1%9E%E3%81%AE%E7%A5%9E%E3%80%8D%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%80%E3%80%80%E3%80%80%EF%BC%88%E7%B5%82/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152130013,
+   "place": 152130013,
+   "name_ja": "太田地区 塞の神",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tsubame-tourism",
+     "url": "https://tsubame-kankou.jp/news/%E3%80%8C%E7%AC%AC20%E5%9B%9E-%E5%9B%BD%E4%B8%8A%E5%A1%9E%E3%81%AE%E7%A5%9E%E3%80%8D%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%80%E3%80%80%E3%80%80%EF%BC%88%E7%B5%82/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

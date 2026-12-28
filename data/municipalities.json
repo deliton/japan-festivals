@@ -6084,6 +6084,348 @@
   "surveyed_on": null
  },
  {
+  "code": "15100",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市",
+  "name_en": "Niigata",
+  "parent": null,
+  "surveyed_on": null
+ },
+ {
+  "code": "15101",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市北区",
+  "name_en": "Kita-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15102",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市東区",
+  "name_en": "Higashi-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15103",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市中央区",
+  "name_en": "Chuo-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15104",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市江南区",
+  "name_en": "Konan-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15105",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市秋葉区",
+  "name_en": "Akiha-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15106",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市南区",
+  "name_en": "Minami-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15107",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市西区",
+  "name_en": "Nishi-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15108",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新潟市西蒲区",
+  "name_en": "Nishikan-ku, Niigata",
+  "parent": "15100",
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15202",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "長岡市",
+  "name_en": "Nagaoka",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15204",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "三条市",
+  "name_en": "Sanjo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15205",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "柏崎市",
+  "name_en": "Kashiwazaki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15206",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "新発田市",
+  "name_en": "Shibata",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15208",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "小千谷市",
+  "name_en": "Ojiya",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15209",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "加茂市",
+  "name_en": "Kamo",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15210",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "十日町市",
+  "name_en": "Tokamachi",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15211",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "見附市",
+  "name_en": "Mitsuke",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15212",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "村上市",
+  "name_en": "Murakami",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15213",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "燕市",
+  "name_en": "Tsubame",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15216",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "糸魚川市",
+  "name_en": "Itoigawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15217",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "妙高市",
+  "name_en": "Myoko",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15218",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "五泉市",
+  "name_en": "Gosen",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15222",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "上越市",
+  "name_en": "Joetsu",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15223",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "阿賀野市",
+  "name_en": "Agano",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15224",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "佐渡市",
+  "name_en": "Sado",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15225",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "魚沼市",
+  "name_en": "Uonuma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15226",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "南魚沼市",
+  "name_en": "Minamiuonuma",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15227",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "胎内市",
+  "name_en": "Tainai",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15307",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "聖籠町",
+  "name_en": "Seiro",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15342",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "弥彦村",
+  "name_en": "Yahiko",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15361",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "田上町",
+  "name_en": "Tagami",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15385",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "阿賀町",
+  "name_en": "Aga",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15405",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "出雲崎町",
+  "name_en": "Izumozaki",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15461",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "湯沢町",
+  "name_en": "Yuzawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15482",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "津南町",
+  "name_en": "Tsunan",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15504",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "刈羽村",
+  "name_en": "Kariwa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15581",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "関川村",
+  "name_en": "Sekikawa",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
+  "code": "15586",
+  "prefecture_ja": "新潟県",
+  "prefecture_en": "Niigata",
+  "name_ja": "粟島浦村",
+  "name_en": "Awashimaura",
+  "parent": null,
+  "surveyed_on": "2026-12-28"
+ },
+ {
   "code": "16201",
   "prefecture_ja": "富山県",
   "prefecture_en": "Toyama",

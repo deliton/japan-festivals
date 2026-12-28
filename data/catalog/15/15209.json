@@ -1,0 +1,370 @@
+{
+ "places": [
+  {
+   "id": 152090001,
+   "registry": null,
+   "name_ja": "青海神社",
+   "name_reading": "あおみじんじゃ",
+   "name_en": "Aomi Shrine",
+   "kind": "shrine",
+   "municipality": "15209",
+   "address_ja": null,
+   "town_ja": "大字加茂",
+   "town_en": null,
+   "lat": 37.670035,
+   "lon": 139.035258,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152090002,
+   "registry": null,
+   "name_ja": "長瀬神社",
+   "name_reading": "ながせじんじゃ",
+   "name_en": "Nagase Shrine",
+   "kind": "shrine",
+   "municipality": "15209",
+   "address_ja": null,
+   "town_ja": "八幡一丁目",
+   "town_en": "Yawata 1",
+   "lat": 37.656837,
+   "lon": 139.072479,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135459786"
+  },
+  {
+   "id": 152090003,
+   "registry": null,
+   "name_ja": "加茂川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15209",
+   "address_ja": null,
+   "town_ja": "大字加茂",
+   "town_en": null,
+   "lat": 37.670035,
+   "lon": 139.035258,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 152090004,
+   "registry": null,
+   "name_ja": "加茂山公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15209",
+   "address_ja": null,
+   "town_ja": "大字加茂",
+   "town_en": null,
+   "lat": 37.670035,
+   "lon": 139.035258,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 152090001,
+   "place": 152090001,
+   "name_ja": "加茂まつり 青海神社春季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "F:5:20:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-20",
+     "end": "2027-05-21",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30174.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30962.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1917.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152090002,
+   "place": 152090002,
+   "name_ja": "上条まつり 長瀬神社春季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:6:14:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-14",
+     "end": "2026-06-15",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-14",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30174.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30963.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152090003,
+   "place": 152090003,
+   "name_ja": "越後加茂川夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:14:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30174.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2435.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152090004,
+   "place": 152090001,
+   "name_ja": "青海神社秋季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:31:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-31",
+     "end": "2027-09-01",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30174.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152090005,
+   "place": 152090002,
+   "name_ja": "長瀬神社秋季祭礼",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭礼",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-14",
+     "end": "2027-09-15",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kamo-city",
+     "url": "https://www.city.kamo.niigata.jp/docs/30174.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 152090006,
+   "place": 152090004,
+   "name_ja": "雪椿まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-04",
+     "end": "2026-04-19",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1914.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

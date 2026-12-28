@@ -1,0 +1,629 @@
+{
+ "places": [
+  {
+   "id": 151050001,
+   "registry": null,
+   "name_ja": "新津本町目抜き通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "新津",
+   "town_en": "Niitsu",
+   "lat": 37.804792,
+   "lon": 139.110947,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151050002,
+   "registry": null,
+   "name_ja": "小須戸商工会館前交差点付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "小須戸",
+   "town_en": "Kosudo",
+   "lat": 37.764104,
+   "lon": 139.073185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151050003,
+   "registry": null,
+   "name_ja": "小須戸 町屋ギャラリー薩摩屋ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "小須戸",
+   "town_en": "Kosudo",
+   "lat": 37.764104,
+   "lon": 139.073185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151050004,
+   "registry": null,
+   "name_ja": "秋葉神社",
+   "name_reading": "あきはじんじゃ",
+   "name_en": "Akiba Shrine",
+   "kind": "shrine",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "秋葉三丁目",
+   "town_en": "Akiha 3",
+   "lat": 37.785013,
+   "lon": 139.136996,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135461624"
+  },
+  {
+   "id": 151050005,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "市之瀬",
+   "town_en": "Ichinose",
+   "lat": 37.831993,
+   "lon": 139.081897,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151050006,
+   "registry": null,
+   "name_ja": "満願寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "満願寺",
+   "town_en": "Manganji",
+   "lat": 37.811395,
+   "lon": 139.141211,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151050007,
+   "registry": null,
+   "name_ja": "小須戸本町1丁目",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "小須戸",
+   "town_en": "Kosudo",
+   "lat": 37.764104,
+   "lon": 139.073185,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151050008,
+   "registry": null,
+   "name_ja": "阿賀野川水辺プラザ公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 151050009,
+   "registry": null,
+   "name_ja": "中野邸記念館・石油の里公園一帯",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15105",
+   "address_ja": null,
+   "town_ja": "中野一丁目",
+   "town_en": "Nakano 1",
+   "lat": 37.837344,
+   "lon": 139.116599,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 151050001,
+   "place": 151050001,
+   "name_ja": "にいつ夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "F:8:19:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-19",
+     "end": "2026-08-20",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-16",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-19",
+     "end": "2027-08-20",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1896.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/akiha/kohoshi/kouhou/r07/akiha_0803/akiha_440_1.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/akiha/about/saijiki/summer.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050002,
+   "place": 151050002,
+   "name_ja": "小須戸燈籠押合いまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:24:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-24",
+     "end": "2026-08-25",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-24",
+     "end": "2027-08-25",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_12950.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/akiha/kohoshi/kouhou/r07/akiha_0803/akiha_440_1.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050003,
+   "place": 151050003,
+   "name_ja": "在郷町小須戸 ひな・町屋めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-03-07",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_44062.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050004,
+   "place": 151050004,
+   "name_ja": "秋葉神社春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:4:23:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-23",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/akihaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050005,
+   "place": 151050004,
+   "name_ja": "秋葉神社秋季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:24:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-24",
+     "end": "2027-09-25",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/akihaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050006,
+   "place": 151050005,
+   "name_ja": "八坂神社カッパ神様例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "カッパ神様例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-15",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/akihaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050007,
+   "place": 151050006,
+   "name_ja": "満願寺獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "SATSUN:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-05",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/akihaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050008,
+   "place": 151050007,
+   "name_ja": "小須戸甚句の盆踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/akihaku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050009,
+   "place": 151050008,
+   "name_ja": "阿賀野川あきはなびまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_3928.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/shisei/koho/kohoshi/shiho/backnumber/r08/shiho260719/3_01.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151050010,
+   "place": 151050009,
+   "name_ja": "新津石油の里紅葉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/akiha/about/saijiki/autumn.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

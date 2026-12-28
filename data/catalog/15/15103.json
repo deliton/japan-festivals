@@ -1,0 +1,1314 @@
+{
+ "places": [
+  {
+   "id": 151030001,
+   "registry": null,
+   "name_ja": "新潟市中心部 萬代橋・柾谷小路・白山神社ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.919444,
+   "lon": 139.053056,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 151030002,
+   "registry": null,
+   "name_ja": "蒲原神社",
+   "name_reading": "かんばらじんじゃ",
+   "name_en": "Kanbara Shrine",
+   "kind": "shrine",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "長嶺町",
+   "town_en": "Nagaminemachi",
+   "lat": 37.91475,
+   "lon": 139.070125,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q63148107"
+  },
+  {
+   "id": 151030003,
+   "registry": null,
+   "name_ja": "万代シテイ十字路ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "万代一丁目",
+   "town_en": "Bandai 1",
+   "lat": 37.916306,
+   "lon": 139.055722,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 151030004,
+   "registry": null,
+   "name_ja": "信濃川右岸やすらぎ堤",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "八千代二丁目",
+   "town_en": "Yachiyo 2",
+   "lat": 37.915634,
+   "lon": 139.051969,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030005,
+   "registry": null,
+   "name_ja": "新潟県立スポーツ公園 カナール周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "清五郎",
+   "town_en": "Seigoro",
+   "lat": 37.881832,
+   "lon": 139.053083,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030006,
+   "registry": null,
+   "name_ja": "新潟縣護國神社",
+   "name_reading": null,
+   "name_en": "Niigata Gokoku Shrine",
+   "kind": "shrine",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "西船見町",
+   "town_en": "Nishifunamicho",
+   "lat": 37.922044,
+   "lon": 139.029075,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11503581"
+  },
+  {
+   "id": 151030007,
+   "registry": null,
+   "name_ja": "古町通1番町～6番町・古町愛宕神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.922923,
+   "lon": 139.044118,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030008,
+   "registry": null,
+   "name_ja": "関屋浜海水浴場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "関屋",
+   "town_en": "Sekiya",
+   "lat": 37.915905,
+   "lon": 139.01465,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030009,
+   "registry": null,
+   "name_ja": "昭和大橋上流 信濃川",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.912178,
+   "lon": 139.04315,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 151030010,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": "はくさんじんじゃ",
+   "name_en": "Hakusan Shrine",
+   "kind": "shrine",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "一番堀通町",
+   "town_en": "Ichibamboridoricho",
+   "lat": 37.913048,
+   "lon": 139.038882,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030011,
+   "registry": null,
+   "name_ja": "本町通5・6番町アーケード・人情横丁・柾谷小路",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.923111,
+   "lon": 139.046356,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030012,
+   "registry": null,
+   "name_ja": "古町通5～9番町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.921557,
+   "lon": 139.044639,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 151030013,
+   "registry": null,
+   "name_ja": "歴史博物館みなとぴあ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.929833,
+   "lon": 139.057722,
+   "precision": "venue",
+   "position_source": "wikidata",
+   "wikidata": "Q11502895"
+  },
+  {
+   "id": 151030014,
+   "registry": null,
+   "name_ja": "万代テラスほか萬代橋周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "万代一丁目",
+   "town_en": "Bandai 1",
+   "lat": 37.916506,
+   "lon": 139.056743,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030015,
+   "registry": null,
+   "name_ja": "沼垂白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": "沼垂東一丁目",
+   "town_en": "Nuttarihigashi 1",
+   "lat": 37.917745,
+   "lon": 139.071182,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 151030016,
+   "registry": null,
+   "name_ja": "浄信院",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "15103",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.923111,
+   "lon": 139.046356,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 151030001,
+   "place": 151030001,
+   "name_ja": "新潟まつり",
+   "name_reading": "にいがたまつり",
+   "name_en": "Niigata Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "community",
+   "scale": "national",
+   "motif": "mikoshi",
+   "rule": "WD:8:2:6:-2:0",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-07",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-06",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": "2027-08-13",
+     "alternative_end": "2027-08-15",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1893.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-festival",
+     "url": "https://niigata-matsuri.com/news/691/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030002,
+   "place": 151030002,
+   "name_ja": "蒲原まつり",
+   "name_reading": "かんばらまつり",
+   "name_en": "Kanbara Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:6:30:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-30",
+     "end": "2026-07-03",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-06-30",
+     "end": "2027-07-03",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1889.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kanbara-shrine",
+     "url": "https://kanbarajinja.jp/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030003,
+   "place": 151030003,
+   "name_ja": "にいがた総おどり",
+   "name_reading": "にいがたそうおどり",
+   "name_en": "Niigata So-Odori Dance Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-19",
+     "end": "2026-09-23",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1899.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/shisei/koho/kohoshi/shiho/backnumber/r07/shiho250907/pdf/0907_all.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030004,
+   "place": 151030004,
+   "name_ja": "信濃川感謝祭 やすらぎ堤川まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1882.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/shisei/gaiyo/office_tokyo/ncsc/kaiinnmukesurvice/mlmg_bn.files/ming_260501.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030005,
+   "place": 151030005,
+   "name_ja": "にいがた カナール彩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-29",
+     "end": "2026-04-29",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_1877.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030006,
+   "place": 151030006,
+   "name_ja": "万燈みたま祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:14:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_45352.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030007,
+   "place": 151030007,
+   "name_ja": "明和義人祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-22",
+     "end": "2026-08-22",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_3475.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030008,
+   "place": 151030008,
+   "name_ja": "関屋浜 海の花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2437.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030009,
+   "place": 151030009,
+   "name_ja": "新潟まつり花火大会",
+   "name_reading": "にいがたまつりはなびたいかい",
+   "name_en": "Niigata Festival Fireworks",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "S:8:2",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-09",
+     "end": "2026-08-09",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-08",
+     "end": "2027-08-08",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/pickup/hanabi/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "niigata-festival",
+     "url": "https://niigata-matsuri.com/news/691/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030010,
+   "place": 151030010,
+   "name_ja": "白山神社春まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-12",
+     "end": "2026-04-18",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hakusan-shrine-niigata",
+     "url": "https://www.niigatahakusanjinja.or.jp/spring/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030011,
+   "place": 151030011,
+   "name_ja": "千灯まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/detail_2468.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030012,
+   "place": 151030012,
+   "name_ja": "古町どんどん 秋",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city-tourism",
+     "url": "https://www.nvcb.or.jp/event/detail_1033.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030013,
+   "place": 151030013,
+   "name_ja": "みなと・しもまち・川祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030014,
+   "place": 151030014,
+   "name_ja": "萬代橋誕生祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/miryoku/category_search/asobu/summer_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030015,
+   "place": 151030015,
+   "name_ja": "沼垂まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/tyuuouku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030016,
+   "place": 151030016,
+   "name_ja": "浄信院 千体仏御開帳",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "千体仏御開帳",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:23:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-23",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/kanko/bunka/shinko/bunkashigen/bunkaisannintei2.files/tyuuouku.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030017,
+   "place": 151030002,
+   "name_ja": "蒲原神社秋季祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanbara-shrine",
+     "url": "https://kanbarajinja.jp/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030018,
+   "place": 151030012,
+   "name_ja": "古町どんどん 春",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-09",
+     "end": "2026-05-10",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-city",
+     "url": "https://www.city.niigata.lg.jp/shisei/gaiyo/office_tokyo/ncsc/kaiinnmukesurvice/mlmg_bn.files/ming_260501.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030019,
+   "place": 151030006,
+   "name_ja": "新潟縣護國神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:5:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-08",
+     "end": "2027-05-08",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%B8%A3%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030020,
+   "place": 151030006,
+   "name_ja": "新潟縣護國神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:8:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-08",
+     "end": "2027-09-08",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%B8%A3%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 151030021,
+   "place": 151030002,
+   "name_ja": "蒲原神社 春季祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kanbara-shrine",
+     "url": "https://kanbarajinja.jp/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

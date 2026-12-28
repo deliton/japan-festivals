@@ -1,0 +1,278 @@
+{
+ "places": [
+  {
+   "id": 153610001,
+   "registry": null,
+   "name_ja": "護摩堂山山頂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15361",
+   "address_ja": null,
+   "town_ja": "大字田上",
+   "town_en": null,
+   "lat": 37.709578,
+   "lon": 139.074247,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 153610002,
+   "registry": null,
+   "name_ja": "道の駅たがみ・田上町交流会館",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15361",
+   "address_ja": null,
+   "town_ja": "大字原ケ崎新田",
+   "town_en": null,
+   "lat": 37.700844,
+   "lon": 139.055563,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 153610003,
+   "registry": null,
+   "name_ja": "道の駅たがみ",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15361",
+   "address_ja": null,
+   "town_ja": "大字原ケ崎新田",
+   "town_en": null,
+   "lat": 37.700844,
+   "lon": 139.055563,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 153610004,
+   "registry": null,
+   "name_ja": "梅林公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "15361",
+   "address_ja": null,
+   "town_ja": "大字田上",
+   "town_en": null,
+   "lat": 37.709578,
+   "lon": 139.074247,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 153610001,
+   "place": 153610001,
+   "name_ja": "護摩堂山湯田上温泉あじさいまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-12",
+     "end": "2026-07-05",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/spot/detail_12884.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 153610002,
+   "place": 153610002,
+   "name_ja": "TAGAMI SUMMER FESTIVAL",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/44253",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 153610003,
+   "place": 153610003,
+   "name_ja": "たけのこまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-18",
+     "end": "2026-04-30",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "niigata-tourism",
+     "url": "https://niigata-kankou.or.jp/event/43328",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 153610004,
+   "place": 153610004,
+   "name_ja": "田上うめまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-15",
+     "end": "2026-04-05",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tagami-town",
+     "url": "https://www.town.tagami.niigata.jp/kankou/docs/45725.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

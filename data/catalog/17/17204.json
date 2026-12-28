@@ -2517,23 +2517,6 @@
    "wikidata": null
   },
   {
-   "id": 172040149,
-   "registry": null,
-   "name_ja": "春日神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "17204",
-   "address_ja": null,
-   "town_ja": "門前町窕",
-   "town_en": "Monzemmachi Utsuro",
-   "lat": 37.202525,
-   "lon": 136.751625,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 172040150,
    "registry": null,
    "name_ja": "神明原神社",
@@ -2546,23 +2529,6 @@
    "town_en": "Monzemmachi Shimehara",
    "lat": 37.210481,
    "lon": 136.728554,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
-   "id": 172040151,
-   "registry": null,
-   "name_ja": "春日神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "17204",
-   "address_ja": null,
-   "town_ja": "門前町木原月",
-   "town_en": "Monzemmachi Kiharazuki",
-   "lat": 37.216257,
-   "lon": 136.729486,
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
@@ -10819,47 +10785,6 @@
    ]
   },
   {
-   "id": 172040196,
-   "place": 172040149,
-   "name_ja": "門前町窕の春日神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "M:8",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 8,
-     "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/ishikawa-wajima.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
    "id": 172040197,
    "place": 172040150,
    "name_ja": "神明原神社例大祭",
@@ -10885,47 +10810,6 @@
      "start": "2027-08-25",
      "end": "2027-08-25",
      "month": 8,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/ishikawa-wajima.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 172040198,
-   "place": 172040151,
-   "name_ja": "門前町木原月の春日神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:9:1",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-09-01",
-     "end": "2027-09-01",
-     "month": 9,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

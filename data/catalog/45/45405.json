@@ -136,88 +136,6 @@
    ]
   },
   {
-   "id": 454050003,
-   "place": 454050002,
-   "name_ja": "川南の白髭神社 夏祭り",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "summer_night",
-   "rule": "F:7:19",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-07-19",
-     "end": "2027-07-19",
-     "month": 7,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-miyazaki.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 454050004,
-   "place": 454050002,
-   "name_ja": "川南の白髭神社 節分祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": null,
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "setsubun",
-   "rule": "F:2:1",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-02-01",
-     "end": "2027-02-01",
-     "month": 2,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-miyazaki.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
    "id": 454050005,
    "place": 454050003,
    "name_ja": "平田神社例大祭",
@@ -233,15 +151,15 @@
    "category": "shrine",
    "scale": "neighbourhood",
    "motif": "kagura",
-   "rule": "F:11:26:2",
+   "rule": "F:11:25",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-11-26",
-     "end": "2027-11-27",
+     "start": "2027-11-25",
+     "end": "2027-11-25",
      "month": 11,
      "state": "uncertain",
      "alternative_start": null,
@@ -252,8 +170,8 @@
    "past": [],
    "sources": [
     {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-miyazaki.htm",
+     "source": "miyazaki-shrine-youth",
+     "url": "https://www.m-shinsei.jp/m_shrine/%E5%B9%B3%E7%94%B0%E7%A5%9E%E7%A4%BE%EF%BC%88%E3%81%B8%E3%81%84%E3%81%A0%E3%81%98%E3%82%93%E3%81%98%E3%82%83%EF%BC%89/",
      "checked_on": "2026-12-28"
     }
    ]
@@ -293,8 +211,8 @@
    "past": [],
    "sources": [
     {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/miyazaki-miyazaki.htm",
+     "source": "miyazaki-shrine-youth",
+     "url": "https://www.m-shinsei.jp/m_shrine/%E5%B9%B3%E7%94%B0%E7%A5%9E%E7%A4%BE%EF%BC%88%E3%81%B8%E3%81%84%E3%81%A0%E3%81%98%E3%82%93%E3%81%98%E3%82%83%EF%BC%89/",
      "checked_on": "2026-12-28"
     }
    ]

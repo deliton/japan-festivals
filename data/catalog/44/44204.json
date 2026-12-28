@@ -324,23 +324,6 @@
    "wikidata": null
   },
   {
-   "id": 442040020,
-   "registry": null,
-   "name_ja": "川原天満宮",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "44204",
-   "address_ja": null,
-   "town_ja": "上津江町川原",
-   "town_en": "Kamitsuemachi Kawabaru",
-   "lat": 33.101772,
-   "lon": 130.974831,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 442040021,
    "registry": null,
    "name_ja": "津江神社",
@@ -1367,47 +1350,6 @@
      "year": 2027,
      "start": "2027-10-21",
      "end": "2027-10-22",
-     "month": 10,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-seibu.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 442040025,
-   "place": 442040020,
-   "name_ja": "川原天満宮例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:10:20",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-10-20",
-     "end": "2027-10-20",
      "month": 10,
      "state": "uncertain",
      "alternative_start": null,

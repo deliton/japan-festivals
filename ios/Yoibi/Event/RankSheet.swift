@@ -87,8 +87,10 @@ extension Rank {
             )
         case .bronze:
             language(
-                "1〜3のうち1つ、人出が10万人以上、または日本語版ウィキペディアに記事がある",
-                "One of points 1 to 3, at least 100,000 people, or an article of its own in the Japanese Wikipedia"
+                "1〜3のうち1つ、人出が10万人以上、または日本語版ウィキペディアに記事がある。"
+                    + "記事だけの行事は、人出が1万人未満と分かっていればランクが付きません",
+                "One of points 1 to 3, at least 100,000 people, or an article of its own in the Japanese Wikipedia. "
+                    + "With only that article, an event known to draw fewer than 10,000 people has no rank"
             )
         }
     }

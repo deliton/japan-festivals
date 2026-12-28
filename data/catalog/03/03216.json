@@ -1,0 +1,895 @@
+{
+ "places": [
+  {
+   "id": 32160001,
+   "registry": null,
+   "name_ja": "鬼越蒼前神社境内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "上鵜飼",
+   "town_en": "Kamiukai",
+   "lat": 39.749032,
+   "lon": 141.06117,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160002,
+   "registry": null,
+   "name_ja": "ビッグルーフ滝沢",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "下鵜飼",
+   "town_en": "Shimokai",
+   "lat": 39.731793,
+   "lon": 141.078399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160003,
+   "registry": null,
+   "name_ja": "ビッグルーフ滝沢横 市道向新田線",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "下鵜飼",
+   "town_en": "Shimokai",
+   "lat": 39.731793,
+   "lon": 141.078399,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160004,
+   "registry": null,
+   "name_ja": "鬼越蒼前神社",
+   "name_reading": "おにこしそうぜんじんじゃ",
+   "name_en": "Onikoshi Sōzen Shrine",
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "上鵜飼",
+   "town_en": "Kamiukai",
+   "lat": 39.747517,
+   "lon": 141.072021,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852383"
+  },
+  {
+   "id": 32160005,
+   "registry": null,
+   "name_ja": "蒼前神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "上鵜飼",
+   "town_en": "Kamiukai",
+   "lat": 39.749032,
+   "lon": 141.06117,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160006,
+   "registry": null,
+   "name_ja": "巣子地内お祭り広場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "巣子",
+   "town_en": "Sugo",
+   "lat": 39.774961,
+   "lon": 141.126215,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160007,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "大釜上釜",
+   "town_en": "Ogama Uwagama",
+   "lat": 39.705426,
+   "lon": 141.05969,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160008,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "大沢若松",
+   "town_en": null,
+   "lat": 39.72785,
+   "lon": 141.064081,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160009,
+   "registry": null,
+   "name_ja": "鬼越蒼前神社",
+   "name_reading": "おにこしそうぜんじんじゃ",
+   "name_en": "Onikoshi Sōzen Shrine",
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "鵜飼外久保",
+   "town_en": "Ukai Sotokubo",
+   "lat": 39.747517,
+   "lon": 141.072021,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q106852383"
+  },
+  {
+   "id": 32160010,
+   "registry": null,
+   "name_ja": "角掛神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "湯舟沢",
+   "town_en": "Yubunezawa",
+   "lat": 39.780427,
+   "lon": 141.091284,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160011,
+   "registry": null,
+   "name_ja": "田村神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": "篠木上篠木",
+   "town_en": "Shinogi Kamishinogi",
+   "lat": 39.717961,
+   "lon": 141.063107,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 32160012,
+   "registry": null,
+   "name_ja": "田村神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "03216",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 32160001,
+   "place": 32160001,
+   "name_ja": "春のたきざわ伝統芸能祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-05",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-prefecture",
+     "url": "https://www.pref.iwate.jp/event/moyooshi/1098496.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160002,
+   "place": 32160002,
+   "name_ja": "ビッグルーフ夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-prefecture",
+     "url": "https://www.pref.iwate.jp/event/moyooshi/1101251.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160003,
+   "place": 32160003,
+   "name_ja": "滝沢ストリートフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-03-20",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-prefecture",
+     "url": "https://www.pref.iwate.jp/event/moyooshi/1096288.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160004,
+   "place": 32160002,
+   "name_ja": "チャグチャグ馬コふれあいまつり in 滝沢",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-13",
+     "end": "2026-06-13",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-06",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "takizawa-city",
+     "url": "https://www.city.takizawa.iwate.jp/data/takizawa_kankou/kanko_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160005,
+   "place": 32160004,
+   "name_ja": "チャグチャグ馬コ初詣",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2027-01",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160006,
+   "place": 32160002,
+   "name_ja": "滝沢スイカまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:8:11",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-11",
+     "end": "2027-08-11",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwatetabi",
+     "url": "https://iwatetabi.jp/events/?month=2026-08",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "takizawa-city",
+     "url": "https://www.city.takizawa.iwate.jp/data/takizawa_kankou/kanko_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160007,
+   "place": 32160005,
+   "name_ja": "滝沢駒踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:6:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-prefecture",
+     "url": "http://www.bunka.pref.iwate.jp/archive/ent43",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160008,
+   "place": 32160002,
+   "name_ja": "滝沢市産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-29",
+     "end": "2026-08-30",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takizawa-city",
+     "url": "https://www.city.takizawa.iwate.jp/data/takizawa_kankou/kanko_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160009,
+   "place": 32160006,
+   "name_ja": "滝沢山車まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "takizawa-city",
+     "url": "https://www.city.takizawa.iwate.jp/data/takizawa_kankou/kanko_event.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160010,
+   "place": 32160007,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-01",
+     "end": "2027-09-01",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13867467.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160011,
+   "place": 32160008,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13867503.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160012,
+   "place": 32160009,
+   "name_ja": "鬼越蒼前神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-15",
+     "end": "2027-06-15",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13867497.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160013,
+   "place": 32160010,
+   "name_ja": "角掛神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:9:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-09",
+     "end": "2027-09-09",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13867480.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160014,
+   "place": 32160011,
+   "name_ja": "田村神社例大祭（篠木上篠木）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（篠木上篠木）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13867455.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 32160015,
+   "place": 32160012,
+   "name_ja": "田村神社例大祭（滝沢後）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（滝沢後）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:16:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-16",
+     "end": "2027-07-16",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwate-shrine-search",
+     "url": "https://ganshinsei.livedoor.blog/archives/13867443.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -11,6 +11,7 @@ struct RankChoice: View {
             option(nil, language("すべて", "All"))
             ForEach(Rank.allCases, id: \.self) { option($0, $0.filterTitle(language)) }
         }
+        .fixedSize(horizontal: false, vertical: true)
         .padding(2)
         .background(fill, in: .rect(cornerRadius: 12))
         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
@@ -30,7 +31,7 @@ struct RankChoice: View {
             }
             .foregroundStyle(isOn ? Color.onInk : Color.ink)
             .padding(.horizontal, 2).padding(.vertical, 5)
-            .frame(maxWidth: .infinity, minHeight: 54)
+            .frame(maxWidth: .infinity, minHeight: 54, maxHeight: .infinity)
             .background(isOn ? Color.ink : Color.clear, in: .rect(cornerRadius: 10))
             .contentShape(.rect)
         }

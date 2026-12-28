@@ -89,8 +89,12 @@ struct DayCellView: View {
                 .opacity(isLit ? 1 : 0.2)
         }
         .frame(maxWidth: 46, minHeight: Self.height, maxHeight: Self.height, alignment: .top)
-        .background(isSelected ? Color.nightRaised : Color.clear, in: .rect(cornerRadius: 10))
-        .overlay { if isSelected { RoundedRectangle(cornerRadius: 10).strokeBorder(Color.snow, lineWidth: 2) } }
+        .background {
+            if isSelected {
+                RoundedRectangle(cornerRadius: 10).fill(Color.nightRaised).strokeBorder(Color.snow, lineWidth: 2)
+                    .padding(.vertical, -3)
+            }
+        }
         .overlay(alignment: .topLeading) {
             if cell.isHoliday {
                 Text(language("祝", "H")).font(.system(size: 12, weight: .bold)).foregroundStyle(Color.holiday)

@@ -35,6 +35,7 @@ public final class EventDatabase {
         let dates = try dates(of: occurrence)
         return EventDetail(
             summary: current,
+            edition: Edition(of: current.year, among: try days(of: event)),
             rule: try rule(of: event),
             past: try past(of: event),
             sources: try sources(of: event),
@@ -191,6 +192,18 @@ extension EventDatabase {
                 )
             }
         }.compactMap { $0 }
+    }
+
+    private func days(of event: Int) throws -> [FestivalDay] {
+        try connection.rows(
+            "SELECT id, year, start_date, end_date, month, state FROM occurrence WHERE event_id = ?", [.init(event)]
+        ) { row in
+            FestivalDay(
+                id: row.integer(0), year: row.integer(1), start: row.optionalText(2).flatMap { Day($0) },
+                end: row.optionalText(3).flatMap { Day($0) }, month: row.optionalInteger(4),
+                state: DateState(rawValue: row.text(5)) ?? .uncertain
+            )
+        }
     }
 
     private func dates(of occurrence: Int) throws -> (alternative: ClosedRange<Day>?, checkedOn: Day?) {

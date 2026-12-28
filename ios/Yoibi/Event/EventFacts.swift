@@ -36,7 +36,7 @@ struct EventFacts: View {
                 title: language("場所", "Place"), value: text.fullPlace(event.place),
                 note: event.place.reading.map { language("読み方：\($0)", "Reading: \($0)") }
             )
-            if let habit = detail.rule.flatMap(RuleText(language: language).habit) {
+            if let habit = detail.usualRule.flatMap(RuleText(language: language).habit) {
                 FactRow(title: language("開催日", "Days"), value: habit)
             }
             AlternativeRow(detail: detail, text: text)

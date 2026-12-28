@@ -13,8 +13,11 @@ struct DateBasisSheet: View {
     var body: some View {
         SheetScaffold(title: language("この日付の根拠", "Where this date comes from")) {
             StatusPill(state: event.state)
+            if detail.edition.isSeveral {
+                fact(language("すべての開催日", "All days"), text.list(detail.edition))
+            }
             if let rule = detail.rule {
-                if let usual = rules.text(rule) {
+                if let usual = detail.usualRule.flatMap(rules.text) {
                     fact(
                         rules.isAssumed(rule)
                             ? language("仮のルール", "Assumed rule")

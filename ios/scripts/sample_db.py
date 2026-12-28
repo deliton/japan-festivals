@@ -213,6 +213,23 @@ def detailed(sample: Sample) -> None:
         sample.event(name, when, spot)
 
 
+def several(sample: Sample) -> None:
+    event = sample.event(
+        ("見本公園", "Mihon Park"),
+        {"start_date": "2027-10-09", "end_date": "2027-10-10", "month": 10, "state": "expected"},
+        {"lat": 36.2, "lon": 137.3, "city": FAR_CITIES[0], "kind": "venue"},
+        name_ja="見本おどり",
+        name_en="Mihon Dance Nights",
+        motif="bon_dance",
+    )
+    sample.rule(event, kind="fixed_date", month=10, day=9, length=2, basis="two_sources")
+    days = (("10-02", "confirmed"), ("10-16", "cancelled"), ("10-23", "uncertain"), (None, "month_only"))
+    for extra, (day, state) in enumerate(days, start=1):
+        date = day and f"2027-{day}"
+        when = {"start_date": date, "end_date": date, "month": 10 if day else 11, "state": state}
+        sample.add("occurrence", id=event + extra * 100, event_id=event, year=2027, checked_on=CHECKED, **when)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Adds clearly labelled sample festivals to a copy of the database")
     parser.add_argument("--source", type=Path, required=True)
@@ -235,7 +252,7 @@ def main() -> None:
             name_ja=city[0],
             name_en=city[1],
         )
-    for fill in (detailed, ranked, confirmed, undated, cancelled):
+    for fill in (detailed, ranked, confirmed, undated, cancelled, several):
         fill(sample)
     sample.db.execute("UPDATE meta SET value = ? WHERE key = 'updated_on'", (CHECKED,))
     sample.db.execute("UPDATE meta SET value = 'ios screens' WHERE key = 'synthetic'")

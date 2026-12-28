@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { addDays, type Lang, MONTHS_EN } from "@/lib/dates";
-import { PlatinumMark } from "../event/platinum";
 import { TypeIcon } from "../event/type-icon";
+import { rankName } from "../rank/copy";
 import { holidays } from "./holidays";
 import { Lantern } from "./lantern";
 import styles from "./month-grid.module.css";
@@ -23,14 +23,14 @@ export function daysOf(month: string): string[] {
   return Array.from({ length: 31 }, (_, index) => addDays(first, index)).filter((day) => day.startsWith(month));
 }
 
-const none = (date: string): DayCount => ({ date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, platinum: 0 });
+const none = (date: string): DayCount => ({ date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, tier: 0 });
 
 const SPOKEN = {
   ja: {
     comma: "、",
     date: (month: number, day: number) => `${month}月${day}日`,
     total: (count: number) => `${count}件`,
-    platinum: (count: number) => `プラチナ${count}件`,
+    tier: (name: string) => `${name}の行事あり`,
     fireworks: "花火あり",
     confirmed: "日程確定あり",
     uncertain: "すべて日程未確認",
@@ -40,7 +40,7 @@ const SPOKEN = {
     comma: ", ",
     date: (month: number, day: number) => `${MONTHS_EN[month - 1]} ${day}`,
     total: (count: number) => (count === 1 ? "1 event" : `${count} events`),
-    platinum: (count: number) => `${count} Platinum`,
+    tier: (name: string) => `${name.toLowerCase()} event`,
     fireworks: "fireworks",
     confirmed: "some dates confirmed",
     uncertain: "every date marked not confirmed",
@@ -53,7 +53,7 @@ function spoken(count: DayCount, holiday: boolean, lang: Lang): string {
   return [
     words.date(Number(count.date.slice(5, 7)), Number(count.date.slice(8))),
     words.total(count.total),
-    count.platinum > 0 && words.platinum(count.platinum),
+    count.tier > 0 && words.tier(rankName(count.tier, lang)),
     count.fireworks > 0 && words.fireworks,
     count.confirmed > 0 && words.confirmed,
     count.total > 0 && count.uncertain === count.total && words.uncertain,
@@ -68,15 +68,10 @@ function Cell({ count, holiday, lang }: { count: DayCount; holiday: boolean; lan
   return (
     <>
       {holiday && <span className={styles.holiday}>{HOLIDAY[lang]}</span>}
-      {count.platinum > 0 && (
-        <span className={styles.platinum}>
-          <PlatinumMark size={16} />
-        </span>
-      )}
       <span className={styles.fireworks}>{count.fireworks > 0 && <TypeIcon type="fireworks" size={13} />}</span>
       <span className={rest ? styles.restDay : styles.day}>{Number(count.date.slice(8))}</span>
       <span className={count.confirmed > 0 ? styles.confirmed : styles.dot} />
-      <Lantern total={count.total} uncertain={count.uncertain} />
+      <Lantern {...count} />
     </>
   );
 }

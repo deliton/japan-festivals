@@ -85,13 +85,10 @@ class FestivalTests(unittest.TestCase):
 
     def test_a_source_without_a_licence_gives_nothing_more(self):
         fact = {"key": "hours", "ja": "10時から", "source": "shrine"}
-        statement = {"criterion": "attendance", "statement_ja": "百万人", "source_url": "https://shrine.jp/b"}
         for extra in (
             {"highlight_ja": "獅子舞"},
             {"note": "parade at 10"},
             {"facts": [fact]},
-            {"platinum": [statement]},
-            {"platinum": [statement | {"source_url": "https://unknown.jp"}]},
             {"name_ja": "秋祭りです。獅子舞が出ます"},
             {"name_ja": "秋祭り（獅子舞、餅まき）"},
             {"name_ja": "秋祭り 10時から"},
@@ -112,10 +109,6 @@ class FestivalTests(unittest.TestCase):
         fact = {"key": "hours", "ja": "10時から", "source": "city"}
         self.assertEqual(errors_of(both | {"facts": [fact]}), [])
         self.assertEqual(len(errors_of(both | {"highlight_ja": "花火"})), 1)
-
-    def test_facts_and_statements_of_an_open_source_are_fine(self):
-        statement = {"criterion": "attendance", "statement_ja": "百万人", "source_url": "https://www.city.jp/b"}
-        self.assertEqual(errors_of(BY_SHRINE | {"platinum": [statement]}), [])
 
     def test_every_source_links_to_its_own_page(self):
         for sources in (

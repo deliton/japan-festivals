@@ -8,7 +8,7 @@ import { Gallery } from "@/components/event-page/gallery";
 import { pageDescription, pageTitle } from "@/components/event-page/meta";
 import { Nearby } from "@/components/event-page/nearby";
 import styles from "@/components/event-page/page.module.css";
-import { PlatinumNote } from "@/components/event-page/platinum-note";
+import { RankNote } from "@/components/event-page/rank-note";
 import { Story } from "@/components/event-page/story";
 import { Summary } from "@/components/event-page/summary";
 import type { EventDetail } from "@/lib/types";
@@ -85,7 +85,7 @@ export default async function Page({ params }: PageProps<"/[lang]/events/[slug]"
       <AppNote lang={lang} />
       <Credits detail={detail} lang={lang} />
       {event.state !== "cancelled" && <DateBasis detail={detail} lang={lang} />}
-      {event.is_platinum === 1 && <PlatinumNote platinum={detail.platinum} lang={lang} />}
+      {event.tier !== 0 && <RankNote tier={event.tier} reasons={detail.tier_reasons} lang={lang} />}
     </div>
   );
 }

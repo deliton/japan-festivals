@@ -2,7 +2,8 @@ import type { DatabaseSync } from "node:sqlite";
 import { clauseOf, type Filters } from "./clauses";
 import { addDays } from "./dates";
 import { all } from "./db";
-import type { State } from "./types";
+import { tierOfItsDays } from "./rank";
+import type { State, Tier } from "./types";
 
 interface Day {
   date: string;
@@ -10,7 +11,7 @@ interface Day {
   fireworks: number;
   confirmed: number;
   uncertain: number;
-  platinum: number;
+  tier: Tier;
 }
 
 export interface Days {
@@ -25,14 +26,14 @@ interface Row {
   month: number | null;
   state: State;
   has_fireworks: number;
-  is_platinum: number;
+  tier: Tier;
 }
 
 function rowsOf(db: DatabaseSync, filters: Filters): Row[] {
   const { sql, values } = clauseOf(db, filters);
   return all<Row>(
     db,
-    `SELECT start_date, end_date, year, month, state, has_fireworks, is_platinum FROM occurrence
+    `SELECT start_date, end_date, year, month, state, has_fireworks, tier FROM occurrence
      JOIN event ON event.id = event_id WHERE state <> 'cancelled' AND ${sql.join(" AND ")}`,
     values,
   );
@@ -44,7 +45,7 @@ function eachDay(days: Map<string, Day>, { from, to }: Range, row: Row, change: 
   if (!row.start_date || !row.end_date) return;
   const last = row.end_date < to ? row.end_date : to;
   for (let date = row.start_date > from ? row.start_date : from; date <= last; date = addDays(date, 1)) {
-    const day = days.get(date) ?? { date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, platinum: 0 };
+    const day = days.get(date) ?? { date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, tier: 0 };
     days.set(date, day);
     change(day);
   }
@@ -54,6 +55,7 @@ export function countDays(db: DatabaseSync, filters: Filters & Range): Days {
   const days = new Map<string, Day>();
   const undated = new Map<string, number>();
   for (const row of rowsOf(db, filters)) {
+    const tier = tierOfItsDays(row);
     if (!row.start_date && row.month) {
       const month = `${row.year}-${String(row.month).padStart(2, "0")}`;
       undated.set(month, (undated.get(month) ?? 0) + 1);
@@ -63,11 +65,8 @@ export function countDays(db: DatabaseSync, filters: Filters & Range): Days {
       day.fireworks += row.has_fireworks;
       day.confirmed += Number(row.state === "confirmed");
       day.uncertain += Number(row.state === "uncertain");
+      if (tier > day.tier) day.tier = tier;
     });
-  }
-  const { from, to, type, states, query, undated: open } = filters;
-  for (const row of rowsOf(db, { from, to, type, states, query, undated: open, platinum: true })) {
-    eachDay(days, filters, row, (day) => (day.platinum += 1));
   }
   return {
     days: [...days.values()].toSorted((a, b) => a.date.localeCompare(b.date)),

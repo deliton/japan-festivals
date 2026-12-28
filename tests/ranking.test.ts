@@ -44,7 +44,7 @@ describe("ranking by place and date", () => {
     expect(items.find((event) => event.name_ja === "塩屋 盆踊り")).toMatchObject({ near_index: 1 });
     expect(items.find((event) => event.name_ja === "真陽盆おどり大会")).toMatchObject({ near_index: 0 });
     const event = {
-      is_platinum: 0,
+      tier: 0,
       scale: "neighbourhood",
       state: "expected",
       month: 10,
@@ -72,7 +72,7 @@ describe("ranking of crowded days", () => {
 
   it("scores the worked example of the design brief", () => {
     const base = {
-      is_platinum: 0,
+      tier: 0,
       scale: "neighbourhood",
       state: "expected",
       month: 10,
@@ -84,14 +84,15 @@ describe("ranking of crowded days", () => {
     expect(at({ start_date: "2027-10-08" }, 1)).toBeCloseTo(75.8, 1);
     expect(at({ start_date: "2027-10-09", state: "uncertain" }, 2)).toBeCloseTo(68.1, 0);
     expect(at({ start_date: "2027-10-09", state: "cancelled" }, 0)).toBe(0);
-    expect(score({ ...base, start_date: "2027-10-09", is_platinum: 1 }, "2027-10-05", [999, 187])).toBeCloseTo(70.8, 0);
+    expect(score({ ...base, start_date: "2027-10-09", tier: 3 }, "2027-10-05", [999, 187])).toBeCloseTo(90.9, 0);
+    expect(at({ start_date: "2027-10-09", tier: 2 }, 40)).toBeGreaterThan(at({ start_date: "2027-10-09" }, 1));
   });
 });
 
 describe("ranking of what is over", () => {
   it("gives nothing for the date once a festival has ended", () => {
     const event = {
-      is_platinum: 0,
+      tier: 0,
       scale: "neighbourhood",
       state: "expected",
       month: 10,

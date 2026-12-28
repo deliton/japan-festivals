@@ -1,11 +1,12 @@
 import type { DayCount } from "@/components/calendar/types";
 import { addDays } from "@/lib/dates";
 import { distanceKm, type Point } from "@/lib/geo";
-import type { EventSummary } from "@/lib/types";
+import { tierOfItsDays } from "@/lib/rank";
+import { type EventSummary, GOLD, type Tier } from "@/lib/types";
 
 export type Span = Pick<
   EventSummary,
-  "start_date" | "end_date" | "year" | "month" | "state" | "has_fireworks" | "is_platinum" | "city_code" | "lat" | "lon"
+  "start_date" | "end_date" | "year" | "month" | "state" | "has_fireworks" | "tier" | "city_code" | "lat" | "lon"
 >;
 
 type Dated = Span & { start_date: string; end_date: string };
@@ -42,16 +43,16 @@ export function nearest(place: Pick<Span, "lat" | "lon">, points: readonly Point
 export function inScope(span: Span, scope: Scope): boolean {
   if (scope.kind === "all") return true;
   if (scope.kind === "area") return scope.codes.has(span.city_code);
-  if (span.is_platinum) return true;
+  if (span.tier === GOLD) return true;
   const km = nearest(span, scope.points);
   return km !== null && km <= scope.radiusKm;
 }
 
-function addTo(days: Map<string, DayCount>, date: string, span: Span) {
-  const count = days.get(date) ?? { date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, platinum: 0 };
+function addTo(days: Map<string, DayCount>, date: string, span: Span, tier: Tier) {
+  const count = days.get(date) ?? { date, total: 0, fireworks: 0, confirmed: 0, uncertain: 0, tier: 0 };
   count.total += 1;
   count.fireworks += span.has_fireworks;
-  count.platinum += span.is_platinum;
+  if (tier > count.tier) count.tier = tier;
   count.confirmed += Number(span.state === "confirmed");
   count.uncertain += Number(span.state === "uncertain");
   days.set(date, count);
@@ -61,7 +62,8 @@ export function countSpans(spans: readonly Span[], from: string, to: string): Ma
   const days = new Map<string, DayCount>();
   for (const span of spans.filter(isLit)) {
     const last = earlier(span.end_date, to);
-    for (let date = later(span.start_date, from); date <= last; date = addDays(date, 1)) addTo(days, date, span);
+    const tier = tierOfItsDays(span);
+    for (let date = later(span.start_date, from); date <= last; date = addDays(date, 1)) addTo(days, date, span, tier);
   }
   return days;
 }

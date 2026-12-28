@@ -2,12 +2,14 @@
 
 import type { Lang } from "@/lib/dates";
 import { TYPE_LABEL } from "@/lib/text";
-import { STATES, TYPES } from "@/lib/types";
-import { PlatinumMark } from "../event/platinum";
+import { RANK_NAMES, STATES, TYPES } from "@/lib/types";
 import { TypeIcon } from "../event/type-icon";
-import { type ListAddress, SCALES } from "./address";
+import { RANK } from "../rank/copy";
+import { RankChoice } from "../rank/medal";
+import type { ListAddress } from "./address";
 import { Choice, Group, toggled } from "./choice";
 import { LIST } from "./copy";
+import segments from "../rank/rank.module.css";
 import styles from "./filters.module.css";
 import type { Draft } from "./use-draft";
 import { rangeOf, WHENS, type When } from "./when";
@@ -72,27 +74,27 @@ export function WhenField({ lang, draft, change, today }: FieldProps & { today: 
   );
 }
 
-export function ScaleField({ lang, draft, change }: FieldProps) {
-  const words = LIST[lang];
-  const { scales, platinum } = draft.address;
+export function RankField({ lang, draft, change }: FieldProps) {
+  const { tier } = draft.address;
   return (
-    <Group title={words.scale}>
-      {SCALES.map((scale) => (
-        <Choice
-          key={scale}
-          name="scale"
-          value={scale}
-          checked={scales.length === 0 || scales.includes(scale)}
-          onChange={(on) => change({ scales: toggled(SCALES, scales, scale, on) })}
-        >
-          {words.scales[scale]}
-        </Choice>
-      ))}
-      <Choice name="platinum" value="1" checked={platinum} onChange={(on) => change({ platinum: on })}>
-        <PlatinumMark />
-        {words.platinumOnly}
-      </Choice>
-    </Group>
+    <fieldset className={styles.group}>
+      <legend>{RANK[lang].rank}</legend>
+      <div className={`${segments.segments} ${styles.ranks}`}>
+        {[undefined, ...RANK_NAMES].map((name) => (
+          <label key={name ?? "all"}>
+            <input
+              type="radio"
+              name="tier"
+              value={name ?? ""}
+              checked={tier === name}
+              onChange={() => change({ tier: name })}
+            />
+            <RankChoice name={name} lang={lang} />
+          </label>
+        ))}
+      </div>
+      <p className={styles.hint}>{LIST[lang].rankHint}</p>
+    </fieldset>
   );
 }
 

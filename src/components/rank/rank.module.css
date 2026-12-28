@@ -1,0 +1,120 @@
+.gold {
+  --metal: #f6d36b;
+  --metal-line: #8a6100;
+  --glow: 0 0 4px #e0a81e;
+}
+
+.silver {
+  --metal: #e6ebf1;
+  --metal-line: #5f6e82;
+  --glow: 0 0 3px #8fa6c4;
+}
+
+.bronze {
+  --metal: #edb68c;
+  --metal-line: #8a4b22;
+  --glow: 0 0 0 transparent;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 1.6875rem;
+  padding: 0 0.625rem 0 0.25rem;
+  border: 1px solid var(--metal-line);
+  border-radius: 99px;
+  background: var(--metal);
+  color: #141b2e;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mark {
+  display: inline-flex;
+  flex: none;
+  vertical-align: middle;
+}
+
+.frame {
+  position: relative;
+  flex: none;
+  padding: 3px;
+  border: 1px solid var(--metal-line);
+  border-radius: 0.8125rem;
+  background: var(--metal);
+  box-shadow: var(--glow);
+}
+
+.frame.gold {
+  animation: glow 2.4s ease-in-out infinite;
+}
+
+.frame > .mark {
+  position: absolute;
+  top: -0.6875rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes glow {
+  50% {
+    box-shadow: 0 0 9px #ffd45c;
+  }
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px;
+  max-width: 26.75rem;
+  padding: 2px;
+  border-radius: 0.75rem;
+  background: var(--sunk);
+}
+
+.segments a,
+.segments label {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1875rem;
+  min-width: 0;
+  min-height: 3.375rem;
+  padding: 0.3125rem 0.125rem;
+  border-radius: 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+}
+
+.segments a:hover,
+.segments label:hover {
+  text-decoration: underline;
+}
+
+.segments a[aria-current],
+.segments label:has(input:checked) {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.segments input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.segments label:has(input:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}

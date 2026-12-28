@@ -1,6 +1,7 @@
 import type { CoveredPrefecture } from "@/app/_data/list";
 import { type Lang, rangeText } from "@/lib/dates";
 import { STATE_LABEL, TYPE_LABEL } from "@/lib/text";
+import { RANK } from "../rank/copy";
 import type { ListAddress } from "./address";
 import { LIST } from "./copy";
 
@@ -26,15 +27,14 @@ function areaText({ prefecture, city }: ListAddress, lang: Lang, areas: readonly
 
 export function conditionsOf(address: ListAddress, lang: Lang, areas: readonly CoveredPrefecture[]): Condition[] {
   const words = LIST[lang];
-  const { q, type, scales, platinum, states, undated, radius } = address;
+  const { q, type, tier, states, undated, radius } = address;
   const found: [string | null | undefined | false, Partial<ListAddress>][] = [
     [datesText(address, lang), { from: undefined, to: undefined }],
     [q && words.quoted(q), { q: undefined }],
     [areaText(address, lang, areas), { prefecture: undefined, city: undefined }],
     [radius ? words.within(radius) : null, { radius: undefined }],
     [type && TYPE_LABEL[type][lang], { type: undefined }],
-    [platinum && words.platinum, { platinum: false }],
-    [scales.map((scale) => words.scales[scale]).join(lang === "ja" ? "と" : ", "), { scales: [] }],
+    [tier && RANK[lang].atLeast[tier], { tier: undefined }],
     [states.map((state) => STATE_LABEL[state][lang]).join(lang === "ja" ? "と" : ", "), { states: [] }],
     [undated === false && `${words.names.undated}${lang === "ja" ? "を除く" : " left out"}`, { undated: undefined }],
   ];

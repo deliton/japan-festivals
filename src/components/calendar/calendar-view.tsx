@@ -1,13 +1,16 @@
 import type { Lang } from "@/lib/dates";
+import type { RankName } from "@/lib/types";
+import { RankLinks } from "../rank/rank-links";
 import { Icon } from "../ui/icon";
 import styles from "./calendar.module.css";
 import { CALENDAR, fullMonth, monthName } from "./copy";
 import { type Addresses, DayPanel, StepLink } from "./day-panel";
 import { EventRows } from "./event-rows";
 import { Legend, type LegendScope } from "./legend";
-import { calendarHref, listHref, type Query } from "./links";
+import { calendarHref, listHref, type Query, tierQuery } from "./links";
 import { daysOf, MonthGrid } from "./month-grid";
 import { MonthHeading } from "./month-heading";
+import { Pending } from "./pending";
 import { ScopeNote, ScopeSwitch } from "./scope-switch";
 import type { CalendarMonth } from "./types";
 import { YearBar } from "./year-bar";
@@ -17,10 +20,11 @@ interface Props {
   calendar: CalendarMonth;
   scope: LegendScope;
   query: Query;
+  tier: RankName | undefined;
   onMonthPage: boolean;
 }
 
-function addressesOf({ lang, calendar: { month }, query, scope, onMonthPage }: Props): Addresses {
+function addressesOf({ lang, calendar: { month }, query, scope, tier, onMonthPage }: Props): Addresses {
   return {
     day: (day) => calendarHref(lang, onMonthPage || !day.startsWith(month) ? day.slice(0, 7) : null, query, day),
     month: (item) => calendarHref(lang, item, query),
@@ -31,11 +35,18 @@ function addressesOf({ lang, calendar: { month }, query, scope, onMonthPage }: P
         ...(from === to ? [["undated", "0"] as const] : []),
         ...(state ? [["state", state] as const] : []),
       ]),
-    everywhere: scope.kind === "near" ? calendarHref(lang, month, []) : null,
+    everywhere: scope.kind === "near" ? calendarHref(lang, month, tierQuery(tier)) : null,
   };
 }
 
-function Controls({ lang, calendar, scope, query, addresses }: Omit<Props, "onMonthPage"> & { addresses: Addresses }) {
+function Controls({
+  lang,
+  calendar,
+  scope,
+  query,
+  tier,
+  addresses,
+}: Omit<Props, "onMonthPage"> & { addresses: Addresses }) {
   const words = CALENDAR[lang];
   const { month, previous, next } = calendar;
   return (
@@ -43,6 +54,7 @@ function Controls({ lang, calendar, scope, query, addresses }: Omit<Props, "onMo
       <ScopeSwitch
         lang={lang}
         path={calendarHref(lang, month, [])}
+        tier={tier}
         nearHref={scope.kind === "near" ? calendarHref(lang, month, query) : null}
         inArea={scope.kind === "area"}
       />
@@ -87,18 +99,24 @@ function Undated({ lang, calendar, addresses }: { lang: Lang; calendar: Calendar
 }
 
 export function CalendarView(props: Props) {
-  const { lang, calendar, scope, query } = props;
+  const { lang, calendar, scope, query, tier } = props;
+  const place = query.filter(([name]) => name !== "tier");
   const { month, days, chosen, year } = calendar;
   const addresses = addressesOf(props);
-  const place = query.map(([, value]) => value).join();
   return (
     <div className={styles.layout}>
       <div className={styles.wall}>
         <MonthHeading lang={lang} month={month} area={scope.kind === "area" ? scope.name : null} />
-        <Controls lang={lang} calendar={calendar} scope={scope} query={query} addresses={addresses} />
+        <Controls lang={lang} calendar={calendar} scope={scope} query={query} tier={tier} addresses={addresses} />
+        <RankLinks
+          lang={lang}
+          current={tier}
+          hrefOf={(name) => calendarHref(lang, month, [...place, ...tierQuery(name)])}
+          pending={<Pending kind="month" />}
+        />
         {scope.kind === "all" && <ScopeNote lang={lang} />}
         <YearBar lang={lang} entries={year} current={month} hrefOf={addresses.month} />
-        <div className={styles.lanterns} key={place}>
+        <div className={styles.lanterns} key={query.join()}>
           <MonthGrid lang={lang} month={month} days={days} hrefOf={addresses.day} selected={chosen?.date} linkEmpty />
           <p className={styles.loading}>{CALENDAR[lang].loading}</p>
         </div>

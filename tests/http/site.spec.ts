@@ -69,6 +69,15 @@ it("serves the days of a month", async () => {
   expect(undated).toEqual([{ month: "2027-08", total: 1 }]);
 });
 
+it("keeps only what has the rank asked for, and says why", async () => {
+  const { items } = await json<RankedPage>("/api/v1/events?tier=silver");
+  expect(items.map(({ id, tier }) => ({ id, tier }))).toEqual([{ id: 1045, tier: 3 }]);
+  const { tier_reasons } = await json<EventDetail>("/api/v1/events/1045");
+  expect(tier_reasons.map(({ criterion }) => criterion)).toEqual(["article", "visitors"]);
+  for (const page of ["list", "map", "calendar/2027-01"])
+    expect(await html(`/ja/${page}?tier=gold`)).toContain("神戸ルミナリエ");
+});
+
 it("serves the map area", async () => {
   const country = await json<MapView>("/api/v1/map?bbox=122,24,154,46&zoom=5&from=2027-07-01&to=2027-08-31");
   expect(country.clusters.length).toBeLessThanOrEqual(60);
@@ -125,6 +134,8 @@ it.each([
   ["/api/v1/events?city=1", "city"],
   ["/api/v1/days?from=2027-01-01", "to"],
   ["/api/v1/days?from=2027-01-01&to=2029-01-01", "to"],
+  ["/api/v1/events?tier=platinum", "tier"],
+  ["/api/v1/events?platinum=1", "platinum"],
   ["/api/v1/map?bbox=1,2,3&zoom=5", "bbox"],
   ["/api/v1/map?bbox=135,34,134,35&zoom=5", "bbox"],
   ["/api/v1/map?bbox=134,34,135,35", "zoom"],

@@ -1,10 +1,11 @@
 import { memo } from "react";
 import type { Lang } from "@/lib/dates";
+import type { Rank } from "@/lib/types";
 import { TypeIcon } from "../event/type-icon";
+import { METAL, metalClass, NIGHT } from "../rank/metals";
 import styles from "./marker.module.css";
 import { countLabel, type MarkerData, ringOf, sizeOf } from "./markers";
 
-const CROWN = "M19 8L17 -3L22.5 1.5L26 -5L29.5 1.5L35 -3L33 8Q26 5.5 19 8Z";
 const QUESTION = "M38.6 39a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.8-1.1 1.6M41 45.6h.01";
 
 function Ring({ marker }: { marker: MarkerData }) {
@@ -39,18 +40,25 @@ function Ring({ marker }: { marker: MarkerData }) {
   );
 }
 
-function PlatinumRing() {
+const RING: Record<Rank, { line: number; metal: number }> = {
+  1: { line: 3.8, metal: 2.2 },
+  2: { line: 4.2, metal: 2.6 },
+  3: { line: 4.6, metal: 2.8 },
+};
+
+function RankRing({ rank }: { rank: Rank }) {
+  const { fill, line, crest } = METAL[rank];
   return (
-    <>
-      <circle cx="26" cy="26" r="20.5" fill="none" stroke="#7c8a9c" strokeWidth="4.2" />
-      <circle cx="26" cy="26" r="20.5" fill="none" stroke="#e6ebf1" strokeWidth="2.6" />
-      <path d={CROWN} fill="#e6ebf1" stroke="#566476" strokeWidth="1.4" strokeLinejoin="round" />
-    </>
+    <g className={metalClass(styles, rank)}>
+      <circle cx="26" cy="26" r="20.5" fill="none" stroke={line} strokeWidth={RING[rank].line} />
+      <circle cx="26" cy="26" r="20.5" fill="none" stroke={fill} strokeWidth={RING[rank].metal} />
+      <path d={crest} fill={fill} stroke={line} strokeWidth="1.4" strokeLinejoin="round" />
+    </g>
   );
 }
 
 function Pin({ marker, chosen }: { marker: MarkerData; chosen: boolean }) {
-  const { type, platinum, unconfirmed, approximate } = marker;
+  const { type, tier, unconfirmed, approximate } = marker;
   return (
     <svg width="52" height="52" viewBox="0 0 52 52" overflow="visible" aria-hidden="true" className={styles[type]}>
       {approximate ? (
@@ -64,7 +72,7 @@ function Pin({ marker, chosen }: { marker: MarkerData; chosen: boolean }) {
       <g transform="translate(13.4 13.4)" className={approximate ? styles.softGlyph : styles.glyph}>
         <TypeIcon type={type} size={25.2} />
       </g>
-      {platinum && <PlatinumRing />}
+      {tier !== 0 && <RankRing rank={tier} />}
       {unconfirmed && (
         <>
           <circle cx="41" cy="41" r="8" fill="#ffffff" stroke="#141b2e" strokeWidth="1.5" />
@@ -75,11 +83,11 @@ function Pin({ marker, chosen }: { marker: MarkerData; chosen: boolean }) {
   );
 }
 
-function PlatinumCluster({ count }: { count: string }) {
+function RankCluster({ count, rank }: { count: string; rank: Rank }) {
   return (
     <svg width="52" height="52" viewBox="0 0 52 52" overflow="visible" aria-hidden="true">
-      <circle cx="26" cy="26" r="19" fill="#141b2e" />
-      <PlatinumRing />
+      <circle cx="26" cy="26" r="19" fill={NIGHT} />
+      <RankRing rank={rank} />
       <text x="26" y="31.5" textAnchor="middle" fontSize="15" fontWeight="700" fill="#ffffff">
         {count}
       </text>
@@ -89,7 +97,8 @@ function PlatinumCluster({ count }: { count: string }) {
 
 function Face({ marker, lang, chosen }: { marker: MarkerData; lang: Lang; chosen: boolean }) {
   const count = countLabel(marker.count, lang);
-  if (marker.kind === "cluster" && marker.platinum) return <PlatinumCluster count={count} />;
+  const { tier } = marker;
+  if (marker.kind === "cluster" && tier !== 0) return <RankCluster count={count} rank={tier} />;
   if (marker.kind === "cluster") {
     return (
       <>

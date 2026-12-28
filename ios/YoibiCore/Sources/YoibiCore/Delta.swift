@@ -76,7 +76,7 @@ enum ContentHash {
     static let tables = [
         "municipality", "source", "place", "event", "old_address", "event_text", "event_fact", "rule", "occurrence",
         "past_date", "event_source",
-        "image", "event_image", "platinum_criterion",
+        "image", "event_image", "tier_reason",
     ]
     static let changeable = tables + ["place_text", "kind_text"]
 

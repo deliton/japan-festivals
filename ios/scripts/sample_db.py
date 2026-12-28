@@ -144,20 +144,22 @@ def platinum(sample: Sample) -> None:
         name_en="Great Festival of Mihon",
         scale="national",
         motif="danjiri",
-        is_platinum=1,
+        tier=3,
     )
     sample.story(event)
     sample.rule(event, kind="fixed_date", month=10, day=9, length=2, basis="two_sources")
     sample.past(event, ["2026-10-09", "2025-10-09"])
-    for criterion, statement in (("heritage", "見本の登録"), ("national_list", "見本の一覧")):
+    for criterion, statement in (("heritage", "見本の登録"), ("list", "見本の一覧")):
         sample.add(
-            "platinum_criterion",
+            "tier_reason",
             event_id=event,
             criterion=criterion,
+            counts=1,
             statement_ja=f"{statement}（画面確認用）",
             statement_en="Sample entry for checking the screen",
+            source_ja="見本の出典",
+            source_en="Sample source",
             source_url="https://example.com/",
-            checked_on=CHECKED,
         )
 
 
@@ -175,7 +177,7 @@ def undated(sample: Sample) -> None:
         has_fireworks=1,
         scale="national",
         motif="fireworks",
-        is_platinum=1,
+        tier=3,
     )
 
 

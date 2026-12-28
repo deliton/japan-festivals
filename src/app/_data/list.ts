@@ -3,6 +3,7 @@ import { isNarrow, type ListAddress, PAGE_SIZE, showsUndated, sortOf } from "@/c
 import type { Filters } from "@/lib/clauses";
 import { database } from "@/lib/db";
 import { countEvents } from "@/lib/queries";
+import { rankOf } from "@/lib/rank";
 import { rankEvents } from "@/lib/ranked";
 import { rankingDay } from "@/lib/request";
 import { areaCounts, perYear } from "./area-counts";
@@ -37,7 +38,7 @@ function pointOf(text: string): { lat: number; lon: number } {
 }
 
 function filtersOf(address: ListAddress, today: string): Filters {
-  const { from, to, type, states, q, scales, platinum, near, radius, prefecture, city } = address;
+  const { from, to, type, states, q, tier, near, radius, prefecture, city } = address;
   const past = to !== undefined && to < today;
   return {
     from: from ?? (past ? undefined : today),
@@ -46,8 +47,7 @@ function filtersOf(address: ListAddress, today: string): Filters {
     states: [...states],
     undated: showsUndated(address, today),
     query: q,
-    scales: [...scales],
-    platinum,
+    tier: rankOf(tier),
     prefecture,
     city,
     near: near.length > 0 ? { places: near.map(pointOf), radiusKm: radius } : undefined,

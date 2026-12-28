@@ -44,7 +44,7 @@ function resolve({ lang, month, params }: Asked): { lang: Lang; month: string; c
   const chosen = chosenScope(params);
   if (!isLang(lang) || !chosen) return null;
   if (month !== undefined && !openMonths(today())(month)) return null;
-  return { lang, month: month ?? monthToShow(chosen.scope, params, today()), chosen };
+  return { lang, month: month ?? monthToShow(chosen, params, today()), chosen };
 }
 
 export async function generateMetadata(route: Route): Promise<Metadata> {
@@ -52,7 +52,7 @@ export async function generateMetadata(route: Route): Promise<Metadata> {
   const found = resolve(asked);
   if (!found) return {};
   const { lang, month, chosen } = found;
-  const counts = stateCounts(chosen.scope, month);
+  const counts = stateCounts(chosen, month);
   const states = counts.map(({ state, count }) => ({ label: STATE_LABEL[state][lang], count }));
   const total = counts.reduce((sum, { count }) => sum + count, 0);
   const name = nameOf(chosen.scope, lang);
@@ -85,6 +85,7 @@ export async function CalendarPage(route: Route) {
         calendar={calendarMonth(month, chosen, asked.params, today())}
         scope={shown(chosen.scope, lang)}
         query={chosen.query}
+        tier={chosen.tier}
         onMonthPage={asked.month !== undefined}
       />
     </div>

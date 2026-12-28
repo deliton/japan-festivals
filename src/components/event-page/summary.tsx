@@ -1,6 +1,5 @@
 import type { Lang } from "@/lib/dates";
 import { eventName, TYPE_LABEL } from "@/lib/text";
-import { PlatinumBadge } from "../event/platinum";
 import { TypeIcon } from "../event/type-icon";
 import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
@@ -9,7 +8,8 @@ import { DatePanel } from "./date-panel";
 import { directionsUrl, factRows, isExact, isUnread } from "./facts";
 import { FactsList } from "./facts-list";
 import styles from "./page.module.css";
-import { PLATINUM_ID } from "./platinum-note";
+import { RankBadge } from "../rank/medal";
+import { RANK_NOTE, RANK_NOTE_ID } from "./rank-copy";
 import type { EventDetail, EventSummary } from "@/lib/types";
 
 function Reading({ event, lang }: { event: EventSummary; lang: Lang }) {
@@ -61,10 +61,10 @@ export function Summary({ detail, lang, today }: { detail: EventDetail; lang: La
       <div className={styles.kind}>
         <TypeIcon type={event.type} size={20} />
         <strong className={styles[event.type]}>{TYPE_LABEL[event.type][lang]}</strong>
-        {event.is_platinum === 1 && (
-          <button type="button" popoverTarget={PLATINUM_ID} className={styles.platinum}>
-            <PlatinumBadge lang={lang} />
-            <span className={ui.visuallyHidden}>{EVENT_PAGE[lang].platinum}</span>
+        {event.tier > 0 && (
+          <button type="button" popoverTarget={RANK_NOTE_ID} className={styles.rank}>
+            <RankBadge tier={event.tier} lang={lang} />
+            <span className={ui.visuallyHidden}>{RANK_NOTE[lang].title}</span>
           </button>
         )}
       </div>

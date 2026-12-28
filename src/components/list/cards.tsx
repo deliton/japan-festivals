@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Fragment } from "react";
 import type { Fold, Folds } from "@/app/_data/list";
 import type { Lang } from "@/lib/dates";
+import { GOLD } from "@/lib/types";
 import { AdSlot, hasAd } from "../ad-slot";
 import { EventCard, type OriginPlace } from "../event/event-card";
 import grid from "../event/event-grid.module.css";
@@ -50,7 +51,7 @@ export function Cards({ lang, address, today, events, folds, origins }: CardsPro
         const isStart = index > 0 && index % PAGE_SIZE === 0;
         return (
           <Fragment key={event.occurrence_id}>
-            <li id={isStart ? anchorOf(index) : undefined} className={event.is_platinum ? grid.wide : undefined}>
+            <li id={isStart ? anchorOf(index) : undefined} className={event.tier === GOLD ? grid.wide : undefined}>
               <EventCard event={event} lang={lang} today={today} origins={origins} withReason />
             </li>
             {fold && <FoldRow lang={lang} address={address} today={today} fold={fold} />}

@@ -24,6 +24,10 @@
   min-width: 0;
 }
 
+.ranks {
+  margin-bottom: 0.5rem;
+}
+
 .open {
   display: flex;
   align-items: center;
@@ -45,7 +49,8 @@
     align-items: start;
   }
 
-  .open {
+  .open,
+  .layout .ranks {
     display: none;
   }
 }

@@ -2,7 +2,7 @@ import type { DatabaseSync } from "node:sqlite";
 import { clauseOf, type Filters, SUMMARY } from "./clauses";
 import { all } from "./db";
 import type { Bounds } from "./geo";
-import type { EventSummary } from "./types";
+import { type EventSummary, GOLD } from "./types";
 
 interface Cluster extends Bounds {
   lat: number;
@@ -57,11 +57,12 @@ export function mapEvents(db: DatabaseSync, asked: Bounds, zoom: number, filters
     JOIN event ON event.id = position.id JOIN place ON place.id = place_id JOIN occurrence ON occurrence.event_id = event.id
     WHERE max_lat >= ? AND min_lat <= ? AND max_lon >= ? AND min_lon <= ? AND lat >= ? AND lat < ? AND lon >= ? AND lon < ? AND ${sql.join(" AND ")}
     GROUP BY event.id)`;
+  const alone = filters.tier ?? GOLD;
   const asking = [...sides, ...sides, ...values];
   if (zoom >= PIN_ZOOM) {
     const pins = all<EventSummary>(
       db,
-      `${SUMMARY} WHERE ${once} ORDER BY is_platinum DESC, event.id LIMIT ${MAX_PINS + 1}`,
+      `${SUMMARY} WHERE ${once} ORDER BY tier DESC, event.id LIMIT ${MAX_PINS + 1}`,
       asking,
     );
     return { clusters: [], pins: pins.slice(0, MAX_PINS), truncated: pins.length > MAX_PINS };
@@ -74,11 +75,11 @@ export function mapEvents(db: DatabaseSync, asked: Bounds, zoom: number, filters
        sum(state NOT IN ('confirmed', 'cancelled')) AS unconfirmed,
        min(lon) AS west, min(lat) AS south, max(lon) AS east, max(lat) AS north
      FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id
-     WHERE is_platinum = 0 AND ${once}
+     WHERE tier < ${alone} AND ${once}
      GROUP BY CAST((place.lat + 90) / ? AS INTEGER), CAST((place.lon + 180) / ? AS INTEGER)
      ORDER BY total DESC, 1, 2 LIMIT ${MAX_CLUSTERS + 1}`,
     [...asking, cell * LAT_SHARE, cell],
   );
-  const pins = all<EventSummary>(db, `${SUMMARY} WHERE is_platinum = 1 AND ${once} ORDER BY event.id`, asking);
+  const pins = all<EventSummary>(db, `${SUMMARY} WHERE tier >= ${alone} AND ${once} ORDER BY event.id`, asking);
   return { clusters: clusters.slice(0, MAX_CLUSTERS), pins, truncated: clusters.length > MAX_CLUSTERS };
 }

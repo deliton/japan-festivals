@@ -7,12 +7,13 @@ from pathlib import Path
 import addresses
 import rows
 import stories
+import tiers
 import tree
 from closed import refuse_closed
 from editions import ROOT, edition
 from search_text import indexed
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 CONTENT_TABLES = (
     "municipality",
     "source",
@@ -27,7 +28,7 @@ CONTENT_TABLES = (
     "event_source",
     "image",
     "event_image",
-    "platinum_criterion",
+    "tier_reason",
 )
 DELTA_TABLES = (*CONTENT_TABLES, "place_text", "kind_text")
 
@@ -154,6 +155,7 @@ def load(name: str = "open", root: Path = ROOT) -> tuple[dict, dict]:
     addresses.attach(catalog, addresses.read(*folders), name)
     stories.attach(catalog, folders)
     known = tree.read_json(data / "sources.json")
+    tiers.attach(catalog, folders, known)
     if name == "open":
         refuse_closed(catalog, known)
     sources = [

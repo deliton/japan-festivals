@@ -4,6 +4,7 @@ from collections.abc import Iterator
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 
+from ranks import rank_errors, read_ranks
 from settings import ROOT, load
 from sources import (
     NO_SITE,
@@ -200,6 +201,7 @@ def data_errors(data: Path, config: dict) -> tuple[list[str], str]:
     errors += unused_place_errors(events, places)
     errors += image_errors(images, sources, config) + found
     errors += [error for _, rows in documents(data / "links") for row in rows for error in lookup_errors(row, sources)]
+    errors += rank_errors(read_ranks(data), {event["id"] for event in events}, sources)
     errors += banned_everywhere(data, sources)
     if not events:
         errors.append("no festival found in data/catalog, so nothing was checked")

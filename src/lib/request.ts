@@ -1,7 +1,8 @@
 import { addDays, isDate, todayInJapan } from "./dates";
 import type { Filters } from "./clauses";
 import type { Point } from "./geo";
-import { SCALES, STATES, TYPES } from "./types";
+import { rankOf } from "./rank";
+import { RANK_NAMES, SCALES, STATES, TYPES } from "./types";
 
 export type ErrorCode = "bad_parameter" | "not_found";
 
@@ -25,7 +26,7 @@ export const FILTER_NAMES = [
   "type",
   "state",
   "scale",
-  "platinum",
+  "tier",
   "prefecture",
   "city",
   "q",
@@ -129,7 +130,7 @@ export function filters(params: Params): Filters {
     type: choice(params, "type", TYPES),
     states: choices(params, "state", STATES, STATES.length),
     scales: choices(params, "scale", SCALES, SCALES.length),
-    platinum: flag(params, "platinum", false),
+    tier: rankOf(choice(params, "tier", RANK_NAMES)),
     prefecture: code(params, "prefecture", 2),
     city: code(params, "city", 5),
     query: text(params, "q"),

@@ -33,7 +33,7 @@ interface Quick {
   patch: Partial<ListAddress>;
 }
 
-function quickChoices({ lang, address, today }: Props): Record<"weekend" | "fireworks" | "platinum", Quick> {
+function quickChoices({ lang, address, today }: Props): Record<"weekend" | "fireworks", Quick> {
   const words = LIST[lang];
   const weekend = rangeOf("weekend", today);
   const inWeekend = address.from === weekend.from && address.to === weekend.to;
@@ -45,7 +45,6 @@ function quickChoices({ lang, address, today }: Props): Record<"weekend" | "fire
       on: inFireworks,
       patch: { type: inFireworks ? undefined : "fireworks" },
     },
-    platinum: { label: words.platinum, on: address.platinum, patch: { platinum: !address.platinum } },
   };
 }
 
@@ -70,7 +69,7 @@ export function Chips(props: Props) {
   const { lang, address } = props;
   const words = LIST[lang];
   const isNear = address.radius !== undefined;
-  const { weekend, fireworks, platinum } = quickChoices(props);
+  const { weekend, fireworks } = quickChoices(props);
   return (
     <ul className={styles.chips} aria-label={words.quick}>
       <Chip lang={lang} address={address} {...weekend} />
@@ -86,7 +85,6 @@ export function Chips(props: Props) {
         </NearLink>
       </li>
       <Chip lang={lang} address={address} {...fireworks} />
-      <Chip lang={lang} address={address} {...platinum} />
       <li className={styles.phoneOnly}>
         <button type="button" popoverTarget="filters" className={styles.edit} aria-label={words.editLabel}>
           {words.edit}

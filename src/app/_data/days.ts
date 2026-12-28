@@ -8,7 +8,7 @@ let known: readonly Span[] | undefined;
 export function everySpan(): readonly Span[] {
   known ??= all<Span>(
     database(),
-    `SELECT start_date, end_date, year, month, state, has_fireworks, is_platinum, municipality_code AS city_code, lat, lon
+    `SELECT start_date, end_date, year, month, state, has_fireworks, tier, municipality_code AS city_code, lat, lon
      FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id`,
   );
   return known;

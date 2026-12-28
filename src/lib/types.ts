@@ -1,10 +1,15 @@
 export type State = "confirmed" | "expected" | "uncertain" | "month_only" | "cancelled";
 export type EventType = "matsuri" | "fireworks";
 export type Scale = "neighbourhood" | "regional" | "national";
+export type Tier = 0 | 1 | 2 | 3;
+export type Rank = Exclude<Tier, 0>;
+export type RankName = "bronze" | "silver" | "gold";
 type Precision = "point" | "venue" | "nearby" | "town" | "town_group" | "unknown";
 
 export const STATES: readonly State[] = ["confirmed", "expected", "uncertain", "month_only", "cancelled"];
 export const TYPES: readonly EventType[] = ["matsuri", "fireworks"];
+export const RANK_NAMES: readonly RankName[] = ["bronze", "silver", "gold"];
+export const GOLD: Rank = 3;
 export const SCALES: readonly Scale[] = ["neighbourhood", "regional", "national"];
 
 export interface EventSummary {
@@ -20,7 +25,7 @@ export interface EventSummary {
   category: string;
   scale: Scale;
   motif: string;
-  is_platinum: number;
+  tier: Tier;
   official_url: string | null;
   slug_ja: string;
   slug_en: string;
@@ -142,6 +147,18 @@ export interface FestivalKind {
   texts: SourcedText[];
 }
 
+export type Criterion = "heritage" | "list" | "article" | "visitors" | "television";
+
+export interface TierReason {
+  criterion: Criterion;
+  counts: number;
+  statement_ja: string;
+  statement_en: string;
+  source_ja: string;
+  source_en: string;
+  source_url: string;
+}
+
 export interface EventDetail {
   event: EventSummary;
   occurrences: Occurrence[];
@@ -160,5 +177,5 @@ export interface EventDetail {
   kind: FestivalKind | null;
   facts: { key: string; value_ja: string; value_en: string | null; source_ja: string; source_en: string }[];
   images: EventImage[];
-  platinum: { criterion: string; statement_ja: string; statement_en: string; source_url: string; checked_on: string }[];
+  tier_reasons: TierReason[];
 }

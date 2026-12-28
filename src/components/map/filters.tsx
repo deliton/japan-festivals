@@ -3,6 +3,7 @@ import type { Lang } from "@/lib/dates";
 import { TYPE_LABEL } from "@/lib/text";
 import { TYPES } from "@/lib/types";
 import { TypeIcon } from "../event/type-icon";
+import { RankLinks } from "../rank/rank-links";
 import { MAP } from "./copy";
 import styles from "./filters.module.css";
 import { type MapQuery, PERIODS, searchOf } from "./period";
@@ -47,6 +48,7 @@ export function Filters({ lang, query, area }: Props) {
           </Link>
         ))}
       </nav>
+      <RankLinks lang={lang} current={query.tier} hrefOf={(tier) => to({ tier })} />
       <nav aria-label={words.type} className={styles.types}>
         {TYPES.map((type) => {
           const active = type === query.type;

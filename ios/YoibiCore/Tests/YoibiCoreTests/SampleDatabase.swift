@@ -47,7 +47,7 @@ enum SampleDatabase {
         )
         for id in [1, 2] { try SearchIndex.add(id, connection) }
         try connection.run(
-            "INSERT INTO meta VALUES ('schema_version', '3'), ('updated_on', '2026-12-25'), ('content_sha256', ?)",
+            "INSERT INTO meta VALUES ('schema_version', '4'), ('updated_on', '2026-12-25'), ('content_sha256', ?)",
             [.text(try ContentHash.of(connection))]
         )
     }

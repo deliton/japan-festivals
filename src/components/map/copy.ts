@@ -107,7 +107,6 @@ export const MARKERS = {
     cluster: (total: string, matsuri: string, fireworks: string) =>
       `${total}件のまとまり。祭り${matsuri}、花火${fireworks}`,
     together: (total: string) => `同じ場所の予定${total}件`,
-    platinum: "プラチナ",
     unconfirmed: "日程は未確定",
     approximate: "位置はおおよそ",
   },
@@ -116,7 +115,6 @@ export const MARKERS = {
     cluster: (total: string, matsuri: string, fireworks: string) =>
       `Cluster of ${total} events, ${matsuri} matsuri and ${fireworks} fireworks`,
     together: (total: string) => `${total} events at the same place`,
-    platinum: "Platinum",
     unconfirmed: "date not confirmed",
     approximate: "approximate location",
   },

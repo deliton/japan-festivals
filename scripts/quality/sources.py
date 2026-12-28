@@ -11,7 +11,7 @@ DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 DAYS = ("start", "end", "alternative_start", "alternative_end", "day", "checked_on")
 LINKS = ("official_url", "url", "index")
 LONGEST_NAME = {"ja": 40, "reading": 80, "en": 80}
-ROWS = ("occurrences", "past", "sources", "facts", "platinum")
+ROWS = ("occurrences", "past", "sources", "facts")
 MORE_THAN_A_NAME = re.compile(r"[。、\n]|\d時|\d[:：]\d\d")
 NO_SITE = "other"
 NAMES = ("name_ja", "name_reading", "name_en", "title_ja", "title_en", "address_ja", "town_ja", "town_en")
@@ -19,7 +19,7 @@ FACT_FIELDS = {
     "event": {
         *("id", "place", "name_ja", "name_reading", "name_en", "title_ja", "title_en", "official_url", "wikidata"),
         *("type", "has_fireworks", "category", "scale", "motif", "rule", "every_years", "basis", "stability"),
-        *("occurrences", "past", "sources", "facts", "platinum"),
+        *("occurrences", "past", "sources", "facts"),
     },
     "occurrences": {
         *("year", "start", "end", "month", "state", "alternative_start", "alternative_end", "checked_on"),
@@ -149,17 +149,11 @@ def link_errors(item: dict, sources: dict[str, dict]) -> list[str]:
 
 
 def words_errors(event: dict, sources: dict[str, dict]) -> list[str]:
-    errors = [
+    return [
         f"fact {fact.get('key')} comes from {fact['source']}, which has no open licence"
         for fact in event.get("facts") or []
         if use_of(fact["source"], sources) != "open"
     ]
-    errors += [
-        f"the {item.get('criterion')} statement does not come from a source with an open licence"
-        for item in event.get("platinum") or []
-        if use_of(owner_of(item.get("source_url"), sources), sources) != "open"
-    ]
-    return errors
 
 
 def filled(row: dict, kind: str) -> list[str]:

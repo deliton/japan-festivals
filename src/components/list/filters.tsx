@@ -8,7 +8,7 @@ import { Icon } from "../ui/icon";
 import ui from "../ui/ui.module.css";
 import { hrefOf, type ListAddress, queryOf, sortOf } from "./address";
 import { LIST } from "./copy";
-import { type FieldProps, ScaleField, StateField, TypeField, WhenField } from "./filter-fields";
+import { type FieldProps, RankField, StateField, TypeField, WhenField } from "./filter-fields";
 import styles from "./filters.module.css";
 import { PlaceField } from "./place-fields";
 import { SearchField } from "./search-field";
@@ -73,7 +73,7 @@ function Fields({ address, today, areas, ...field }: FieldProps & Pick<Props, "a
       <TypeField {...field} />
       <WhenField {...field} today={today} />
       <PlaceField {...field} address={address} areas={areas} />
-      <ScaleField {...field} />
+      <RankField {...field} />
       <StateField {...field} />
       <input type="hidden" name="sort" value={sortOf(wanted)} />
       {wanted.undated === false && <input type="hidden" name="undated" value="0" />}

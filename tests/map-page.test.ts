@@ -16,7 +16,7 @@ const point = (changed: Partial<MapPoint> = {}): MapPoint => ({
   type: "matsuri",
   state: "expected",
   motif: "general",
-  is_platinum: 0,
+  tier: 0,
   position_precision: "point",
   lat: 34.65,
   lon: 135,
@@ -31,6 +31,10 @@ describe("the address of the map", () => {
     expect(readQuery({ period: "year", type: ["matsuri"] })).toEqual({ period: undefined, type: undefined });
     expect(searchOf({ period: "all", type: "matsuri" })).toBe("?period=all&type=matsuri");
     expect(searchOf({})).toBe("");
+    expect(readQuery({ tier: "silver" }).tier).toBe("silver");
+    expect(readQuery({ tier: "platinum" }).tier).toBeUndefined();
+    expect(searchOf({ period: "all", tier: "gold" })).toBe("?period=all&tier=gold");
+    expect(listAddress("en", { period: "all", tier: "gold" })).toBe("/en/list?tier=gold");
   });
 
   test("reads a city or a prefecture, and keeps it in every link", () => {
@@ -71,6 +75,8 @@ describe("the events of the map", () => {
     { period: "month" },
     { period: "all", type: "fireworks" },
     { period: "all", area: "28106" },
+    { period: "all", tier: "gold" },
+    { period: "all", tier: "bronze", area: "28106" },
   ] as const)("the link to the list opens the number it says for %j", (query) => {
     const { events, rest } = mapEventsFor(query, "ja", TODAY, 1);
     const { searchParams } = new URL(listAddress("ja", query), "http://x");
@@ -91,31 +97,30 @@ test("only a point or a venue counts as an exact position", () => {
   expect(known).toEqual([false, false, true, true, true]);
 });
 
-describe("markers", () => {
-  const cluster = { cluster: true, cluster_id: 7, point_count: 12, matsuri: 9, fireworks: 3, unsure: 4, rough: 0 };
+const CLUSTER = {
+  cluster: true,
+  cluster_id: 7,
+  point_count: 12,
+  matsuri: 9,
+  fireworks: 3,
+  unsure: 4,
+  rough: 0,
+  tier: 0,
+};
 
+describe("markers", () => {
   test("events apart from each other make a cluster, events at one place make a pin with a number", () => {
-    const apart = markerOf(
-      { ...cluster, west: 135, south: 34, east: 135.2, north: 34.5 },
-      [135.1, 34.2],
-      "events",
-      false,
-    );
+    const apart = markerOf({ ...CLUSTER, west: 135, south: 34, east: 135.2, north: 34.5 }, [135.1, 34.2], "events");
     expect(apart).toMatchObject({ kind: "cluster", count: 12, matsuri: 9, id: null, lon: 135.1 });
     expect(labelOf(apart, new Map(), "ja")).toBe("12件のまとまり。祭り9、花火3");
-    const together = markerOf(
-      { ...cluster, west: 135, south: 34, east: 135, north: 34 },
-      [135.1, 34.2],
-      "events",
-      false,
-    );
+    const together = markerOf({ ...CLUSTER, west: 135, south: 34, east: 135, north: 34 }, [135.1, 34.2], "events");
     expect(together).toMatchObject({ kind: "pin", count: 12, lon: 135, lat: 34 });
   });
 
   test("a single event keeps its name, its date and what is not certain", () => {
     const rough = point({ position_precision: "town" });
     const [leaf] = leaves([rough]).features;
-    const marker = markerOf({ ...leaf?.properties }, [135, 34.65], "events", false);
+    const marker = markerOf({ ...leaf?.properties }, [135, 34.65], "events");
     expect(marker).toMatchObject({ kind: "pin", id: 1, unconfirmed: true, approximate: true, type: "matsuri" });
     expect(covers(marker, rough)).toBe(true);
     expect(labelOf(marker, new Map([[1, rough]]), "ja")).toBe(
@@ -124,15 +129,33 @@ describe("markers", () => {
   });
 });
 
+describe("the rank of a cluster", () => {
+  test("a cluster shows a rank only when all of its events have one", () => {
+    const apart = { ...CLUSTER, west: 135, south: 34, east: 135.2, north: 34.5, tier: 3 };
+    expect(markerOf({ ...apart, lowest: 0 }, [135.1, 34.2], "events").tier).toBe(0);
+    const ranked = markerOf({ ...apart, lowest: 1 }, [135.1, 34.2], "events");
+    expect(ranked).toMatchObject({ kind: "cluster", tier: 3 });
+    expect(labelOf(ranked, new Map(), "ja")).toBe("12件のまとまり。祭り9、花火3、ゴールド");
+    expect(labelOf(ranked, new Map(), "en")).toMatch(/, Gold$/);
+    expect(
+      markerOf({ ...CLUSTER, west: 135, south: 34, east: 135, north: 34, tier: 2 }, [135, 34], "events").tier,
+    ).toBe(2);
+  });
+});
+
 describe("the chosen marker", () => {
   test("says what its events are", () => {
     expect(chosenMarker([])).toBeNull();
     expect(
-      chosenMarker([point({ type: "fireworks" }), point({ id: 2, type: "fireworks", is_platinum: 1 })]),
+      chosenMarker([
+        point({ type: "fireworks" }),
+        point({ id: 2, type: "fireworks", tier: 2 }),
+        point({ id: 3, type: "fireworks", tier: 1 }),
+      ]),
     ).toMatchObject({
       type: "fireworks",
-      platinum: true,
-      count: 2,
+      tier: 2,
+      count: 3,
       id: null,
     });
   });

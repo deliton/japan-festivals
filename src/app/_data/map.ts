@@ -3,16 +3,17 @@ import { type MapQuery, PERIODS, type Period, rangeOf } from "@/components/map/p
 import { type MapEvent, mapEvent } from "@/components/map/points";
 import type { Lang } from "@/lib/dates";
 import { database } from "@/lib/db";
+import { rankOf } from "@/lib/rank";
 import { countEvents, type Filters, listEvents } from "@/lib/queries";
 import type { EventSummary, State } from "@/lib/types";
 
 const SHOWN: State[] = ["confirmed", "expected", "uncertain", "month_only"];
 const MOST = 20_000;
 
-function filtersOf({ period, type, area }: MapQuery, today: string): Filters {
+function filtersOf({ period, type, tier, area }: MapQuery, today: string): Filters {
   const range = rangeOf(period, today);
   const place = area?.length === 2 ? { prefecture: area } : { city: area };
-  return { ...range, ...place, type, states: SHOWN, undated: coversMonth(range, today) };
+  return { ...range, ...place, type, tier: rankOf(tier), states: SHOWN, undated: coversMonth(range, today) };
 }
 
 function nextEditions(query: MapQuery, today: string): EventSummary[] {

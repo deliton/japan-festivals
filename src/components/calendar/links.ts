@@ -1,8 +1,11 @@
 import type { Lang } from "@/lib/dates";
+import type { RankName } from "@/lib/types";
 
 export const NEAR_KM = 25;
 
 export type Query = readonly (readonly [name: string, value: string])[];
+
+export const tierQuery = (tier: RankName | undefined): Query => (tier ? [["tier", tier]] : []);
 
 const withQuery = (path: string, query: Query) =>
   query.length > 0 ? `${path}?${query.map(([name, value]) => `${name}=${value}`).join("&")}` : path;

@@ -103,9 +103,9 @@ public struct EventPhoto: Identifiable, Hashable, Sendable {
 public struct PlatinumCriterion: Hashable, Sendable {
     public enum Kind: String, Sendable, CaseIterable {
         case heritage
-        case nationalList = "national_list"
-        case attendance
-        case broadcast
+        case nationalList = "list"
+        case attendance = "visitors"
+        case broadcast = "television"
     }
 
     public let kind: Kind

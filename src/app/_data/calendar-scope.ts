@@ -1,12 +1,14 @@
 import { NEAR_KM, type Query } from "@/components/calendar/links";
 import { all, database } from "@/lib/db";
 import type { Point } from "@/lib/geo";
+import { RANK_NAMES, type RankName } from "@/lib/types";
 import type { Scope } from "./spans";
 
 export type SearchParams = Record<string, string | string[] | undefined>;
 
 export interface Chosen {
   scope: Scope;
+  tier?: RankName | undefined;
   query: Query;
 }
 
@@ -69,7 +71,7 @@ export const areaNamed = (code: string): Area | null =>
 export const single = (value: string | string[] | undefined): string | undefined =>
   Array.isArray(value) ? value[0] : value;
 
-export function chosenScope(params: SearchParams): Chosen | null {
+function chosenPlace(params: SearchParams): Chosen | null {
   const city = single(params.city);
   const code = city ?? single(params.prefecture);
   if (code !== undefined) {
@@ -77,4 +79,11 @@ export function chosenScope(params: SearchParams): Chosen | null {
     return scope && { scope, query: [[city === undefined ? "prefecture" : "city", code]] };
   }
   return near(single(params.near) ?? "", single(params.radius_km));
+}
+
+export function chosenScope(params: SearchParams): Chosen | null {
+  const place = chosenPlace(params);
+  const asked = single(params.tier);
+  const tier = RANK_NAMES.find((name) => name === asked);
+  return place && tier ? { ...place, tier, query: [...place.query, ["tier", tier]] } : place;
 }

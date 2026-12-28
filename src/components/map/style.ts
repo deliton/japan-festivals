@@ -5,6 +5,7 @@ import type {
   StyleSpecification,
 } from "maplibre-gl";
 import type { Lang } from "@/lib/dates";
+import { GOLD } from "@/lib/types";
 import { TILES } from "./addresses";
 import { CLUSTER_PROPERTIES, leaves } from "./markers";
 import type { MapPoint } from "./points";
@@ -12,8 +13,8 @@ import type { MapPoint } from "./points";
 export const BASE = "base";
 export const HERE = "here";
 const EVENTS = "events";
-export const PLATINUM = "platinum";
-export const POINT_SOURCES = [EVENTS, PLATINUM] as const;
+const GOLDEN = "golden";
+export const POINT_SOURCES = [EVENTS, GOLDEN] as const;
 
 export const CLOSEST = 17;
 const GLYPHS = "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf";
@@ -222,7 +223,7 @@ export function layersOf(dark: boolean, lang: Lang): LayerSpecification[] {
 }
 
 export const dataFor = (source: string, points: readonly MapPoint[]) =>
-  leaves(points.filter(({ is_platinum }) => (source === PLATINUM) === (is_platinum === 1)));
+  leaves(points.filter(({ tier }) => (source === GOLDEN) === (tier === GOLD)));
 
 export function mapStyle(dark: boolean, lang: Lang, points: readonly MapPoint[], tiles = TILES): StyleSpecification {
   const clustered = (source: string) => ({
@@ -241,7 +242,7 @@ export function mapStyle(dark: boolean, lang: Lang, points: readonly MapPoint[],
       [BASE]: { type: "vector", url: tiles },
       [HERE]: { type: "geojson", data: { type: "FeatureCollection", features: [] } },
       [EVENTS]: clustered(EVENTS),
-      [PLATINUM]: clustered(PLATINUM),
+      [GOLDEN]: clustered(GOLDEN),
     },
     layers: layersOf(dark, lang),
   };

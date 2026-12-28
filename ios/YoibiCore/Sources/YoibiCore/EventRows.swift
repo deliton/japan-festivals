@@ -3,7 +3,7 @@ import Foundation
 extension EventDatabase {
     static let summary = """
         SELECT occurrence.id, event.id, event.name_ja, event.name_en, title_ja, title_en, type,
-          has_fireworks, event.name_reading, scale, motif, is_platinum, year, start_date, end_date,
+          has_fireworks, event.name_reading, scale, motif, tier, year, start_date, end_date,
           occurrence.month, state,
           place.name_ja, place.name_en, place.name_reading, place.kind, address_ja, town_en,
           municipality.name_ja, municipality.name_en, prefecture_ja, prefecture_en, lat, lon,
@@ -37,7 +37,7 @@ extension EventDatabase {
             titleJa: row.optionalText(4), titleEn: row.optionalText(5),
             type: EventType(rawValue: row.text(6)) ?? .matsuri, hasFireworks: row.integer(7) == 1,
             scale: EventScale(rawValue: row.text(9)) ?? .neighbourhood,
-            motif: Motif(rawValue: row.text(10)) ?? .general, isPlatinum: row.integer(11) == 1,
+            motif: Motif(rawValue: row.text(10)) ?? .general, isPlatinum: row.integer(11) == EventDatabase.gold,
             place: place(from: row), year: row.integer(12), start: row.optionalText(13).flatMap { Day($0) },
             end: row.optionalText(14).flatMap { Day($0) }, month: row.optionalInteger(15),
             state: DateState(rawValue: row.text(16)) ?? .uncertain, photo: photos[row.integer(1)],

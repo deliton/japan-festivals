@@ -109,7 +109,7 @@ public struct CardPhoto: Hashable, Sendable {
     public let creditLine: String?
 }
 
-public struct EventSummary: Identifiable, Hashable, Sendable {
+public struct EventSummary: Dated, Identifiable, Hashable, Sendable {
     private static let longestDecorated = 14
 
     public let id: Int
@@ -140,22 +140,6 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
 
     public func hash(into hasher: inout Hasher) {
         hasher.combine(id)
-    }
-
-    public var yearMonth: YearMonth? {
-        if let start { return start.yearMonth }
-        return month.map { YearMonth(year: year, month: $0) }
-    }
-
-    public func covers(_ day: Day) -> Bool {
-        guard let start, let end else { return false }
-        return start <= day && day <= end
-    }
-
-    public func isOver(on today: Day) -> Bool {
-        if let end { return end < today }
-        guard let yearMonth else { return year < today.year }
-        return yearMonth < today.yearMonth
     }
 
     public var rankOfItsDays: Rank? {

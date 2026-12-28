@@ -26,8 +26,10 @@ struct ScreenScroll<Content: View>: View {
             }
             .task {
                 guard let offset = model.options.scroll else { return }
-                try? await Task.sleep(for: .seconds(1))
-                position.scrollTo(y: offset)
+                for _ in 1...5 {
+                    try? await Task.sleep(for: .seconds(1))
+                    position.scrollTo(y: offset)
+                }
             }
     }
 }

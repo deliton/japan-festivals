@@ -102,6 +102,7 @@ public struct EventPhoto: Identifiable, Hashable, Sendable {
 
 public struct EventDetail: Sendable {
     public let summary: EventSummary
+    public let edition: Edition
     public let rule: DateRule?
     public let past: [PastDate]
     public let sources: [EventSource]
@@ -113,6 +114,8 @@ public struct EventDetail: Sendable {
     public let facts: [EventFact]
     public let alternative: ClosedRange<Day>?
     public let checkedOn: Day?
+
+    public var usualRule: DateRule? { edition.isSeveral ? nil : rule }
 }
 
 public struct TextCredit: Identifiable, Hashable, Sendable {

@@ -521,6 +521,26 @@
    "stability": "single_year",
    "occurrences": [
     {
+     "year": 2026,
+     "start": "2026-05-03",
+     "end": "2026-05-05",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-05-24",
+     "end": "2026-05-24",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": null,
      "end": null,
@@ -750,6 +770,26 @@
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
     {
      "year": 2027,
      "start": "2027-11-03",

@@ -8,6 +8,7 @@ from collections.abc import Callable
 
 import rules
 
+ONE_DIGIT = 10
 IMAGE_KINDS = ("event", "organiser", "visitor", "place", "illustration")
 NEEDED_TO_SHOW = ("clearance", "cleared_on", "looked_on")
 IMAGE_FIELDS = (
@@ -148,12 +149,17 @@ def by_date(item: dict) -> tuple[int, str]:
     return item["year"], item["start"] or f"{item['year']}-{item['month'] or 99:02}-99"
 
 
+def occurrence_id(event: int, year: int, index: int) -> int:
+    within = year * 10 + index if index < ONE_DIGIT else year * 100 + index
+    return event * 1000000 + within
+
+
 def occurrence_rows(event: dict) -> list[dict]:
     rows, seen = [], Counter()
     for item in sorted(event["occurrences"], key=by_date):
         rows.append(
             {
-                "id": event["id"] * 1000000 + item["year"] * 10 + seen[item["year"]],
+                "id": occurrence_id(event["id"], item["year"], seen[item["year"]]),
                 "event_id": event["id"],
                 "year": item["year"],
                 "start_date": item["start"],

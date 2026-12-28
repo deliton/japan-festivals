@@ -1377,6 +1377,16 @@
      "checked_on": "2026-12-25"
     },
     {
+     "year": 2026,
+     "start": "2026-06-09",
+     "end": "2026-06-09",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
      "year": 2027,
      "start": null,
      "end": null,
@@ -1771,8 +1781,8 @@
    "motif": "ebisu",
    "rule": "M:11",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "independent_list",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -1785,11 +1795,41 @@
      "checked_on": "2026-12-25"
     },
     {
-     "year": 2027,
-     "start": null,
-     "end": null,
+     "year": 2026,
+     "start": "2026-11-19",
+     "end": "2026-11-19",
      "month": 11,
-     "state": "month_only",
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-02",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-26",
+     "end": "2027-11-26",
+     "month": 11,
+     "state": "expected",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-25"
@@ -3019,6 +3059,16 @@
      "start": "2026-05-30",
      "end": "2026-05-31",
      "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-25"
+    },
+    {
+     "year": 2026,
+     "start": "2026-06-27",
+     "end": "2026-06-28",
+     "month": 6,
      "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,

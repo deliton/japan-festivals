@@ -62,23 +62,23 @@ private struct LanternOrnament {
 
     func draw(_ context: GraphicsContext) {
         switch rank {
-        case nil: context.fill(caps(x: 11, width: 14), with: .color(.lanternCap))
+        case nil: context.fill(caps(from: 11, width: 14), with: .color(.lanternCap))
         case .bronze: drawBronze(context)
         case .silver: drawSilver(context)
         case .gold: drawGold(context)
         }
     }
 
-    private func caps(x: CGFloat, width: CGFloat) -> Path {
+    private func caps(from left: CGFloat, width: CGFloat) -> Path {
         Path { path in
-            path.addRect(CGRect(x: x, y: 0, width: width, height: 4))
-            path.addRect(CGRect(x: x, y: 28, width: width, height: 4))
+            path.addRect(CGRect(x: left, y: 0, width: width, height: 4))
+            path.addRect(CGRect(x: left, y: 28, width: width, height: 4))
         }
     }
 
     private func drawBronze(_ context: GraphicsContext) {
         let metal = GraphicsContext.Shading.color(Color(uiColor: Rank.bronze.fill))
-        context.fill(caps(x: 10, width: 16), with: metal)
+        context.fill(caps(from: 10, width: 16), with: metal)
         plaque(context, Path(ellipseIn: CGRect(x: 12.5, y: 10.5, width: 11, height: 11)), metal)
         let diamond = CGPath.diamonds(at: [CGPoint(x: 18, y: 16)], CGSize(width: 2.7, height: 3.4))
         context.fill(Path(diamond), with: .color(.night))
@@ -86,7 +86,7 @@ private struct LanternOrnament {
 
     private func drawSilver(_ context: GraphicsContext) {
         let metal = GraphicsContext.Shading.color(Color(uiColor: Rank.silver.fill))
-        context.fill(caps(x: 10, width: 16), with: metal)
+        context.fill(caps(from: 10, width: 16), with: metal)
         let ring = Path(roundedRect: CGRect(x: 2.5, y: 4.5, width: 31, height: 23), cornerRadius: 10.5)
         context.stroke(ring, with: metal, lineWidth: 1.2)
         plaque(context, Path(roundedRect: CGRect(x: 8.5, y: 11, width: 19, height: 10), cornerRadius: 5), metal)

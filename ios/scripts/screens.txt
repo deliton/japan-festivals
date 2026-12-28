@@ -27,7 +27,7 @@ event-days-english|light|large|4|-screen event -event 132150002020271 -today 202
 event-days-many|light|large|4|-screen event -event 122380004020274 -today 2027-01-27 -scroll 200
 event-days-states|light|large|4|-screen event -event 900008 -scroll 200 -database sample
 event-days-states-dark|dark|large|4|-screen event -event 900008 -scroll 200 -database sample -yoibiLanguage en
-event-days-large-text|light|accessibility-extra-large|4|-screen event -event 900008 -scroll 420 -database sample
+event-days-large-text|light|accessibility-extra-large|6|-screen event -event 900008 -scroll 420 -database sample
 event-photo|light|large|12|-screen event -event 1205020270 -today 2027-01-02
 event-photo-credits|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 1400
 event-kind|light|large|12|-screen event -event 1205020270 -today 2027-01-02 -scroll 620
@@ -37,8 +37,6 @@ event-kind-english|dark|large|12|-screen event -event 1205020270 -today 2027-01-
 event-reading|light|large|12|-screen event -event 271090001020270 -today 2027-01-02
 event-reading-dark|dark|large|12|-screen event -event 271090001020270 -today 2027-01-02
 event-english|light|large|4|-screen event -event 900001 -yoibiLanguage en -database sample
-basis|light|large|5|-screen basis -event 900001 -database sample
-basis-days|light|large|5|-screen basis -event 132150002020271 -today 2027-09-20
 ranks|light|large|5|-screen ranks -event 900004 -database sample
 send|light|large|5|-screen send -event 900001 -photoSharing YES -database sample
 report|light|large|12|-screen report -event 1205020270 -today 2027-01-02 -photoSharing YES
@@ -65,6 +63,9 @@ map-denied|light|large|14|-screen map -locationDenied YES
 filter|light|large|5|-screen filter
 filter-below|light|large|5|-screen filter -chips weekend,nearby
 filter-english|light|large|5|-screen filter -yoibiLanguage en
+basis|light|large|8|-screen basis -event 900001 -database sample
+basis-days|light|large|8|-screen basis -event 132150002020271 -today 2027-09-20
+basis-days-states|dark|large|8|-screen basis -event 900008 -database sample -yoibiLanguage en
 save-chip|light|large|5|-screen save -chips weekend,nearby
 settings|light|large|4|-screen settings
 settings-dark|dark|large|4|-screen settings

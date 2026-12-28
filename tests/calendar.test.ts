@@ -76,12 +76,12 @@ describe("counting days", () => {
 });
 
 describe("the ornament of a day", () => {
-  test("an event of more than half a month does not decorate its days", () => {
-    const month = span("2027-07-01", "2027-07-31", { tier: 3 });
-    const half = span("2027-07-01", "2027-07-15", { tier: 2 });
-    const days = countSpans([month, half], "2027-07-01", "2027-07-31");
-    expect(days.get("2027-07-15")).toMatchObject({ total: 2, tier: 2 });
-    expect(days.get("2027-07-16")).toMatchObject({ total: 1, tier: 0 });
+  test("an event of more than 14 days does not decorate its days", () => {
+    const long = span("2027-07-01", "2027-07-15", { tier: 3 });
+    const short = span("2027-07-01", "2027-07-14", { tier: 2 });
+    const days = countSpans([long, short], "2027-07-01", "2027-07-31");
+    expect(days.get("2027-07-14")).toMatchObject({ total: 2, tier: 2 });
+    expect(days.get("2027-07-15")).toMatchObject({ total: 1, tier: 0 });
   });
 });
 

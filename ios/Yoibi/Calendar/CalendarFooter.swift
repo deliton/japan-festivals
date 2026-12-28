@@ -202,9 +202,9 @@ struct LegendSheet: View {
 
     private var ornaments: String {
         language(
-            "飾りは、その日のいちばん高いランクを示します。ゴールドの行事は、遠くにあっても飾ります。半月より長く続く行事は、飾りに数えません。",
+            "飾りは、その日のいちばん高いランクを示します。ゴールドの行事は、遠くにあっても飾ります。14日より長く続く行事は、飾りに数えません。",
             " The ornament shows the highest rank of the day, with gold events from all of Japan. Events that go on "
-                + "for more than half a month do not count for it."
+                + "for more than 14 days do not count for it."
         )
     }
 

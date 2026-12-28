@@ -110,7 +110,7 @@ public struct CardPhoto: Hashable, Sendable {
 }
 
 public struct EventSummary: Identifiable, Hashable, Sendable {
-    private static let halfAMonth = 15
+    private static let longestDecorated = 14
 
     public let id: Int
     public let eventID: Int
@@ -159,7 +159,7 @@ public struct EventSummary: Identifiable, Hashable, Sendable {
     }
 
     public var rankOfItsDays: Rank? {
-        guard let start, let end, end - start < Self.halfAMonth else { return nil }
+        guard let start, let end, end - start < Self.longestDecorated else { return nil }
         return rank
     }
 

@@ -50,11 +50,11 @@ struct CalendarPlannerTests {
                 $0.rank = rank
             }
         }
-        let cells = planner([day(1, "2027-10-31", .gold), day(2, "2027-10-15", .silver), day(3, "2027-10-02", .bronze)])
+        let cells = planner([day(1, "2027-10-15", .gold), day(2, "2027-10-14", .silver), day(3, "2027-10-02", .bronze)])
             .plan(for: october).cells
         #expect(cells[0].rank == .silver)
-        #expect(cells[14].rank == .silver)
-        #expect(cells[15].rank == nil)
+        #expect(cells[13].rank == .silver)
+        #expect(cells[14].rank == nil)
     }
 
     @Test func undatedEventsWaitUnderTheMonth() {

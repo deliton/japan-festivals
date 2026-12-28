@@ -59,8 +59,8 @@ function heights(scope: LegendScope, lang: Lang): string {
 }
 
 const ORNAMENTS: Record<Lang, string> = {
-  ja: "飾りは、その日のいちばん高いランクを示します。半月より長く続く行事は、飾りに数えません。",
-  en: "The ornament shows the highest rank of the day. Events that go on for more than half a month do not count for it.",
+  ja: "飾りは、その日のいちばん高いランクを示します。14日より長く続く行事は、飾りに数えません。",
+  en: "The ornament shows the highest rank of the day. Events that go on for more than 14 days do not count for it.",
 };
 
 function Entries({ lang }: { lang: Lang }) {

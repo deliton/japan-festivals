@@ -1,0 +1,959 @@
+{
+ "places": [
+  {
+   "id": 63610001,
+   "registry": null,
+   "name_ja": "金山町中心部",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字金山",
+   "town_en": null,
+   "lat": 38.886373,
+   "lon": 140.390639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610002,
+   "registry": null,
+   "name_ja": "グリーンバレー神室",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字有屋",
+   "town_en": null,
+   "lat": 38.915961,
+   "lon": 140.418005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610003,
+   "registry": null,
+   "name_ja": "金山川河川公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字金山",
+   "town_en": null,
+   "lat": 38.886373,
+   "lon": 140.390639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610004,
+   "registry": null,
+   "name_ja": "遊学の森",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字有屋",
+   "town_en": null,
+   "lat": 38.915961,
+   "lon": 140.418005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610005,
+   "registry": null,
+   "name_ja": "秋葉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字金山",
+   "town_en": null,
+   "lat": 38.886373,
+   "lon": 140.390639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610006,
+   "registry": null,
+   "name_ja": "雷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字朴山",
+   "town_en": null,
+   "lat": 38.873871,
+   "lon": 140.294645,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610007,
+   "registry": null,
+   "name_ja": "稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字金山",
+   "town_en": null,
+   "lat": 38.886373,
+   "lon": 140.390639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610008,
+   "registry": null,
+   "name_ja": "伊夜比古神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字飛森",
+   "town_en": null,
+   "lat": 38.919969,
+   "lon": 140.293144,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610009,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字有屋",
+   "town_en": null,
+   "lat": 38.915961,
+   "lon": 140.418005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610010,
+   "registry": null,
+   "name_ja": "道祖神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字朴山",
+   "town_en": null,
+   "lat": 38.873871,
+   "lon": 140.294645,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610011,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字山崎",
+   "town_en": null,
+   "lat": 38.861463,
+   "lon": 140.313163,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610012,
+   "registry": null,
+   "name_ja": "八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字金山",
+   "town_en": null,
+   "lat": 38.886373,
+   "lon": 140.390639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610013,
+   "registry": null,
+   "name_ja": "疱瘡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字有屋",
+   "town_en": null,
+   "lat": 38.915961,
+   "lon": 140.418005,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610014,
+   "registry": null,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字金山",
+   "town_en": null,
+   "lat": 38.886373,
+   "lon": 140.390639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610015,
+   "registry": null,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字飛森",
+   "town_en": null,
+   "lat": 38.919969,
+   "lon": 140.293144,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 63610016,
+   "registry": null,
+   "name_ja": "山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "06361",
+   "address_ja": null,
+   "town_ja": "大字上台",
+   "town_en": null,
+   "lat": 38.852106,
+   "lon": 140.329767,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 63610001,
+   "place": 63610001,
+   "name_ja": "金山まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "F:8:14:3",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-16",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_3134.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www.pref.yamagata.jp/documents/3470/ibekare250809.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610002,
+   "place": 63610002,
+   "name_ja": "金山町産業まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-10",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagatakanko",
+     "url": "https://yamagatakanko.com/festivals/detail_8093.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610004,
+   "place": 63610003,
+   "name_ja": "金山町納涼花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www.pref.yamagata.jp/documents/3470/ibekare250809.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610005,
+   "place": 63610004,
+   "name_ja": "秋の恵み感謝祭！",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-prefecture",
+     "url": "https://www.pref.yamagata.jp/documents/3470/ibekare20241011.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610006,
+   "place": 63610005,
+   "name_ja": "秋葉神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05001",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610007,
+   "place": 63610006,
+   "name_ja": "雷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05009",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610008,
+   "place": 63610007,
+   "name_ja": "稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05029",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610009,
+   "place": 63610008,
+   "name_ja": "伊夜比古神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05037",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610010,
+   "place": 63610009,
+   "name_ja": "熊野神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05053",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610011,
+   "place": 63610010,
+   "name_ja": "道祖神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05085",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610012,
+   "place": 63610011,
+   "name_ja": "白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05097",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610013,
+   "place": 63610012,
+   "name_ja": "八幡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05117",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610014,
+   "place": 63610013,
+   "name_ja": "疱瘡神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05125",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610015,
+   "place": 63610014,
+   "name_ja": "山神社例大祭（金山北ノ沢）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（金山北ノ沢）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05169",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610016,
+   "place": 63610015,
+   "name_ja": "山神社例大祭（飛森飛森山）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（飛森飛森山）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05173",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 63610017,
+   "place": 63610016,
+   "name_ja": "山神社例大祭（上台荒屋番外地）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（上台荒屋番外地）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yamagata-shrine-search",
+     "url": "https://yamagata-jinjyacho.or.jp/shrine_detail/05177",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

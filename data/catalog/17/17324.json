@@ -1,0 +1,147 @@
+{
+ "places": [
+  {
+   "id": 173240001,
+   "registry": null,
+   "name_ja": "手取川簡易グラウンド",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "17324",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.468611,
+   "lon": 136.542389,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 173240002,
+   "registry": null,
+   "name_ja": "土室白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "17324",
+   "address_ja": null,
+   "town_ja": "字土室",
+   "town_en": null,
+   "lat": 36.474153,
+   "lon": 136.554389,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 173240001,
+   "place": 173240001,
+   "name_ja": "川北まつり（北國大花火川北大会）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "national",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "hot-ishikawa",
+     "url": "https://www.hot-ishikawa.jp/event/detail_21014.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kanazawa-tourism",
+     "url": "https://www.kanazawa-kankoukyoukai.or.jp/event/index_3_2______0_.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "hot-ishikawa",
+     "url": "https://www.hot-ishikawa.jp/feature/detail_423.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%9C%8B%E5%A4%A7%E8%8A%B1%E7%81%AB%E5%B7%9D%E5%8C%97%E5%A4%A7%E4%BC%9A",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 173240002,
+   "place": 173240002,
+   "name_ja": "土室白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/ishikawa-minamikaga.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

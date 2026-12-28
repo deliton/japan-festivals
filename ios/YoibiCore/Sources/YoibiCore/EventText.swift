@@ -61,7 +61,7 @@ public struct EventText: Sendable {
         return town.hasSuffix("字") ? String(town.dropLast()) : town
     }
 
-    public func when(_ event: EventSummary) -> String {
+    public func when(_ event: some Dated) -> String {
         if let start = event.start, let end = event.end {
             let text = range(start, end)
             guard event.state == .uncertain else { return text }
@@ -122,6 +122,28 @@ public struct EventText: Sendable {
         "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
         "November", "December",
     ]
+}
+
+extension EventText {
+    public func when(_ day: FestivalDay, in edition: Edition) -> String {
+        let isOneYear = edition.days.allSatisfy { $0.year == day.year }
+        guard isOneYear else { return when(day) }
+        return EventText(language: language, today: Day(year: day.year, month: 1, day: 1)).when(day)
+    }
+
+    public func list(_ edition: Edition) -> String {
+        edition.days.map { when($0, in: edition) }.joined(separator: language("、", "; "))
+    }
+
+    public func mark(_ day: FestivalDay, in edition: Edition) -> String? {
+        if day.isOver(on: today) { return language("終了", "Over") }
+        guard edition.next(on: today) == day else { return nil }
+        switch day.state {
+        case .confirmed where day.covers(today): return language("開催中", "On now")
+        case .expected where day.covers(today): return language("例年なら今日", "Usually today")
+        default: return language("次回", "Next")
+        }
+    }
 }
 
 extension EventText {

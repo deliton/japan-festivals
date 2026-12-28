@@ -49,6 +49,30 @@ struct DatabaseTests {
         #expect(try database.allSources().count == 1)
     }
 
+    @Test func theOtherDaysOfAFestivalComeWithIt() throws {
+        let file = try sample().1
+        #expect(try EventDatabase(url: file).detail(of: 11)?.edition.days.map(\.id) == [11])
+        try SampleDatabase.connection(file).execute(
+            """
+            INSERT INTO occurrence (id, event_id, year, start_date, end_date, month, state, checked_on)
+              VALUES (12, 1, 2027, '2027-10-23', '2027-10-23', 10, 'uncertain', '2026-12-25'),
+                (13, 1, 2027, '2027-10-02', '2027-10-02', 10, 'confirmed', '2026-12-25'),
+                (14, 1, 2026, '2026-10-11', '2026-10-11', 10, 'confirmed', '2026-12-25')
+            """
+        )
+        for opened in [11, 12, 13] {
+            let detail = try #require(try EventDatabase(url: file).detail(of: opened))
+            #expect(detail.summary.id == opened)
+            #expect(detail.edition.days.map(\.id) == [13, 11, 12])
+            #expect(detail.edition.days.map(\.state) == [.confirmed, .expected, .uncertain])
+            #expect(detail.rule != nil)
+            #expect(detail.usualRule == nil)
+        }
+        let earlier = try #require(try EventDatabase(url: file).detail(of: 14))
+        #expect(earlier.edition.days.map(\.id) == [14])
+        #expect(earlier.usualRule != nil)
+    }
+
     @Test func theTextsOfThePlaceAndOfTheKindAreRead() throws {
         let database = try EventDatabase(url: sample().1)
         let detail = try #require(try database.detail(of: 11))

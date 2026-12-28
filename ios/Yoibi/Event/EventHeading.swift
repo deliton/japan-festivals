@@ -113,6 +113,7 @@ struct EventDateBlock: View {
             if let start = event.start, start.year != today.year, event.state != .cancelled {
                 Text(language("\(start.year)年", "\(String(start.year))")).font(.subheadline.weight(.bold))
             }
+            if detail.edition.isSeveral { EventDays(edition: detail.edition, today: today).padding(.vertical, 8) }
             switch event.state {
             case .confirmed:
                 Button(action: explain) {
@@ -139,7 +140,7 @@ struct EventDateBlock: View {
                 YoibiIcon(YoibiIcon.Name(event.state), size: 20)
                 Text(RuleText(language: language).label(event.state)).bold()
             }
-            if let warning = RuleText(language: language).warning(event, rule: detail.rule) {
+            if let warning = RuleText(language: language).warning(event, rule: detail.usualRule) {
                 Text(warning).lineSpacing(5).fixedSize(horizontal: false, vertical: true)
             }
             if event.state != .cancelled {

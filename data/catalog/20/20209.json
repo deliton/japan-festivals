@@ -290,23 +290,6 @@
    "wikidata": null
   },
   {
-   "id": 202090020,
-   "registry": null,
-   "name_ja": "片倉天伯社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "20209",
-   "address_ja": null,
-   "town_ja": "富県",
-   "town_en": "Tomigata",
-   "lat": 35.799768,
-   "lon": 138.01212,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 202090024,
    "registry": null,
    "name_ja": "春近神社",
@@ -1292,47 +1275,6 @@
      "start": "2027-04-29",
      "end": "2027-04-29",
      "month": 4,
-     "state": "uncertain",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-kamiina.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 202090023,
-   "place": 202090020,
-   "name_ja": "片倉天伯社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:8:7",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-08-07",
-     "end": "2027-08-07",
-     "month": 8,
      "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,

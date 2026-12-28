@@ -239,23 +239,6 @@
    "wikidata": null
   },
   {
-   "id": 204810022,
-   "registry": null,
-   "name_ja": "八幡神社",
-   "name_reading": null,
-   "name_en": null,
-   "kind": "shrine",
-   "municipality": "20481",
-   "address_ja": null,
-   "town_ja": "大字池田",
-   "town_en": null,
-   "lat": 36.440165,
-   "lon": 137.889128,
-   "precision": "town",
-   "position_source": "geolonia",
-   "wikidata": null
-  },
-  {
    "id": 204810023,
    "registry": null,
    "name_ja": "金比羅神社",
@@ -1149,47 +1132,6 @@
      "end": null,
      "month": 9,
      "state": "month_only",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
-    }
-   ],
-   "past": [],
-   "sources": [
-    {
-     "source": "iwanee",
-     "url": "https://www5a.biglobe.ne.jp/~iwanee/nagano-ookita.htm",
-     "checked_on": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": 204810022,
-   "place": 204810022,
-   "name_ja": "八幡神社例大祭",
-   "name_reading": null,
-   "name_en": null,
-   "title_ja": "例大祭",
-   "title_en": null,
-   "highlight_ja": null,
-   "official_url": null,
-   "wikidata": null,
-   "type": "matsuri",
-   "has_fireworks": false,
-   "category": "shrine",
-   "scale": "neighbourhood",
-   "motif": "general",
-   "rule": "F:9:23",
-   "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
-   "occurrences": [
-    {
-     "year": 2027,
-     "start": "2027-09-23",
-     "end": "2027-09-23",
-     "month": 9,
-     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"

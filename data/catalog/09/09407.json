@@ -1,0 +1,525 @@
+{
+ "places": [
+  {
+   "id": 94070001,
+   "registry": null,
+   "name_ja": "殺生石園地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 37.10147,
+   "lon": 139.99891,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q2616914"
+  },
+  {
+   "id": 94070002,
+   "registry": null,
+   "name_ja": "那須町文化センター駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 94070003,
+   "registry": null,
+   "name_ja": "那須岳",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 94070004,
+   "registry": null,
+   "name_ja": "伊王野温泉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": "大字伊王野",
+   "town_en": null,
+   "lat": 36.962792,
+   "lon": 140.166526,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 94070005,
+   "registry": null,
+   "name_ja": "芦野御殿山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": "大字芦野",
+   "town_en": null,
+   "lat": 36.990064,
+   "lon": 140.167639,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 94070006,
+   "registry": null,
+   "name_ja": "那須高原りんどう湖ファミリー牧場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 94070007,
+   "registry": null,
+   "name_ja": "八雲神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 94070008,
+   "registry": null,
+   "name_ja": "一ツ樅 馬頭観音",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09407",
+   "address_ja": null,
+   "town_ja": "大字高久丙",
+   "town_en": null,
+   "lat": 37.06981,
+   "lon": 140.047092,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 94070001,
+   "place": 94070001,
+   "name_ja": "那須温泉神社 御神火祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "fire",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-31",
+     "end": "2026-05-31",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nasu-tourism",
+     "url": "https://www.nasukogen.org/calendar/detail.php?id=1588",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070002,
+   "place": 94070002,
+   "name_ja": "那須九尾まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:9:-1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2026/08/4ee5d49ad3f16b43e6d6ae18d2c2c634.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://tochigiji.or.jp/wp-content/uploads/2024/07/63fc2ad3fd3c74ae7c31ab1ece1b0663.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070003,
+   "place": 94070003,
+   "name_ja": "那須岳 開山祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "開山祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-08",
+     "end": "2026-05-08",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2026/02/eaf884c2af566e886dcaa11797a66639.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070004,
+   "place": 94070004,
+   "name_ja": "伊王野温泉神社の付け祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "付け祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": "F:11:2:3",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-02",
+     "end": "2027-11-04",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nasu-town",
+     "url": "https://www.town.nasu.lg.jp/0326/info-0000000733-1.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070005,
+   "place": 94070005,
+   "name_ja": "芦野聖天花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "F:8:19",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-19",
+     "end": "2027-08-19",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kyodo-prwire",
+     "url": "https://kyodonewsprwire.jp/release/201707314234",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://tochigiji.or.jp/wp-content/uploads/2024/07/63fc2ad3fd3c74ae7c31ab1ece1b0663.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e15806",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070006,
+   "place": 94070006,
+   "name_ja": "りんどう湖 花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-19",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nasu-tourism",
+     "url": "https://www.nasukogen.org/calendar/detail.php?id=1667",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070007,
+   "place": 94070007,
+   "name_ja": "黒田原 八雲神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "F:7:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/2022/01/68b476d721a1da746c0f830ba4856720.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94070008,
+   "place": 94070008,
+   "name_ja": "一ツ樅の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/2022/02/f8b130511b09714b831fb5c4f5668560.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

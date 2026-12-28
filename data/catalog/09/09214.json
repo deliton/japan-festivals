@@ -1,0 +1,614 @@
+{
+ "places": [
+  {
+   "id": 92140001,
+   "registry": null,
+   "name_ja": "氏家大通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "氏家",
+   "town_en": "Ujiie",
+   "lat": 36.686776,
+   "lon": 139.966872,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92140002,
+   "registry": null,
+   "name_ja": "JR氏家駅周辺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "氏家",
+   "town_en": "Ujiie",
+   "lat": 36.686776,
+   "lon": 139.966872,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92140003,
+   "registry": null,
+   "name_ja": "龍光寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "喜連川",
+   "town_en": "Kitsuregawa",
+   "lat": 36.717916,
+   "lon": 140.028111,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11679194"
+  },
+  {
+   "id": 92140004,
+   "registry": null,
+   "name_ja": "喜連川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "喜連川",
+   "town_en": "Kitsuregawa",
+   "lat": 36.731622,
+   "lon": 140.008552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92140005,
+   "registry": null,
+   "name_ja": "JR氏家駅前",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "氏家",
+   "town_en": "Ujiie",
+   "lat": 36.686776,
+   "lon": 139.966872,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92140006,
+   "registry": null,
+   "name_ja": "",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "喜連川",
+   "town_en": "Kitsuregawa",
+   "lat": 36.731622,
+   "lon": 140.008552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92140007,
+   "registry": null,
+   "name_ja": "喜連川本町商店街",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "喜連川",
+   "town_en": "Kitsuregawa",
+   "lat": 36.731622,
+   "lon": 140.008552,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 92140008,
+   "registry": null,
+   "name_ja": "今宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92140009,
+   "registry": null,
+   "name_ja": "",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09214",
+   "address_ja": null,
+   "town_ja": "氏家",
+   "town_en": "Ujiie",
+   "lat": 36.686776,
+   "lon": 139.966872,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 92140001,
+   "place": 92140001,
+   "name_ja": "氏家の花市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140002,
+   "place": 92140002,
+   "name_ja": "氏家雛めぐり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-02-07",
+     "end": "2026-03-08",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2025/12/505db12edc71cc07a1d03cc08067f9f2.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140003,
+   "place": 92140003,
+   "name_ja": "龍光寺 春の芋ぐし観音縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の芋ぐし観音縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140004,
+   "place": 92140004,
+   "name_ja": "喜連川天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "setsubun",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e42961",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140005,
+   "place": 92140005,
+   "name_ja": "うじいえ納涼彩",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140006,
+   "place": 92140006,
+   "name_ja": "喜連川サマーフェスティバル＆花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "喜連川サマーフェスティバル＆花火大会",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140007,
+   "place": 92140003,
+   "name_ja": "龍光寺 秋のとうみぎ観音縁日",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋のとうみぎ観音縁日",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140008,
+   "place": 92140007,
+   "name_ja": "きつれ川のきつねの嫁入り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-25",
+     "end": "2026-10-25",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2026/08/4ee5d49ad3f16b43e6d6ae18d2c2c634.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140009,
+   "place": 92140008,
+   "name_ja": "今宮神社 大公孫樹まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "大公孫樹まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92140010,
+   "place": 92140009,
+   "name_ja": "氏家の暮市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "氏家の暮市",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:12:23",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-12-23",
+     "end": "2027-12-23",
+     "month": 12,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "sakura-tochigi-tourism",
+     "url": "https://sakura-navi.net/special/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82%E3%81%AE%E4%B8%BB%E3%81%AA%E7%A5%AD%E3%82%8A%EF%BC%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

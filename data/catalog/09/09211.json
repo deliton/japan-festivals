@@ -1,0 +1,262 @@
+{
+ "places": [
+  {
+   "id": 92110001,
+   "registry": null,
+   "name_ja": "木幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09211",
+   "address_ja": null,
+   "town_ja": "木幡",
+   "town_en": "Kibata",
+   "lat": 36.7905,
+   "lon": 139.932972,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q65270949"
+  },
+  {
+   "id": 92110002,
+   "registry": null,
+   "name_ja": "矢板市",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09211",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 92110003,
+   "registry": null,
+   "name_ja": "矢板市川崎反町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09211",
+   "address_ja": null,
+   "town_ja": "川崎反町",
+   "town_en": "Kawasakisorimachi",
+   "lat": 36.792499,
+   "lon": 139.920031,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 92110001,
+   "place": 92110001,
+   "name_ja": "木幡神社 厄除け大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "厄除け大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yaita-city",
+     "url": "https://www.city.yaita.tochigi.jp/site/kankou/kibatajinja.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92110002,
+   "place": 92110001,
+   "name_ja": "木幡神社 春季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yaita-city",
+     "url": "https://www.city.yaita.tochigi.jp/site/kankou/kibatajinja.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92110003,
+   "place": 92110001,
+   "name_ja": "木幡神社 秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yaita-city",
+     "url": "https://www.city.yaita.tochigi.jp/site/kankou/kibatajinja.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92110004,
+   "place": 92110002,
+   "name_ja": "やいたふるさとまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "yaita-city",
+     "url": "https://www.city.yaita.tochigi.jp/site/discoveryaita/furusatomatsuri-2025.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 92110005,
+   "place": 92110003,
+   "name_ja": "やいた花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:12",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 12,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e15479",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

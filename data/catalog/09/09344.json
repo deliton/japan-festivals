@@ -1,0 +1,147 @@
+{
+ "places": [
+  {
+   "id": 93440002,
+   "registry": null,
+   "name_ja": "市貝町役場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09344",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 93440004,
+   "registry": null,
+   "name_ja": "芝ざくら公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09344",
+   "address_ja": null,
+   "town_ja": "大字見上",
+   "town_en": null,
+   "lat": 36.61465,
+   "lon": 140.129685,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 93440001,
+   "place": 93440004,
+   "name_ja": "市貝町 芝ざくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-04",
+     "end": "2026-04-30",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2026/02/eaf884c2af566e886dcaa11797a66639.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e17682",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93440002,
+   "place": 93440002,
+   "name_ja": "ICHIKAI秋まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-17",
+     "end": "2026-10-17",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/news/2026/08/4ee5d49ad3f16b43e6d6ae18d2c2c634.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "places": [
+  {
+   "id": 93640001,
+   "registry": null,
+   "name_ja": "野木神社周辺・野渡地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09364",
+   "address_ja": null,
+   "town_ja": "大字野木",
+   "town_en": null,
+   "lat": 36.220866,
+   "lon": 139.714553,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 93640002,
+   "registry": null,
+   "name_ja": "熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09364",
+   "address_ja": null,
+   "town_ja": "大字野渡",
+   "town_en": null,
+   "lat": 36.210068,
+   "lon": 139.700083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135260808"
+  },
+  {
+   "id": 93640003,
+   "registry": null,
+   "name_ja": "野木町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09364",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 93640004,
+   "registry": null,
+   "name_ja": "野木神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09364",
+   "address_ja": null,
+   "town_ja": "大字野木",
+   "town_en": null,
+   "lat": 36.21555,
+   "lon": 139.708086,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11645497"
+  }
+ ],
+ "events": [
+  {
+   "id": 93640001,
+   "place": 93640001,
+   "name_ja": "野木神社 提灯もみ（御帰社祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "SAT:11:-1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-11-28",
+     "end": "2026-11-28",
+     "month": 11,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-11-27",
+     "end": "2027-11-27",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nogi-town",
+     "url": "https://www.town.nogi.lg.jp/kankou/matsuri_event/page001243.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e17169",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93640002,
+   "place": 93640002,
+   "name_ja": "野渡のささら獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nogi-town",
+     "url": "https://www.town.nogi.lg.jp/kankou/matsuri_event/page001286.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93640003,
+   "place": 93640003,
+   "name_ja": "ひまわりフェスティバル",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/wp-content/uploads/2025/06/a2084ed2b2d92d66684a89ecc105b64c.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 93640004,
+   "place": 93640004,
+   "name_ja": "野木神社 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:4:2",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e17154",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nogi-town",
+     "url": "https://www.town.nogi.lg.jp/kankou/matsuri_event/page001286.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

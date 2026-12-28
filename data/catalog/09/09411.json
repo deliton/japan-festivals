@@ -1,0 +1,642 @@
+{
+ "places": [
+  {
+   "id": 94110001,
+   "registry": null,
+   "name_ja": "鷲子山上神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": "矢又",
+   "town_en": "Yamata",
+   "lat": 36.699722,
+   "lon": 140.235055,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q50809348"
+  },
+  {
+   "id": 94110002,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": "富山",
+   "town_en": "Tomiyama",
+   "lat": 36.690106,
+   "lon": 140.195209,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 94110003,
+   "registry": null,
+   "name_ja": "静神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": "馬頭",
+   "town_en": "Bato",
+   "lat": 36.733538,
+   "lon": 140.171218,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 94110004,
+   "registry": null,
+   "name_ja": "温泉神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": "小川",
+   "town_en": "Ogawa",
+   "lat": 36.765773,
+   "lon": 140.126799,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 94110005,
+   "registry": null,
+   "name_ja": "三和神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.759902,
+   "lon": 140.111486,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11354664"
+  },
+  {
+   "id": 94110006,
+   "registry": null,
+   "name_ja": "新町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": "馬頭",
+   "town_en": "Bato",
+   "lat": 36.733538,
+   "lon": 140.171218,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 94110007,
+   "registry": null,
+   "name_ja": "那珂川町馬頭",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "09411",
+   "address_ja": null,
+   "town_ja": "馬頭",
+   "town_en": "Bato",
+   "lat": 36.733538,
+   "lon": 140.171218,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 94110001,
+   "place": 94110001,
+   "name_ja": "鷲子山上神社 例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:17",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-17",
+     "end": "2027-04-17",
+     "month": 4,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "torinoko-shrine",
+     "url": "https://www.torinokosan.com/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110002,
+   "place": 94110001,
+   "name_ja": "鷲子山上神社 夜祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夜祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "SAT:11:3",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-20",
+     "end": "2027-11-20",
+     "month": 11,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "torinoko-shrine",
+     "url": "https://www.torinokosan.com/yomatsuri/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nakagawa-town",
+     "url": "https://www.town.tochigi-nakagawa.lg.jp/0015/info-0000000619-0.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110003,
+   "place": 94110001,
+   "name_ja": "鷲子山上神社 みたま祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "みたま祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "F:8:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-15",
+     "end": "2027-08-15",
+     "month": 8,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "torinoko-shrine",
+     "url": "https://www.torinokosan.com/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110004,
+   "place": 94110001,
+   "name_ja": "鷲子山上神社 春のフクロウ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春のフクロウ祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "torinoko-shrine",
+     "url": "https://www.torinokosan.com/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110005,
+   "place": 94110001,
+   "name_ja": "鷲子山上神社 あじさい祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "あじさい祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "torinoko-shrine",
+     "url": "https://www.torinokosan.com/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110006,
+   "place": 94110002,
+   "name_ja": "富山の佐々良舞（諏訪神社 例大祭）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-prefecture",
+     "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%AF%8C%E5%B1%B1%E3%81%AE%E4%BD%90%E3%80%85%E8%89%AF%E8%88%9E%E3%80%91/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nakagawa-town",
+     "url": "https://www.town.tochigi-nakagawa.lg.jp/0015/info-0000000619-0.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110007,
+   "place": 94110003,
+   "name_ja": "静神社 例大祭（たけのこ祭り）",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭（たけのこ祭り）",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakagawa-tochigi-tourism",
+     "url": "https://nakagawamachi-kanko.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nakagawa-town",
+     "url": "https://www.town.tochigi-nakagawa.lg.jp/0015/info-0000000619-0.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110008,
+   "place": 94110004,
+   "name_ja": "温泉神社 天王祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "天王祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "danjiri",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakagawa-tochigi-tourism",
+     "url": "https://nakagawamachi-kanko.org/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nakagawa-town",
+     "url": "https://www.town.tochigi-nakagawa.lg.jp/0015/info-0000000619-0.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110009,
+   "place": 94110004,
+   "name_ja": "温泉神社 秋例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakagawa-tochigi-tourism",
+     "url": "https://nakagawamachi-kanko.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110010,
+   "place": 94110005,
+   "name_ja": "三和神社 どんど焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "どんど焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "F:1:14",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakagawa-town",
+     "url": "https://www.town.tochigi-nakagawa.lg.jp/0015/info-0000000619-0.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110011,
+   "place": 94110006,
+   "name_ja": "馬頭の花市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "ward_office",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "nakagawa-town",
+     "url": "https://www.town.tochigi-nakagawa.lg.jp/0015/info-0000000619-0.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 94110012,
+   "place": 94110007,
+   "name_ja": "那珂川町夢まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tochigi-tourism",
+     "url": "https://www.tochigiji.or.jp/event/e16312",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "nakagawa-tochigi-tourism",
+     "url": "https://nakagawamachi-kanko.org/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

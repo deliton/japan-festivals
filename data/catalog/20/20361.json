@@ -1,0 +1,239 @@
+{
+ "places": [
+  {
+   "id": 203610002,
+   "registry": null,
+   "name_ja": "諏訪大社下社春宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.075277777,
+   "lon": 138.091388888,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 203610003,
+   "registry": null,
+   "name_ja": "諏訪大社下社秋宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "20361",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.075277777,
+   "lon": 138.091388888,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 203610001,
+   "place": 203610002,
+   "name_ja": "御柱祭（式年造営御柱大祭）下社",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "danjiri",
+   "rule": "M:4",
+   "every_years": 6,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2028,
+     "start": "2028-04-08",
+     "end": "2028-04-10",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2028,
+     "start": "2028-05-12",
+     "end": "2028-05-14",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "suwa-city",
+     "url": "https://www.city.suwa.lg.jp/site/enjoy/47140.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "suwataisha",
+     "url": "https://suwataisha.or.jp/events/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%9F%B1%E7%A5%AD",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203610002,
+   "place": 203610002,
+   "name_ja": "諏訪大社下社 お舟祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "danjiri",
+   "rule": null,
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-31",
+     "end": "2026-08-01",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": null,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimosuwa-tourism",
+     "url": "https://shimosuwaonsen.jp/2026/07/25403/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "suwataisha",
+     "url": "https://suwataisha.or.jp/events/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203610003,
+   "place": 203610002,
+   "name_ja": "諏訪大社下社 筒粥神事",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "bon_dance",
+   "rule": "F:1:15",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "month": 1,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "suwataisha",
+     "url": "https://suwataisha.or.jp/events/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 203610004,
+   "place": 203610003,
+   "name_ja": "諏訪大社下社 遷座祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "bon_dance",
+   "rule": "F:2:1",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-01",
+     "end": "2027-02-01",
+     "month": 2,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "suwataisha",
+     "url": "https://suwataisha.or.jp/events/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

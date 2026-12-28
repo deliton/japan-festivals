@@ -1631,6 +1631,23 @@
    "precision": "town",
    "position_source": "geolonia",
    "wikidata": null
+  },
+  {
+   "id": 442110097,
+   "registry": null,
+   "name_ja": "清水寺",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "44211",
+   "address_ja": null,
+   "town_ja": "大字清水",
+   "town_en": null,
+   "lat": 33.541561,
+   "lon": 131.258984,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
   }
  ],
  "events": [
@@ -6108,6 +6125,47 @@
     {
      "source": "iwanee",
      "url": "https://www5a.biglobe.ne.jp/~iwanee/oita-buzen.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 442110109,
+   "place": 442110097,
+   "name_ja": "清水寺 観音開き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "観音開き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "visit-oita",
+     "url": "https://www.visit-oita.jp/events/detail/13709",
      "checked_on": "2026-12-28"
     }
    ]

@@ -1,0 +1,1821 @@
+{
+ "places": [
+  {
+   "id": 431010001,
+   "registry": null,
+   "name_ja": "藤崎八旛宮",
+   "name_reading": null,
+   "name_en": "Fujisaki Hachimangū",
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "井川淵町",
+   "town_en": "Igawabuchimachi",
+   "lat": 32.808333,
+   "lon": 130.718611,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q167146"
+  },
+  {
+   "id": 431010002,
+   "registry": null,
+   "name_ja": "熊本市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 32.806064,
+   "lon": 130.705972,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 431010003,
+   "registry": null,
+   "name_ja": "花畑公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 32.806064,
+   "lon": 130.705972,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 431010004,
+   "registry": null,
+   "name_ja": "白川河川敷",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 431010005,
+   "registry": null,
+   "name_ja": "熊本城",
+   "name_reading": "くまもとじょう",
+   "name_en": "Kumamoto Castle",
+   "kind": "venue",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 32.806064,
+   "lon": 130.705972,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 431010006,
+   "registry": null,
+   "name_ja": "加藤神社",
+   "name_reading": "かとうじんじゃ",
+   "name_en": "Katō Shrine",
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "本丸",
+   "town_en": "Hommaru",
+   "lat": 32.803706,
+   "lon": 130.706728,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q137707"
+  },
+  {
+   "id": 431010007,
+   "registry": null,
+   "name_ja": "手取天満宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "上通町",
+   "town_en": "Kamitoricho",
+   "lat": 32.804721,
+   "lon": 130.711297,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010008,
+   "registry": null,
+   "name_ja": "小旛八幡宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "子飼本町",
+   "town_en": "Kokaihommachi",
+   "lat": 32.813237,
+   "lon": 130.721676,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010009,
+   "registry": null,
+   "name_ja": "山崎菅原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "桜町",
+   "town_en": "Sakuramachi",
+   "lat": 32.800913,
+   "lon": 130.702823,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010010,
+   "registry": null,
+   "name_ja": "宇留毛菅原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "黒髪六丁目",
+   "town_en": "Kurokami 6",
+   "lat": 32.81575,
+   "lon": 130.737904,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010011,
+   "registry": null,
+   "name_ja": "立田口大神宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "坪井四丁目",
+   "town_en": "Tsuboi 4",
+   "lat": 32.81539,
+   "lon": 130.714969,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010012,
+   "registry": null,
+   "name_ja": "味噌天神宮",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "大江本町",
+   "town_en": "Oehommachi",
+   "lat": 32.795454,
+   "lon": 130.722244,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010013,
+   "registry": null,
+   "name_ja": "菅原神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "渡鹿六丁目",
+   "town_en": "Toroku 6",
+   "lat": 32.812132,
+   "lon": 130.735024,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010014,
+   "registry": null,
+   "name_ja": "別所琴平神社",
+   "name_reading": "べっしょことひらじんじゃ",
+   "name_en": "Bessho Kotohira Shrine",
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "琴平本町",
+   "town_en": "Kotohirahommachi",
+   "lat": 32.786097,
+   "lon": 130.705239,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11396790"
+  },
+  {
+   "id": 431010015,
+   "registry": null,
+   "name_ja": "前田神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "八王寺町",
+   "town_en": "Hachiojimachi",
+   "lat": 32.783121,
+   "lon": 130.714786,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010016,
+   "registry": null,
+   "name_ja": "辛崎神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "南熊本一丁目",
+   "town_en": "Minamikumamoto 1",
+   "lat": 32.790498,
+   "lon": 130.711309,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010017,
+   "registry": null,
+   "name_ja": "本山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "本山一丁目",
+   "town_en": "Motoyama 1",
+   "lat": 32.791676,
+   "lon": 130.699098,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010018,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "国府四丁目",
+   "town_en": "Kokubu 4",
+   "lat": 32.785555,
+   "lon": 130.726824,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010019,
+   "registry": null,
+   "name_ja": "現人神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "出水三丁目",
+   "town_en": "Izumi 3",
+   "lat": 32.785174,
+   "lon": 130.731256,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010020,
+   "registry": null,
+   "name_ja": "若宮神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "出水五丁目",
+   "town_en": "Izumi 5",
+   "lat": 32.781559,
+   "lon": 130.727379,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010021,
+   "registry": null,
+   "name_ja": "出水神社",
+   "name_reading": "いずみじんじゃ",
+   "name_en": "Izumi Shrine",
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "水前寺公園",
+   "town_en": "Suizenjikoen",
+   "lat": 32.792056,
+   "lon": 130.734306,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11395687"
+  },
+  {
+   "id": 431010022,
+   "registry": null,
+   "name_ja": "下馬神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "横手一丁目",
+   "town_en": "Yokote 1",
+   "lat": 32.800108,
+   "lon": 130.692637,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 431010023,
+   "registry": null,
+   "name_ja": "横手阿蘇神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "43101",
+   "address_ja": null,
+   "town_ja": "横手三丁目",
+   "town_en": "Yokote 3",
+   "lat": 32.798469,
+   "lon": 130.689888,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 431010001,
+   "place": 431010001,
+   "name_ja": "藤崎八旛宮秋季例大祭",
+   "name_reading": "ふじさきはちまんぐうしゅうきれいたいさい",
+   "name_en": "Fujisaki Hachimangu Autumn Festival",
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-guide-pref",
+     "url": "https://kumamoto.guide/culture/culture-calendar/detail/7716",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%B4%8E%E5%85%AB%E6%97%9B%E5%AE%AE%E7%A7%8B%E5%AD%A3%E4%BE%8B%E5%A4%A7%E7%A5%AD",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://kumanichi.com/articles/1898260",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://kumanichi.com/articles/2035452",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://kumanichi.com/articles/2021917",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010002,
+   "place": 431010002,
+   "name_ja": "火の国まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-21",
+     "end": "2027-05-23",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [
+    {
+     "year": 2026,
+     "day": "2026-07-31",
+     "state": "cancelled"
+    }
+   ],
+   "sources": [
+    {
+     "source": "kumamoto-city",
+     "url": "https://www.city.kumamoto.jp/kiji00373342/index.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kumamoto-city",
+     "url": "https://www.city.kumamoto.jp/kiji00365517/3_65517_467315_up_u2vs103y.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kumamoto-guide-city",
+     "url": "https://kumamoto-guide.jp/events/calendar.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://kumanichi.com/articles/1981846",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010003,
+   "place": 431010003,
+   "name_ja": "熊本暮らし人まつり みずあかり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "lantern",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-guide-city",
+     "url": "https://kumamoto-guide.jp/events/calendar.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "mizuakari",
+     "url": "http://mizuakari.net/about",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://kumanichi.com/articles/1912318",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://kumanichi.com/articles/2041752",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010004,
+   "place": 431010004,
+   "name_ja": "くまもと春の植木市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-guide-city",
+     "url": "https://kumamoto-guide.jp/events/detail/1164",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kumamoto-city",
+     "url": "https://www.city.kumamoto.jp/kiji00310234/3_10234_509126_up_3tp0ux8g.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010005,
+   "place": 431010005,
+   "name_ja": "春のくまもとお城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-guide-city",
+     "url": "https://kumamoto-guide.jp/events/detail/1091",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kumamoto-city",
+     "url": "https://www.city.kumamoto.jp/kiji00310234/3_10234_509126_up_3tp0ux8g.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010006,
+   "place": 431010005,
+   "name_ja": "秋のくまもとお城まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-guide-city",
+     "url": "https://kumamoto-guide.jp/events/calendar.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kumamoto-city",
+     "url": "https://www.city.kumamoto.jp/kiji00310234/3_10234_509126_up_3tp0ux8g.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010007,
+   "place": 431010002,
+   "name_ja": "城下町くまもと七夕祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-city",
+     "url": "https://www.city.kumamoto.jp/kiji00310234/3_10234_509126_up_3tp0ux8g.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010008,
+   "place": 431010006,
+   "name_ja": "清正公まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "S:7:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kumamoto-guide-city",
+     "url": "https://kumamoto-guide.jp/files/b1a61ca8-f153-476a-a56f-380b4cca0e02.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010009,
+   "place": 431010001,
+   "name_ja": "藤崎八旛宮 射去祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "射去祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010010,
+   "place": 431010001,
+   "name_ja": "藤崎八旛宮 藤祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "藤祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:13:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-13",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010011,
+   "place": 431010007,
+   "name_ja": "手取天満宮春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010012,
+   "place": 431010007,
+   "name_ja": "手取天満宮秋祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋祭り",
+   "title_en": "Autumn Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010013,
+   "place": 431010008,
+   "name_ja": "小旛八幡宮春の例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の例祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010014,
+   "place": 431010008,
+   "name_ja": "小旛八幡宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010015,
+   "place": 431010009,
+   "name_ja": "山崎菅原神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010016,
+   "place": 431010009,
+   "name_ja": "山崎菅原神社春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010017,
+   "place": 431010010,
+   "name_ja": "宇留毛菅原神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010018,
+   "place": 431010011,
+   "name_ja": "立田口大神宮春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:3:16",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-16",
+     "end": "2027-03-16",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010019,
+   "place": 431010011,
+   "name_ja": "立田口大神宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-16",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010020,
+   "place": 431010012,
+   "name_ja": "味噌天神宮例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010021,
+   "place": 431010013,
+   "name_ja": "渡鹿菅原神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010022,
+   "place": 431010014,
+   "name_ja": "別所琴平神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:10:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010023,
+   "place": 431010014,
+   "name_ja": "別所琴平神社春祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-10",
+     "end": "2027-04-10",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010024,
+   "place": 431010015,
+   "name_ja": "前田神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:25",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-25",
+     "end": "2027-10-25",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010025,
+   "place": 431010016,
+   "name_ja": "辛崎神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:29",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-29",
+     "end": "2027-10-29",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010026,
+   "place": 431010017,
+   "name_ja": "本山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010027,
+   "place": 431010018,
+   "name_ja": "白山神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010028,
+   "place": 431010019,
+   "name_ja": "現人神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-09",
+     "end": "2027-04-09",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010029,
+   "place": 431010020,
+   "name_ja": "若宮神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010030,
+   "place": 431010021,
+   "name_ja": "出水神社秋季大祭 流鏑馬",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季大祭 流鏑馬",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:18:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-18",
+     "end": "2027-10-20",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010031,
+   "place": 431010021,
+   "name_ja": "出水神社春季大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春季大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:24",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-24",
+     "end": "2027-04-24",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010032,
+   "place": 431010022,
+   "name_ja": "下馬神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:15",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-15",
+     "end": "2027-11-15",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 431010033,
+   "place": 431010023,
+   "name_ja": "横手阿蘇神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:9:13",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-13",
+     "end": "2027-09-13",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kumamoto-kumamoto-kumamoto.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

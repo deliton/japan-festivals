@@ -49,16 +49,16 @@ def unsung(evidence: dict, people: int | None) -> int:
     return BRONZE if is_known else NONE
 
 
-def televised(evidence: dict) -> int:
-    if "television" not in evidence:
-        return NONE
-    return GOLD if evidence["television"].get("unmissable") else SILVER
+def chosen(evidence: dict, tier: int) -> int:
+    if evidence.get("unmissable") is False:
+        return min(tier, SILVER)
+    return GOLD if evidence.get("unmissable") and "television" in evidence else tier
 
 
 def tier_of(evidence: dict) -> int:
     fame, people = signs(evidence), crowd(evidence)
     known = famous(fame, people or 0) if fame else unsung(evidence, people)
-    return max(known, televised(evidence))
+    return chosen(evidence, max(known, SILVER if "television" in evidence else NONE))
 
 
 def counted(people: int) -> str:

@@ -25,6 +25,8 @@ class RankTests(unittest.TestCase):
             {"heritage": {"name": "祭", "since": 1978}},
             {"article": {"title": "祭"}},
             {"television": {"shows": [SHOW]}},
+            {"television": {"shows": [SHOW]}, "unmissable": True},
+            {"visitors": CROWD, "unmissable": False},
         ):
             self.assertEqual(errors_of(evidence), [], evidence)
 
@@ -35,7 +37,8 @@ class RankTests(unittest.TestCase):
             {"visitors": CROWD | {"url": "https://elsewhere.jp/a"}},
             {"visitors": CROWD | {"source": "guide", "url": "https://guide.com/a"}},
             {"lists": ["world_fire"]},
-            {"television": {"unmissable": True, "shows": []}},
+            {"television": {"shows": []}},
+            {"visitors": CROWD, "unmissable": True},
             {"television": {"shows": [SHOW | {"by": None}]}},
             {"television": {"shows": [SHOW | {"url": "on television"}]}},
         ):

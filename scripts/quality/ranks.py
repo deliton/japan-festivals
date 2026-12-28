@@ -18,6 +18,7 @@ def evidence_errors(evidence: dict, lists: dict, sources: dict[str, dict]) -> li
     checks = {
         "nothing says why it has a rank": any(evidence.get(key) for key in EVIDENCE),
         "a list that is not described": set(evidence.get("lists", [])) <= set(lists),
+        "unmissable without national television": evidence.get("unmissable") is not True or shows,
         "television without a programme or a news report": "television" not in evidence or shows,
     }
     found = [error for error, is_right in checks.items() if not is_right]

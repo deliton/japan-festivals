@@ -61,7 +61,7 @@ Three signs of fame count: it is an Important Intangible Folk Cultural Property,
 | Silver | Two signs, or one sign and 30,000 people, or 500,000 people alone |
 | Bronze | One sign, or 100,000 people alone, or an article in the Japanese Wikipedia, unless fewer than 10,000 people come |
 
-National television lifts a festival to silver. It lifts one to gold only with `unmissable`, for what is worth a trip from another part of Japan. That word is a choice of the owner of the project, never of a script. Few festivals have it.
+National television lifts a festival to silver. `unmissable` says whether it is worth a trip from another part of Japan by itself: `true` lifts a festival on national television to gold, and `false` keeps in silver one that the table would make gold. That word is a choice of the owner of the project, never of a script. Few festivals have it.
 
 ## The three levels of text
 

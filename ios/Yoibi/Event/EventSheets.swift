@@ -112,7 +112,7 @@ extension PlatinumCriterion.Kind {
                 "ユネスコ無形文化遺産、または国の重要無形民俗文化財",
                 "UNESCO intangible heritage or an Important Intangible Folk Cultural Property")
         case .nationalList: language("定着した全国的な一覧に名前がある", "Named in an established national list")
-        case .attendance: language("公式発表の人出が50万人以上", "Official attendance of 500,000 or more")
+        case .attendance: language("人出が3万人以上", "30,000 people or more")
         case .broadcast: language("全国向けの生中継や特別番組", "Live national broadcast or special programme")
         }
     }

@@ -1,0 +1,462 @@
+{
+ "places": [
+  {
+   "id": 105240001,
+   "registry": null,
+   "name_ja": "城之内公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": "城之内一丁目",
+   "town_en": "Shironochi 1",
+   "lat": 36.259123,
+   "lon": 139.416306,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105240002,
+   "registry": null,
+   "name_ja": "大泉町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 105240003,
+   "registry": null,
+   "name_ja": "分水堀緑道",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 105240004,
+   "registry": null,
+   "name_ja": "県道142号",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 105240005,
+   "registry": null,
+   "name_ja": "小泉神社・社日稲荷神社・いずみ緑道・城之内公園",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 105240007,
+   "registry": null,
+   "name_ja": "大泉町",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 105240008,
+   "registry": null,
+   "name_ja": "仙石地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10524",
+   "address_ja": null,
+   "town_ja": "大字仙石",
+   "town_en": null,
+   "lat": 36.237525,
+   "lon": 139.392838,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 105240001,
+   "place": 105240001,
+   "name_ja": "城之内公園桜まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "桜まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721807.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105240002,
+   "place": 105240002,
+   "name_ja": "初山祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-01",
+     "end": "2026-06-01",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721807.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105240003,
+   "place": 105240003,
+   "name_ja": "花菖蒲まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:6",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-06-07",
+     "end": "2026-06-14",
+     "month": 6,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 6,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721807.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oizumi-town",
+     "url": "https://www.town.oizumi.gunma.jp/s005/gyosei/010/010/140/20220218114312.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105240004,
+   "place": 105240004,
+   "name_ja": "大泉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-26",
+     "end": "2026-09-26",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721807.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "oizumi-town",
+     "url": "https://www.town.oizumi.gunma.jp/s005/gyosei/010/010/140/20220218114312.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105240005,
+   "place": 105240005,
+   "name_ja": "社日まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:3:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721807.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105240006,
+   "place": 105240007,
+   "name_ja": "大泉町伝統芸能まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "伝統芸能まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oizumi-town",
+     "url": "https://www.town.oizumi.gunma.jp/s005/gyosei/010/010/140/20220218114312.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105240007,
+   "place": 105240008,
+   "name_ja": "仙石ささら舞い",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "oizumi-town",
+     "url": "https://www.town.oizumi.gunma.jp/s032/kanko/030/040/20200819133228.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "places": [
+  {
+   "id": 103820001,
+   "registry": null,
+   "name_ja": "白山神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": "大字白山",
+   "town_en": null,
+   "lat": 36.219091,
+   "lon": 138.79346,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103820002,
+   "registry": null,
+   "name_ja": "2区公会堂",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": "大字下小坂",
+   "town_en": null,
+   "lat": 36.220551,
+   "lon": 138.769466,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103820003,
+   "registry": null,
+   "name_ja": "諏訪神社",
+   "name_reading": "すわじんじゃ",
+   "name_en": "Suwa Shrine",
+   "kind": "shrine",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.210658,
+   "lon": 138.78148,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425682"
+  },
+  {
+   "id": 103820004,
+   "registry": null,
+   "name_ja": "山際稲荷神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103820005,
+   "registry": null,
+   "name_ja": "下仁田町内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": "大字下仁田",
+   "town_en": null,
+   "lat": 36.215574,
+   "lon": 138.785885,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103820006,
+   "registry": null,
+   "name_ja": "蒟蒻大黒天",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "temple",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103820007,
+   "registry": null,
+   "name_ja": "神津牧場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": "大字南野牧",
+   "town_en": null,
+   "lat": 36.226564,
+   "lon": 138.657442,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103820008,
+   "registry": null,
+   "name_ja": "さくらの里 管理事務所付近",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103820009,
+   "registry": null,
+   "name_ja": "中之嶽神社",
+   "name_reading": "なかのたけじんじゃ",
+   "name_en": "Nakanotake Shrine",
+   "kind": "shrine",
+   "municipality": "10382",
+   "address_ja": null,
+   "town_ja": "大字上小坂",
+   "town_en": null,
+   "lat": 36.283822,
+   "lon": 138.737442,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11362873"
+  }
+ ],
+ "events": [
+  {
+   "id": 103820001,
+   "place": 103820001,
+   "name_ja": "白山秋祭り 白山神社獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820002,
+   "place": 103820002,
+   "name_ja": "下小坂秋祭り 下小坂獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:10:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820003,
+   "place": 103820003,
+   "name_ja": "諏訪神社秋季例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "秋季例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:10:2",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-10",
+     "end": "2026-10-11",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-10-09",
+     "end": "2027-10-10",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimonita-town",
+     "url": "http://www.town.shimonita.lg.jp/kanko/m03/m06/m01/03.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820004,
+   "place": 103820004,
+   "name_ja": "山際稲荷神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-21",
+     "end": "2026-03-22",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimonita-town",
+     "url": "https://www.town.shimonita.lg.jp/kanko/m03/m06/19.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820005,
+   "place": 103820005,
+   "name_ja": "下仁田のどんどん焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820006,
+   "place": 103820006,
+   "name_ja": "蒟蒻大黒天祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "temple",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820007,
+   "place": 103820005,
+   "name_ja": "福寿草まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820008,
+   "place": 103820005,
+   "name_ja": "下仁田こんにゃく夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-14",
+     "end": "2026-08-14",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/189",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820009,
+   "place": 103820007,
+   "name_ja": "神津荒船もみじ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-10-18",
+     "end": "2026-10-18",
+     "month": 10,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "shimonita-town",
+     "url": "https://www.town.shimonita.lg.jp/kanko/m03/m06/20161011091952.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820010,
+   "place": 103820005,
+   "name_ja": "下仁田ねぎ祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721788.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820011,
+   "place": 103820008,
+   "name_ja": "さくらの里お花見マルシェ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-11",
+     "end": "2026-04-11",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimonita-town",
+     "url": "https://www.town.shimonita.lg.jp/kanko/m03/m06/16.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820012,
+   "place": 103820007,
+   "name_ja": "神津牧場花まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "花まつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-17",
+     "end": "2026-05-17",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "shimonita-town",
+     "url": "https://www.town.shimonita.lg.jp/kanko/m03/m06/15.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103820013,
+   "place": 103820009,
+   "name_ja": "中之嶽神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-15",
+     "end": "2027-10-15",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

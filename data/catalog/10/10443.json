@@ -1,0 +1,389 @@
+{
+ "places": [
+  {
+   "id": 104430001,
+   "registry": null,
+   "name_ja": "片品村",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10443",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 104430002,
+   "registry": null,
+   "name_ja": "花咲 武尊神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10443",
+   "address_ja": null,
+   "town_ja": "大字花咲",
+   "town_en": null,
+   "lat": 36.78606,
+   "lon": 139.175327,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 104430003,
+   "registry": null,
+   "name_ja": "武尊神社",
+   "name_reading": "ほたかじんじゃ",
+   "name_en": "Hotaka Shrine",
+   "kind": "shrine",
+   "municipality": "10443",
+   "address_ja": null,
+   "town_ja": "大字越本",
+   "town_en": null,
+   "lat": 36.792469,
+   "lon": 139.217286,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 104430001,
+   "place": 104430001,
+   "name_ja": "尾瀬かたしなまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:9:1",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "matched_recent_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-05",
+     "end": "2026-09-05",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-09-04",
+     "end": "2027-09-04",
+     "month": 9,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721799.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/189",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104430002,
+   "place": 104430001,
+   "name_ja": "かたしな収穫感謝祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721799.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104430003,
+   "place": 104430001,
+   "name_ja": "ふれあいバザール",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721799.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104430004,
+   "place": 104430002,
+   "name_ja": "片品の猿追い祭",
+   "name_reading": "かたしなのさるおいまつり",
+   "name_en": "Katashina Monkey Chasing Festival",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "national",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/blog/11999/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/event/606/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/en/kanko/3405/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=481",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104430005,
+   "place": 104430001,
+   "name_ja": "尾瀬かたしな御神火祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "fire",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "month": 2,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/event/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/event/13546/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104430006,
+   "place": 104430001,
+   "name_ja": "片品村の紅葉ライトアップ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "紅葉ライトアップ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "lantern",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "katashina-tourism",
+     "url": "https://oze-katashina.info/event/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 104430007,
+   "place": 104430003,
+   "name_ja": "越本武尊神社 ニギリックラ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:11:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-03",
+     "end": "2027-11-03",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/info/minzokugyoji.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=481",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

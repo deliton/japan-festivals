@@ -1,0 +1,852 @@
+{
+ "places": [
+  {
+   "id": 103660001,
+   "registry": null,
+   "name_ja": "乃久里神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103660002,
+   "registry": null,
+   "name_ja": "新羽神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字新羽",
+   "town_en": null,
+   "lat": 36.073988,
+   "lon": 138.801454,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660003,
+   "registry": null,
+   "name_ja": "上野村内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103660004,
+   "registry": null,
+   "name_ja": "乙父の神流川河原",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字乙父",
+   "town_en": null,
+   "lat": 36.079435,
+   "lon": 138.748217,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660005,
+   "registry": null,
+   "name_ja": "勝山",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字勝山",
+   "town_en": null,
+   "lat": 36.079449,
+   "lon": 138.782895,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660006,
+   "registry": null,
+   "name_ja": "塩ノ沢熊野神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 103660007,
+   "registry": null,
+   "name_ja": "川和諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字川和",
+   "town_en": null,
+   "lat": 36.071224,
+   "lon": 138.769434,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660008,
+   "registry": null,
+   "name_ja": "乙母八幡神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字乙母",
+   "town_en": null,
+   "lat": 36.101042,
+   "lon": 138.770115,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660009,
+   "registry": null,
+   "name_ja": "野栗沢諏訪神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字野栗沢",
+   "town_en": null,
+   "lat": 36.049438,
+   "lon": 138.796245,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660010,
+   "registry": null,
+   "name_ja": "乙父神社ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字乙父",
+   "town_en": null,
+   "lat": 36.079435,
+   "lon": 138.748217,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 103660011,
+   "registry": null,
+   "name_ja": "勝山神社ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10366",
+   "address_ja": null,
+   "town_ja": "大字勝山",
+   "town_en": null,
+   "lat": 36.079449,
+   "lon": 138.782895,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 103660001,
+   "place": 103660001,
+   "name_ja": "乃久里神社祭典 乃久里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典 乃久里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660002,
+   "place": 103660002,
+   "name_ja": "新羽神社祭典 乃久里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典 乃久里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660003,
+   "place": 103660003,
+   "name_ja": "上野村ふるさと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:10:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660004,
+   "place": 103660004,
+   "name_ja": "乙父のおひながゆ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "national",
+   "motif": "general",
+   "rule": "F:4:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/saijiki.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660005,
+   "place": 103660001,
+   "name_ja": "乃久里神社春の祭典 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春の祭典 太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:5",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-05-24",
+     "end": "2026-05-24",
+     "month": 5,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 5,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660006,
+   "place": 103660005,
+   "name_ja": "勝山の火上げ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "火上げ",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-09-20",
+     "end": "2026-09-20",
+     "month": 9,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660007,
+   "place": 103660006,
+   "name_ja": "熊野神社例大祭 塩ノ沢の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660008,
+   "place": 103660007,
+   "name_ja": "諏訪神社祭典 川和の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/assets/%E4%BC%9D%E7%B5%B1%E5%86%8D%E7%99%BA%E8%A6%8B%20%E4%B9%99%E6%AF%8D%E5%B7%9D%E5%92%8C%E3%81%8A%E7%A5%AD%E3%82%8A%E8%A6%8B%E5%AD%A6.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660009,
+   "place": 103660008,
+   "name_ja": "乙母八幡神社祭典 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭典 太々神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:9:-1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "month": 9,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/assets/%E4%BC%9D%E7%B5%B1%E5%86%8D%E7%99%BA%E8%A6%8B%20%E4%B9%99%E6%AF%8D%E5%B7%9D%E5%92%8C%E3%81%8A%E7%A5%AD%E3%82%8A%E8%A6%8B%E5%AD%A6.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660010,
+   "place": 103660009,
+   "name_ja": "諏訪神社祭典 野栗沢の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "F:10:2:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-02",
+     "end": "2027-10-02",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660011,
+   "place": 103660003,
+   "name_ja": "上野村のどんどん焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-prefecture",
+     "url": "https://www.pref.gunma.jp/uploaded/attachment/721785.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660012,
+   "place": 103660001,
+   "name_ja": "乃久里神社節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "M:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 2,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660013,
+   "place": 103660010,
+   "name_ja": "乙父神社祭典 神輿のお川瀬下げ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "F:4:5:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-05",
+     "end": "2027-04-05",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 103660014,
+   "place": 103660011,
+   "name_ja": "勝山神社神輿川下げ",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "mikoshi",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "other",
+     "url": "https://www.uenomura.jp/tourism/play/matsuri.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,915 @@
+{
+ "places": [
+  {
+   "id": 105210001,
+   "registry": null,
+   "name_ja": "高鳥天満宮",
+   "name_reading": null,
+   "name_en": "Takatori Tenmangū",
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.208056,
+   "lon": 139.621389,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11673289"
+  },
+  {
+   "id": 105210002,
+   "registry": null,
+   "name_ja": "高鳥天満宮神楽殿",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字大高嶋",
+   "town_en": null,
+   "lat": 36.199305,
+   "lon": 139.624569,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210003,
+   "registry": null,
+   "name_ja": "飯野地区",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字飯野",
+   "town_en": null,
+   "lat": 36.206862,
+   "lon": 139.607548,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210004,
+   "registry": null,
+   "name_ja": "長良神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字岩田",
+   "town_en": null,
+   "lat": 36.223566,
+   "lon": 139.590811,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210005,
+   "registry": null,
+   "name_ja": "雷電神社",
+   "name_reading": "らいでんじんじゃ",
+   "name_en": "Raiden Shrine",
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字板倉",
+   "town_en": null,
+   "lat": 36.227528,
+   "lon": 139.607833,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11660224"
+  },
+  {
+   "id": 105210006,
+   "registry": null,
+   "name_ja": "渡良瀬遊水地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字海老瀬",
+   "town_en": null,
+   "lat": 36.224719,
+   "lon": 139.655551,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210007,
+   "registry": null,
+   "name_ja": "長良神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字籾谷",
+   "town_en": null,
+   "lat": 36.240436,
+   "lon": 139.58147,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210008,
+   "registry": null,
+   "name_ja": "板倉町役場南側駐車場",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字板倉",
+   "town_en": null,
+   "lat": 36.224795,
+   "lon": 139.610865,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210009,
+   "registry": null,
+   "name_ja": "板倉町役場ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字板倉",
+   "town_en": null,
+   "lat": 36.224795,
+   "lon": 139.610865,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 105210010,
+   "registry": null,
+   "name_ja": "賀茂神社",
+   "name_reading": "かもじんじゃ",
+   "name_en": "Kamo Shrine",
+   "kind": "shrine",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字海老瀬",
+   "town_en": null,
+   "lat": 36.23534,
+   "lon": 139.650665,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425903"
+  },
+  {
+   "id": 105210011,
+   "registry": null,
+   "name_ja": "島耕地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10521",
+   "address_ja": null,
+   "town_ja": "大字大高嶋",
+   "town_en": null,
+   "lat": 36.199305,
+   "lon": 139.624569,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 105210001,
+   "place": 105210001,
+   "name_ja": "高鳥天満宮正月祭り 板倉里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "正月祭り 板倉里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:1:1:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-01",
+     "end": "2027-01-02",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210002,
+   "place": 105210001,
+   "name_ja": "高鳥天満宮夏越例大祭 神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越例大祭 神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "SAT:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210003,
+   "place": 105210002,
+   "name_ja": "高鳥天満宮例大祭 太々神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:2:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210004,
+   "place": 105210003,
+   "name_ja": "飯野八坂神社祭り 飯野本村獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210005,
+   "place": 105210004,
+   "name_ja": "岩田長良神社の弓取式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 1,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210006,
+   "place": 105210005,
+   "name_ja": "雷電神社 節分祭・豆まき式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭・豆まき式",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:2:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210007,
+   "place": 105210001,
+   "name_ja": "高鳥天満宮 節分祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "節分祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "setsubun",
+   "rule": "F:2:3:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-02-03",
+     "end": "2027-02-03",
+     "month": 2,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210008,
+   "place": 105210006,
+   "name_ja": "渡良瀬遊水地ヨシ焼き",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "ヨシ焼き",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210009,
+   "place": 105210001,
+   "name_ja": "高鳥天満宮 新入学文徳精励祈願祭・合格感謝奉告祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新入学文徳精励祈願祭・合格感謝奉告祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:4:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210010,
+   "place": 105210005,
+   "name_ja": "雷電神社 雷電大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "雷電大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "F:5:1:5",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-05-01",
+     "end": "2027-05-05",
+     "month": 5,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210011,
+   "place": 105210005,
+   "name_ja": "雷電神社 夏越大祓",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏越大祓",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:6:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210012,
+   "place": 105210007,
+   "name_ja": "籾谷長良神社の獅子舞奉納",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:7",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 7,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s026000/d026010/256bunka_01.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210013,
+   "place": 105210008,
+   "name_ja": "板倉まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "summer_night",
+   "rule": "SAT:8:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210014,
+   "place": 105210009,
+   "name_ja": "板倉町商工祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210015,
+   "place": 105210001,
+   "name_ja": "高鳥天満宮 新嘗祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "新嘗祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "SAT:10:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-23",
+     "end": "2027-10-23",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s021000/d021020/20181215124701.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210016,
+   "place": 105210010,
+   "name_ja": "北海老瀬賀茂神社 祭礼当番引継式",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:11:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "month": 1,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "itakura-town",
+     "url": "https://www.town.itakura.gunma.jp/cont/s026000/d026010/253bunka_01.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 105210017,
+   "place": 105210011,
+   "name_ja": "島耕地の獅子舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "獅子舞",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "S:3:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=511",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

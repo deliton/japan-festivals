@@ -1,0 +1,1218 @@
+{
+ "places": [
+  {
+   "id": 102070001,
+   "registry": null,
+   "name_ja": "雷電神社",
+   "name_reading": "らいでんじんじゃ",
+   "name_en": "Raiden Shrine",
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.221691,
+   "lon": 139.482407,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425280"
+  },
+  {
+   "id": 102070002,
+   "registry": null,
+   "name_ja": "深諦寺・赤城神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "木戸町",
+   "town_en": "Kidocho",
+   "lat": 36.277385,
+   "lon": 139.51889,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070003,
+   "registry": null,
+   "name_ja": "琴平神社・本一会館・本町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "本町一丁目",
+   "town_en": "Honcho 1",
+   "lat": 36.249552,
+   "lon": 139.534771,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070004,
+   "registry": null,
+   "name_ja": "緑町一丁目区内",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "緑町一丁目",
+   "town_en": "Midoricho 1",
+   "lat": 36.238562,
+   "lon": 139.531803,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070005,
+   "registry": null,
+   "name_ja": "本町通り",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "本町一丁目",
+   "town_en": "Honcho 1",
+   "lat": 36.249552,
+   "lon": 139.534771,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070006,
+   "registry": null,
+   "name_ja": "館林城ゆめひろば",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "城町",
+   "town_en": "Shiromachi",
+   "lat": 36.245845,
+   "lon": 139.541187,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070007,
+   "registry": null,
+   "name_ja": "館林市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.245972,
+   "lon": 139.52825,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 102070008,
+   "registry": null,
+   "name_ja": "館林市",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": null,
+   "lon": null,
+   "precision": "unknown",
+   "position_source": null,
+   "wikidata": null
+  },
+  {
+   "id": 102070009,
+   "registry": null,
+   "name_ja": "館林市中心市街地",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "仲町",
+   "town_en": "Nakamachi",
+   "lat": 36.245972,
+   "lon": 139.52825,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 102070010,
+   "registry": null,
+   "name_ja": "つつじが岡公園",
+   "name_reading": null,
+   "name_en": "Tsutsujigaoka Park",
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "花山町",
+   "town_en": "Hanayamacho",
+   "lat": 36.242556,
+   "lon": 139.553083,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11609605"
+  },
+  {
+   "id": 102070011,
+   "registry": null,
+   "name_ja": "鶴生田川両岸ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "城町",
+   "town_en": "Shiromachi",
+   "lat": 36.245845,
+   "lon": 139.541187,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070012,
+   "registry": null,
+   "name_ja": "鶴生田川ほか",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "城町",
+   "town_en": "Shiromachi",
+   "lat": 36.245845,
+   "lon": 139.541187,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070014,
+   "registry": null,
+   "name_ja": "富士嶽神社",
+   "name_reading": "ふじたけじんじゃ",
+   "name_en": "Fujitake Shrine",
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.239014,
+   "lon": 139.52066,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q132560822"
+  },
+  {
+   "id": 102070015,
+   "registry": null,
+   "name_ja": "大島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "大島町",
+   "town_en": "Oshimacho",
+   "lat": 36.259038,
+   "lon": 139.597109,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070016,
+   "registry": null,
+   "name_ja": "子神社",
+   "name_reading": "ねじんじゃ",
+   "name_en": "Ne Shrine",
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.228848,
+   "lon": 139.558228,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425411"
+  },
+  {
+   "id": 102070017,
+   "registry": null,
+   "name_ja": "八坂神社",
+   "name_reading": "やさかじんじゃ",
+   "name_en": "Yasaka Shrine",
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 36.23064,
+   "lon": 139.568588,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q135425004"
+  },
+  {
+   "id": 102070018,
+   "registry": null,
+   "name_ja": "長良神社",
+   "name_reading": "ながらじんじゃ",
+   "name_en": "Nagara Shrine",
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "代官町",
+   "town_en": "Daikancho",
+   "lat": 36.254142,
+   "lon": 139.531967,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q11653646"
+  },
+  {
+   "id": 102070019,
+   "registry": null,
+   "name_ja": "長良神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "台宿町",
+   "town_en": "Daijukucho",
+   "lat": 36.253894,
+   "lon": 139.534657,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 102070020,
+   "registry": null,
+   "name_ja": "青梅神社",
+   "name_reading": "あおうめじんじゃ",
+   "name_en": "Aoume Shrine",
+   "kind": "shrine",
+   "municipality": "10207",
+   "address_ja": null,
+   "town_ja": "本町二丁目",
+   "town_en": "Honcho 2",
+   "lat": 36.246444,
+   "lon": 139.532472,
+   "precision": "point",
+   "position_source": "wikidata",
+   "wikidata": "Q80835943"
+  }
+ ],
+ "events": [
+  {
+   "id": 102070001,
+   "place": 102070001,
+   "name_ja": "上三林雷電神社秋季大祭 上三林ささら",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "lion_dance",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/koho/gunmanosisi.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070002,
+   "place": 102070002,
+   "name_ja": "木戸町夏祭り 木戸町のささら舞",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "S:7:-1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=202",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070003,
+   "place": 102070003,
+   "name_ja": "本町一丁目夏まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2024/07/R5_dentougeinou_kekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070004,
+   "place": 102070004,
+   "name_ja": "緑町一丁目区夏祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "summer_night",
+   "rule": "SAT:6:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-12",
+     "end": "2027-06-12",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www1.gunmabunkazigyodan.or.jp/wp-content/uploads/2022/03/R3_dentoubunka_chosakekka.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070005,
+   "place": 102070005,
+   "name_ja": "館林まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "regional",
+   "motif": "mikoshi",
+   "rule": "SATSUN:7:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-18",
+     "end": "2026-07-19",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-17",
+     "end": "2027-07-18",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-chamber",
+     "url": "https://www.tatebayashi-cci.or.jp/pages/60/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/s059/kanko/020/20210506113415.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070006,
+   "place": 102070006,
+   "name_ja": "館林手筒花火大会",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "fireworks",
+   "has_fireworks": true,
+   "category": "fireworks",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "SAT:7:4",
+   "every_years": 1,
+   "basis": "past_dates",
+   "stability": "unstable",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-07-25",
+     "end": "2026-07-25",
+     "month": 7,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-07-24",
+     "end": "2027-07-24",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": "2027-07-31",
+     "alternative_end": "2027-07-31",
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-chamber",
+     "url": "https://www.tatebayashi-cci.or.jp/pages/60/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/s059/kanko/020/20210506113415.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-tourism",
+     "url": "https://gunma-kanko.jp/features/189",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070007,
+   "place": 102070007,
+   "name_ja": "たてばやし七夕まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "tanabata",
+   "rule": "F:8:7:1",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-07",
+     "end": "2026-08-07",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": "2027-08-07",
+     "end": "2027-08-07",
+     "month": 8,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-chamber",
+     "url": "https://www.tatebayashi-cci.or.jp/pages/60/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/s058/kanko/020/010/20210527160447.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070008,
+   "place": 102070008,
+   "name_ja": "館林市産業祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "産業祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "S:11:3",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-11-21",
+     "end": "2027-11-21",
+     "month": 11,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-chamber",
+     "url": "https://www.tatebayashi-cci.or.jp/pages/60/",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070009,
+   "place": 102070009,
+   "name_ja": "館林初市 だるま市",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:1:18:1",
+   "every_years": 1,
+   "basis": "announcement",
+   "stability": "announced",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-01-18",
+     "end": "2027-01-18",
+     "month": 1,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-chamber",
+     "url": "https://www.tatebayashi-cci.or.jp/pages/60/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/s058/kanko/020/080/20211227151606.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070010,
+   "place": 102070010,
+   "name_ja": "つつじが岡公園 つつじまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "つつじまつり",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-04-08",
+     "end": "2026-05-06",
+     "month": 4,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-chamber",
+     "url": "https://www.tatebayashi-cci.or.jp/pages/60/",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/tsutsuji/010/090/20201111115510.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070011,
+   "place": 102070011,
+   "name_ja": "館林 さくらまつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-04-08",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/tsutsuji/010/20250328/20260320.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070012,
+   "place": 102070012,
+   "name_ja": "館林 こいのぼりの里まつり",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "city",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:3",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-03-20",
+     "end": "2026-05-06",
+     "month": 3,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 3,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "tatebayashi-city",
+     "url": "https://www.city.tatebayashi.gunma.jp/tsutsuji/010/20250328/20260320.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070014,
+   "place": 102070014,
+   "name_ja": "富士嶽神社 初山",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "初山",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:6:1:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-06-01",
+     "end": "2027-06-01",
+     "month": 6,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/info/minzokugyoji.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=202",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070015,
+   "place": 102070015,
+   "name_ja": "大島神社春祭り 大島岡里神代神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "春祭り 大島岡里神代神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "M:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 4,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=202",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070016,
+   "place": 102070016,
+   "name_ja": "子神社祭り 里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "祭り 里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "F:3:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-03-15",
+     "end": "2027-03-15",
+     "month": 3,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=202",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070017,
+   "place": 102070017,
+   "name_ja": "八坂神社夏祭り 里神楽",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "夏祭り 里神楽",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "kagura",
+   "rule": "S:7:4",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "gunma-culture-foundation",
+     "url": "https://www2.gunmabunkazigyodan.or.jp/search.php?of=202",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070018,
+   "place": 102070018,
+   "name_ja": "代官町 長良神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:7:14:2",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-07-14",
+     "end": "2027-07-15",
+     "month": 7,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E7%A5%9E%E7%A4%BE_%28%E9%A4%A8%E6%9E%97%E5%B8%82%E4%BB%A3%E5%AE%98%E7%94%BA%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070019,
+   "place": 102070019,
+   "name_ja": "台宿町 長良神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:4:15:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-04-15",
+     "end": "2027-04-15",
+     "month": 4,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E7%A5%9E%E7%A4%BE_%28%E9%A4%A8%E6%9E%97%E5%B8%82%E5%8F%B0%E5%AE%BF%E7%94%BA%29",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 102070020,
+   "place": 102070020,
+   "name_ja": "青梅神社例祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例祭",
+   "title_en": "Annual Festival",
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "F:10:17:1",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "month": 10,
+     "state": "uncertain",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "places": [
+  {
+   "id": 465250001,
+   "registry": null,
+   "name_ja": "大屯神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": "大字諸鈍",
+   "town_en": null,
+   "lat": 28.082242,
+   "lon": 129.329761,
+   "precision": "nearby",
+   "position_source": "wikidata",
+   "wikidata": null
+  },
+  {
+   "id": 465250002,
+   "registry": null,
+   "name_ja": "油井",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": "大字油井",
+   "town_en": null,
+   "lat": 28.18303,
+   "lon": 129.300818,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465250003,
+   "registry": null,
+   "name_ja": "古仁屋港",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "venue",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 28.143805,
+   "lon": 129.319893,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465250004,
+   "registry": null,
+   "name_ja": "厳島神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": "大字管鈍",
+   "town_en": null,
+   "lat": 28.23109,
+   "lon": 129.19398,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465250005,
+   "registry": null,
+   "name_ja": "氷川神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": "大字花天",
+   "town_en": null,
+   "lat": 28.222681,
+   "lon": 129.233692,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465250006,
+   "registry": null,
+   "name_ja": "高千穂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": "大字久慈",
+   "town_en": null,
+   "lat": 28.234061,
+   "lon": 129.248919,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465250007,
+   "registry": null,
+   "name_ja": "古仁屋高千穂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": null,
+   "town_en": null,
+   "lat": 28.143805,
+   "lon": 129.319893,
+   "precision": "town_group",
+   "position_source": "geolonia",
+   "wikidata": null
+  },
+  {
+   "id": 465250008,
+   "registry": null,
+   "name_ja": "高千穂神社",
+   "name_reading": null,
+   "name_en": null,
+   "kind": "shrine",
+   "municipality": "46525",
+   "address_ja": null,
+   "town_ja": "大字瀬武",
+   "town_en": null,
+   "lat": 28.167186,
+   "lon": 129.206529,
+   "precision": "town",
+   "position_source": "geolonia",
+   "wikidata": null
+  }
+ ],
+ "events": [
+  {
+   "id": 465250001,
+   "place": 465250001,
+   "name_ja": "諸鈍シバヤ",
+   "name_reading": "しょどんしばや",
+   "name_en": "Shodon Shibaya",
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "regional",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "shrine",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": "2027-10-08",
+     "end": "2027-10-08",
+     "month": 10,
+     "state": "expected",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/event/12450",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/kids/bunka/matsuri.html",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095832-1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "http://www.pref.kagoshima.jp/ba08/pr/gaiyou/rekishi/bunka/maturi.html",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250002,
+   "place": 465250002,
+   "name_ja": "油井の豊年踊り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "豊年踊り",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "community",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:9",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095832-1.pdf",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-pref",
+     "url": "https://www.pref.kagoshima.jp/ac11/documents/73371_20220328095728-1.pdf",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250003,
+   "place": 465250003,
+   "name_ja": "瀬戸内町みなと祭り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": true,
+   "category": "city",
+   "scale": "regional",
+   "motif": "fireworks",
+   "rule": "M:8",
+   "every_years": 1,
+   "basis": "last_known_date",
+   "stability": "single_year",
+   "occurrences": [
+    {
+     "year": 2026,
+     "start": "2026-08-15",
+     "end": "2026-08-16",
+     "month": 8,
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    },
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 8,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/event/52250",
+     "checked_on": "2026-12-28"
+    },
+    {
+     "source": "kagoshima-kankou",
+     "url": "https://www.kagoshima-kankou.com/feature/hanabi/hanabi08",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250004,
+   "place": 465250004,
+   "name_ja": "管鈍の厳島神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250005,
+   "place": 465250005,
+   "name_ja": "氷川神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "例大祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250006,
+   "place": 465250006,
+   "name_ja": "久慈の高千穂神社 浜下り",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:11",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 11,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250007,
+   "place": 465250007,
+   "name_ja": "古仁屋高千穂神社 神幸祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": "神幸祭",
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": 465250008,
+   "place": 465250008,
+   "name_ja": "瀬武の高千穂神社例大祭",
+   "name_reading": null,
+   "name_en": null,
+   "title_ja": null,
+   "title_en": null,
+   "highlight_ja": null,
+   "official_url": null,
+   "wikidata": null,
+   "type": "matsuri",
+   "has_fireworks": false,
+   "category": "shrine",
+   "scale": "neighbourhood",
+   "motif": "general",
+   "rule": "M:10",
+   "every_years": 1,
+   "basis": "independent_list",
+   "stability": "unchecked",
+   "occurrences": [
+    {
+     "year": 2027,
+     "start": null,
+     "end": null,
+     "month": 10,
+     "state": "month_only",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-28"
+    }
+   ],
+   "past": [],
+   "sources": [
+    {
+     "source": "iwanee",
+     "url": "https://www5a.biglobe.ne.jp/~iwanee/kagoshima-oshima.htm",
+     "checked_on": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

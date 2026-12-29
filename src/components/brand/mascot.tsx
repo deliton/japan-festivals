@@ -1,6 +1,7 @@
-import { BLUE, CREAM, INK, ORANGE, PINK, VERMILION, YELLOW } from "./colors";
-import { FACE, FACE_OUTLINE, KNOT } from "./face";
+import { BLUE, CREAM, INK, ORANGE, VERMILION, YELLOW } from "./colors";
+import { FACE_OUTLINE } from "./face";
 import { blob, line, OutlinedBlob, OutlinedLine } from "./shapes";
+import { WINKING_FACE } from "./winking-face";
 
 const FINGERS = "M764 630L766 580M764 630L801 595M764 630L814 632";
 
@@ -87,36 +88,13 @@ function Paws() {
   );
 }
 
-function Wink() {
-  return (
-    <>
-      <circle cx="402" cy="578" r="50" fill={INK} />
-      <circle cx="421" cy="559" r="18" fill="#FFFFFF" />
-      <circle cx="388" cy="600" r="8" fill="#FFFFFF" />
-      <path {...line("M574 592Q626 538 678 592", INK, 30)} />
-      <ellipse cx="342" cy="662" rx="46" ry="28" fill={PINK} />
-      <ellipse cx="682" cy="662" rx="46" ry="28" fill={PINK} />
-      <path {...blob("M494 626H530L512 646Z", INK, 20)} />
-      <path {...blob("M462 670Q512 690 562 670Q550 744 512 744Q474 744 462 670Z", INK, 16)} />
-      <path d="M486 724Q512 700 538 724Q526 742 512 742Q498 742 486 724Z" fill={ORANGE} />
-    </>
-  );
-}
-
 function Head() {
   return (
     <g transform="translate(528 410) rotate(7) scale(.82) translate(-512 -570)">
       {FACE_OUTLINE.map((shape) => (
         <path key={shape.d} {...shape} />
       ))}
-      {FACE.map((shape) => (
-        <path key={shape.d} {...shape} />
-      ))}
-      <circle {...KNOT} />
-      <circle cx="404" cy="441" r="13" fill={CREAM} />
-      <circle cx="512" cy="427" r="17" fill={CREAM} />
-      <circle cx="620" cy="441" r="13" fill={CREAM} />
-      <Wink />
+      {WINKING_FACE}
     </g>
   );
 }

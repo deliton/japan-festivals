@@ -32,7 +32,12 @@ export function busiestMonth(counts: readonly number[]): { month: number; events
   return events > 1 && counts.lastIndexOf(events) === month ? { month: month + 1, events } : null;
 }
 
-export function countStates(events: readonly EventSummary[]): { state: State; events: number }[] {
+export interface StateCount {
+  state: State;
+  events: number;
+}
+
+export function countStates(events: readonly EventSummary[]): StateCount[] {
   return STATES.map((state) => ({ state, events: events.filter((event) => event.state === state).length })).filter(
     (item) => item.events > 0,
   );

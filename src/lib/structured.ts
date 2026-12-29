@@ -64,3 +64,19 @@ export function siteData(lang: Lang): object {
     inLanguage: ["ja", "en"],
   };
 }
+
+export function listData(name: string, path: string, events: readonly EventSummary[], lang: Lang): object {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    url: `${SITE_URL}${path}`,
+    numberOfItems: events.length,
+    itemListElement: events.map((event, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: eventName(event, lang),
+      url: `${SITE_URL}${eventPath(event, lang)}`,
+    })),
+  };
+}

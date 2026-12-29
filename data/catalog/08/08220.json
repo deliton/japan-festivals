@@ -341,10 +341,10 @@
    "category": "city",
    "scale": "national",
    "motif": "summer_night",
-   "rule": "SATSUN:8:4",
+   "rule": "M:9",
    "every_years": 1,
-   "basis": "ward_office",
-   "stability": "matched_recent_year",
+   "basis": "independent_list",
+   "stability": "unchecked",
    "occurrences": [
     {
      "year": 2026,
@@ -358,13 +358,13 @@
     },
     {
      "year": 2027,
-     "start": "2027-08-28",
-     "end": "2027-08-29",
-     "month": 8,
-     "state": "expected",
+     "start": null,
+     "end": null,
+     "month": 9,
+     "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],

@@ -68,7 +68,7 @@ export function siteData(lang: Lang): object {
       name,
       alternateName: other.name,
       url: `${SITE_URL}/`,
-      logo: `${SITE_URL}/app-icon/512`,
+      logo: `${SITE_URL}/app-icon/512.png`,
     },
   };
 }

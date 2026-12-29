@@ -19,12 +19,13 @@ import { EventGrid } from "@/components/event/event-grid";
 import { AppNote } from "@/components/home/app-note";
 import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
-import { WeekendLink } from "@/components/weekend/weekend-link";
+import { SoonLinks } from "@/components/soon/soon-links";
 import { type Lang, todayInJapan } from "@/lib/dates";
 import type { EventSummary } from "@/lib/types";
 import { dataYear, eventsIn, isAhead, nextCards } from "../../_data/area-events";
 import { byEvents, type FoundArea, nearbyAreas } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
+import { areaShare } from "../../_data/share";
 import { monthHref } from "./month-href";
 import { NotCovered } from "./not-covered";
 
@@ -55,6 +56,7 @@ export function areaMetadata(found: FoundArea, lang: Lang): Metadata {
     {
       title: pageTitle(pageHeading(name, lang, year, events.length), lang, events.length),
       description: covered ? areaDescription(name, events, year, lang) : notCoveredText(name, lang),
+      picture: areaShare(found.prefecture, lang),
     },
     covered,
   );
@@ -78,7 +80,7 @@ function Coming({ found, lang, events, list }: EventsProps) {
       <div className={cards.length === 1 ? styles.single : undefined}>
         <EventGrid events={cards} lang={lang} today={today} />
       </div>
-      {!found.ward && <WeekendLink lang={lang} path={found.city.path} />}
+      {!found.ward && <SoonLinks lang={lang} path={found.city.path} />}
       {ahead > cards.length && <MoreLink href={list} label={words.allEvents(ahead)} />}
     </Section>
   );

@@ -11,7 +11,7 @@ interface AppCopy {
   product: string;
   headline: readonly [string, string];
   lead: string;
-  status: string;
+  status: Record<"iphone" | "android", string>;
   site: string;
   near: Titled;
   map: Titled;
@@ -28,13 +28,13 @@ interface AppCopy {
 
 export const APP: Record<Lang, AppCopy> = {
   ja: {
-    title: "祭り・花火大会アプリ（iPhone・準備中）",
+    title: "祭り・花火大会アプリ（iPhone・Android 近日公開）",
     description:
-      "近くの祭りと花火大会を探せるiPhoneアプリ「よいび」を準備しています。圏外でも使え、アカウントは不要。カレンダーと地図で見られ、日程が確定か見込みかも分かります。",
-    product: "祭りと花火のiPhoneアプリ「よいび」",
+      "近くの祭りと花火大会を探せるアプリ「よいび」を準備しています。iPhone版もAndroid版も近日公開。圏外でも使え、アカウントは不要。カレンダーと地図で見られ、日程が確定か見込みかも分かります。",
+    product: "祭りと花火のアプリ「よいび」",
     headline: ["祭りを、", "ポケットに。"],
     lead: "祭りの多い日ほど、ちょうちんの灯りが高くなるカレンダー。週末を決める前に、近くのにぎやかな日がひと目で分かります。",
-    status: "App Storeで公開準備中",
+    status: { iphone: "iPhone版　近日公開", android: "Android版　近日公開" },
     site: "いまはサイトで探す",
     near: {
       title: "家と、あと2つの場所から近い順に。",
@@ -48,9 +48,13 @@ export const APP: Record<Lang, AppCopy> = {
       title: "その日付が確かか、いつも分かる。",
       text: "発表された日と、例年から見込んだ日を混ぜません。どの日付にも、確かさを表す印が付きます。",
     },
-    screens: "アプリの画面は開発中のものです。",
+    screens: "画面は、開発中のiPhone版です。Android版は、これから作ります。",
     easy: "気軽に使えるように",
     facts: [
+      {
+        title: "見どころに印が付く",
+        text: "名の知れた祭りには、ゴールド、シルバー、ブロンズの印が付きます。近所の祭りに埋もれず、すぐ見つかります。",
+      },
       {
         title: "圏外でも使える",
         text: "祭りのデータは、まるごとアプリの中に入ります。人混みや山の中でも、日付と場所を確かめられます。",
@@ -60,19 +64,19 @@ export const APP: Record<Lang, AppCopy> = {
       { title: "無料で使える", text: "そのかわり、広告が少し入ります。広告のない有料版も用意します。" },
     ],
     now: "アプリを待つあいだも、祭りは来ます",
-    nowText: "同じデータを、このサイトで見られます。掲載する地域は、いま少しずつ増やしています。",
+    nowText: "47都道府県の祭りと花火を、このサイトで探せます。スマートフォンのブラウザでも使えます。",
     privacy: "プライバシー",
     questions: "サポート・よくある質問",
     organisers: "神社・主催者の方へ",
   },
   en: {
-    title: "Matsuri and fireworks app for iPhone (in the works)",
+    title: "Matsuri and fireworks app for iPhone and Android (coming soon)",
     description:
-      "Yoibi, an iPhone app for finding matsuri and fireworks in Japan, is on its way. Works offline, needs no account, has a calendar and a map, and says how sure each date is.",
-    product: "Yoibi, the matsuri and fireworks app for iPhone",
+      "Yoibi, an app for finding matsuri and fireworks in Japan, is coming soon to iPhone and Android. Works offline, needs no account, has a calendar and a map, and says how sure each date is.",
+    product: "Yoibi, the matsuri and fireworks app",
     headline: ["Festivals", "in your pocket."],
     lead: "A calendar of paper lanterns: the busier the day, the higher the light. Spot the lively days near you before you plan the weekend.",
-    status: "Coming to the App Store",
+    status: { iphone: "iPhone: coming soon", android: "Android: coming soon" },
     site: "Use the website now",
     near: {
       title: "Sorted from home and two more places.",
@@ -86,9 +90,13 @@ export const APP: Record<Lang, AppCopy> = {
       title: "You always know how sure a date is.",
       text: "Announced dates and dates worked out from past years are never mixed. Every date carries a mark that says how sure it is.",
     },
-    screens: "The app is still being made, and its screens may change.",
+    screens: "The screens are from the iPhone app, which is still being made. The Android app comes after it.",
     easy: "Easy to use",
     facts: [
+      {
+        title: "Famous festivals stand out",
+        text: "Well-known festivals carry a gold, silver or bronze mark, so they don’t get lost among the small ones nearby.",
+      },
       {
         title: "Works offline",
         text: "All the festival data is inside the app. In a crowd or up a mountain, you can still check the date and the place.",
@@ -101,7 +109,8 @@ export const APP: Record<Lang, AppCopy> = {
       { title: "Free to use", text: "With a few ads. There will also be a paid version without them." },
     ],
     now: "Festivals won’t wait for the app",
-    nowText: "The same data is on this website. We are adding areas little by little.",
+    nowText:
+      "Find festivals and fireworks in all 47 prefectures on this website. It works in the browser of your phone too.",
     privacy: "Privacy",
     questions: "Support and common questions",
     organisers: "Shrines and organisers",

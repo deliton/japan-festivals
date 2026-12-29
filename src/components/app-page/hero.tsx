@@ -23,7 +23,10 @@ export function AppHero({ lang, today }: { lang: Lang; today: string }) {
           ))}
         </h1>
         <p className={styles.lead}>{words.lead}</p>
-        <p className={styles.status}>{words.status}</p>
+        <ul className={styles.status}>
+          <li>{words.status.iphone}</li>
+          <li>{words.status.android}</li>
+        </ul>
         <Link href={`/${lang}`}>{words.site}</Link>
       </div>
       <Phone screen="calendar" lang={lang} first />

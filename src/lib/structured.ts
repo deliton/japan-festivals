@@ -62,5 +62,29 @@ export function siteData(lang: Lang): object {
     alternateName: [name, other.fullName, other.name, new URL(SITE_URL).host],
     description: summary,
     inLanguage: ["ja", "en"],
+    publisher: {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#publisher`,
+      name,
+      alternateName: other.name,
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/app-icon/512.png`,
+    },
+  };
+}
+
+export function listData(name: string, path: string, events: readonly EventSummary[], lang: Lang): object {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    url: `${SITE_URL}${path}`,
+    numberOfItems: events.length,
+    itemListElement: events.map((event, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: eventName(event, lang),
+      url: `${SITE_URL}${eventPath(event, lang)}`,
+    })),
   };
 }

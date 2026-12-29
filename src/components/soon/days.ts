@@ -6,6 +6,12 @@ export interface Days {
   to: string;
 }
 
+export type Period = "week" | "weekend";
+
+export const PERIODS: readonly Period[] = ["week", "weekend"];
+
+const WEEK = 7;
+
 const isHoliday = (day: string): boolean => holidays(Number(day.slice(0, 4))).has(day);
 
 function daysOffAround(saturday: string): Days {
@@ -20,21 +26,30 @@ function comingSaturday(today: string): string {
   return addDays(today, 6 - new Date(`${today}T00:00:00Z`).getUTCDay());
 }
 
-export interface Weekends {
+export interface Turns {
   now: Days;
   next: Days;
   since: string;
 }
 
-export function weekendsAt(today: string): Weekends {
+export function weekendsAt(today: string): Turns {
   const saturday = comingSaturday(today);
-  const last = daysOffAround(addDays(saturday, -7));
+  const last = daysOffAround(addDays(saturday, -WEEK));
   const isOn = last.to >= today;
-  const first = isOn ? addDays(saturday, -7) : saturday;
+  const first = isOn ? addDays(saturday, -WEEK) : saturday;
   const { from, to } = daysOffAround(first);
   return {
     now: { from: from < today ? today : from, to },
-    next: daysOffAround(addDays(first, 7)),
-    since: addDays(daysOffAround(addDays(first, -7)).to, 1),
+    next: daysOffAround(addDays(first, WEEK)),
+    since: addDays(daysOffAround(addDays(first, -WEEK)).to, 1),
   };
 }
+
+const weeksAt = (today: string): Turns => ({
+  now: { from: today, to: addDays(today, WEEK - 1) },
+  next: { from: addDays(today, WEEK), to: addDays(today, 2 * WEEK - 1) },
+  since: today,
+});
+
+export const turnsAt = (period: Period, today: string): Turns =>
+  period === "week" ? weeksAt(today) : weekendsAt(today);

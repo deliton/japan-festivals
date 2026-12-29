@@ -91,7 +91,7 @@ Made again after an hour:
 | Address | Content |
 | --- | --- |
 | `/api/v1/areas` | The 47 prefectures and their municipalities, with counts. The year it counts changes on 1 October |
-| `/sitemap/ja-1.xml`, `/sitemap/en-1.xml` and the numbers after them | Every page for search engines, at most 10,000 addresses in each part, because Vercel does not publish a page above 20 MB. `/robots.txt`, made once at build, names all the parts |
+| `/sitemap/ja-1.xml`, `/sitemap/en-1.xml` and the numbers after them | Every page for search engines, at most 10,000 addresses in each part, because Vercel does not publish a page above 20 MB. `/sitemap-index.xml` names all the parts and `/robots.txt` names the index |
 | `/llms.txt` | Main pages and what the date states mean, for AI assistants. No search engine is known to need it |
 
 Functions that read the database:
@@ -117,11 +117,15 @@ The code does not count requests: each function instance would only see its own 
 
 An address is stored in `data/addresses/`, not worked out from the name, so correcting a name leaves it alone. `python3 scripts/data/addresses.py --rename 1012` makes a new one and keeps the former in `old`, only ever adding to that list. The number of a festival, an old address and the address of the other language answer with a permanent redirect to the current one. In the code, write links with `eventPath` from `src/lib/site.ts`.
 
-## Pages of the weekend
+## Pages of this week and this weekend
 
-`/ja/this-weekend`, `/ja/areas/hyogo/this-weekend` and `/ja/areas/hyogo/kobe/this-weekend` keep their address, and what they show follows the date in Japan. The weekend is Saturday and Sunday with the public holidays beside them. They are made for each request, because a page kept for later could still show the weekend before to its first visitor.
+`/ja/this-week` and `/ja/this-weekend`, and the same under a prefecture (`/ja/areas/hyogo/this-week`) or a city (`/ja/areas/hyogo/kobe/this-week`), keep their address, and what they show follows the date in Japan. The week is seven days from today. The weekend is Saturday and Sunday with the public holidays beside them, and "this weekend" means the same days on the list, the map and the cards. The pages are made for each request, because a page kept for later could still show the days before to its first visitor.
 
-Search engines get the page of all Japan, of each prefecture with festivals and of each city with at least 150; smaller ones are empty on most weekends. Where a weekend is empty, the page says so, says that some festivals may be missing, and names the next one, and the next one with an announced or expected date. "This weekend" means the same days on the list, the map and the cards.
+The first sentences answer the question by themselves: how many festivals, the main ones with days, city, venue and how certain the date is, and how many dates are only expected. Then come up to eight cards, the festivals with a seal first, every festival by date with its venue (the main 200, or 100 for all Japan, when there are more), and the days that follow, so that a copy a search engine kept for some days is still useful.
+
+Search engines get a page only while these days or the next ones have something to read: one festival with a day for a prefecture, three for a city. Where the days are empty, the page says so, says that some festivals may be missing, and names the next one, and the next one with an announced or expected date.
+
+`/llms.txt` lists these pages for every prefecture, and `/robots.txt` gives one address, `/sitemap-index.xml`, that names every part of the sitemap.
 
 ## Date states
 

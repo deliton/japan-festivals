@@ -1,12 +1,12 @@
-import { weekendsAt } from "@/components/weekend/days";
+import { PERIODS, turnsAt } from "@/components/soon/days";
 import { todayInJapan } from "@/lib/dates";
 import { all, database } from "@/lib/db";
 import { indexableEvents } from "@/lib/queries";
 import { bothLanguages, eventPaths, type Paths } from "@/lib/site";
 import { coveredCities, coveredPrefectures, coveredWards } from "./areas";
 import { everySpan } from "./days";
+import { soonPaths } from "./soon";
 import { monthsWithEvents } from "./spans";
-import { weekendPaths } from "./weekend";
 
 export interface SitePage {
   paths: Paths;
@@ -35,15 +35,22 @@ function areaPages(): SitePage[] {
   }));
 }
 
+function soonPages(today: string): SitePage[] {
+  return PERIODS.flatMap((period) =>
+    soonPaths(period, today).map((path) => ({
+      paths: bothLanguages(path),
+      checked: turnsAt(period, today).since,
+    })),
+  );
+}
+
 function otherPages(): SitePage[] {
+  const today = todayInJapan();
   return [
     ...FIXED.map((path) => ({ paths: bothLanguages(path) })),
-    ...monthsWithEvents(everySpan(), todayInJapan()).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
+    ...monthsWithEvents(everySpan()).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
     ...areaPages(),
-    ...weekendPaths().map((path) => ({
-      paths: bothLanguages(path),
-      checked: weekendsAt(todayInJapan()).since,
-    })),
+    ...soonPages(today),
   ];
 }
 

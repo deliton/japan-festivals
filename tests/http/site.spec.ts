@@ -1,6 +1,5 @@
-import { type ChildProcess, spawn } from "node:child_process";
 import { createHash } from "node:crypto";
-import { afterAll, beforeAll, expect, it } from "vitest";
+import { beforeAll, expect, it } from "vitest";
 import type { Areas } from "@/lib/areas";
 import type { listCredits, Source } from "@/lib/credits";
 import type { Days } from "@/lib/days";
@@ -10,19 +9,14 @@ import type { suggest } from "@/lib/suggest";
 import type { EventDetail } from "@/lib/types";
 import type { Manifest } from "@/lib/updates";
 import { must } from "../../src/lib/must";
+import { get, html, json } from "./requests";
 
 interface Problem {
   error: { code: string; parameter: string | null; message: string };
 }
 
-const PORT = 3917;
-const base = `http://127.0.0.1:${PORT}`;
-let server: ChildProcess;
-const get = (path: string, init?: RequestInit) => fetch(`${base}${path}`, { redirect: "manual", ...init });
-const json = async <Answer>(path: string) => (await (await get(path)).json()) as Answer;
-const html = async (path: string) => (await fetch(`${base}${path}`)).text();
 const sitemapJa = async () => {
-  const listed = (await html("/robots.txt")).matchAll(/^Sitemap: \S+(\/sitemap\/ja-\d+\.xml)$/gm);
+  const listed = (await html("/sitemap-index.xml")).matchAll(/<loc>[^<]+(\/sitemap\/ja-\d+\.xml)<\/loc>/g);
   return (await Promise.all(Array.from(listed, ([, path]) => html(path ?? "")))).join("");
 };
 const JA = "塩屋-盆踊り-神戸市垂水区";
@@ -30,22 +24,7 @@ const EN = "塩屋-盆踊り-tarumi-kobe";
 let shioya: number;
 
 beforeAll(async () => {
-  server = spawn("node", ["node_modules/next/dist/bin/next", "start", "-p", String(PORT)], { stdio: "ignore" });
-  for (let attempt = 0; attempt < 100; attempt += 1) {
-    if (
-      await get("/robots.txt").then(
-        (answer) => answer.ok,
-        () => false,
-      )
-    )
-      break;
-    await new Promise((done) => setTimeout(done, 200));
-  }
   shioya = must((await json<RankedPage>("/api/v1/events?from=2027-01-01&q=塩屋+盆踊り")).items[0]).id;
-});
-
-afterAll(() => {
-  server.kill();
 });
 
 it("serves a date range", async () => {
@@ -185,13 +164,26 @@ it("names the site and gives a picture to every page that is shared", async () =
     "/sources",
   ];
   const pages = await Promise.all(paths.map((path) => html(`/ja${path}`)));
-  for (const page of pages) {
+  for (const [index, page] of pages.entries()) {
+    const own = ["/areas/hyogo", "/app"].find((path) => paths[index]?.startsWith(path));
+    const picture = own ? `${own.slice(1)}/opengraph-image` : "opengraph-image/home";
     expect(page).toContain('property="og:site_name" content="よいび 祭りと花火"');
     expect(page).toContain('property="og:locale" content="ja_JP"');
-    expect(page).toMatch(/property="og:image" content="[^"]*\/ja\/opengraph-image\/home/);
+    expect(page).toMatch(new RegExp(`property="og:image" content="[^"]*/ja/${picture}`));
     expect(page).toContain('name="twitter:card" content="summary_large_image"');
   }
-  expect((await get("/ja/opengraph-image/home")).headers.get("content-type")).toBe("image/png");
+  const [, festival = ""] =
+    /property="og:image" content="[^"]*?3000([^"]+)"/.exec(await html(`/ja/events/${shioya}`)) ?? [];
+  for (const picture of [
+    "/ja/opengraph-image/home",
+    "/ja/areas/hyogo/opengraph-image",
+    "/ja/app/opengraph-image",
+    festival,
+  ]) {
+    const answer = await get(picture);
+    expect([picture, answer.status, answer.headers.get("content-type")]).toEqual([picture, 200, "image/jpeg"]);
+  }
+  expect((await get("/ja/areas/nowhere/opengraph-image")).status).toBe(404);
 });
 
 it("renders an event with its warning, links and metadata", async () => {
@@ -240,21 +232,6 @@ it("shows the photo with its label and puts the credit at the end", async () => 
   expect(await html(`/ja/events/${shioya}`)).not.toContain("写真クレジット");
 });
 
-it("answers what is on this weekend, for every reader, in the first answer of the server", async () => {
-  for (const path of ["/ja/this-weekend", "/ja/areas/hyogo/this-weekend", "/en/areas/hyogo/kobe/this-weekend"]) {
-    const answer = await get(path, { headers: { "User-Agent": "OAI-SearchBot/1.3" } });
-    const page = await answer.text();
-    expect([path, answer.status, answer.headers.get("cache-control")?.includes("no-store")]).toEqual([path, 200, true]);
-    expect(page.indexOf("<title>")).toBeLessThan(page.indexOf("</head>"));
-    expect(page).toMatch(path.startsWith("/ja") ? /<h1>.*今週末の祭り・花火<\/h1>/ : /<h1>.* this weekend<\/h1>/);
-  }
-  const hyogo = await html("/ja/areas/hyogo/this-weekend");
-  expect(hyogo).not.toContain('name="robots"');
-  expect(hyogo).toMatch(/<main[^]*\d{4}年\d+月\d+日\([^)]\)[^<]*、兵庫県の祭り・花火の掲載は/);
-  expect(await html("/ja/areas/tokyo/this-weekend")).toContain('content="noindex, follow"');
-  expect(await sitemapJa()).toContain("/ja/areas/hyogo/this-weekend<");
-});
-
 it("marks announced dates for search engines and lists the pages for them", async () => {
   const [luminarie] = (await json<RankedPage>("/api/v1/events?from=2027-01-01&q=ルミナリエ")).items;
   expect(await html(`/en/events/${luminarie?.id}`)).toContain('"startDate":"2027-01-29"');
@@ -263,6 +240,14 @@ it("marks announced dates for search engines and lists the pages for them", asyn
   const guide = await get("/llms.txt");
   expect(guide.headers.get("content-type")).toBe("text/plain; charset=utf-8");
   const text = await guide.text();
-  expect(text).toMatch(/\/en\/areas\/hyogo\/this-weekend\)/);
   expect(text).toContain("separate from other apps and products of the same name");
+});
+
+it("offers the app for iPhone and Android as coming soon, with no store to go to", async () => {
+  const [ja, en] = [await html("/ja/app"), await html("/en/app")];
+  expect(ja).toContain("iPhone版　近日公開");
+  expect(ja).toContain("Android版　近日公開");
+  expect(en).toContain("iPhone: coming soon");
+  expect(en).toContain("Android: coming soon");
+  for (const page of [ja, en]) expect(page).not.toMatch(/apps\.apple\.com|play\.google\.com|<input[^>]*type="email"/);
 });

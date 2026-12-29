@@ -50,9 +50,15 @@ export function alternates(lang: Lang, path: string | Paths): Metadata["alternat
   return { canonical: paths[lang], languages: { ...paths, "x-default": paths.ja } };
 }
 
-interface PageText {
+export interface SharePicture {
+  url: string;
+  alt: string;
+}
+
+export interface PageText {
   title: string;
   description: string;
+  picture?: SharePicture | undefined;
 }
 
 export function openGraph(
@@ -67,6 +73,6 @@ export function openGraph(
 }
 
 export function pageGraph(lang: Lang, text: PageText, url: string): Metadata["openGraph"] {
-  const image = { url: `/${lang}/opengraph-image/home`, alt: SITE[lang].title, width: 1200, height: 630 };
-  return { ...openGraph(lang, text, url), images: [image] };
+  const picture = text.picture ?? { url: `/${lang}/opengraph-image/home`, alt: SITE[lang].title };
+  return { ...openGraph(lang, text, url), images: [{ ...picture, width: 1200, height: 630 }] };
 }

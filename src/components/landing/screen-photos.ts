@@ -9,8 +9,8 @@ export const SCREEN_PHOTOS: Record<Screen, readonly PhotoFile[]> = {
   calendar: [],
   list: [
     danjiri,
-    { event: 272020022, file: "岸城神社 岸和田市岸城町 Kishiki-jinja 2013.8.29 - panoramio.jpg" },
-    { event: 272020028, file: "Kishiwada Tenjingu haiden.jpg" },
+    { event: 272020002, file: "Haruki danjiri 2011.jpg" },
+    { event: 282010001, file: "2011 Nada no Kenka matsuri.jpg" },
   ],
   map: [],
   event: [

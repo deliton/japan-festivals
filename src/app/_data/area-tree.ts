@@ -62,5 +62,7 @@ export function buildAreas(prefecture: Pick<Prefecture, "name_en">, rows: readon
       (wards.get(city.code) ?? []).map((ward) => areaOf(ward)),
     ),
   );
-  return withPaths(cities, prefecturePath(prefecture));
+  return withPaths(cities, prefecturePath(prefecture)).map((city) =>
+    city.name_en === prefecture.name_en ? { ...city, name_en: `${city.name_en} City` } : city,
+  );
 }

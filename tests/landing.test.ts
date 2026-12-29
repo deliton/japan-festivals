@@ -81,16 +81,11 @@ test("the captures in the repository are exactly the ones a phone can show", () 
 });
 
 test("every photo inside an app screen has its credit in the data", () => {
-  const place = new Map([
-    [272020022, 272020004],
-    [272020028, 272020006],
-  ]);
   const gaps = Object.values(SCREEN_PHOTOS)
     .flat()
     .filter(({ event, file }) => {
       const row = rows.find(({ page_url }) => decodeURIComponent(page_url ?? "") === decodeURIComponent(commons(file)));
-      const isLinked = row?.events.includes(event) || row?.places.includes(place.get(event) ?? 0);
-      return !(row?.author && row.licence && isLinked);
+      return !(row?.author && row.licence && row.events.includes(event));
     });
   expect(gaps).toEqual([]);
 });

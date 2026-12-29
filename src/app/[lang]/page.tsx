@@ -13,6 +13,7 @@ import { YEAR_SHOTS, YearWalk } from "@/components/home/year-walk";
 import { PhotoCredits } from "@/components/landing/credits";
 import landing from "@/components/landing/landing.module.css";
 import { LandingSection } from "@/components/landing/section";
+import { SoonLinks } from "@/components/soon/soon-links";
 import { JsonLd } from "@/components/ui/json-ld";
 import { addDays, isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { alternates, openGraph, SITE } from "@/lib/site";
@@ -65,6 +66,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
       <Hero lang={lang} today={today} />
       <LandingSection title={words.coming} more={{ href: `/${lang}/list`, label: words.all }}>
         {events.length > 0 ? <Upcoming lang={lang} built={today} events={events} /> : <p>{words.empty}</p>}
+        <SoonLinks lang={lang} path="" />
         <AdSlot lang={lang} slot="list" shape="banner" />
       </LandingSection>
       <YearWalk lang={lang} today={today} />

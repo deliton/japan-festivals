@@ -19,11 +19,12 @@ import { EventGrid } from "@/components/event/event-grid";
 import { AppNote } from "@/components/home/app-note";
 import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
-import { WeekendLink } from "@/components/weekend/weekend-link";
+import { SoonLinks } from "@/components/soon/soon-links";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { dataYear, eventsIn, nextCards } from "../../../_data/area-events";
 import { byEvents, findPrefecture, type PrefectureAreas, prefectures } from "../../../_data/areas";
 import { pageMetadata } from "../../../_data/metadata";
+import { areaShare } from "../../../_data/share";
 import { monthHref } from "../month-href";
 import { NotCovered } from "../not-covered";
 
@@ -55,6 +56,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[pre
     {
       title: pageTitle(pageHeading(name, lang, year, events.length), lang, events.length),
       description: covered ? areaDescription(name, events, year, lang) : notCoveredText(name, lang),
+      picture: areaShare(prefecture, lang),
     },
     covered,
   );
@@ -82,7 +84,7 @@ function Covered({ prefecture, lang }: { prefecture: PrefectureAreas; lang: Lang
       </Section>
       <Section title={words.coming} more={{ href: list, label: words.list }}>
         {cards.length > 0 ? <EventGrid events={cards} lang={lang} today={today} /> : <p>{words.noneAhead}</p>}
-        <WeekendLink lang={lang} path={prefecture.path} />
+        <SoonLinks lang={lang} path={prefecture.path} />
       </Section>
       <Section title={words.busyMonths}>
         <p>{busiestLine(events, lang)}</p>

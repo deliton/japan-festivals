@@ -1,9 +1,6 @@
-import type { ImageResponse } from "next/og";
 import type { Lang } from "@/lib/dates";
 import { eventName, STATE_LABEL } from "@/lib/text";
-import type { EventSummary, Rank, State } from "@/lib/types";
-import { motifOf } from "../art/motifs";
-import { schemeOf } from "../event/cover";
+import type { EventDetail, Rank, State } from "@/lib/types";
 import { TypeIcon } from "../event/type-icon";
 import { EVENT_PAGE } from "../event-page/copy";
 import { plainWhen } from "../event-page/dates";
@@ -11,8 +8,8 @@ import { rankName } from "../rank/copy";
 import { Medal } from "../rank/medal";
 import { METAL } from "../rank/metals";
 import { Icon } from "../ui/icon";
-import { COVER_SIZE, Lines, shareImage } from "./card";
-import { coverPicture } from "./picture";
+import { Lines, shareImage } from "./card";
+import { pictureOf } from "./picture";
 
 const WARNING = "#5a3a00";
 const CANCELLED = "#5b6275";
@@ -74,21 +71,22 @@ function RankPill({ rank, lang }: { rank: Rank; lang: Lang }) {
   );
 }
 
+type Subject = Pick<EventDetail, "event" | "images">;
+
 const nameSize = (name: string): number => {
   const width = Array.from(name, (letter) => (letter > "\u00ff" ? 2 : 1)).reduce<number>((sum, size) => sum + size, 0);
   if (width > 48) return 36;
-  return width > 30 ? 44 : 52;
+  return width > 30 ? 40 : 50;
 };
 
-export function eventShare(event: EventSummary, lang: Lang, hasOthers: boolean): Promise<ImageResponse> {
+export async function eventShare({ event, images }: Subject, lang: Lang, hasOthers: boolean): Promise<Response> {
   const name = `${eventName(event, lang)} ${event.year}`;
   const when = `${plainWhen(event, lang)}${hasOthers ? EVENT_PAGE[lang].andOthers : ""}`;
   const state = STATE_LABEL[event.state][lang];
   const place = lang === "ja" ? event.city_ja : event.city_en;
   const cancelled = event.state === "cancelled" ? { textDecoration: "line-through", color: CANCELLED } : {};
   return shareImage({
-    picture: coverPicture(motifOf(event), schemeOf(event), COVER_SIZE),
-    label: EVENT_PAGE[lang].illustration,
+    ...(await pictureOf({ event, images }, lang)),
     lang,
     texts: [name, when, state, place, rankName(event.tier, lang)],
     children: (

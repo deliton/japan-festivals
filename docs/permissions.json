@@ -238,6 +238,52 @@
       "state_on": null
     },
     {
+      "name_ja": "茨城県 広報・広聴課（いばらきフォトダウンロード）",
+      "name_en": "Ibaraki Prefecture, photo download page",
+      "group": "photos",
+      "reason": "Free, but no passing on",
+      "sources": [],
+      "want": "A yes to show a photo of the Hitachi-Otsu Ofune Festival, and of other festivals of the prefecture, with light copies kept by the project.",
+      "examples": [
+        {
+          "name": "terms of the photo page",
+          "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/download/about.html"
+        }
+      ],
+      "why": "Its photos may be used free of charge to promote the prefecture, but only by whoever downloads them: handing them to others is not allowed, and the copies in a public repository would do that. No photo of the Ofune Festival with an open licence was found on Wikimedia Commons.",
+      "rule_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/download/about.html",
+      "read_on": "2026-12-29",
+      "ask": "Not looked up yet",
+      "ask_url": null,
+      "shown": "nothing",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "公益社団法人福岡県観光連盟（クロスロードふくおか）",
+      "name_en": "Fukuoka Prefecture Tourist Association",
+      "group": "photos",
+      "reason": "Free, but no passing on",
+      "sources": [],
+      "want": "Photos of the Toka Ebisu Festival, the Muko-oshi of Kasuga and other festivals of the prefecture, with light copies kept by the project.",
+      "examples": [
+        {
+          "name": "guide of the photo page",
+          "url": "https://www.crossroadfukuoka.jp/business/photo/guide"
+        }
+      ],
+      "why": "Its photos are free for whatever raises the image of the prefecture, with the credit ©福岡県観光連盟, but handing them to others is not allowed, and the copies in a public repository would do that. Nothing is said of apps, ads or paid versions.",
+      "rule_url": "https://www.crossroadfukuoka.jp/business/photo/guide",
+      "read_on": "2026-12-29",
+      "ask": "Form of the tourism site",
+      "ask_url": "https://www.crossroadfukuoka.jp/form/inquiry/tourism_jp",
+      "shown": "nothing",
+      "festivals": null,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
       "name_ja": "福井市",
       "name_en": "City of Fukui",
       "group": "photos",
@@ -1178,6 +1224,29 @@
       "read_on": "2026-12-25",
       "ask": "Ask on the talk page of the file",
       "ask_url": "https://commons.wikimedia.org/wiki/File:DANJIRI2.jpg",
+      "shown": "nothing",
+      "festivals": 1,
+      "state": "not_contacted",
+      "state_on": null
+    },
+    {
+      "name_ja": "茂原七夕まつりの写真",
+      "name_en": "Pictures of the Mobara Tanabata Festival",
+      "group": "authors",
+      "reason": "Photographer and uploader differ",
+      "sources": [],
+      "want": "Three pictures of the decorations over the street.",
+      "examples": [
+        {
+          "name": "picture",
+          "url": "https://commons.wikimedia.org/wiki/File:Mobara_Tanabata_Matsuri_%287%29.jpg"
+        }
+      ],
+      "why": "The page of each file says that the image is by courtesy of a website, while the licence was given by the account that put it there, so it has to be confirmed.",
+      "rule_url": "https://commons.wikimedia.org/wiki/File:Mobara_Tanabata_Matsuri_%287%29.jpg",
+      "read_on": "2026-12-29",
+      "ask": "Ask on the talk page of the file",
+      "ask_url": "https://commons.wikimedia.org/wiki/File:Mobara_Tanabata_Matsuri_%287%29.jpg",
       "shown": "nothing",
       "festivals": 1,
       "state": "not_contacted",

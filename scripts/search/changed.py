@@ -22,8 +22,8 @@ def rows_of_events(database: sqlite3.Connection):
         yield from database.execute(f"SELECT {key}, '{table}', {wanted} FROM {table} ORDER BY {key}, {wanted}")
     wanted = ", ".join(f"place.{name}" for name in columns(database, "place"))
     yield from database.execute(
-        f"SELECT event.id, 'place', {wanted}, place_text.content_sha256 FROM event JOIN place ON place.id = event.place_id"
-        " LEFT JOIN place_text ON place_text.place_id = place.id ORDER BY event.id, lang"
+        f"SELECT event.id, 'place', {wanted}, place_text.content_sha256 FROM event"
+        " JOIN place ON place.id = event.place_id LEFT JOIN place_text ON place_text.place_id = place.id ORDER BY event.id, lang"
     )
 
 

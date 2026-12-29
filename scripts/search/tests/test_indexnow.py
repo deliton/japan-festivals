@@ -22,8 +22,8 @@ def database(folder: Path, name: str, *changes: str) -> Path:
     )
     for number, slug in ((1, "秋祭り-神戸市"), (2, "夏祭り-神戸市")):
         connection.execute(
-            "INSERT INTO event (id, place_id, name_ja, type, has_fireworks, category, scale, motif, slug_ja, slug_en, festival_kind)"
-            " VALUES (?, 1, ?, 'matsuri', 0, 'shrine', 'neighbourhood', 'general', ?, ?, 'general')",
+            "INSERT INTO event (id, place_id, name_ja, type, has_fireworks, category, scale, motif,"
+            " slug_ja, slug_en, festival_kind) VALUES (?, 1, ?, 'matsuri', 0, 'shrine', 'neighbourhood', 'general', ?, ?, 'general')",
             (number, slug, slug, f"{slug}-en"),
         )
         connection.execute(

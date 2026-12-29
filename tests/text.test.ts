@@ -57,21 +57,6 @@ describe("the data for search engines", () => {
     expect(structuredData(cancelled, "ja", "")).toMatchObject([{ eventStatus: "https://schema.org/EventCancelled" }]);
   });
 
-  it("names the festival and its place on every page, and a day only where one is announced", () => {
-    const shioya = detail("塩屋 盆踊り");
-    const event = { ...shioya.event, reading: "しおやぼんおどり", name_en: "Shioya Bon Dance" };
-    const data = festivalPageData({ ...shioya, event }, "en", "A dance.");
-    expect(data).toMatchObject({
-      "@type": "WebPage",
-      name: "Shioya Bon Dance",
-      description: "A dance.",
-      about: { "@type": "Thing", alternateName: ["塩屋 盆踊り", "しおやぼんおどり"] },
-      contentLocation: { address: { addressRegion: "Hyogo", addressLocality: "Tarumi-ku, Kobe" } },
-    });
-    expect(data).toHaveProperty("dateModified", expect.stringMatching(/^20\d\d-\d\d-\d\d$/));
-    expect(JSON.stringify(data)).not.toContain("startDate");
-  });
-
   const at = (position_precision: "venue" | "town", town_en: string | null) =>
     structuredData({ ...luminarie, event: { ...luminarie.event, position_precision, town_en } }, "en", "")[0];
 
@@ -88,6 +73,23 @@ describe("the data for search engines", () => {
     expect(structuredData({ ...luminarie, images }, "ja", "")[0]).toMatchObject({
       image: ["https://example.org/lights.jpg"],
     });
+  });
+});
+
+describe("the data of every festival page", () => {
+  it("names the festival and its place on every page, and a day only where one is announced", () => {
+    const shioya = detail("塩屋 盆踊り");
+    const event = { ...shioya.event, reading: "しおやぼんおどり", name_en: "Shioya Bon Dance" };
+    const data = festivalPageData({ ...shioya, event }, "en", "A dance.");
+    expect(data).toMatchObject({
+      "@type": "WebPage",
+      name: "Shioya Bon Dance",
+      description: "A dance.",
+      about: { "@type": "Thing", alternateName: ["塩屋 盆踊り", "しおやぼんおどり"] },
+      contentLocation: { address: { addressRegion: "Hyogo", addressLocality: "Tarumi-ku, Kobe" } },
+    });
+    expect(data).toHaveProperty("dateModified", expect.stringMatching(/^20\d\d-\d\d-\d\d$/));
+    expect(JSON.stringify(data)).not.toContain("startDate");
   });
 });
 

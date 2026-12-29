@@ -50,6 +50,35 @@ export function structuredData(
   }));
 }
 
+const latest = (occurrences: EventDetail["occurrences"]): string | undefined =>
+  occurrences
+    .map(({ checked_on }) => checked_on)
+    .toSorted()
+    .at(-1);
+
+export function festivalPageData(
+  { event, occurrences }: Pick<EventDetail, "event" | "occurrences">,
+  lang: Lang,
+  description: string,
+): object {
+  const name = eventName(event, lang);
+  const others = [event.name_ja, event.reading, event.name_en].filter((other) => other && other !== name);
+  const url = `${SITE_URL}${eventPath(event, lang)}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#page`,
+    url,
+    name,
+    description,
+    inLanguage: lang,
+    dateModified: latest(occurrences),
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@type": "Thing", name, ...(others.length > 0 && { alternateName: [...new Set(others)] }) },
+    contentLocation: placeOf(event, lang),
+  };
+}
+
 export function siteData(lang: Lang): object {
   const other = SITE[lang === "ja" ? "en" : "ja"];
   const { name, fullName, summary } = SITE[lang];

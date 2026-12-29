@@ -18,6 +18,11 @@ export const townWith =
     return `${withWard ? event.city_ja.replace(/^.+?市(?=.+区$)/, "") : ""}${streetText(event, lang)}`;
   };
 
+export const yearAndTown: PlaceOf = (event, lang) => {
+  const year = lang === "ja" ? `${event.year}年` : String(event.year);
+  return [year, streetText(event, lang)].filter(Boolean).join(lang === "ja" ? "・" : ", ");
+};
+
 interface Props {
   events: readonly EventSummary[];
   lang: Lang;

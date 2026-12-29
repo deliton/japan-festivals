@@ -53,7 +53,9 @@ describe("the title and description in unusual cases", () => {
     const event = { ...detail(SHIOYA).event, ...shrine, address_ja: null, town_ja: "林二丁目", town_en: "Hayashi 2" };
     expect(pageTitle(event, "ja")).toContain("恵比須神社の祭り（神戸市垂水区林二丁目）｜");
     expect(pageTitle(event, "en")).toContain("Festival at 恵比須神社 (Hayashi 2, Tarumi-ku, Kobe) | ");
-    expect(pageDescription(event, "ja", TODAY)).toContain("恵比須神社の祭り（神戸市垂水区林二丁目）。");
+    expect(pageDescription({ event, texts: [] }, "ja", TODAY)).toContain(
+      "恵比須神社の祭り。兵庫県神戸市垂水区林二丁目。",
+    );
   });
 
   it("give only the state when nothing is known of the date", () => {
@@ -69,8 +71,34 @@ describe("the title and description in unusual cases", () => {
   });
 
   it("never let an expected date pass for an announced one", () => {
-    expect(pageDescription(detail(SHIOYA).event, "ja", TODAY)).toContain("まだ発表されていません");
-    expect(pageDescription(detail(SHIOYA).event, "en", "2027-09-01")).toContain("This date has passed");
+    expect(pageDescription(detail(SHIOYA), "ja", TODAY)).toContain("まだ発表されていません");
+    expect(pageDescription(detail(SHIOYA), "en", "2027-09-01")).toContain("This date has passed");
+  });
+});
+
+describe("what a search for one festival finds in the description", () => {
+  const shioya = { ...detail(SHIOYA).event, reading: "しおやぼんおどり", name_en: "Shioya Bon Dance" };
+  const text = { lang: "ja", history_subject: null, origin: "own", history: null } as const;
+  const source = { source_name: null, source_url: null, source_revision: null, licence: "own", licence_url: null };
+
+  it("has the prefecture, the reading and the Japanese name", () => {
+    expect(pageDescription({ event: shioya, texts: [] }, "ja", TODAY)).toMatch(
+      /^塩屋 盆踊り（しおやぼんおどり）。兵庫県神戸市垂水区/,
+    );
+    const english = pageDescription({ event: shioya, texts: [] }, "en", TODAY);
+    expect(english).toMatch(/^Shioya Bon Dance \(塩屋 盆踊り\), /);
+    expect(english).toContain("Tarumi-ku, Kobe, Hyogo, Japan. ");
+    const kyoto = { ...shioya, city_en: "Nakagyo-ku, Kyoto", prefecture_en: "Kyoto" };
+    expect(pageDescription({ event: kyoto, texts: [] }, "en", TODAY)).toContain("Nakagyo-ku, Kyoto, Japan. ");
+  });
+
+  it("ends with the first sentence of our own text, unless it is long or copied", () => {
+    const about = "海辺で踊ります。屋台も並びます。";
+    const written = (change: object) =>
+      pageDescription({ event: shioya, texts: [{ ...text, ...source, about, ...change }] }, "ja", TODAY);
+    expect(written({})).toMatch(/公式情報を確認してください。海辺で踊ります。$/);
+    expect(written({ origin: "copied" })).not.toContain("海辺");
+    expect(written({ about: `${"長".repeat(90)}。` })).not.toContain("長長");
   });
 });
 

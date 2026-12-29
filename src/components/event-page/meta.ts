@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/dates";
-import { eventName, isNamedAfterPlace, placeText, STATE_LABEL, whenText } from "@/lib/text";
+import { eventName, fullPlaceText, isNamedAfterPlace, placeText, STATE_LABEL, whenText } from "@/lib/text";
 import { isOver } from "@/lib/edition";
-import type { EventSummary, Occurrence, State } from "@/lib/types";
+import type { EventDetail, EventSummary, Occurrence, State } from "@/lib/types";
 import { EVENT_PAGE } from "./copy";
 import { plainWhen } from "./dates";
 
@@ -27,6 +27,7 @@ const MANY: Partial<Record<State, string>> = {
 };
 
 const LISTED = 4;
+const LONGEST_OPENING: Record<Lang, number> = { ja: 80, en: 200 };
 
 const townOf = (event: EventSummary, lang: Lang): string =>
   isNamedAfterPlace(event) ? placeText({ ...event, address_ja: null }, lang) : event[`city_${lang}`];
@@ -59,21 +60,38 @@ function certaintyText(event: EventSummary, lang: Lang, today: string, isMany: b
   return (lang === "en" && isMany && MANY[event.state]) || CERTAINTY[event.state][lang];
 }
 
+function knownAs(event: EventSummary, lang: Lang): string {
+  const name = eventName(event, lang);
+  const other = lang === "ja" ? event.reading : event.name_ja.replace(/（.*$/, "");
+  if (!other || name.includes(other) || isNamedAfterPlace(event)) return name;
+  return lang === "ja" ? `${name}（${other}）` : `${name} (${other})`;
+}
+
+function whereText(event: EventSummary, lang: Lang): string {
+  const full = fullPlaceText(event, lang);
+  const place = lang === "ja" ? event.place_ja : (event.place_en ?? event.place_ja);
+  if (eventName(event, lang).includes(place)) return full;
+  return lang === "ja" ? `${event.prefecture_ja}${event.city_ja}・${place}` : `${place}, ${full}`;
+}
+
+function openingText(texts: EventDetail["texts"], lang: Lang): string {
+  const about = texts.find((text) => text.lang === lang && text.origin !== "copied")?.about ?? "";
+  const [opening = ""] = about.match(lang === "ja" ? /^[^。\n]+。/ : /^[^\n]+?[.!?](?=\s|$)/) ?? [];
+  return opening.length <= LONGEST_OPENING[lang] ? opening : "";
+}
+
 export function pageDescription(
-  event: EventSummary,
+  { event, texts }: Pick<EventDetail, "event" | "texts">,
   lang: Lang,
   today: string,
   ahead: readonly Occurrence[] = [],
 ): string {
   const certainty = certaintyText(event, lang, today, ahead.length > 1);
   const when = daysText(event, lang, ahead);
-  const name = eventName(event, lang);
-  if (lang === "ja") {
-    const place = name.includes(event.place_ja) ? placeText(event, lang) : `${event.city_ja}・${event.place_ja}`;
-    return `${name}（${place}）。${when}。${certainty}`;
-  }
-  const place = event.place_en ?? event.place_ja;
-  return `${name}, ${name.includes(place) ? "" : `${place}, `}${placeText(event, lang)}, Japan. ${capital(when)}. ${certainty}`;
+  const opening = openingText(texts, lang);
+  if (lang === "ja") return `${knownAs(event, lang)}。${whereText(event, lang)}。${when}。${certainty}${opening}`;
+  const facts = `${knownAs(event, lang)}, ${whereText(event, lang)}. ${capital(when)}. ${certainty}`;
+  return [facts, opening].filter(Boolean).join(" ");
 }
 
 const capital = (text: string): string => `${text.charAt(0).toUpperCase()}${text.slice(1)}`;

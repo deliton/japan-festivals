@@ -13,7 +13,7 @@ import ui from "@/components/ui/ui.module.css";
 import { addDays, type Lang } from "@/lib/dates";
 import { listData } from "@/lib/structured";
 import { areaFilters, kindOf } from "../../_data/area-filters";
-import { type Soon, soonAreas, soonIn, soonPath } from "../../_data/soon";
+import { type Soon, soonAreas, soonIn, soonPath, soonRegions } from "../../_data/soon";
 import { Answer, NAMED } from "./answer";
 import type { Place } from "./places";
 
@@ -95,7 +95,7 @@ function OtherAreas({ code, soon, period, lang }: PartProps) {
     <div id={INSIDE}>
       {kind === "japan" && (
         <Section title={words.regions}>
-          <AreaList areas={soonAreas("regions", soon.now, period)} lang={lang} />
+          <AreaList areas={soonRegions(soon.now, period)} lang={lang} />
         </Section>
       )}
       <Section title={kind === "prefecture" ? words.cities : words.prefectures}>

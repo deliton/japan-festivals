@@ -8,9 +8,9 @@ import { all, database } from "@/lib/db";
 import { countEvents, type Filters } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
 import type { State } from "@/lib/types";
-import { areaFilters, kindOf } from "./area-filters";
+import { areaFilters, areasAround, kindOf } from "./area-filters";
 import type { Area } from "./area-tree";
-import { coveredCities, coveredPrefectures, findRegion, regionOf, regions } from "./areas";
+import { coveredCities, coveredPrefectures, findRegion, regions } from "./areas";
 
 const ENOUGH_IN_A_CITY = 3;
 const MOST_ROWS = 200;
@@ -103,8 +103,7 @@ function countsIn({ from, to }: Days, states: readonly State[]): Map<string, num
   );
   const counts = new Map<string, number>();
   for (const { code, events } of rows) {
-    for (const area of [code, code.slice(0, 2), regionOf(code.slice(0, 2))?.code ?? ""])
-      counts.set(area, (counts.get(area) ?? 0) + events);
+    for (const area of [code, ...areasAround(code)]) counts.set(area, (counts.get(area) ?? 0) + events);
   }
   return counts;
 }
@@ -114,9 +113,8 @@ function areasInside(code: string | null): Named[] {
   return findRegion(code)?.prefectures ?? coveredCities().filter((city) => city.code.startsWith(code));
 }
 
-export function soonAreas(inside: string | null | "regions", days: Days, period: Period): Named[] {
+function withCounts(areas: readonly Named[], days: Days, period: Period): Named[] {
   const counts = countsIn(days, DATED);
-  const areas = inside === "regions" ? regions() : areasInside(inside);
   return areas.map(({ code, name_ja, name_en, path }) => ({
     code,
     name_ja,
@@ -125,6 +123,11 @@ export function soonAreas(inside: string | null | "regions", days: Days, period:
     events: counts.get(code) ?? 0,
   }));
 }
+
+export const soonAreas = (inside: string | null, days: Days, period: Period): Named[] =>
+  withCounts(areasInside(inside), days, period);
+
+export const soonRegions = (days: Days, period: Period): Named[] => withCounts(regions(), days, period);
 
 function searched(period: Period, today: string): (code: string | null) => boolean {
   const counts = countsIn({ from: today, to: turnsAt(period, today).next.to }, HELD);

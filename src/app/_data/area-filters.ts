@@ -10,6 +10,13 @@ export function kindOf(code: string | null): AreaKind {
   return /^\d+$/.test(code) ? (LENGTHS[code.length] ?? "city") : "region";
 }
 
+const REGION_OF = new Map(REGIONS.flatMap(({ code, prefectures }) => prefectures.map((inside) => [inside.code, code])));
+
+export function areasAround(municipality: string): string[] {
+  const prefecture = municipality.slice(0, 2);
+  return [prefecture, REGION_OF.get(prefecture)].filter((code) => code !== undefined);
+}
+
 const codesIn = (region: string): string[] =>
   REGIONS.filter(({ code }) => code === region).flatMap(({ prefectures }) => prefectures.map(({ code }) => code));
 

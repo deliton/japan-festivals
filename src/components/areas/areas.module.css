@@ -46,7 +46,7 @@
   max-width: 47.5rem;
 }
 
-.chart a {
+.chart li > * {
   display: flex;
   flex-direction: column;
   align-items: center;

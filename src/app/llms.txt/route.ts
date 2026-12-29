@@ -1,6 +1,7 @@
 import { PERIODS } from "@/components/soon/days";
 import { SITE, SITE_URL } from "@/lib/site";
-import { coveredPrefectures } from "../_data/areas";
+import type { Area } from "../_data/area-tree";
+import { coveredPrefectures, regions } from "../_data/areas";
 import { soonPath } from "../_data/soon";
 
 export const revalidate = 3600;
@@ -12,11 +13,11 @@ const both = (name: string, path: string): string => `- ${name}: ${links(path)}`
 const soonLinks = (path: string): string[] =>
   PERIODS.map((period) => `this ${period} ${links(soonPath(path, period))}`);
 
+const line = ({ name_en, name_ja, path }: Pick<Area, "name_en" | "name_ja" | "path">): string =>
+  `- ${name_en} (${name_ja}): ${[...soonLinks(path), `whole year ${links(path)}`].join("; ")}`;
+
 export function GET() {
-  const areas = coveredPrefectures().map(
-    ({ name_en, name_ja, path }) =>
-      `- ${name_en} (${name_ja}): ${[...soonLinks(path), `whole year ${links(path)}`].join("; ")}`,
-  );
+  const [wide, areas] = [regions(), coveredPrefectures()].map((list) => list.map(line).join("\n"));
   const text = `# ${SITE.en.fullName} (${SITE.ja.fullName})
 
 > ${SITE.en.summary}
@@ -32,9 +33,13 @@ The pages "this week" and "this weekend" answer what is on in a place now. "This
 - Festivals in Japan: ${soonLinks("").join("; ")}
 ${both("Every area", "/areas")}
 
+## Regions
+
+${wide}
+
 ## Prefectures
 
-${areas.join("\n")}
+${areas}
 
 ## About the data
 

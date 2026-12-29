@@ -8,8 +8,9 @@ import { all, database } from "@/lib/db";
 import { countEvents, type Filters } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
 import type { State } from "@/lib/types";
+import { areaFilters, kindOf } from "./area-filters";
 import type { Area } from "./area-tree";
-import { coveredCities, coveredPrefectures } from "./areas";
+import { coveredCities, coveredPrefectures, findRegion, regionOf, regions } from "./areas";
 
 const ENOUGH_IN_A_CITY = 3;
 const MOST_ROWS = 200;
@@ -23,11 +24,8 @@ type Named = Pick<Area, "code" | "name_ja" | "name_en" | "path" | "events">;
 
 export const soonPath = (path: string, period: Period): string => `${path}/this-${period}`;
 
-const placeOf = (code: string | null): Filters =>
-  code === null ? {} : code.length === 2 ? { prefecture: code } : { city: code };
-
 function found(filters: Filters, code: string | null, sort: "date" | "best", limit: number) {
-  const wanted = { ...filters, ...placeOf(code), undated: false };
+  const wanted = { ...filters, ...areaFilters(code), undated: false };
   const { items, total } = rankEvents(database(), wanted, { sort, today: filters.from ?? "", limit });
   return { total, events: items.map((event): CardEvent => ({ ...event })) };
 }
@@ -42,7 +40,7 @@ function nearestOnes(from: string, code: string | null): CardEvent[] {
 const statesIn = (days: Days, code: string | null): StateCount[] =>
   DATED.map((state) => ({
     state,
-    events: countEvents(database(), { ...days, ...placeOf(code), states: [state], undated: false }),
+    events: countEvents(database(), { ...days, ...areaFilters(code), states: [state], undated: false }),
   })).filter(({ events }) => events > 0);
 
 const startOf = ({ start_date }: CardEvent): string => start_date ?? "";
@@ -88,7 +86,7 @@ export function soonOn(period: Period, code: string | null, today: string): Soon
     following: following.events,
     followingTotal: following.total,
     later: isEmpty ? fillCells(found({ from: addDays(next.to, 1), states: HELD }, code, "date", 8).events) : [],
-    undated: countEvents(database(), { ...now, ...placeOf(code), states: ["month_only"] }),
+    undated: countEvents(database(), { ...now, ...areaFilters(code), states: ["month_only"] }),
   };
 }
 
@@ -105,14 +103,20 @@ function countsIn({ from, to }: Days, states: readonly State[]): Map<string, num
   );
   const counts = new Map<string, number>();
   for (const { code, events } of rows) {
-    for (const area of [code, code.slice(0, 2)]) counts.set(area, (counts.get(area) ?? 0) + events);
+    for (const area of [code, code.slice(0, 2), regionOf(code.slice(0, 2))?.code ?? ""])
+      counts.set(area, (counts.get(area) ?? 0) + events);
   }
   return counts;
 }
 
-export function soonAreas(prefecture: string | null, days: Days, period: Period): Named[] {
+function areasInside(code: string | null): Named[] {
+  if (code === null) return coveredPrefectures();
+  return findRegion(code)?.prefectures ?? coveredCities().filter((city) => city.code.startsWith(code));
+}
+
+export function soonAreas(inside: string | null | "regions", days: Days, period: Period): Named[] {
   const counts = countsIn(days, DATED);
-  const areas = prefecture ? coveredCities().filter(({ code }) => code.startsWith(prefecture)) : coveredPrefectures();
+  const areas = inside === "regions" ? regions() : areasInside(inside);
   return areas.map(({ code, name_ja, name_en, path }) => ({
     code,
     name_ja,
@@ -126,7 +130,7 @@ function searched(period: Period, today: string): (code: string | null) => boole
   const counts = countsIn({ from: today, to: turnsAt(period, today).next.to }, HELD);
   return (code) => {
     if (code === null) return counts.size > 0;
-    return (counts.get(code) ?? 0) >= (code.length === 2 ? 1 : ENOUGH_IN_A_CITY);
+    return (counts.get(code) ?? 0) >= (kindOf(code) === "city" ? ENOUGH_IN_A_CITY : 1);
   };
 }
 
@@ -134,7 +138,7 @@ export const isForSearch = (code: string | null, period: Period, today: string):
   searched(period, today)(code);
 
 export function soonPaths(period: Period, today: string): string[] {
-  const areas = [{ code: null, path: "" }, ...coveredPrefectures(), ...coveredCities()];
+  const areas = [{ code: null, path: "" }, ...regions(), ...coveredPrefectures(), ...coveredCities()];
   const isWanted = searched(period, today);
   return areas.filter(({ code }) => isWanted(code)).map(({ path }) => soonPath(path, period));
 }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { sitePages } from "@/app/_data/site-pages";
 import { isForSearch, soonOn, soonPaths } from "@/app/_data/soon";
-import { coverageText } from "@/components/areas/copy";
+import { coverageText, regionText } from "@/components/areas/copy";
 import {
   countSentence,
   mainSentences,
@@ -121,6 +121,24 @@ describe("around the page of a weekend", () => {
     expect(coverageText(areas, "city", 1200, "ja")).toBe("いまは3市区町村の1,200件を掲載しています。");
     expect(coverageText(areas, "prefecture", 1200, "en")).toBe("So far we list 1,200 events in 3 of 47 prefectures.");
     expect(coverageText(areas, "city", 1200, "en")).toBe("So far we list 1,200 events in 3 cities and towns.");
+  });
+});
+
+describe("the page of a region", () => {
+  it("counts the festivals of its prefectures and of no other", () => {
+    const [kansai, hyogo, kanto] = ["kansai", "28", "kanto"].map((code) => soonOn("week", code, "2027-08-26").total);
+    expect(kansai).toBeGreaterThan(0);
+    expect([kansai, kanto]).toEqual([hyogo, 0]);
+    expect(isForSearch("kansai", "week", "2027-08-26")).toBe(true);
+  });
+
+  it("says which prefectures it means", () => {
+    const areas = [
+      { name_ja: "京都府", name_en: "Kyoto" },
+      { name_ja: "三重県", name_en: "Mie" },
+    ];
+    expect(regionText(areas, 1200, "ja")).toBe("いまは京都府・三重県の1,200件を掲載しています。");
+    expect(regionText(areas, 1200, "en")).toBe("So far we list 1,200 events in Kyoto and Mie.");
   });
 });
 

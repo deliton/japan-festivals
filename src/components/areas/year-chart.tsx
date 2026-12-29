@@ -9,7 +9,7 @@ const SHORTEST = 2;
 interface Props {
   counts: readonly number[];
   lang: Lang;
-  hrefOf: (month: number) => string;
+  hrefOf?: (month: number) => string;
 }
 
 export function YearChart({ counts, lang, hrefOf }: Props) {
@@ -18,17 +18,18 @@ export function YearChart({ counts, lang, hrefOf }: Props) {
     <ol className={styles.chart}>
       {counts.map((count, index) => {
         const month = index + 1;
+        const Bar = hrefOf ? "a" : "div";
         const label = `${monthName(month, lang)}${lang === "ja" ? " " : ", "}${countText(count, lang)}`;
         return (
           <li key={month}>
-            <a href={hrefOf(month)} aria-label={label}>
+            <Bar {...(hrefOf && { href: hrefOf(month), "aria-label": label })}>
               <b>{count}</b>
               <span
                 className={count > 0 ? styles.bar : styles.noBar}
                 style={{ height: Math.max(SHORTEST, Math.round((count / most) * TALLEST)) }}
               />
               <span className={styles.month}>{monthName(month, lang, true)}</span>
-            </a>
+            </Bar>
           </li>
         );
       })}

@@ -30,6 +30,8 @@ interface Words {
   otherYears: (year: number) => string;
   covered: string;
   otherAreas: string;
+  prefectures: string;
+  wholeRegion: (name: string) => string;
 }
 
 export const AREAS: Record<Lang, Words> = {
@@ -59,6 +61,8 @@ export const AREAS: Record<Lang, Words> = {
     otherYears: (year) => `${year}年以外の日程`,
     covered: "掲載している地域",
     otherAreas: "ほかの地域を見る",
+    prefectures: "都道府県",
+    wholeRegion: (name) => `${name}をまとめて見る`,
   },
   en: {
     index: "Browse by area",
@@ -86,6 +90,8 @@ export const AREAS: Record<Lang, Words> = {
     otherYears: (year) => `Dates in years other than ${year}`,
     covered: "Areas covered so far",
     otherAreas: "See other areas",
+    prefectures: "Prefectures",
+    wholeRegion: (name) => `All of ${name}`,
   },
 };
 
@@ -151,17 +157,21 @@ export function notCoveredText(name: string, lang: Lang): string {
   return `${name} is not covered yet, so no events are listed. It does not mean there are no festivals here.`;
 }
 
+type Names = readonly { name_ja: string; name_en: string }[];
+
+export function regionText(prefectures: Names, events: number, lang: Lang): string {
+  const names = prefectures.map((prefecture) => localName(prefecture, lang));
+  return lang === "ja"
+    ? `いまは${names.join("・")}の${events.toLocaleString("ja")}件を掲載しています。`
+    : `So far we list ${countText(events, lang)} in ${new Intl.ListFormat("en").format(names)}.`;
+}
+
 const COUNTED = {
   prefecture: { ja: "都道府県", en: "of 47 prefectures" },
   city: { ja: "市区町村", en: "cities and towns" },
 };
 
-export function coverageText(
-  areas: readonly { name_ja: string; name_en: string }[],
-  kind: keyof typeof COUNTED,
-  events: number,
-  lang: Lang,
-): string {
+export function coverageText(areas: Names, kind: keyof typeof COUNTED, events: number, lang: Lang): string {
   const names = areas.map((area) => localName(area, lang));
   if (lang === "ja") {
     const where = names.length > LISTED_NAMES ? `${names.length}${COUNTED[kind].ja}` : names.join("と");

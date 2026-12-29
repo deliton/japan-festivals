@@ -87,6 +87,15 @@ Our own text of a festival names every page that its facts in `facts/` come from
 8. `python3 scripts/media/build.py 28 2026-12-25` writes the final files.
 9. `python3 scripts/media/copies.py 28` makes the light copies. It needs Pillow: `python3 -m pip install Pillow`.
 
+## Looking for one festival
+
+The gold and silver festivals were searched one by one, not by prefecture. In a prefecture that was never searched whole, `regions.json` holds only the categories and searches of those festivals.
+
+1. Search Commons for the name of the festival in Japanese and in English, among categories and among files, and open each category down to its third level.
+2. Look at the pictures, and check the town, the day and the licence on the page of each one chosen. Festivals of other towns share names such as 古川まつり and ホーランエンヤ.
+3. When two festivals of the catalogue are parts of one, as the summer and autumn festivals of Sawara or the upper and lower shrines of Suwa, use a picture only when its page or its day says which one it shows.
+4. Add the rows to `subjects/` and `reviews/`, then run `build.py` and `copies.py`.
+
 ## When the catalogue grows
 
 Run `match.py`, `build.py` and `copies.py` again. `match.py` prints what it linked, the festivals left with the closest names of their town, so a person writes the right id in `subjects/`, the ids that are gone, and the shrines and temples with no picture yet. For those with a Wikidata item, `discover.py` and `details.py` bring the pictures to look at. For those with none, search Commons by name, and use a picture only when its description, category or position names the same town.

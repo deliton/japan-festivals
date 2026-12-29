@@ -2403,17 +2403,6 @@
   "looked_on": "2026-12-25"
  },
  {
-  "file": "File:Kobe Luminarie (39368139811).jpg",
-  "of": null,
-  "use": "dropped",
-  "reason": "weaker than others of the same festival",
-  "rank": 0,
-  "focus": null,
-  "caption_ja": null,
-  "caption_en": null,
-  "looked_on": "2026-12-25"
- },
- {
   "file": "File:ルミナリエ会場 およそ90分 (3174235518).jpg",
   "of": null,
   "use": "dropped",
@@ -2437,17 +2426,6 @@
  },
  {
   "file": "File:神戸ルミナリエ (8274133029).jpg",
-  "of": null,
-  "use": "dropped",
-  "reason": "weaker than others of the same festival",
-  "rank": 0,
-  "focus": null,
-  "caption_ja": null,
-  "caption_en": null,
-  "looked_on": "2026-12-25"
- },
- {
-  "file": "File:神戸ルミナリエ (8275180558).jpg",
   "of": null,
   "use": "dropped",
   "reason": "weaker than others of the same festival",
@@ -7554,5 +7532,27 @@
   "caption_ja": "山宮神社",
   "caption_en": "Sangu Shrine",
   "looked_on": "2026-12-25"
+ },
+ {
+  "file": "File:神戸ルミナリエ (8275180558).jpg",
+  "of": "kobe-luminarie",
+  "use": "dropped",
+  "reason": "a person in the crowd can be recognised",
+  "rank": null,
+  "focus": null,
+  "caption_ja": "神戸ルミナリエへ向かう人たち",
+  "caption_en": "People on their way to Kobe Luminarie",
+  "looked_on": "2026-12-29"
+ },
+ {
+  "file": "File:Kobe Luminarie (39368139811).jpg",
+  "of": "kobe-luminarie",
+  "use": "event",
+  "reason": null,
+  "rank": 134,
+  "focus": null,
+  "caption_ja": "神戸ルミナリエへ向かう人たち",
+  "caption_en": "People on their way to Kobe Luminarie",
+  "looked_on": "2026-12-29"
  }
 ]

@@ -1,4 +1,17 @@
 {
+ "01": {
+  "name_ja": "北海道",
+  "name_en": "Hokkaido Prefecture",
+  "wikidata": "Q1037393",
+  "commons_categories": [
+   "Category:Sapporo Snow Festival"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "さっぽろ雪まつり",
+   "Sapporo Snow Festival"
+  ]
+ },
  "02": {
   "name_ja": "青森県",
   "name_en": "Aomori Prefecture",
@@ -34,13 +47,27 @@
    "お山参詣 岩木山"
   ]
  },
+ "04": {
+  "name_ja": "宮城県",
+  "name_en": "Miyagi Prefecture",
+  "wikidata": "Q47896",
+  "commons_categories": [
+   "Category:Sendai Tanabata Festival"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "仙台七夕",
+   "Sendai Tanabata"
+  ]
+ },
  "05": {
   "name_ja": "秋田県",
   "name_en": "Akita Prefecture",
   "wikidata": "Q81863",
   "commons_categories": [
    "Category:Festivals in Akita prefecture",
-   "Category:Fireworks in Akita prefecture"
+   "Category:Fireworks in Akita prefecture",
+   "Category:Kakunodate Festival"
   ],
   "wikipedia_categories": [
    "Category:秋田県の祭り",
@@ -68,7 +95,57 @@
    "土崎港曳山まつり",
    "花輪ばやし",
    "犬っこまつり",
-   "毛馬内盆踊り"
+   "毛馬内盆踊り",
+   "角館祭りのやま行事",
+   "角館のお祭り",
+   "Kakunodate Matsuri"
+  ]
+ },
+ "06": {
+  "name_ja": "山形県",
+  "name_en": "Yamagata Prefecture",
+  "wikidata": "Q125863",
+  "commons_categories": [
+   "Category:Shinjō Matsuri"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "新庄まつり",
+   "Shinjo Matsuri",
+   "Shinjo Festival"
+  ]
+ },
+ "07": {
+  "name_ja": "福島県",
+  "name_en": "Fukushima Prefecture",
+  "wikidata": "Q71707",
+  "commons_categories": [
+   "Category:Soma Nomaoi",
+   "Category:Sōma Nomaoi"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "相馬野馬追",
+   "Soma Nomaoi"
+  ]
+ },
+ "08": {
+  "name_ja": "茨城県",
+  "name_en": "Ibaraki Prefecture",
+  "wikidata": "Q83273",
+  "commons_categories": [
+   "Category:Hitachi Furyumono",
+   "Category:Tsuchiura All Japan Fireworks Competition"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "日立さくらまつり",
+   "日立風流物",
+   "Hitachi Furyumono",
+   "土浦全国花火競技大会",
+   "土浦 花火",
+   "Tsuchiura fireworks",
+   "佐波波地祇神社"
   ]
  },
  "11": {
@@ -105,6 +182,20 @@
    "飯能まつり",
    "越谷阿波踊り",
    "春日部大凧"
+  ]
+ },
+ "12": {
+  "name_ja": "千葉県",
+  "name_en": "Chiba Prefecture",
+  "wikidata": "Q80011",
+  "commons_categories": [
+   "Category:Sawara Matsuri"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "佐原の大祭",
+   "Sawara Grand Festival",
+   "Sawara Matsuri"
   ]
  },
  "13": {
@@ -188,7 +279,9 @@
    "酉の市 浅草",
    "府中 くらやみ祭",
    "青梅大祭",
-   "鳥越祭"
+   "鳥越祭",
+   "浅草サンバカーニバル",
+   "Asakusa Samba Carnival"
   ]
  },
  "14": {
@@ -228,13 +321,72 @@
    "チャッキラコ"
   ]
  },
+ "15": {
+  "name_ja": "新潟県",
+  "name_en": "Niigata Prefecture",
+  "wikidata": "Q132705",
+  "commons_categories": [
+   "Category:Nagaoka Festival"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "長岡まつり",
+   "Nagaoka fireworks",
+   "長岡 花火",
+   "普光寺 毘沙門堂"
+  ]
+ },
+ "16": {
+  "name_ja": "富山県",
+  "name_en": "Toyama Prefecture",
+  "wikidata": "Q132929",
+  "commons_categories": [
+   "Category:Owara Kaze no Bon"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "おわら風の盆",
+   "Owara Kaze no Bon"
+  ]
+ },
+ "19": {
+  "name_ja": "山梨県",
+  "name_en": "Yamanashi Prefecture",
+  "wikidata": "Q132720",
+  "commons_categories": [
+   "Category:Yoshida Fire Festival"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "吉田の火祭り",
+   "Yoshida Fire Festival",
+   "Yoshida no Himatsuri"
+  ]
+ },
+ "20": {
+  "name_ja": "長野県",
+  "name_en": "Nagano Prefecture",
+  "wikidata": "Q127877",
+  "commons_categories": [
+   "Category:Onbashira Festival",
+   "Category:Onbashira"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "善光寺 御開帳",
+   "Zenkoji Gokaicho",
+   "御柱祭",
+   "Onbashira"
+  ]
+ },
  "21": {
   "name_ja": "岐阜県",
   "name_en": "Gifu Prefecture",
   "wikidata": "Q131277",
   "commons_categories": [
    "Category:Festivals in Gifu prefecture",
-   "Category:Fireworks in Gifu prefecture"
+   "Category:Fireworks in Gifu prefecture",
+   "Category:Gujō Odori"
   ],
   "wikipedia_categories": [
    "Category:岐阜県の祭り",
@@ -261,7 +413,22 @@
    "大垣まつり",
    "岐阜 手力の火祭",
    "美濃まつり",
-   "垂井曳山まつり"
+   "垂井曳山まつり",
+   "Gujo Odori"
+  ]
+ },
+ "22": {
+  "name_ja": "静岡県",
+  "name_en": "Shizuoka Prefecture",
+  "wikidata": "Q131320",
+  "commons_categories": [
+   "Category:Hamamatsu Matsuri"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "浜松まつり",
+   "Hamamatsu Matsuri",
+   "Hamamatsu Festival"
   ]
  },
  "23": {
@@ -270,7 +437,8 @@
   "wikidata": "Q80434",
   "commons_categories": [
    "Category:Festivals in Aichi prefecture",
-   "Category:Fireworks in Aichi prefecture"
+   "Category:Fireworks in Aichi prefecture",
+   "Category:Inuyama Festival"
   ],
   "wikipedia_categories": [
    "Category:愛知県の祭り",
@@ -300,7 +468,8 @@
    "岡崎城下家康公夏まつり",
    "知立まつり",
    "亀崎潮干祭",
-   "一宮七夕まつり"
+   "一宮七夕まつり",
+   "Inuyama Matsuri"
   ]
  },
  "24": {
@@ -537,7 +706,8 @@
    "Awaji danjiri",
    "Hyogo festival mikoshi",
    "Hyogo fireworks",
-   "Aioi Peron"
+   "Aioi Peron",
+   "神戸ルミナリエ"
   ]
  },
  "29": {
@@ -575,7 +745,10 @@
    "龍田大社 風鎮大祭",
    "陀々堂の鬼はしり",
    "十津川の大踊り",
-   "大和神社 ちゃんちゃん祭"
+   "大和神社 ちゃんちゃん祭",
+   "修二会 東大寺",
+   "Shuni-e Todaiji",
+   "お水取り"
   ]
  },
  "30": {
@@ -613,6 +786,17 @@
    "古座 河内祭",
    "田辺祭",
    "紀州おどり"
+  ]
+ },
+ "32": {
+  "name_ja": "島根県",
+  "name_en": "Shimane Prefecture",
+  "wikidata": "Q132751",
+  "commons_categories": [],
+  "wikipedia_categories": [],
+  "searches": [
+   "ホーランエンヤ",
+   "Horanenya"
   ]
  },
  "33": {
@@ -726,6 +910,20 @@
    "木頭 踊り"
   ]
  },
+ "39": {
+  "name_ja": "高知県",
+  "name_en": "Kōchi Prefecture",
+  "wikidata": "Q134093",
+  "commons_categories": [
+   "Category:Kochi Yosakoi Matsuri"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "よさこい祭り 高知",
+   "Yosakoi Kochi",
+   "Yosakoi Matsuri"
+  ]
+ },
  "40": {
   "name_ja": "福岡県",
   "name_en": "Fukuoka Prefecture",
@@ -761,6 +959,32 @@
    "わっしょい百万夏まつり",
    "筑後川花火大会",
    "柳川 水天宮祭"
+  ]
+ },
+ "41": {
+  "name_ja": "佐賀県",
+  "name_en": "Saga Prefecture",
+  "wikidata": "Q160420",
+  "commons_categories": [
+   "Category:Karatsu Kunchi"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "唐津くんち",
+   "Karatsu Kunchi"
+  ]
+ },
+ "42": {
+  "name_ja": "長崎県",
+  "name_en": "Nagasaki Prefecture",
+  "wikidata": "Q169376",
+  "commons_categories": [
+   "Category:Nagasaki Kunchi"
+  ],
+  "wikipedia_categories": [],
+  "searches": [
+   "長崎くんち",
+   "Nagasaki Kunchi"
   ]
  }
 }

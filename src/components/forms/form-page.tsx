@@ -31,16 +31,19 @@ export function formMetadata(lang: Lang, kind: FormKind, path: string): Metadata
   return { title, description, alternates: alternates(lang, path), robots: { index: false, follow: true } };
 }
 
-function Closed({ lang, kind, event }: { lang: Lang; kind: FormKind; event: FormEventName | null }) {
+type NoticeProps = Pick<Props, "lang" | "kind" | "event" | "contact">;
+
+function Notice({ lang, kind, event, contact }: NoticeProps) {
   const words = FORMS[lang];
-  const { closed, closedText } = words.pages[kind];
+  const { notice, noticeText } = words.pages[kind];
   return (
     <div className={styles.closed}>
-      <UnlitLantern />
-      <h2>{closed}</h2>
-      {closedText.map((line) => (
+      {!contact && <UnlitLantern />}
+      <h2>{notice}</h2>
+      {noticeText.map((line) => (
         <p key={line}>{line}</p>
       ))}
+      {contact && <p>{contact}</p>}
       <Link href={event ? event.path : `/${lang}/list`} className={ui.secondary}>
         {event ? words.back : words.backToList}
       </Link>
@@ -54,10 +57,11 @@ interface Props {
   event: FormEventName | null;
   photo?: FormPhoto | null | undefined;
   form: ReactNode;
+  contact?: ReactNode | undefined;
   after?: ReactNode | undefined;
 }
 
-export function FormPage({ lang, kind, event, photo, form, after }: Props) {
+export function FormPage({ lang, kind, event, photo, form, contact, after }: Props) {
   const { title } = FORMS[lang].pages[kind];
   return (
     <div className={ui.page}>
@@ -74,7 +78,7 @@ export function FormPage({ lang, kind, event, photo, form, after }: Props) {
             </span>
           </p>
         )}
-        {FORMS_OPEN ? form : <Closed lang={lang} kind={kind} event={event} />}
+        {FORMS_OPEN ? form : <Notice lang={lang} kind={kind} event={event} contact={contact} />}
         {after}
       </div>
     </div>

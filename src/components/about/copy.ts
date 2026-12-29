@@ -89,7 +89,7 @@ export const ABOUT: Record<Lang, Words> = {
     official: "出かける前に、公式の情報を確認してください。",
     mistakes: "間違いを見つけたら",
     mistakesText:
-      "間違いの報告を受け付けるページを準備しています。それまでは、行事ページの出典から公式の情報を確かめてください。",
+      "日付や場所の間違い、中止のお知らせを、メールで受け付けています。確認してから直します。お出かけの前には、行事ページの出典から公式の情報を確かめてください。",
     report: "間違いを知らせる",
     contact: "そのほかの連絡先：",
     code: "公開コード",
@@ -145,7 +145,7 @@ export const ABOUT: Record<Lang, Words> = {
     official: "Check official information before you go.",
     mistakes: "If you find a mistake",
     mistakesText:
-      "We are preparing a page to report mistakes. Until then, check the official information listed under the sources of the event.",
+      "Tell us by email about a wrong date or place, or a cancelled festival. We check it, then correct the page. Before you go, check the official information listed under the sources of the event.",
     report: "Report a mistake",
     contact: "Other contact: ",
     code: "Public code",

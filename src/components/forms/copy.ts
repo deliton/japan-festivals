@@ -5,8 +5,8 @@ import type { FormKind } from "./send";
 interface Page {
   title: string;
   description: string;
-  closed: string;
-  closedText: readonly string[];
+  notice: string;
+  noticeText: readonly string[];
 }
 
 interface FormCopy {
@@ -67,8 +67,8 @@ export const FORMS: Record<Lang, FormCopy> = {
       photo: {
         title: "写真を送る",
         description: "祭りや花火の写真を「よいび」に送るページです。",
-        closed: "写真の受け付けは、まだ始まっていません",
-        closedText: [
+        notice: "写真の受け付けは、まだ始まっていません",
+        noticeText: [
           `始まったら、自分で撮った祭りの写真を、このページから${MAX_PHOTOS}枚まで送れるようになります。`,
           "送られた写真は、掲載の前に1枚ずつ確認します。",
         ],
@@ -76,17 +76,18 @@ export const FORMS: Record<Lang, FormCopy> = {
       report: {
         title: "写真や間違いを報告",
         description: "「よいび」に載っている写真の問題や、日付・場所の間違いを知らせるページです。",
-        closed: "報告の受け付けは、まだ始まっていません",
-        closedText: [
-          "始まったら、写真の問題や、日付・場所の間違い、中止のお知らせを、このページから送れるようになります。",
+        notice: "メールで知らせてください",
+        noticeText: [
+          "日付や場所の間違い、中止のお知らせ、写真の問題を、メールで受け付けています。下のアドレスを押すとメールが開きます。どこが違うかと、あれば確かめられるページを書いてください。",
+          "確認してから直します。いただいたメールは、お返事と対応のためだけに使います。",
           "お出かけの前には、行事ページの出典から公式の情報を確かめてください。",
         ],
       },
       organiser: {
         title: "主催者の方へ",
         description: "神社や主催団体の方が、お祭りの写真と次回の日程を「よいび」に知らせるページです。",
-        closed: "主催者からの受け付けは、まだ始まっていません",
-        closedText: [
+        notice: "主催者からの受け付けは、まだ始まっていません",
+        noticeText: [
           "始まったら、お祭りの写真と次回の日程を、このページからお送りいただけます。内容を確認してから掲載します。",
         ],
       },
@@ -156,8 +157,8 @@ export const FORMS: Record<Lang, FormCopy> = {
       photo: {
         title: "Send a photo",
         description: "Send Yoibi your photos of matsuri and fireworks.",
-        closed: "Sending photos is not open yet",
-        closedText: [
+        notice: "Sending photos is not open yet",
+        noticeText: [
           `When it opens, you will be able to send up to ${MAX_PHOTOS} festival photos you took yourself from this page.`,
           "Every photo will be checked before it appears.",
         ],
@@ -165,17 +166,18 @@ export const FORMS: Record<Lang, FormCopy> = {
       report: {
         title: "Report a photo or a mistake",
         description: "Report a photo, or a wrong date or place, on Yoibi.",
-        closed: "Reports are not open yet",
-        closedText: [
-          "When they open, you will be able to tell us about a photo, a wrong date or place, or a cancelled festival from this page.",
+        notice: "Tell us by email",
+        noticeText: [
+          "Write to us about a wrong date or place, a cancelled festival or a problem with a photo. The address below opens an email. Say what is wrong and, if you have one, add a page that shows it.",
+          "We check it before we change anything. We use your message only to answer it and act on it.",
           "Before you go, check the official information listed under the sources of the event.",
         ],
       },
       organiser: {
         title: "Shrines and organisers",
         description: "For shrines and organisers: send Yoibi photos of your festival and its next date.",
-        closed: "This page is not taking messages yet",
-        closedText: [
+        notice: "This page is not taking messages yet",
+        noticeText: [
           "When it opens, you will be able to send photos of your festival and its next date from here. We will check them before they appear.",
         ],
       },

@@ -53,7 +53,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
             id: "wrong",
             question: "日付や場所が間違っています",
             answer: [
-              "ごめんなさい。報告を受け付けるページを準備しています。それまでは、行事ページの出典から公式の情報を確かめてください。",
+              "ごめんなさい。メールで知らせてください。確認してから直します。お出かけの前には、行事ページの出典から公式の情報を確かめてください。",
             ],
             link: { path: "/report", label: "写真や間違いを報告" },
           },
@@ -153,7 +153,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
             id: "wrong",
             question: "A date or place is wrong",
             answer: [
-              "Sorry about that. We are preparing a page to report mistakes. Until then, check the official information listed under the sources of the event.",
+              "Sorry about that. Tell us by email. We check it, then correct the page. Before you go, check the official information listed under the sources of the event.",
             ],
             link: { path: "/report", label: "Report a photo or a mistake" },
           },

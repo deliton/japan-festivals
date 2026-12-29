@@ -20,7 +20,7 @@ it("counts a page once while only its filters change, and again after another pa
 
 it("loads the counter once, with the change to addresses already waiting for it", () => {
   const page: Pick<Window, "va" | "vaq"> = {};
-  const added: { src?: string; waiting?: number }[] = [];
+  const added: { src?: string; waiting?: number | undefined }[] = [];
   vi.stubGlobal("window", page);
   vi.stubGlobal("document", {
     querySelector: (rule: string) => added.find(({ src }) => rule === `script[src="${src}"]`) ?? null,

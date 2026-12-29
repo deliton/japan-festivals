@@ -1,4 +1,4 @@
-export interface Visit {
+interface Visit {
   type: string;
   url: string;
 }

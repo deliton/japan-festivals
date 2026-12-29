@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
-import { sitemapAddresses } from "./_data/sitemap-parts";
+import { SITE_URL } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/", disallow: ["/api/", "/data/"] },
-    sitemap: sitemapAddresses(),
+    sitemap: `${SITE_URL}/sitemap-index.xml`,
   };
 }

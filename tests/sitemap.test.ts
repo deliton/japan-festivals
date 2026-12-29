@@ -40,7 +40,12 @@ it.each(["ja", "en"] as const)("names every page of the site once in %s, in the 
   expect(new Set(addresses).size).toBe(addresses.length);
 });
 
-it("names every part in robots.txt", async () => {
-  const { default: robots } = await import("@/app/robots");
-  expect(robots().sitemap).toEqual(parts.map(({ id }) => `${SITE}/sitemap/${id}.xml`));
+it("names every part in the index that robots.txt gives", async () => {
+  const [{ default: robots }, { GET }] = await Promise.all([
+    import("@/app/robots"),
+    import("@/app/sitemap-index.xml/route"),
+  ]);
+  expect(robots().sitemap).toBe(`${SITE}/sitemap-index.xml`);
+  const named = Array.from((await GET().text()).matchAll(/<loc>([^<]+)<\/loc>/g), ([, address]) => address);
+  expect(named).toEqual(parts.map(({ id }) => `${SITE}/sitemap/${id}.xml`));
 });

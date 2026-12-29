@@ -1,6 +1,6 @@
 import { addDays, daysBetween, type Lang, monthText, rangeText } from "@/lib/dates";
 import type { Dated, EventSummary } from "@/lib/types";
-import { type Days, weekendsAt } from "../weekend/days";
+import { type Days, weekendsAt } from "../soon/days";
 
 const MONTHS_WITHOUT_YEAR = 300;
 

@@ -45,7 +45,7 @@ export const SHELL: Record<
     code: "公開コード",
     privacy: "プライバシー",
     support: "サポート",
-    app: "iPhoneアプリ",
+    app: "アプリ",
   },
   en: {
     skip: "Skip to content",
@@ -66,6 +66,6 @@ export const SHELL: Record<
     code: "Public code",
     privacy: "Privacy",
     support: "Support",
-    app: "iPhone app",
+    app: "App",
   },
 };

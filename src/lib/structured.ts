@@ -62,6 +62,14 @@ export function siteData(lang: Lang): object {
     alternateName: [name, other.fullName, other.name, new URL(SITE_URL).host],
     description: summary,
     inLanguage: ["ja", "en"],
+    publisher: {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#publisher`,
+      name,
+      alternateName: other.name,
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/app-icon/512`,
+    },
   };
 }
 

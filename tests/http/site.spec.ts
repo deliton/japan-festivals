@@ -165,7 +165,8 @@ it("names the site and gives a picture to every page that is shared", async () =
   ];
   const pages = await Promise.all(paths.map((path) => html(`/ja${path}`)));
   for (const [index, page] of pages.entries()) {
-    const picture = paths[index]?.startsWith("/areas/hyogo") ? "areas/hyogo/opengraph-image" : "opengraph-image/home";
+    const own = ["/areas/hyogo", "/app"].find((path) => paths[index]?.startsWith(path));
+    const picture = own ? `${own.slice(1)}/opengraph-image` : "opengraph-image/home";
     expect(page).toContain('property="og:site_name" content="よいび 祭りと花火"');
     expect(page).toContain('property="og:locale" content="ja_JP"');
     expect(page).toMatch(new RegExp(`property="og:image" content="[^"]*/ja/${picture}`));
@@ -173,7 +174,12 @@ it("names the site and gives a picture to every page that is shared", async () =
   }
   const [, festival = ""] =
     /property="og:image" content="[^"]*?3000([^"]+)"/.exec(await html(`/ja/events/${shioya}`)) ?? [];
-  for (const picture of ["/ja/opengraph-image/home", "/ja/areas/hyogo/opengraph-image", festival]) {
+  for (const picture of [
+    "/ja/opengraph-image/home",
+    "/ja/areas/hyogo/opengraph-image",
+    "/ja/app/opengraph-image",
+    festival,
+  ]) {
     const answer = await get(picture);
     expect([picture, answer.status, answer.headers.get("content-type")]).toEqual([picture, 200, "image/jpeg"]);
   }
@@ -235,4 +241,13 @@ it("marks announced dates for search engines and lists the pages for them", asyn
   expect(guide.headers.get("content-type")).toBe("text/plain; charset=utf-8");
   const text = await guide.text();
   expect(text).toContain("separate from other apps and products of the same name");
+});
+
+it("offers the app for iPhone and Android as coming soon, with no store to go to", async () => {
+  const [ja, en] = [await html("/ja/app"), await html("/en/app")];
+  expect(ja).toContain("iPhone版　近日公開");
+  expect(ja).toContain("Android版　近日公開");
+  expect(en).toContain("iPhone: coming soon");
+  expect(en).toContain("Android: coming soon");
+  for (const page of [ja, en]) expect(page).not.toMatch(/apps\.apple\.com|play\.google\.com|<input[^>]*type="email"/);
 });

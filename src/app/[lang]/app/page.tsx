@@ -9,7 +9,7 @@ import { PhotoCredits } from "@/components/landing/credits";
 import landing from "@/components/landing/landing.module.css";
 import type { Pair } from "@/components/landing/day-night";
 import { isLang, todayInJapan } from "@/lib/dates";
-import { alternates, pageGraph } from "@/lib/site";
+import { pageMetadata } from "../../_data/metadata";
 
 export const revalidate = 3600;
 
@@ -21,12 +21,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/app">): Pr
   const { lang } = await params;
   if (!isLang(lang)) return {};
   const { title, description } = APP[lang];
-  return {
-    title,
-    description,
-    alternates: alternates(lang, "/app"),
-    openGraph: pageGraph(lang, { title, description }, `/${lang}/app`),
-  };
+  const picture = { url: `/${lang}/app/opengraph-image`, alt: title };
+  return pageMetadata(lang, "/app", { title, description, picture });
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/app">) {

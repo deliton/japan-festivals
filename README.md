@@ -1,8 +1,8 @@
 # 日本の祭り・花火 · Japan Festivals
 
-A website and a data service about festivals and fireworks in Japan, in Japanese and English. It says what is on near a place and when, and it says how sure the date is. An iPhone app will ship with the same database inside and fetch only what changed. "Yoibi" (よいび) is the working name.
+A website and a data service about festivals and fireworks in Japan, in Japanese and English. It says what is on near a place and when, and it says how sure the date is. It is called Yoibi (よいび) and it is open at [yoibi.jp](https://yoibi.jp). An iPhone app will ship with the same database inside and fetch only what changed.
 
-> Status: first version of the data pipeline, the database, the API and plain pages. Nothing is deployed.
+> Status: the website is open since 29 December 2026. The iPhone app is still to come.
 
 ## Where the data lives
 
@@ -58,7 +58,7 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 
 | Variable | Use |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps. Without it, the production address that Vercel gives the project, which reaches the build only with "Enable access to System Environment Variables" ticked in the project |
+| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps. Once it is not yoibi.vercel.app, that first address redirects to it. Without it, the production address that Vercel gives the project, which reaches the build only with "Enable access to System Environment Variables" ticked in the project |
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
 | `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |

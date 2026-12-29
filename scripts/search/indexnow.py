@@ -19,6 +19,7 @@ ENDPOINT = "https://api.indexnow.org/indexnow"
 MOST = 10_000
 TAKEN = {200, 202}
 SECONDS = 60
+REASON = 500
 ADDRESS = re.compile(r"<loc>([^<]+)</loc>")
 
 
@@ -72,21 +73,26 @@ def addresses_since(moment: str, site: str) -> list[str]:
     return [f"{site}{path}" for path in found]
 
 
-def send(site: str, key: str, addresses: list[str]) -> int:
-    body = {"host": urlsplit(site).netloc, "key": key, "urlList": addresses}
+def send(site: str, key: str, addresses: list[str]) -> tuple[int, str]:
+    body = {
+        "host": urlsplit(site).netloc,
+        "key": key,
+        "keyLocation": f"{site}/{key}.txt",
+        "urlList": addresses,
+    }
     headers = {"Content-Type": "application/json; charset=utf-8"}
     try:
         with urlopen(Request(ENDPOINT, json.dumps(body).encode(), headers), timeout=SECONDS) as answer:
-            return answer.status
+            return answer.status, ""
     except HTTPError as error:
-        return error.code
+        return error.code, error.read(REASON).decode(errors="replace")
 
 
 def deliver(site: str, key: str, addresses: list[str]) -> bool:
     for start in range(0, len(addresses), MOST):
         some = addresses[start : start + MOST]
-        status = send(site, key, some)
-        print(f"{len(some)} addresses sent, answer {status}")
+        status, reason = send(site, key, some)
+        print(f"{len(some)} addresses sent, answer {status} {reason}".rstrip())
         if status not in TAKEN:
             return False
     return True

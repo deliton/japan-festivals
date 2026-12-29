@@ -1,5 +1,14 @@
 import type { NextConfig } from "next";
 
+const FIRST_HOST = "yoibi.vercel.app";
+
+function toTheSite() {
+  const site = process.env.NEXT_PUBLIC_SITE_URL;
+  if (!site || new URL(site).host === FIRST_HOST) return [];
+  const has = [{ type: "host" as const, value: FIRST_HOST }];
+  return [{ source: "/:path*", has, destination: `${new URL(site).origin}/:path*`, permanent: true }];
+}
+
 const config: NextConfig = {
   poweredByHeader: false,
   htmlLimitedBots: /.*/,
@@ -23,6 +32,7 @@ const config: NextConfig = {
   },
   async redirects() {
     return [
+      ...toTheSite(),
       {
         source: "/",
         has: [{ type: "header", key: "accept-language", value: "en(.*)" }],

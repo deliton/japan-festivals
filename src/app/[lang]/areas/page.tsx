@@ -7,10 +7,10 @@ import { Trail } from "@/components/areas/trail";
 import { AppNote } from "@/components/home/app-note";
 import { Section } from "@/components/ui/section";
 import ui from "@/components/ui/ui.module.css";
-import { isLang } from "@/lib/dates";
-import { coveredPrefectures, prefectures } from "../../_data/areas";
+import { isLang, type Lang } from "@/lib/dates";
+import { coveredPrefectures, findRegion, prefectures } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
-import { REGIONS } from "../../_data/prefectures";
+import { type Region, REGIONS } from "../../_data/prefectures";
 
 export const revalidate = 3600;
 
@@ -31,6 +31,11 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas">): 
   });
 }
 
+function moreOf(region: Region, lang: Lang) {
+  const name = localName(region, lang);
+  return findRegion(region.code) && { more: { href: `/${lang}${region.path}`, label: AREAS[lang].wholeRegion(name) } };
+}
+
 export default async function Page({ params }: PageProps<"/[lang]/areas">) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
@@ -42,7 +47,7 @@ export default async function Page({ params }: PageProps<"/[lang]/areas">) {
       <h1>{words.index}</h1>
       <p className={styles.lead}>{words.indexLead}</p>
       {REGIONS.map((region) => (
-        <Section key={region.name_en} title={localName(region, lang)}>
+        <Section key={region.code} title={localName(region, lang)} {...moreOf(region, lang)}>
           <AreaRows columns={4} lang={lang} items={region.prefectures.flatMap(({ code }) => known.get(code) ?? [])} />
         </Section>
       ))}

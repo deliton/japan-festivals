@@ -1,10 +1,10 @@
-import { coverageText, localName, notCoveredText, yearText } from "@/components/areas/copy";
+import { coverageText, localName, notCoveredText, regionText, yearText } from "@/components/areas/copy";
 import { SOON_PAGE } from "@/components/soon/copy";
 import type { Crumb } from "@/components/ui/breadcrumb";
 import { type Lang, todayInJapan } from "@/lib/dates";
 import type { SharePicture } from "@/lib/site";
 import { dataYear, eventsIn } from "../../_data/area-events";
-import { coveredPrefectures, findArea, findPrefecture } from "../../_data/areas";
+import { coveredPrefectures, findArea, findPrefecture, findRegion, regionOf } from "../../_data/areas";
 import { areaShare } from "../../_data/share";
 
 export interface Place {
@@ -33,18 +33,36 @@ function japan(lang: Lang): Place {
   };
 }
 
+function regionAt(slug: string, lang: Lang): Place | null {
+  const region = findRegion(slug);
+  if (!region) return null;
+  const { code, path, events, prefectures } = region;
+  const name = localName(region, lang);
+  return {
+    code,
+    name,
+    path,
+    coverage: regionText(prefectures, events, lang),
+    trail: [{ label: name, href: `/${lang}${path}` }],
+    picture: areaShare(region, lang),
+  };
+}
+
 function prefectureAt(slug: string, lang: Lang): Place | null {
   const prefecture = findPrefecture(slug);
   if (!prefecture) return null;
   const { code, path, events, cities } = prefecture;
   const name = localName(prefecture, lang);
   const covered = cities.filter((city) => city.events > 0);
+  const region = regionOf(code);
   return {
     code,
     name,
     path,
     coverage: events > 0 ? coverageText(covered, "city", events, lang) : notCoveredText(name, lang),
-    trail: [{ label: name, href: `/${lang}${path}` }],
+    trail: [region, prefecture].flatMap((area) =>
+      area ? [{ label: localName(area, lang), href: `/${lang}${area.path}` }] : [],
+    ),
     picture: areaShare(prefecture, lang),
   };
 }
@@ -71,5 +89,7 @@ function cityAt(slugs: { prefecture: string; city: string }, lang: Lang): Place 
 
 export function placeAt({ prefecture, city }: Slugs, lang: Lang): Place | null {
   if (prefecture === undefined) return japan(lang);
-  return city === undefined ? prefectureAt(prefecture, lang) : cityAt({ prefecture, city }, lang);
+  return city === undefined
+    ? (regionAt(prefecture, lang) ?? prefectureAt(prefecture, lang))
+    : cityAt({ prefecture, city }, lang);
 }

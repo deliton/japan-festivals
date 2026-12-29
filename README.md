@@ -70,6 +70,10 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 | `NEXT_PUBLIC_PREVIEW` | `1` lets the map page show its error states with `?map=down`, `slow`, `noscript` or `nowebgl` |
 | `YOIBI_NOINDEX` | Any value asks search engines to leave the whole site out. Set at build |
 
+### Counting visits
+
+The production site loads the script of Vercel Web Analytics (`src/lib/visits.ts`), and no other copy of the site does. It needs Web Analytics enabled in the Vercel project, and a deployment after that: until then the script answers 404 and nothing is counted. The address is sent without its query, which holds positions and searches, and `Referrer-Policy: strict-origin` keeps the query out of the referrer. The privacy page describes all this. When it changes, set `YOIBI_PRIVACY_SINCE` to the day of the change.
+
 ### Publishing
 
 Once the Vercel project is linked to this repository, every push to `main` is built and published. `vercel.json` keeps the other branches from building. Vercel does not wait for the checks of `main`, so only a green pull request is merged. If a build fails, the last good one stays up.

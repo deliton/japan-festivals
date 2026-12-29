@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Footer } from "@/components/shell/footer";
 import { Header } from "@/components/shell/header";
+import { Visits } from "@/components/visits";
 import { isLang, LANGS } from "@/lib/dates";
 import { SITE, SITE_URL } from "@/lib/site";
 import { heading, poster } from "../fonts";
@@ -38,6 +39,7 @@ export default async function Layout({ children, params }: LayoutProps<"/[lang]"
         <Header lang={lang} />
         <main id="main">{children}</main>
         <Footer lang={lang} />
+        {process.env.VERCEL_ENV === "production" && <Visits />}
       </body>
     </html>
   );

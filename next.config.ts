@@ -17,6 +17,7 @@ const config: NextConfig = {
   outputFileTracingIncludes: { "/**": ["./db/yoibi.sqlite"] },
   async headers() {
     return [
+      { source: "/:path*", headers: [{ key: "Referrer-Policy", value: "strict-origin" }] },
       ...(process.env.YOIBI_NOINDEX
         ? [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }]
         : []),

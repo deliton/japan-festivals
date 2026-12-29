@@ -103,7 +103,7 @@
    "category": "city",
    "scale": "regional",
    "motif": "general",
-   "rule": "M:8",
+   "rule": null,
    "every_years": 1,
    "basis": "last_known_date",
    "stability": "single_year",
@@ -113,10 +113,10 @@
      "start": null,
      "end": null,
      "month": 8,
-     "state": "month_only",
+     "state": "cancelled",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],
@@ -130,6 +130,11 @@
      "source": "hokkaido-prefecture",
      "url": "https://www.kamikawa.pref.hokkaido.lg.jp/ss/srk/kankou_daisetsu.html",
      "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%8C%E5%8A%A0%E5%86%85%E7%94%BA%E6%96%B0%E3%81%9D%E3%81%B0%E7%A5%AD%E3%82%8A",
+     "checked_on": "2026-12-29"
     }
    ]
   },

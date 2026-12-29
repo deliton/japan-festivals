@@ -2680,20 +2680,20 @@
      "start": "2027-01-14",
      "end": "2027-01-14",
      "month": 1,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     },
     {
      "year": 2027,
      "start": "2027-01-20",
      "end": "2027-01-20",
      "month": 1,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],
@@ -2746,10 +2746,10 @@
      "start": "2027-01-14",
      "end": "2027-01-14",
      "month": 1,
-     "state": "expected",
+     "state": "uncertain",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],
@@ -2797,10 +2797,10 @@
      "start": "2027-01-02",
      "end": "2027-01-02",
      "month": 1,
-     "state": "expected",
-     "alternative_start": null,
-     "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "state": "uncertain",
+     "alternative_start": "2027-01-06",
+     "alternative_end": "2027-01-06",
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],

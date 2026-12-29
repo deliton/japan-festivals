@@ -2,7 +2,7 @@ import { distanceKm } from "@/lib/geo";
 import type { EventSummary } from "@/lib/types";
 import { areaCounts, perYear } from "./area-counts";
 import { type Area, buildAreas, prefecturePath } from "./area-tree";
-import type { Prefecture } from "./prefectures";
+import { type Prefecture, type Region, REGIONS } from "./prefectures";
 
 const NEARBY_KM = 60;
 const NEARBY_LIMIT = 8;
@@ -27,6 +27,26 @@ export function byEvents<Counted extends { events: number; code: string }>(count
 }
 
 export const coveredPrefectures = (): PrefectureAreas[] => byEvents(prefectures().filter(({ events }) => events > 0));
+
+export interface RegionAreas extends Region {
+  events: number;
+  prefectures: PrefectureAreas[];
+}
+
+export const regions = perYear((): RegionAreas[] =>
+  REGIONS.filter((region) => region.prefectures.length > 1)
+    .map((region) => {
+      const codes = new Set(region.prefectures.map(({ code }) => code));
+      const covered = coveredPrefectures().filter(({ code }) => codes.has(code));
+      return { ...region, prefectures: covered, events: covered.reduce((sum, { events }) => sum + events, 0) };
+    })
+    .filter(({ events }) => events > 0),
+);
+
+export const findRegion = (slug: string): RegionAreas | undefined => regions().find(({ code }) => code === slug);
+
+export const regionOf = (prefecture: string): RegionAreas | undefined =>
+  regions().find(({ prefectures: inside }) => inside.some(({ code }) => code === prefecture));
 
 const everyCity = (): Area[] => prefectures().flatMap(({ cities }) => cities);
 

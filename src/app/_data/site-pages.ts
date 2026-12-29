@@ -3,7 +3,8 @@ import { todayInJapan } from "@/lib/dates";
 import { all, database } from "@/lib/db";
 import { indexableEvents } from "@/lib/queries";
 import { bothLanguages, eventPaths, type Paths } from "@/lib/site";
-import { coveredCities, coveredPrefectures, coveredWards } from "./areas";
+import { areasAround } from "./area-filters";
+import { coveredCities, coveredPrefectures, coveredWards, regions } from "./areas";
 import { everySpan } from "./days";
 import { soonPaths } from "./soon";
 import { monthsWithEvents } from "./spans";
@@ -25,11 +26,11 @@ function areaPages(): SitePage[] {
   );
   const checked = new Map<string, string>();
   for (const row of rows) {
-    for (const code of [row.code, row.parent, row.code.slice(0, 2)]) {
+    for (const code of [row.code, row.parent, ...areasAround(row.code)]) {
       if (code && row.checked > (checked.get(code) ?? "")) checked.set(code, row.checked);
     }
   }
-  return [...coveredPrefectures(), ...coveredCities(), ...coveredWards()].map(({ path, code }) => ({
+  return [...regions(), ...coveredPrefectures(), ...coveredCities(), ...coveredWards()].map(({ path, code }) => ({
     paths: bothLanguages(path),
     checked: checked.get(code),
   }));

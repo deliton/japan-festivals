@@ -7,7 +7,7 @@ const dataOf = (page: string, type: string) =>
     (text) => text.includes(`"@type":"${type}"`),
   );
 
-const PLACES = ["", "/areas/hyogo", "/areas/hyogo/kobe"];
+const PLACES = ["", "/areas/kansai", "/areas/hyogo", "/areas/hyogo/kobe"];
 
 it.each([
   ["week", "今週の祭り・花火", "this week"],
@@ -39,6 +39,19 @@ it("is linked from the area and from every page", async () => {
   expect(await html("/en/areas/hyogo/kobe")).toContain('href="/en/areas/hyogo/kobe/this-week"');
   expect(await html("/en")).toContain('href="/en/this-week"');
   expect(await html("/ja/about")).toContain('href="/ja/this-week"');
+});
+
+it("gives a whole region its own pages, linked from the areas and from its prefectures", async () => {
+  const region = await html("/ja/areas/kansai");
+  expect(region).toContain("<h1>関西の祭り・花火</h1>");
+  expect(region).toContain('href="/ja/areas/kansai/this-weekend"');
+  expect(region).toContain('href="/ja/areas/hyogo"');
+  expect(await html("/en/areas")).toContain('href="/en/areas/kansai"');
+  expect(await html("/en/areas/hyogo")).toContain('href="/en/areas/kansai"');
+  expect(await html("/ja/this-week")).toContain('href="/ja/areas/kansai/this-week"');
+  expect((await get("/ja/areas/kansai/kobe")).status).toBe(404);
+  expect((await get("/ja/areas/kanto")).status).toBe(404);
+  expect((await get("/ja/areas/kansai/opengraph-image")).headers.get("content-type")).toMatch(/^image\//);
 });
 
 it("lists its festivals for machines in the order of the page", async () => {

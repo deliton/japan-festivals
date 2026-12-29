@@ -3,7 +3,7 @@ import { openDatabase } from "@/lib/db";
 import { addDays, isDate, rangeText, todayInJapan } from "@/lib/dates";
 import { must } from "@/lib/must";
 import { eventDetail, listEvents } from "@/lib/queries";
-import { siteData, structuredData } from "@/lib/structured";
+import { festivalPageData, siteData, structuredData } from "@/lib/structured";
 import { eventName, ruleText, warningText, whenText } from "@/lib/text";
 import { expectRuleSentences, SAMPLE } from "./expectations";
 
@@ -73,6 +73,23 @@ describe("the data for search engines", () => {
     expect(structuredData({ ...luminarie, images }, "ja", "")[0]).toMatchObject({
       image: ["https://example.org/lights.jpg"],
     });
+  });
+});
+
+describe("the data of every festival page", () => {
+  it("names the festival and its place on every page, and a day only where one is announced", () => {
+    const shioya = detail("塩屋 盆踊り");
+    const event = { ...shioya.event, reading: "しおやぼんおどり", name_en: "Shioya Bon Dance" };
+    const data = festivalPageData({ ...shioya, event }, "en", "A dance.");
+    expect(data).toMatchObject({
+      "@type": "WebPage",
+      name: "Shioya Bon Dance",
+      description: "A dance.",
+      about: { "@type": "Thing", alternateName: ["塩屋 盆踊り", "しおやぼんおどり"] },
+      contentLocation: { address: { addressRegion: "Hyogo", addressLocality: "Tarumi-ku, Kobe" } },
+    });
+    expect(data).toHaveProperty("dateModified", expect.stringMatching(/^20\d\d-\d\d-\d\d$/));
+    expect(JSON.stringify(data)).not.toContain("startDate");
   });
 });
 

@@ -3911,7 +3911,7 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "kagura",
-   "rule": "M:3",
+   "rule": "M:4",
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
@@ -3920,11 +3920,11 @@
      "year": 2027,
      "start": null,
      "end": null,
-     "month": 3,
+     "month": 4,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],
@@ -3933,6 +3933,11 @@
      "source": "omaturilink",
      "url": "https://omaturilink.com/%E5%AE%AE%E5%9F%8E%E7%9C%8C/",
      "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%84%E5%8B%9D%E6%B3%95%E5%8D%B0%E7%A5%9E%E6%A5%BD",
+     "checked_on": "2026-12-29"
     }
    ]
   },

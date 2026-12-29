@@ -22,18 +22,27 @@ import ui from "@/components/ui/ui.module.css";
 import { SoonLinks } from "@/components/soon/soon-links";
 import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { dataYear, eventsIn, nextCards } from "../../../_data/area-events";
-import { byEvents, findPrefecture, type PrefectureAreas, prefectures } from "../../../_data/areas";
+import {
+  byEvents,
+  findPrefecture,
+  findRegion,
+  type PrefectureAreas,
+  prefectures,
+  regionOf,
+  regions,
+} from "../../../_data/areas";
 import { pageMetadata } from "../../../_data/metadata";
 import { areaShare } from "../../../_data/share";
 import { monthHref } from "../month-href";
 import { NotCovered } from "../not-covered";
+import { regionMetadata, RegionView } from "../region-view";
 
 export const revalidate = 3600;
 
 export const dynamicParams = false;
 
 export const generateStaticParams = () =>
-  prefectures().map(({ path }) => ({ prefecture: path.replace("/areas/", "") }));
+  [...regions(), ...prefectures()].map(({ path }) => ({ prefecture: path.replace("/areas/", "") }));
 
 function load(prefecture: PrefectureAreas) {
   const today = todayInJapan();
@@ -45,6 +54,8 @@ function load(prefecture: PrefectureAreas) {
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[prefecture]">): Promise<Metadata> {
   const { lang, prefecture: slug } = await params;
+  const region = findRegion(slug);
+  if (isLang(lang) && region) return regionMetadata(region, lang);
   const prefecture = findPrefecture(slug);
   if (!isLang(lang) || !prefecture) return {};
   const { events, year } = load(prefecture);
@@ -96,13 +107,17 @@ function Covered({ prefecture, lang }: { prefecture: PrefectureAreas; lang: Lang
 
 export default async function Page({ params }: PageProps<"/[lang]/areas/[prefecture]">) {
   const { lang, prefecture: slug } = await params;
+  const inside = findRegion(slug);
+  if (isLang(lang) && inside) return <RegionView region={inside} lang={lang} />;
   const prefecture = findPrefecture(slug);
   if (!isLang(lang) || !prefecture) notFound();
+  const region = regionOf(prefecture.code);
+  const above = region ? [{ label: localName(region, lang), href: `/${lang}${region.path}` }] : [];
   const name = localName(prefecture, lang);
   const covered = load(prefecture).events.length > 0;
   return (
     <div className={ui.page}>
-      <Trail lang={lang} trail={[{ label: name }]} path={`/areas/${slug}`} />
+      <Trail lang={lang} trail={[...above, { label: name }]} path={`/areas/${slug}`} />
       <h1>{lang === "ja" ? `${name}の祭り・花火` : `Matsuri and fireworks in ${name}`}</h1>
       {covered ? (
         <Covered prefecture={prefecture} lang={lang} />

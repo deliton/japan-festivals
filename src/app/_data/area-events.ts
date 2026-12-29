@@ -5,6 +5,7 @@ import { all, database, first } from "@/lib/db";
 import { listEvents } from "@/lib/queries";
 import { score } from "@/lib/ranking";
 import type { EventSummary, State } from "@/lib/types";
+import { areaFilters } from "./area-filters";
 
 const ALL = 100_000;
 
@@ -20,10 +21,19 @@ const sortDay = ({ start_date, year, month }: EventSummary): string =>
   start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
 
 export const eventsIn = cache((code: string): EventSummary[] =>
-  listEvents(database(), code.length === 2 ? { prefecture: code } : { city: code }, ALL).items.map((event) => ({
+  listEvents(database(), areaFilters(code), ALL).items.map((event) => ({
     ...event,
   })),
 );
+
+export function onlyInOtherYears<Listed extends Pick<EventSummary, "id" | "year">>(
+  events: readonly Listed[],
+  year: number,
+): Listed[] {
+  const inYear = new Set(events.filter((event) => event.year === year).map(({ id }) => id));
+  const others = events.filter(({ id }) => !inYear.has(id));
+  return [...new Map(others.map((event) => [event.id, event])).values()];
+}
 
 export function isAhead(event: EventSummary, today: string): boolean {
   if (event.state === "cancelled") return false;

@@ -58,7 +58,7 @@ All are optional, and an empty value counts as none. See `.env.example`. The Pyt
 
 | Variable | Use |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps. Without it, the production address that Vercel gives the project, which reaches the build only with "Enable access to System Environment Variables" ticked in the project |
+| `NEXT_PUBLIC_SITE_URL` | Address used in canonical links and sitemaps. Once it is not yoibi.vercel.app, that first address redirects to it. Without it, the production address that Vercel gives the project, which reaches the build only with "Enable access to System Environment Variables" ticked in the project |
 | `YOIBI_DATABASE` | Database to read instead of `db/yoibi.sqlite` |
 | `YOIBI_FILES_URL` | Where the app downloads files from instead of `/data/`, set at build |
 | `YOIBI_PUBLISHED_URL` | Address of the live site. The build reads the data published there and writes the update file from it. Without it the app gets only the whole file |

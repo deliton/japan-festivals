@@ -12,6 +12,7 @@ interface PeriodWords {
   highlights: string;
   next: string;
   noneNext: string;
+  regions: string;
   prefectures: string;
   cities: string;
 }
@@ -25,6 +26,7 @@ export const SOON: Record<Period, Record<Lang, PeriodWords>> = {
       highlights: "今週の予定",
       next: "その次の7日間",
       noneNext: "その次の7日間の掲載は、まだありません。",
+      regions: "地方ごとの今週",
       prefectures: "都道府県ごとの今週",
       cities: "市区町村ごとの今週",
     },
@@ -35,6 +37,7 @@ export const SOON: Record<Period, Record<Lang, PeriodWords>> = {
       highlights: "On this week",
       next: "The seven days after",
       noneNext: "Nothing is listed for the seven days after yet.",
+      regions: "This week by region",
       prefectures: "This week by prefecture",
       cities: "This week by city",
     },
@@ -47,6 +50,7 @@ export const SOON: Record<Period, Record<Lang, PeriodWords>> = {
       highlights: "今週末の予定",
       next: "次の週末",
       noneNext: "次の週末の掲載は、まだありません。",
+      regions: "地方ごとの今週末",
       prefectures: "都道府県ごとの今週末",
       cities: "市区町村ごとの今週末",
     },
@@ -57,6 +61,7 @@ export const SOON: Record<Period, Record<Lang, PeriodWords>> = {
       highlights: "On this weekend",
       next: "Next weekend",
       noneNext: "Nothing is listed for next weekend yet.",
+      regions: "This weekend by region",
       prefectures: "This weekend by prefecture",
       cities: "This weekend by city",
     },
@@ -72,6 +77,7 @@ interface Words {
   later: string;
   undated: (count: number, month: string) => string;
   list: string;
+  eachPrefecture: string;
   whole: (place: string) => string;
 }
 
@@ -85,6 +91,7 @@ export const SOON_PAGE: Record<Lang, Words> = {
     later: "この先の予定",
     undated: (count, month) => `ほかに${count}件が${month}に開かれる見込みですが、日にちはまだ分かりません。`,
     list: "一覧で見る",
+    eachPrefecture: "都道府県ごとに見る",
     whole: (place) => `${place}の1年の祭り・花火`,
   },
   en: {
@@ -99,6 +106,7 @@ export const SOON_PAGE: Record<Lang, Words> = {
         ? `One more is expected in ${month}, but its day is not known yet.`
         : `${count} more are expected in ${month}, but their days are not known yet.`,
     list: "See the list",
+    eachPrefecture: "See each prefecture",
     whole: (place) => `Matsuri and fireworks in ${place} all year`,
   },
 };

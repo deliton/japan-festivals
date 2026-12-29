@@ -124,19 +124,19 @@ describe("what search engines read of several days", () => {
   it("names the next day in the title and the coming days in the description", () => {
     expect(pageTitle(autumn.event, "ja", ahead)).toMatch(/｜日程確定 2027年9月23日\(木\) ほか$/);
     expect(pageTitle(autumn.event, "en", ahead)).toMatch(/Date confirmed: Thu, Sep 23, 2027 and other days$/);
-    expect(pageDescription(autumn.event, "ja", TODAY, ahead)).toContain(
+    expect(pageDescription(autumn, "ja", TODAY, ahead)).toContain(
       "。2027年9月23日(木)、9月25日(土)〜26日(日)。日付は発表されています。",
     );
-    expect(pageDescription(autumn.event, "en", TODAY, ahead)).toContain(
+    expect(pageDescription(autumn, "en", TODAY, ahead)).toContain(
       ". Thu, Sep 23, 2027; Sat, Sep 25 – Sun, Sep 26. These dates have been announced.",
     );
   });
 
   it("says which days are less certain, and that there are more than it names", () => {
     const unsure = [PROCESSION, day("2027-10-02", undefined, "uncertain")];
-    expect(pageDescription(autumn.event, "ja", TODAY, unsure)).toContain("、10月2日(土)ごろ（日程未確認）。");
+    expect(pageDescription(autumn, "ja", TODAY, unsure)).toContain("、10月2日(土)ごろ（日程未確認）。");
     const many = [23, 24, 25, 26, 27].map((date) => day(`2027-09-${date}`));
-    expect(pageDescription(autumn.event, "ja", TODAY, many)).toContain("、9月26日(日) ほか。");
+    expect(pageDescription(autumn, "ja", TODAY, many)).toContain("、9月26日(日) ほか。");
   });
 
   it("gives an event for each announced day and for no other", () => {

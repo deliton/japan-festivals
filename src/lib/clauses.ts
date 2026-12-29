@@ -27,6 +27,7 @@ export interface Filters {
   states?: State[] | undefined;
   city?: string | undefined;
   prefecture?: string | undefined;
+  prefectures?: string[] | undefined;
   scales?: Scale[] | undefined;
   tier?: Rank | undefined;
   near?: { places: Point[]; radiusKm?: number | undefined } | undefined;
@@ -69,7 +70,7 @@ function dateClause({ from, to, undated = true }: Filters, clause: Clause): void
   }
 }
 
-function placeClause(db: DatabaseSync, { city, prefecture, near }: Filters, clause: Clause): void {
+function placeClause(db: DatabaseSync, { city, prefecture, prefectures, near }: Filters, clause: Clause): void {
   if (city) {
     clause.sql.push(
       "place_id IN (SELECT id FROM place WHERE municipality_code IN (SELECT code FROM municipality WHERE ? IN (code, parent_code)))",
@@ -79,6 +80,12 @@ function placeClause(db: DatabaseSync, { city, prefecture, near }: Filters, clau
   if (prefecture) {
     clause.sql.push("place_id IN (SELECT id FROM place WHERE municipality_code BETWEEN ? AND ?)");
     clause.values.push(`${prefecture}000`, `${prefecture}999`);
+  }
+  if (prefectures) {
+    clause.sql.push(
+      "place_id IN (SELECT id FROM place WHERE substr(municipality_code, 1, 2) IN (SELECT value FROM json_each(?)))",
+    );
+    clause.values.push(JSON.stringify(prefectures));
   }
   if (near?.radiusKm) {
     clause.sql.push("event.id IN (SELECT value FROM json_each(?))");

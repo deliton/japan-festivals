@@ -48,7 +48,7 @@ function otherPages(): SitePage[] {
   const today = todayInJapan();
   return [
     ...FIXED.map((path) => ({ paths: bothLanguages(path) })),
-    ...monthsWithEvents(everySpan(), today).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
+    ...monthsWithEvents(everySpan()).map((month) => ({ paths: bothLanguages(`/calendar/${month}`) })),
     ...areaPages(),
     ...soonPages(today),
   ];

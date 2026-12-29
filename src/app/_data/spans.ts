@@ -90,14 +90,15 @@ export function calendarRange(spans: readonly Span[], today: string): { first: s
   return { first: months.reduce(earlier, current), last: months.reduce(later, current) };
 }
 
-export function monthsWithEvents(spans: readonly Span[], today: string): string[] {
-  const { first, last } = calendarRange(spans, today);
+function monthsOf(span: Span): string[] {
+  if (!isLit(span)) return [undatedMonth(span)].filter((month) => month !== null);
+  const last = span.end_date.slice(0, 7);
   const months: string[] = [];
-  for (let month = first; month <= last; month = addMonths(month, 1)) {
-    if (spansOfMonth(spans, month).length > 0) months.push(month);
-  }
+  for (let month = span.start_date.slice(0, 7); month <= last; month = addMonths(month, 1)) months.push(month);
   return months;
 }
+
+export const monthsWithEvents = (spans: readonly Span[]): string[] => [...new Set(spans.flatMap(monthsOf))].toSorted();
 
 export function openingMonth(spans: readonly Span[], today: string): string {
   const current = today.slice(0, 7);

@@ -1395,20 +1395,20 @@
    "category": "shrine",
    "scale": "regional",
    "motif": "general",
-   "rule": "S:7:1",
+   "rule": null,
    "every_years": 1,
    "basis": "independent_list",
    "stability": "unchecked",
    "occurrences": [
     {
      "year": 2027,
-     "start": "2027-07-04",
-     "end": "2027-07-04",
+     "start": null,
+     "end": null,
      "month": 7,
-     "state": "uncertain",
+     "state": "cancelled",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],

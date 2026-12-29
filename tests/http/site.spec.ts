@@ -1,6 +1,5 @@
-import { type ChildProcess, spawn } from "node:child_process";
 import { createHash } from "node:crypto";
-import { afterAll, beforeAll, expect, it } from "vitest";
+import { beforeAll, expect, it } from "vitest";
 import type { Areas } from "@/lib/areas";
 import type { listCredits, Source } from "@/lib/credits";
 import type { Days } from "@/lib/days";
@@ -10,17 +9,12 @@ import type { suggest } from "@/lib/suggest";
 import type { EventDetail } from "@/lib/types";
 import type { Manifest } from "@/lib/updates";
 import { must } from "../../src/lib/must";
+import { get, html, json } from "./requests";
 
 interface Problem {
   error: { code: string; parameter: string | null; message: string };
 }
 
-const PORT = 3917;
-const base = `http://127.0.0.1:${PORT}`;
-let server: ChildProcess;
-const get = (path: string, init?: RequestInit) => fetch(`${base}${path}`, { redirect: "manual", ...init });
-const json = async <Answer>(path: string) => (await (await get(path)).json()) as Answer;
-const html = async (path: string) => (await fetch(`${base}${path}`)).text();
 const sitemapJa = async () => {
   const listed = (await html("/robots.txt")).matchAll(/^Sitemap: \S+(\/sitemap\/ja-\d+\.xml)$/gm);
   return (await Promise.all(Array.from(listed, ([, path]) => html(path ?? "")))).join("");
@@ -30,22 +24,7 @@ const EN = "塩屋-盆踊り-tarumi-kobe";
 let shioya: number;
 
 beforeAll(async () => {
-  server = spawn("node", ["node_modules/next/dist/bin/next", "start", "-p", String(PORT)], { stdio: "ignore" });
-  for (let attempt = 0; attempt < 100; attempt += 1) {
-    if (
-      await get("/robots.txt").then(
-        (answer) => answer.ok,
-        () => false,
-      )
-    )
-      break;
-    await new Promise((done) => setTimeout(done, 200));
-  }
   shioya = must((await json<RankedPage>("/api/v1/events?from=2027-01-01&q=塩屋+盆踊り")).items[0]).id;
-});
-
-afterAll(() => {
-  server.kill();
 });
 
 it("serves a date range", async () => {

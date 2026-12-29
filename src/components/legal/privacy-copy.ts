@@ -24,6 +24,8 @@ export interface PrivacyCopy {
 }
 
 const VERCEL_LOGS = "https://vercel.com/docs/logs/runtime#limits";
+const VERCEL_COUNTING = "https://vercel.com/docs/analytics/privacy-policy";
+const VERCEL_COUNTING_LIMITS = "https://vercel.com/docs/analytics/limits-and-pricing";
 const VERCEL_PRIVACY = "https://vercel.com/legal/privacy-notice";
 const OPENFREEMAP_PRIVACY = "https://openfreemap.org/privacy/";
 const WIKIMEDIA_PRIVACY = "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy";
@@ -40,7 +42,8 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       text: [
         "アカウントはありません。名前もメールアドレスも聞きません。",
         "選んだ場所は、お使いのブラウザに保存します。近くの予定を出すため、トップページを開くたびに、約1kmに丸めた位置をサイトに送ります。一覧とカレンダーへのリンクにも、この位置が入ります。",
-        "アクセス解析、広告、クッキーは使っていません。情報を送っていただくフォームもありません。",
+        "どのページが開かれたかを、Vercel のアクセス解析で数えます。選んだ場所と検索した言葉は含めません。",
+        "広告とクッキーは使っていません。情報を送っていただくフォームもありません。",
       ],
     },
     parts: [
@@ -69,6 +72,19 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
           "主催者などのサイトへのリンクを開いた先では、そのサイトの決まりが適用されます。",
         ],
         links: [{ label: "ウィキメディア財団のプライバシーポリシー（英語）", href: WIKIMEDIA_PRIVACY }],
+      },
+      {
+        title: "ページが開かれた数",
+        text: [
+          "どのページがどれだけ見られ、どこから来ていただいたかを知るために、Vercel のアクセス解析（Web Analytics）を使います。ページを開くと、そのアドレス、時刻、直前に見ていたサイト、おおよその国・地域・都市、端末の種類とOS、ブラウザの種類が Vercel に記録されます。",
+          "アドレスのうち「?」から後ろは、送る前にブラウザの中で取り除きます。選んだ場所や現在地の位置、検索した言葉、絞り込みはそこに入っているので、この記録には残りません。",
+          "クッキーは使いません。Vercel の説明では、同じ人の訪問は通信の内容から作った符号（ハッシュ）で見分け、24時間で捨てます。記録を個人やIPアドレスと結びつけることはなく、ほかのサイトでの行動も追いません。",
+          "私たちが見るのは合計の数だけで、見られるのは過去12か月分です。Vercel は、それより長く残すことがあるとしています。",
+        ],
+        links: [
+          { label: "Vercel のアクセス解析が集める情報（英語）", href: VERCEL_COUNTING },
+          { label: "見られる期間（英語）", href: VERCEL_COUNTING_LIMITS },
+        ],
       },
       {
         title: "通信の記録",
@@ -104,7 +120,8 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
       text: [
         "There are no accounts. We do not ask for your name or email address.",
         "The places you choose are saved in your browser. To show what is near, the home page sends them to the site on every visit, rounded to about 1 km, and the links to the list and the calendar carry them.",
-        "The website has no analytics, no ads and no cookies, and no form that asks you for information.",
+        "We count which pages are opened, with Vercel Web Analytics. The places you choose and the words you search for are left out.",
+        "The website has no ads and no cookies, and no form that asks you for information.",
       ],
     },
     parts: [
@@ -133,6 +150,19 @@ export const PRIVACY: Record<Lang, PrivacyCopy> = {
           "Links to organisers and other sites take you to pages with their own rules.",
         ],
         links: [{ label: "Wikimedia Foundation privacy policy", href: WIKIMEDIA_PRIVACY }],
+      },
+      {
+        title: "Counting page views",
+        text: [
+          "We use Vercel Web Analytics to learn which pages are read and where visitors come from. When you open a page, Vercel records its address, the time, the site you came from, your rough country, region and city, the type of device and its system, and the browser.",
+          "Everything after the “?” of the address is removed inside your browser before anything is sent. That is where the positions of your places and your current location, the words you search for and the filters are, so this count does not hold them.",
+          "It uses no cookies. Vercel’s documents say that it tells visitors apart by a code (a hash) made from the request and discards it after 24 hours, that the records are not tied to any person or IP address, and that it does not follow you to other sites.",
+          "We see only totals, for the last 12 months. Vercel says that it may keep the data for longer.",
+        ],
+        links: [
+          { label: "What Vercel Web Analytics collects", href: VERCEL_COUNTING },
+          { label: "How far back we can see", href: VERCEL_COUNTING_LIMITS },
+        ],
       },
       {
         title: "Connection records",

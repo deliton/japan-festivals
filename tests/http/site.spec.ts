@@ -251,3 +251,7 @@ it("offers the app for iPhone and Android as coming soon, with no store to go to
   expect(en).toContain("Android: coming soon");
   for (const page of [ja, en]) expect(page).not.toMatch(/apps\.apple\.com|play\.google\.com|<input[^>]*type="email"/);
 });
+
+it("keeps the query of a page, which can hold a position, out of the referrer", async () => {
+  expect((await get("/ja")).headers.get("referrer-policy")).toBe("strict-origin");
+});

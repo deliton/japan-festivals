@@ -33,7 +33,7 @@ export function cutFor(photo: Box, box: Box, focus: Pick<EventImage, "focus_x" |
   };
 }
 
-async function original(url: string): Promise<ArrayBuffer> {
+export async function original(url: string): Promise<ArrayBuffer> {
   const answer = await fetch(`${SITE_URL}${url}`, {
     signal: AbortSignal.timeout(PATIENCE),
     next: { revalidate: MONTH },

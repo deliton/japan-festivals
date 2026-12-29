@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { shareFonts } from "@/components/share/fonts";
+import { phonePicture } from "@/components/share/phone-picture";
 import { cutFor, photoPicture } from "@/components/share/photo";
 import { pictureOf } from "@/components/share/picture";
 import { database } from "@/lib/db";
@@ -72,5 +73,16 @@ describe("the photo of a share image", () => {
     expect(await pictureOf(subject, "ja")).toMatchObject({ label: "", credit: "写真：Ana / CC BY 4.0" });
     vi.stubGlobal("fetch", async () => new Response("", { status: 500 }));
     expect(await pictureOf(subject, "en")).toMatchObject({ label: "Illustration", credit: "" });
+  });
+});
+
+describe("the phone of the app page's share image", () => {
+  it("shows the app in both languages, and a drawing when the screen cannot be read", async () => {
+    vi.stubGlobal("fetch", async (url: string) => new Response(await readFile(`public${new URL(url).pathname}`)));
+    const [ja, en] = [await phonePicture("ja"), await phonePicture("en")];
+    expect([ja.label, en.label]).toEqual(["", ""]);
+    expect(ja.picture).not.toBe(en.picture);
+    vi.stubGlobal("fetch", async () => new Response("", { status: 503 }));
+    expect((await phonePicture("ja")).label).toBe("イラスト");
   });
 });

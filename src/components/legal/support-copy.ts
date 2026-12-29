@@ -23,7 +23,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
     title: "サポート",
     description:
       "祭りと花火の「よいび」のサポート。「例年の見込み」の意味、載っていない祭り、マイ場所と言語の変え方、圏外での使い方、広告、間違いの報告について。",
-    lead: "「よいび」のサイトと、準備中のiPhoneアプリについての、よくある質問です。",
+    lead: "「よいび」のサイトと、準備中のアプリについての、よくある質問です。",
     contact: "お問い合わせ",
     contactText: "ここに答えがないときは、こちらへ。",
     report: "写真や間違いを報告",
@@ -66,10 +66,9 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
             id: "missing",
             question: "近所の祭りが見つかりません",
             answer: [
-              "掲載する地域は、少しずつ増やしています。まだ調べていない市区町村の祭りは出てきません。",
-              "調べた地域でも、小さな祭りは公開された情報が見つからず、載っていないことがあります。載っていないから開かれない、という意味ではありません。",
+              "47都道府県の祭りを載せていますが、小さな祭りは公開された情報が見つからず、載っていないことがあります。載っていないから開かれない、という意味ではありません。",
             ],
-            link: { path: "/areas", label: "掲載中の地域を見る" },
+            link: { path: "/areas", label: "地域から探す" },
           },
         ],
       },
@@ -106,7 +105,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "app",
             question: "アプリはいつ出ますか？",
-            answer: ["iPhoneアプリは準備中です。公開日はまだ決まっていません。"],
+            answer: ["iPhone版とAndroid版を準備しています。公開日はまだ決まっていません。"],
             link: { path: "/app", label: "アプリについて" },
           },
           {
@@ -124,7 +123,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
     title: "Support",
     description:
       "Help with Yoibi, the matsuri and fireworks guide: what an expected date is, why a festival is missing, changing places and language, offline use, ads and mistakes.",
-    lead: "Common questions about the Yoibi website and the iPhone app that is on its way.",
+    lead: "Common questions about the Yoibi website and the app that is coming soon.",
     contact: "Contact",
     contactText: "For anything this page does not answer.",
     report: "Report a photo or a mistake",
@@ -167,10 +166,9 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
             id: "missing",
             question: "Why can’t I find a festival near me?",
             answer: [
-              "We are adding areas little by little. Festivals in cities we have not looked at yet do not appear.",
-              "Even in areas we have covered, small festivals can be missing because nothing about them is published. If one is not here, it may still take place.",
+              "All 47 prefectures are covered, but small festivals can be missing because nothing about them is published. If one is not here, it may still take place.",
             ],
-            link: { path: "/areas", label: "See the areas covered" },
+            link: { path: "/areas", label: "Browse by area" },
           },
         ],
       },
@@ -207,7 +205,7 @@ export const SUPPORT: Record<Lang, SupportCopy> = {
           {
             id: "app",
             question: "When will the app be out?",
-            answer: ["The iPhone app is on its way. There is no release date yet."],
+            answer: ["We are preparing it for iPhone and Android. There is no release date yet."],
             link: { path: "/app", label: "About the app" },
           },
           {

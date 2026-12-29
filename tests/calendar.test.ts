@@ -174,7 +174,7 @@ describe("months that are over", () => {
   const AFTER = "2027-12-05";
 
   test("still open when they have data, and the sitemap names only months that open", () => {
-    const months = monthsWithEvents(everySpan(), AFTER);
+    const months = monthsWithEvents(everySpan());
     expect(months).toEqual(expect.arrayContaining(["2027-01", "2027-10"]));
     expect(months).not.toContain("2027-03");
     expect(months.every(openMonths(AFTER))).toBe(true);

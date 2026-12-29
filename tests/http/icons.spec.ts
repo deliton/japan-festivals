@@ -53,3 +53,9 @@ it("describes the site for a home screen", async () => {
     expect(`${width}x${height}`).toBe(sizes);
   }
 });
+
+it("names its publisher with a logo that opens", async () => {
+  const [, address = ""] = /"logo":"[^"]*?(\/app-icon\/[^"]+)"/.exec(await html("/ja")) ?? [];
+  const answer = await get(address);
+  expect([address, answer.status, answer.headers.get("content-type")]).toEqual(["/app-icon/512.png", 200, "image/png"]);
+});

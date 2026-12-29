@@ -62,6 +62,7 @@ describe("cities and their wards", () => {
       ["/areas/osaka/taishi", 1, "太子町"],
       ["/areas/osaka/taishi-27399", 1, "大志町"],
     ]);
+    expect(areas.map(({ name_en }) => name_en)).toEqual(["Osaka City", "Taishi-cho", "Taishi-cho"]);
     expect(areas[0]?.wards).toMatchObject([
       { path: "/areas/osaka/osaka/kita", name_ja: "北区", name_en: "Kita-ku", events: 3 },
     ]);

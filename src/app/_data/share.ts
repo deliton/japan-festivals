@@ -25,10 +25,10 @@ export const areaShare = (area: Pick<Area, "path" | "name_ja" | "name_en">, lang
 
 const BEST = `
   SELECT event.id FROM event JOIN place ON place.id = place_id
+  JOIN json_each(?) AS area ON area.value = substr(municipality_code, 1, 2)
   LEFT JOIN image ON image.id = (SELECT image_id FROM event_image WHERE event_id = event.id ORDER BY id LIMIT 1)
-  WHERE substr(municipality_code, 1, 2) IN (SELECT value FROM json_each(?))
   ORDER BY image.kind = 'event' AND image.url LIKE '/photos/%' AND width >= 1000 DESC, tier DESC,
-    CASE scale WHEN 'national' THEN 0 WHEN 'regional' THEN 1 ELSE 2 END, event.id
+    CASE scale WHEN 'national' THEN 0 WHEN 'regional' THEN 1 ELSE 2 END, area.key, event.id
   LIMIT 1`;
 
 async function namedPicture(subject: Pick<EventDetail, "event" | "images">, lang: Lang): Promise<Pictured> {

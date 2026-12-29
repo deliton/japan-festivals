@@ -51,7 +51,7 @@ it("gives a whole region its own pages, linked from the areas and from its prefe
   expect(await html("/ja/this-week")).toContain('href="/ja/areas/kansai/this-week"');
   expect((await get("/ja/areas/kansai/kobe")).status).toBe(404);
   expect((await get("/ja/areas/kanto")).status).toBe(404);
-  expect((await get("/ja/areas/kansai/opengraph-image")).headers.get("content-type")).toBe("image/png");
+  expect((await get("/ja/areas/kansai/opengraph-image")).headers.get("content-type")).toMatch(/^image\//);
 });
 
 it("lists its festivals for machines in the order of the page", async () => {

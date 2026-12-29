@@ -42,6 +42,7 @@ Subsets inside the iPhone app, in `ios/Yoibi/Resources/Fonts`, each beside its l
 | --- | --- |
 | Next.js, React, Vitest | MIT |
 | TypeScript | Apache License 2.0 |
+| [sharp](https://github.com/lovell/sharp), used on the server to make the share pictures | Apache License 2.0. It downloads a build of [libvips](https://github.com/libvips/libvips), LGPL-3.0-or-later |
 | [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js), Copyright (c) 2023, MapLibre contributors | BSD-3-Clause, with the notices of the code it includes |
 
 npm downloads these. Their code is not in this repository. The site sends MapLibre GL JS to the browser on the map page, so it also serves the whole notice at `/licences/maplibre-gl.txt` (`public/licences/maplibre-gl.txt`, a copy of the `LICENSE.txt` in the package).

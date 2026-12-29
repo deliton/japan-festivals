@@ -8,6 +8,8 @@ const hosted = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || (hosted ? `https://${hosted}` : "http://localhost:3000");
 
+export const X_ACCOUNT = "yoibiapp";
+
 export const SITE = {
   ja: {
     name: "よいび",

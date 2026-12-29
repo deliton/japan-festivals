@@ -99,7 +99,12 @@ it("tells this Yoibi from others of the same name", () => {
     url: "http://localhost:3000/",
     name: "よいび 祭りと花火",
     alternateName: ["よいび", "Yoibi, festivals and fireworks in Japan", "Yoibi", "localhost:3000"],
-    publisher: { "@type": "Organization", name: "よいび", logo: "http://localhost:3000/app-icon/512.png" },
+    publisher: {
+      "@type": "Organization",
+      name: "よいび",
+      logo: "http://localhost:3000/app-icon/512.png",
+      sameAs: ["https://x.com/yoibiapp"],
+    },
   });
   expect(siteData("en")).toMatchObject({ name: "Yoibi, festivals and fireworks in Japan" });
 });

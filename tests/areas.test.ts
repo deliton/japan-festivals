@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildAreas, type Municipality, slugOf } from "@/app/_data/area-tree";
-import { dataYear, eventsIn } from "@/app/_data/area-events";
+import { dataYear, eventsIn, onlyInOtherYears } from "@/app/_data/area-events";
 import {
   areaSteps,
   coveredCities,
@@ -161,4 +161,14 @@ it("credits every source and photo", () => {
 
 it("answers an empty page of text credits instead of failing", () => {
   expect(textCredits(9)).toEqual({ texts: [], pages: 0 });
+});
+
+it("lists once, with its latest day, a festival that is not held in the year of the page", () => {
+  const days = [
+    { id: 1, year: 2026 },
+    { id: 1, year: 2027 },
+    { id: 2, year: 2026 },
+    { id: 2, year: 2030 },
+  ];
+  expect(onlyInOtherYears(days, 2027)).toEqual([{ id: 2, year: 2030 }]);
 });

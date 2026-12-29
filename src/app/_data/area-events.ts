@@ -25,6 +25,15 @@ export const eventsIn = cache((code: string): EventSummary[] =>
   })),
 );
 
+export function onlyInOtherYears<Listed extends Pick<EventSummary, "id" | "year">>(
+  events: readonly Listed[],
+  year: number,
+): Listed[] {
+  const inYear = new Set(events.filter((event) => event.year === year).map(({ id }) => id));
+  const others = events.filter(({ id }) => !inYear.has(id));
+  return [...new Map(others.map((event) => [event.id, event])).values()];
+}
+
 export function isAhead(event: EventSummary, today: string): boolean {
   if (event.state === "cancelled") return false;
   if (event.end_date) return event.end_date >= today;

@@ -18,7 +18,7 @@ import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { daysAhead } from "@/lib/edition";
 import { isIndexable } from "@/lib/queries";
 import { alternates, eventPath, eventPaths, isCurrentAddress, openGraph } from "@/lib/site";
-import { structuredData } from "@/lib/structured";
+import { festivalPageData, structuredData } from "@/lib/structured";
 import { eventName } from "@/lib/text";
 import { areaSteps } from "../../../_data/areas";
 import { loadEvent, sameDaysNearby } from "../../../_data/event-page";
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
   const today = todayInJapan();
   const ahead = daysAhead(detail, today);
   const title = pageTitle(event, lang, ahead);
-  const description = pageDescription(event, lang, today, ahead);
+  const description = pageDescription(detail, lang, today, ahead);
   return {
     title,
     description,
@@ -47,9 +47,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/events/[sl
 
 function StructuredData({ detail, lang }: { detail: EventDetail; lang: Lang }) {
   const today = todayInJapan();
-  const data = structuredData(detail, lang, pageDescription(detail.event, lang, today, daysAhead(detail, today)));
-  const [only] = data;
-  return only && <JsonLd data={data.length > 1 ? data : only} />;
+  const description = pageDescription(detail, lang, today, daysAhead(detail, today));
+  return <JsonLd data={[festivalPageData(detail, lang, description), ...structuredData(detail, lang, description)]} />;
 }
 
 export default async function Page({ params }: PageProps<"/[lang]/events/[slug]">) {

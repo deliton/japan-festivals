@@ -194,6 +194,13 @@ export function placeText(event: EventSummary, lang: Lang): string {
   return [street, event.city_en].filter(Boolean).join(", ");
 }
 
+export function fullPlaceText(event: EventSummary, lang: Lang): string {
+  const place = placeText(event, lang);
+  if (lang === "ja") return `${event.prefecture_ja}${place}`;
+  const isSameName = event.city_en.split(", ").at(-1) === event.prefecture_en;
+  return `${place}${isSameName ? "" : `, ${event.prefecture_en}`}, Japan`;
+}
+
 export const TYPE_LABEL = {
   matsuri: { ja: "祭り", en: "Matsuri" },
   fireworks: { ja: "花火", en: "Fireworks" },

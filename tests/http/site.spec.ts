@@ -164,13 +164,20 @@ it("names the site and gives a picture to every page that is shared", async () =
     "/sources",
   ];
   const pages = await Promise.all(paths.map((path) => html(`/ja${path}`)));
-  for (const page of pages) {
+  for (const [index, page] of pages.entries()) {
+    const picture = paths[index]?.startsWith("/areas/hyogo") ? "areas/hyogo/opengraph-image" : "opengraph-image/home";
     expect(page).toContain('property="og:site_name" content="よいび 祭りと花火"');
     expect(page).toContain('property="og:locale" content="ja_JP"');
-    expect(page).toMatch(/property="og:image" content="[^"]*\/ja\/opengraph-image\/home/);
+    expect(page).toMatch(new RegExp(`property="og:image" content="[^"]*/ja/${picture}`));
     expect(page).toContain('name="twitter:card" content="summary_large_image"');
   }
-  expect((await get("/ja/opengraph-image/home")).headers.get("content-type")).toBe("image/png");
+  const [, festival = ""] =
+    /property="og:image" content="[^"]*?3000([^"]+)"/.exec(await html(`/ja/events/${shioya}`)) ?? [];
+  for (const picture of ["/ja/opengraph-image/home", "/ja/areas/hyogo/opengraph-image", festival]) {
+    const answer = await get(picture);
+    expect([picture, answer.status, answer.headers.get("content-type")]).toEqual([picture, 200, "image/jpeg"]);
+  }
+  expect((await get("/ja/areas/nowhere/opengraph-image")).status).toBe(404);
 });
 
 it("renders an event with its warning, links and metadata", async () => {

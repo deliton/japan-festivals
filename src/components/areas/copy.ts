@@ -27,6 +27,7 @@ interface Words {
   unknownMonth: string;
   restOfMonth: (month: string, count: number) => string;
   nearby: string;
+  otherYears: (year: number) => string;
   covered: string;
   otherAreas: string;
 }
@@ -55,6 +56,7 @@ export const AREAS: Record<Lang, Words> = {
     unknownMonth: "月が分からない行事",
     restOfMonth: (month, count) => `${month}のほか${count}件`,
     nearby: "近くの市区町村",
+    otherYears: (year) => `${year}年以外の日程`,
     covered: "掲載している地域",
     otherAreas: "ほかの地域を見る",
   },
@@ -81,6 +83,7 @@ export const AREAS: Record<Lang, Words> = {
     unknownMonth: "Month not known",
     restOfMonth: (month, count) => `${count} more in ${month}`,
     nearby: "Nearby cities and towns",
+    otherYears: (year) => `Dates in years other than ${year}`,
     covered: "Areas covered so far",
     otherAreas: "See other areas",
   },

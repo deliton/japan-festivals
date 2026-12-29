@@ -10,6 +10,7 @@ import {
   pageTitle,
   yearText,
 } from "@/components/areas/copy";
+import { EventRows, yearAndTown } from "@/components/areas/event-rows";
 import { MonthList } from "@/components/areas/month-list";
 import { MoreLink } from "@/components/areas/more-link";
 import { Trail } from "@/components/areas/trail";
@@ -106,6 +107,19 @@ function WholeYear({ found, lang, events, list }: EventsProps) {
   );
 }
 
+function OtherYears({ found, lang }: ViewProps) {
+  const { all, year } = load(found);
+  const others = all.filter((event) => event.year !== year);
+  if (others.length === 0 || (!found.ward && found.city.wards.length > 0)) return null;
+  return (
+    <Section title={AREAS[lang].otherYears(year)}>
+      <div className={styles.monthList}>
+        <EventRows events={others} lang={lang} placeOf={yearAndTown} />
+      </div>
+    </Section>
+  );
+}
+
 function Covered({ found, lang }: ViewProps) {
   const words = AREAS[lang];
   const { events, year } = load(found);
@@ -122,6 +136,7 @@ function Covered({ found, lang }: ViewProps) {
       )}
       <Coming {...props} />
       {events.length > 1 && <WholeYear {...props} />}
+      <OtherYears found={found} lang={lang} />
       {nearby.length > 0 && (
         <Section title={words.nearby}>
           <AreaRows columns={4} lang={lang} items={nearby} />

@@ -1,8 +1,8 @@
 # 日本の祭り・花火 · Japan Festivals
 
-A website and a data service about festivals and fireworks in Japan, in Japanese and English. It says what is on near a place and when, and it says how sure the date is. An iPhone app will ship with the same database inside and fetch only what changed. "Yoibi" (よいび) is the working name.
+A website and a data service about festivals and fireworks in Japan, in Japanese and English. It says what is on near a place and when, and it says how sure the date is. It is called Yoibi (よいび) and it is open at [yoibi.jp](https://yoibi.jp). An iPhone app will ship with the same database inside and fetch only what changed.
 
-> Status: first version of the data pipeline, the database, the API and plain pages. Nothing is deployed.
+> Status: the website is open since 29 December 2026. The iPhone app is still to come.
 
 ## Where the data lives
 

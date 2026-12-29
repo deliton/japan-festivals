@@ -1,8 +1,11 @@
 import sqlite3
 import tempfile
 import unittest
+from email.message import Message
+from io import BytesIO
 from pathlib import Path
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 import indexnow
 from changed import changed_paths
@@ -77,11 +80,18 @@ class SendingTests(unittest.TestCase):
 
     def test_addresses_go_in_parts_and_stop_at_a_refusal(self):
         many = [f"{SITE}/{number}" for number in range(indexnow.MOST + 1)]
-        with patch.object(indexnow, "send", side_effect=[200, 202]) as send, patch("builtins.print"):
+        with patch.object(indexnow, "send", side_effect=[(200, ""), (202, "")]) as send, patch("builtins.print"):
             self.assertTrue(indexnow.deliver(SITE, "abc", many))
             self.assertEqual([len(call.args[2]) for call in send.call_args_list], [indexnow.MOST, 1])
-        with patch.object(indexnow, "send", side_effect=[429]) as send, patch("builtins.print"):
+        with patch.object(indexnow, "send", side_effect=[(403, "why")]), patch("builtins.print") as said:
             self.assertFalse(indexnow.deliver(SITE, "abc", many))
+            self.assertIn("answer 403 why", said.call_args.args[0])
+
+    def test_a_refusal_says_why(self):
+        refused = HTTPError(indexnow.ENDPOINT, 403, "Forbidden", Message(), BytesIO(b"no key"))
+        with patch.object(indexnow, "urlopen", side_effect=refused) as asked:
+            self.assertEqual(indexnow.send(SITE, "abc", []), (403, "no key"))
+        self.assertIn(f"{SITE}/abc.txt", asked.call_args.args[0].data.decode())
 
     def test_the_key_is_published_under_its_own_name(self):
         self.assertRegex(indexnow.key_of(), r"^[0-9a-f]{32}$")

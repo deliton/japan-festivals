@@ -171,6 +171,11 @@ it("names the site and gives a picture to every page that is shared", async () =
     expect(page).toContain('property="og:locale" content="ja_JP"');
     expect(page).toMatch(new RegExp(`property="og:image" content="[^"]*/ja/${picture}`));
     expect(page).toContain('name="twitter:card" content="summary_large_image"');
+    expect(page).toContain('name="twitter:site" content="@yoibiapp"');
+    expect(page).toMatch(new RegExp(`name="twitter:image" content="[^"]*/ja/${picture}`));
+    const [, title = ""] = /property="og:title" content="([^"]*)"/.exec(page) ?? [];
+    expect(title).not.toBe("");
+    expect(page).toContain(`name="twitter:title" content="${title}"`);
   }
   const [, festival = ""] =
     /property="og:image" content="[^"]*?3000([^"]+)"/.exec(await html(`/ja/events/${shioya}`)) ?? [];
@@ -198,6 +203,8 @@ it("renders an event with its warning, links and metadata", async () => {
   expect(ja).not.toContain('"@type":"Event"');
   expect(ja).toContain('property="og:site_name" content="よいび 祭りと花火"');
   expect(ja).toMatch(/property="og:image" content="[^"]*\/events\/[^"]*\/opengraph-image\/expected-/);
+  expect(ja).toMatch(/name="twitter:image" content="[^"]*\/events\/[^"]*\/opengraph-image\/expected-/);
+  expect(ja).toMatch(/name="twitter:title" content="塩屋 盆踊り/);
   expect(ja).not.toContain("adsbygoogle");
   const en = await html(`/en/events/${shioya}`);
   expect(en).toContain('<html lang="en"');

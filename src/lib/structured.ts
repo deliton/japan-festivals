@@ -1,6 +1,6 @@
 import type { Lang } from "./dates";
 import { editionDays } from "./edition";
-import { eventPath, SITE, SITE_URL } from "./site";
+import { eventPath, SITE, SITE_URL, X_ACCOUNT } from "./site";
 import { eventName, streetText } from "./text";
 import type { Dated, EventDetail, EventImage, EventSummary } from "./types";
 
@@ -98,6 +98,7 @@ export function siteData(lang: Lang): object {
       alternateName: other.name,
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/app-icon/512.png`,
+      sameAs: [`https://x.com/${X_ACCOUNT}`],
     },
   };
 }

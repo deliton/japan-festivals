@@ -3,7 +3,7 @@ import { Footer } from "@/components/shell/footer";
 import { Header } from "@/components/shell/header";
 import { Visits } from "@/components/visits";
 import { isLang, LANGS } from "@/lib/dates";
-import { SITE, SITE_URL } from "@/lib/site";
+import { SITE, SITE_URL, X_ACCOUNT } from "@/lib/site";
 import { heading, poster } from "../fonts";
 import "../globals.css";
 
@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     title: { default: title, template: lang === "ja" ? `%s｜${name}` : `%s | ${name}` },
     description,
     openGraph: { siteName: fullName, type: "website", locale: lang === "ja" ? "ja_JP" : "en_US" },
+    twitter: { card: "summary_large_image", site: `@${X_ACCOUNT}` },
   };
 }
 

@@ -3153,7 +3153,7 @@
    "scale": "national",
    "motif": "mikoshi",
    "rule": "M:10",
-   "every_years": 1,
+   "every_years": 3,
    "basis": "last_known_date",
    "stability": "single_year",
    "occurrences": [
@@ -3168,14 +3168,14 @@
      "checked_on": "2026-12-28"
     },
     {
-     "year": 2027,
+     "year": 2029,
      "start": null,
      "end": null,
      "month": 10,
      "state": "month_only",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-29"
     }
    ],
    "past": [],
@@ -3184,6 +3184,11 @@
      "source": "iwatetabi",
      "url": "https://iwatetabi.jp/events/?month=2026-10",
      "checked_on": "2026-12-28"
+    },
+    {
+     "source": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%A0%B9%E7%A5%9E%E7%A4%BE",
+     "checked_on": "2026-12-29"
     }
    ]
   },

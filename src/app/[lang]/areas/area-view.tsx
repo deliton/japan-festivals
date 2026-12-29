@@ -23,7 +23,7 @@ import ui from "@/components/ui/ui.module.css";
 import { SoonLinks } from "@/components/soon/soon-links";
 import { type Lang, todayInJapan } from "@/lib/dates";
 import type { EventSummary } from "@/lib/types";
-import { dataYear, eventsIn, isAhead, nextCards } from "../../_data/area-events";
+import { dataYear, eventsIn, isAhead, nextCards, onlyInOtherYears } from "../../_data/area-events";
 import { byEvents, type FoundArea, nearbyAreas } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
 import { areaShare } from "../../_data/share";
@@ -109,7 +109,7 @@ function WholeYear({ found, lang, events, list }: EventsProps) {
 
 function OtherYears({ found, lang }: ViewProps) {
   const { all, year } = load(found);
-  const others = all.filter((event) => event.year !== year);
+  const others = onlyInOtherYears(all, year);
   if (others.length === 0 || (!found.ward && found.city.wards.length > 0)) return null;
   return (
     <Section title={AREAS[lang].otherYears(year)}>

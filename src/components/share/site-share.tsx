@@ -1,24 +1,47 @@
-import type { ImageResponse } from "next/og";
 import type { Lang } from "@/lib/dates";
-import { SITE } from "@/lib/site";
-import { EVENT_PAGE } from "../event-page/copy";
 import { HOME } from "../home/copy";
-import { COVER_SIZE, Lines, shareImage } from "./card";
-import { coverPicture } from "./picture";
+import { SHARE } from "./copy";
+import { Lines, type Pictured, shareImage } from "./card";
 
-export function siteShare(lang: Lang): Promise<ImageResponse> {
-  const { title } = HOME[lang];
-  const { description } = SITE[lang];
+interface Said {
+  headline: readonly string[];
+  text: string;
+}
+
+const sizeOf = (lines: readonly string[]): number => {
+  const longest = Math.max(
+    ...lines.map((line) =>
+      Array.from(line, (letter) => (letter > "\u00ff" ? 2 : 1.05)).reduce<number>((sum, size) => sum + size, 0),
+    ),
+  );
+  return Math.min(62, Math.floor(1010 / longest));
+};
+
+export function wordsShare(picture: Pictured, { headline, text }: Said, lang: Lang): Promise<Response> {
   return shareImage({
-    picture: coverPicture("lantern", "night", COVER_SIZE),
-    label: EVENT_PAGE[lang].illustration,
+    ...picture,
     lang,
-    texts: [title, description],
+    texts: [...headline, text],
     children: (
       <Lines>
-        <div style={{ display: "flex", fontSize: 60, fontWeight: 900, lineHeight: 1.35 }}>{title}</div>
-        <div style={{ display: "flex", color: "#4a5369", fontSize: 32, lineHeight: 1.5 }}>{description}</div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            fontSize: sizeOf(headline),
+            fontWeight: 900,
+            lineHeight: 1.35,
+          }}
+        >
+          {headline.map((line) => (
+            <span key={line}>{line}</span>
+          ))}
+        </div>
+        <div style={{ display: "flex", color: "#4a5369", fontSize: 30, lineHeight: 1.5 }}>{text}</div>
       </Lines>
     ),
   });
 }
+
+export const siteShare = (picture: Pictured, lang: Lang): Promise<Response> =>
+  wordsShare(picture, { headline: HOME[lang].headline, text: SHARE[lang].site }, lang);

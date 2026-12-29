@@ -25,6 +25,7 @@ import type { EventSummary } from "@/lib/types";
 import { dataYear, eventsIn, isAhead, nextCards } from "../../_data/area-events";
 import { byEvents, type FoundArea, nearbyAreas } from "../../_data/areas";
 import { pageMetadata } from "../../_data/metadata";
+import { areaShare } from "../../_data/share";
 import { monthHref } from "./month-href";
 import { NotCovered } from "./not-covered";
 
@@ -55,6 +56,7 @@ export function areaMetadata(found: FoundArea, lang: Lang): Metadata {
     {
       title: pageTitle(pageHeading(name, lang, year, events.length), lang, events.length),
       description: covered ? areaDescription(name, events, year, lang) : notCoveredText(name, lang),
+      picture: areaShare(found.prefecture, lang),
     },
     covered,
   );

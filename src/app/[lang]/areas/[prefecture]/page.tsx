@@ -24,6 +24,7 @@ import { isLang, type Lang, todayInJapan } from "@/lib/dates";
 import { dataYear, eventsIn, nextCards } from "../../../_data/area-events";
 import { byEvents, findPrefecture, type PrefectureAreas, prefectures } from "../../../_data/areas";
 import { pageMetadata } from "../../../_data/metadata";
+import { areaShare } from "../../../_data/share";
 import { monthHref } from "../month-href";
 import { NotCovered } from "../not-covered";
 
@@ -55,6 +56,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[pre
     {
       title: pageTitle(pageHeading(name, lang, year, events.length), lang, events.length),
       description: covered ? areaDescription(name, events, year, lang) : notCoveredText(name, lang),
+      picture: areaShare(prefecture, lang),
     },
     covered,
   );

@@ -31,6 +31,7 @@ async function metadataOf(period: Period, props: Props): Promise<Metadata> {
     soonPath(path, period),
     {
       title: `${SOON[period][lang].heading(name)}${lang === "ja" ? "｜" : ": "}${daysText(soon.now, lang)}`,
+      picture: place.picture,
       description: `${count}${lang === "ja" ? "" : " "}${plainText(named, lang)}`.trim(),
     },
     isForSearch(code, period, todayInJapan()),

@@ -2,8 +2,10 @@ import { coverageText, localName, notCoveredText, yearText } from "@/components/
 import { SOON_PAGE } from "@/components/soon/copy";
 import type { Crumb } from "@/components/ui/breadcrumb";
 import { type Lang, todayInJapan } from "@/lib/dates";
+import type { SharePicture } from "@/lib/site";
 import { dataYear, eventsIn } from "../../_data/area-events";
 import { coveredPrefectures, findArea, findPrefecture } from "../../_data/areas";
+import { areaShare } from "../../_data/share";
 
 export interface Place {
   code: string | null;
@@ -11,6 +13,7 @@ export interface Place {
   path: string;
   coverage: string;
   trail: Crumb[];
+  picture?: SharePicture;
 }
 
 export interface Slugs {
@@ -42,6 +45,7 @@ function prefectureAt(slug: string, lang: Lang): Place | null {
     path,
     coverage: events > 0 ? coverageText(covered, "city", events, lang) : notCoveredText(name, lang),
     trail: [{ label: name, href: `/${lang}${path}` }],
+    picture: areaShare(prefecture, lang),
   };
 }
 
@@ -61,6 +65,7 @@ function cityAt(slugs: { prefecture: string; city: string }, lang: Lang): Place 
       { label: localName(prefecture, lang), href: `/${lang}${prefecture.path}` },
       { label: name, href: `/${lang}${city.path}` },
     ],
+    picture: areaShare(prefecture, lang),
   };
 }
 

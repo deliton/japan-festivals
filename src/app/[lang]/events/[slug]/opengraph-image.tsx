@@ -29,5 +29,5 @@ export default async function Image({ params }: { params: Promise<Address> }) {
   const { lang, slug } = await params;
   const detail = isLang(lang) ? loadEvent(slug) : null;
   if (!isLang(lang) || !detail) notFound();
-  return eventShare(detail.event, lang, daysAhead(detail, todayInJapan()).length > 1);
+  return eventShare(detail, lang, daysAhead(detail, todayInJapan()).length > 1);
 }

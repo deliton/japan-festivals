@@ -4635,15 +4635,15 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
-     "month": 2,
-     "state": "month_only",
+     "start": "2027-01-30",
+     "end": "2027-01-31",
+     "month": 1,
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"

@@ -2778,18 +2778,18 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "last_known_date",
-   "stability": "single_year",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
-     "start": null,
-     "end": null,
+     "start": "2027-02-28",
+     "end": "2027-02-28",
      "month": 2,
-     "state": "month_only",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -2797,7 +2797,7 @@
     {
      "source": "yamaguchi-city-tourism",
      "url": "https://yamaguchi-city.jp/calendar/winter.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ]
   },

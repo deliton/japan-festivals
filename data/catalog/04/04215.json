@@ -2733,14 +2733,14 @@
    "rule": "F:1:14:1",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-14",
      "end": "2027-01-14",
      "month": 1,
-     "state": "uncertain",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
      "checked_on": "2026-12-28"

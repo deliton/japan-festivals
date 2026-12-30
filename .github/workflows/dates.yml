@@ -44,6 +44,8 @@ jobs:
           EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
         run: |
           python3 scripts/data/refresh.py look ${EVERYTHING:+"$EVERYTHING"}
+          cat build/refresh/reading.md
+          cat build/refresh/reading.md >> $GITHUB_STEP_SUMMARY
           which pdftotext gs mutool qpdf tesseract || true
           gzip -9c build/refresh/observations.json | base64 -w 6000 | sed 's/^/OBS /'
       - name: Hand over what was read, upload-artifact 7.0.2

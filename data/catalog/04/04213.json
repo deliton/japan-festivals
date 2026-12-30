@@ -4513,17 +4513,17 @@
    "rule": "MON:1:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-11",
      "end": "2027-01-11",
      "month": 1,
-     "state": "uncertain",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -4531,7 +4531,7 @@
     {
      "source": "miyagi-prefecture",
      "url": "https://www.pref.miyagi.jp/site/nh-khsgsin-e/monthly-event.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ]
   },
@@ -4554,17 +4554,17 @@
    "rule": "F:1:14:1",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-14",
      "end": "2027-01-14",
      "month": 1,
-     "state": "uncertain",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -4572,7 +4572,7 @@
     {
      "source": "miyagi-prefecture",
      "url": "https://www.pref.miyagi.jp/site/nh-khsgsin-e/monthly-event.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ]
   },
@@ -4595,17 +4595,17 @@
    "rule": "F:1:15:1",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-15",
      "end": "2027-01-15",
      "month": 1,
-     "state": "uncertain",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -4613,7 +4613,7 @@
     {
      "source": "miyagi-prefecture",
      "url": "https://www.pref.miyagi.jp/site/nh-khsgsin-e/monthly-event.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ]
   },

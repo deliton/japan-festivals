@@ -490,7 +490,7 @@
    "rule": "S:1:4",
    "every_years": 1,
    "basis": "past_dates",
-   "stability": "unstable",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2026,
@@ -507,10 +507,10 @@
      "start": "2027-01-24",
      "end": "2027-01-24",
      "month": 1,
-     "state": "uncertain",
-     "alternative_start": "2027-01-31",
-     "alternative_end": "2027-01-31",
-     "checked_on": "2026-12-28"
+     "state": "confirmed",
+     "alternative_start": null,
+     "alternative_end": null,
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -518,22 +518,22 @@
     {
      "source": "miyagi-tourism",
      "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=1323",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "omaturilink",
      "url": "https://omaturilink.com/%E5%AE%AE%E5%9F%8E%E7%9C%8C/",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "miyagi-prefecture",
      "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/02konpouji.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "miyagi-prefecture",
      "url": "https://www.pref.miyagi.jp/soshiki/nh-sgsin-e/kankou202411/kankou202601.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ]
   },

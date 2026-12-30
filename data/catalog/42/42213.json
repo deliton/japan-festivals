@@ -1278,18 +1278,18 @@
    "motif": "lantern",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-31",
      "end": "2027-02-28",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -1297,17 +1297,17 @@
     {
      "source": "nagasaki-tourism",
      "url": "https://www.nagasaki-tabinet.com/event/50196",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "shimabara-peninsula-tourism",
      "url": "https://www.shimakanren.com/event/detail_10127.html",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "unzen-tourism",
      "url": "https://www.unzen.org/special-event/akarinohanaboro",
-     "checked_on": "2026-12-28"
+     "checked_on": "2026-12-30"
     }
    ]
   },

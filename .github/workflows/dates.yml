@@ -41,15 +41,17 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: build/refresh/cache
-          key: festival-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: festival-pages-
+          key: xray-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: xray-pages-
       - name: Read the pages
         id: read
         env:
           WITHIN: ${{ inputs.within }}
         run: |
           python3 scripts/data/refresh.py look ${WITHIN:+"--within=$WITHIN"}
-          cat build/refresh/reading.md >> "$GITHUB_STEP_SUMMARY"
+          cat build/refresh/reading.md
+          gzip -9c build/refresh/observations.json | base64 -w 6000 | sed 's/^/OBS /'
+          gzip -9c build/refresh/diag.jsonl | base64 -w 6000 | sed 's/^/DIAG /'
       - name: Hand over what was read, upload-artifact 7.0.2
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:

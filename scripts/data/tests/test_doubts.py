@@ -1,5 +1,7 @@
 import unittest
 from email.message import Message
+from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 
 from update.calendar import Calendar
 from update.pages import PageError, Pages, html_of
@@ -264,6 +266,18 @@ class PageTests(RefreshCase):
         self.assertEqual(self.reason("/", schemes=("https",)), "not_https")
         self.site.pages["/robots.txt"] = 503
         self.assertEqual(self.reason("/large"), "robots_unreadable")
+
+    def test_the_rules_of_a_site_are_asked_twice_when_it_does_not_answer(self):
+        rules = (b"User-agent: *\nDisallow: /private/", Message())
+        for answers, said in (
+            ([URLError("slow"), rules], "robots"),
+            ([URLError("slow"), URLError("slow")], "robots_unreadable"),
+            ([HTTPError("", 404, "", Message(), None), (b"", Message())], "not_a_page"),
+        ):
+            pages = Pages(self.root / "cache", schemes=("http",), pause=0)
+            with patch.object(pages, "ask", side_effect=answers), self.assertRaises(PageError) as caught:
+                pages.read("http://example.com/private/a")
+            self.assertEqual(str(caught.exception), said)
 
     def test_old_names_of_character_sets(self):
         for named, written in (("x-sjis", "cp932"), ("Shift_JIS", "cp932"), ("x-euc-jp", "euc_jp")):

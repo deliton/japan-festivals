@@ -83,6 +83,9 @@ class PartTests(RefreshCase):
         self.assertEqual(self.look("2027-07-12")["missed"], [])
         self.site.pages["/summer"] = 503
         self.assertEqual(self.look("2027-07-13")["missed"], [KOMAGABAYASHI, TAISHOSUJI, NAGATA])
+        self.apply("review")
+        for text in (self.body, self.questions):
+            self.assertIn(f"({TAISHOSUJI}): waits for an answer, and its page could not be read", text)
         self.site.pages["/summer"] = 404
         self.assertEqual(self.look("2027-07-14")["missed"], [])
 

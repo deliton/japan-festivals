@@ -82,12 +82,20 @@ class Pages:
                 raise PageError("too_large")
             return content, answer.headers
 
+    def ask_again(self, url: str) -> tuple[bytes, Message]:
+        try:
+            return self.ask(url)
+        except (URLError, OSError, HTTPException) as error:
+            if isinstance(error, HTTPError) and error.code in GONE:
+                raise
+            return self.ask(url)
+
     def rules_of(self, url: str) -> RobotFileParser | None:
         site = "{0.scheme}://{0.netloc}".format(urlsplit(url))
         if site not in self.robots:
             parser = RobotFileParser()
             try:
-                content, _ = self.ask(f"{site}/robots.txt")
+                content, _ = self.ask_again(f"{site}/robots.txt")
                 parser.parse(content.decode("utf-8", errors="replace").splitlines())
                 asked = float(parser.crawl_delay(AGENT) or 0)
                 self.pauses[urlsplit(url).netloc] = max(self.pause, min(asked, LONGEST_PAUSE))

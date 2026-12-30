@@ -13,8 +13,9 @@ echo "$*" >> "$FOLDER/gh.log"
 answer="$FOLDER/$1-$2-$4.json"
 case "$1 $2" in
 "run watch") [[ ! -e "$FOLDER/broken-$3" ]] ;;
-"run list" | "pr list" | "issue list") jq -r "${@: -1}" "$answer" ;;
+"run list" | "pr list") jq -r "${@: -1}" "$answer" ;;
 "pr view") echo "abc" ;;
+"api --method") jq -r "${@: -1}" "$FOLDER/issues.json" ;;
 "api repos/me/festivals/commits/abc/status") jq -r "${@: -1}" "$FOLDER/status.json" ;;
 esac
 """
@@ -117,13 +118,13 @@ class AfterProposingTests(unittest.TestCase):
 
     def test_one_list_of_questions_is_opened_renewed_and_closed(self):
         title = "Festival dates: questions for a person"
-        self.answer("issue-list-open", [{"number": 3, "title": "Something else"}])
+        self.answer("issues", [{"number": 3, "title": "Something else"}])
         self.run_script("ask.sh", QUESTIONS="true", PARTIAL="false")
         self.assertIn("issue create", self.calls[-1])
-        self.answer("issue-list-open", [{"number": 3, "title": "Something else"}, {"number": 4, "title": title}])
+        self.answer("issues", [{"number": 3, "title": "Something else"}, {"number": 4, "title": title}])
         for questions, partial, call in (
             ("true", "false", "issue edit 4"),
-            ("false", "true", "issue list"),
+            ("false", "true", "repos/me/festivals/issues"),
             ("false", "false", "issue close 4"),
         ):
             self.assertEqual(self.run_script("ask.sh", QUESTIONS=questions, PARTIAL=partial), 0)

@@ -117,7 +117,15 @@ def open_lines(report: dict, names: dict[int, str]) -> list[str]:
     }
     return [
         *(f"- {what}: {number} festivals" for what, number in counts.items() if number),
-        *capped([*late, *failed], "The next run reads them again.", MOST_LETTERS // 4),
+        *capped([*missed_lines(report, names), *late, *failed], "The next run reads them again.", MOST_LETTERS // 4),
+    ]
+
+
+def missed_lines(report: dict, names: dict[int, str]) -> list[str]:
+    return [
+        f"- {names[number]} ({number}): waits for an answer, and its page could not be read in this run, so "
+        "what it said is not here. The next run reads it again."
+        for number in report["missed"]
     ]
 
 
@@ -148,9 +156,12 @@ def pull_request(report: dict, changes: list[dict], names: dict[int, str]) -> st
 def questions(report: dict, names: dict[int, str]) -> str:
     soonest = sorted(report["held"], key=lambda item: item["before"]["start"] or "9")
     lines = capped([held_line(item, names) for item in soonest], "They come here when these are answered.")
+    left = capped(missed_lines(report, names), "The next run reads them again.", MOST_LETTERS // 4)
     how = (
         "The pages say something that the update does not decide by itself, and the catalogue stays as it was. Open "
         "the page, then correct the festival, or only set `checked_on` to the day you looked. An answered question "
         "leaves the list, and comes back only if the page changes."
     )
-    return "\n".join([how, "", f"{len(soonest)} on {report['today']}, the closest first.", "", *lines, "", CLOSING, ""])
+    return "\n".join(
+        [how, "", f"{len(soonest)} on {report['today']}, the closest first.", "", *lines, "", *left, "", CLOSING, ""]
+    )

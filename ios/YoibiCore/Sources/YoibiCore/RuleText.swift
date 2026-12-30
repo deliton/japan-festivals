@@ -166,7 +166,7 @@ public struct RuleText: Sendable {
         "shrine": ("神社の年間行事", "The shrine's own yearly calendar"),
         "ward_office": ("区役所の案内", "The ward office's page"),
         "two_sources": ("二つの情報源が一致", "Two sources agree"),
-        "independent_list": ("個人がまとめた祭り一覧", "A festival list kept by an individual"),
+        "independent_list": ("主催者ではない案内ページ", "A page that is not the organiser's"),
         "past_dates": ("過去の開催日からの推定", "Worked out from past dates"),
         "registry": ("神社庁の登録情報のみ", "Only the shrine registry entry"),
         "last_known_date": ("直近の開催日のみ", "Only the last known date"),

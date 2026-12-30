@@ -11,6 +11,8 @@ GH = """#!/usr/bin/env bash
 echo "$*" >> "$GH_LOG"
 if [[ "$1 $2" == "pr list" ]]; then
     jq -r "${@: -1}" "$GH_OPEN"
+elif [[ "$1 $2" == "pr create" ]]; then
+    echo "https://github.com/someone/something/pull/12"
 fi
 """
 OURS = '[{"number": 9, "isCrossRepository": true}, {"number": 7, "isCrossRepository": false}]'
@@ -55,6 +57,8 @@ class ProposeTests(unittest.TestCase):
             "GH_LOG": str(self.log),
             "GH_OPEN": str(self.open),
             "BRANCH": BRANCH,
+            "HEADLINE": "Festival dates",
+            "GITHUB_OUTPUT": str(self.folder / "output"),
             "DRAFT": draft,
             "NEWS": news,
             "PARTIAL": partial,
@@ -69,6 +73,7 @@ class ProposeTests(unittest.TestCase):
         self.assertEqual(self.propose().returncode, 0)
         self.assertEqual(self.calls(), ["auth setup-git", "pr list", "pr create"])
         self.assertNotIn("--draft", self.log.read_text())
+        self.assertEqual((self.folder / "output").read_text(), "number=12\n")
         self.assertEqual(self.git(self.remote, "show", f"{BRANCH}:data/catalog/a.json"), "two")
         self.assertEqual(self.git(self.remote, "show", "main:data/catalog/a.json"), "one")
 
@@ -123,10 +128,9 @@ class ProposeTests(unittest.TestCase):
         self.assertNotEqual(self.propose().returncode, 0)
         self.assertEqual(self.calls(), ["auth setup-git"])
 
-    def test_other_files_are_refused_and_questions_alone_are_told(self):
+    def test_other_files_and_an_empty_change_are_refused(self):
         answer = self.propose()
         self.assertEqual((answer.returncode, self.calls()), (1, ["auth setup-git", "pr list"]))
-        self.assertIn("left for a person", answer.stderr)
         self.assertEqual(self.propose(news="false").returncode, 0)
         self.change("x", "other.txt")
         answer = self.propose()

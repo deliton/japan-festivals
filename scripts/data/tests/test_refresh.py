@@ -152,6 +152,13 @@ class FollowingTests(unittest.TestCase):
     def test_what_is_not_known_is_not_promised(self):
         for changes in ({"basis": "registry"}, {"stability": "unstable"}, {"edition": {"state": "cancelled"}}):
             self.assertEqual(self.following("2027-08-02", **changes)["state"], "uncertain")
+        postponed = {"start": "2027-10-16", "end": "2027-10-16", "month": 10}
+        following = self.following("2027-10-17", rule="M:8", edition=postponed)
+        self.assertEqual((following["state"], following["year"], following["month"]), ("month_only", 2028, 8))
+        into_the_next_year = {"start": "2027-01-16", "end": "2027-01-16", "month": 1}
+        for rule, start in (("M:10", None), ("F:10:9", "2027-10-09")):
+            following = self.following("2027-01-17", rule=rule, edition=into_the_next_year)
+            self.assertEqual((following["year"], following["month"], following["start"]), (2027, 10, start))
         following = self.following("2027-08-02", rule=None)
         self.assertEqual((following["state"], following["start"], following["month"]), ("month_only", None, 8))
 

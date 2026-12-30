@@ -1,8 +1,9 @@
 from __future__ import annotations
 
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 
+from update.apply import FOR_GOOD
 from update.calendar import next_edition
 from update.due import days_ahead, looked_on
 
@@ -21,15 +22,24 @@ def is_near(event: dict, today: date) -> bool:
     return edition is not None and 0 <= days_ahead(edition, today) <= NEAR
 
 
+def cannot_be_read(items: list[dict]) -> bool:
+    return bool(items) and all(item["status"] == "failed" and item["reason"] in FOR_GOOD for item in items)
+
+
+def is_fresh(event: dict, items: list[dict], looked: dict[str, str], today: date) -> bool:
+    if items:
+        return any(item["status"] != "failed" for item in items)
+    return (today - looked_on(event, next_edition(event, today), looked)).days <= FRESH
+
+
 def freshness(events: list[dict], given: dict, readable: dict[int, list[str]], today: date) -> dict[str, int]:
-    seen = {item["event"] for item in given["observations"]}
+    seen = defaultdict(list)
+    for item in given["observations"]:
+        seen[item["event"]].append(item)
     near = [event for event in events if readable[event["id"]] and is_near(event, today)]
-    fresh = [
-        event
-        for event in near
-        if event["id"] in seen or (today - looked_on(event, next_edition(event, today), given["looked"])).days <= FRESH
-    ]
-    return {"near": len(near), "fresh": len(fresh)}
+    open_ones = [event for event in near if not cannot_be_read(seen[event["id"]])]
+    fresh = [event for event in open_ones if is_fresh(event, seen[event["id"]], given["looked"], today)]
+    return {"near": len(open_ones), "fresh": len(fresh), "closed": len(near) - len(open_ones)}
 
 
 def alarms(given: dict, fresh: dict[str, int]) -> list[str]:
@@ -65,8 +75,8 @@ def told(given: dict, fresh: dict[str, int]) -> str:
         f"sites in {minutes:.1f} minutes, {reading['pages'] / minutes:.0f} pages a minute. "
         f"{len(given['waiting'])} festivals wait for the next run.",
         "",
-        f"Of {fresh['near']} festivals of the next {NEAR} days with a page that may be read, {fresh['fresh']} were "
-        f"looked at in the last {FRESH} days.",
+        f"Of {fresh['near']} festivals of the next {NEAR} days with a page that this reader can open, {fresh['fresh']} "
+        f"were read in the last {FRESH} days. {fresh['closed']} more have only a page that it cannot open.",
         "",
         *table("Page not read", Counter(failed.values())),
         *table("Answer for one festival on one page", answers),

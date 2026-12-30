@@ -10,13 +10,14 @@ from pathlib import Path
 import tree
 from editions import ROOT, edition
 from update import guards, health, observations
-from update.apply import RECENT, apply
+from update.apply import FOR_GOOD, RECENT, apply
 from update.calendar import Calendar, as_date, next_edition
 from update.due import days_ahead, is_overdue
 from update.following import add_following
 from update.look import LOOKED, addresses, links_of, look, readable_sources
 from update.pages import Pages
-from update.report import TO_COMPARE, pull_request
+from update.parts import PARTS, changes_of, keep_only
+from update.report import pull_request, questions
 
 JAPAN = timezone(timedelta(hours=9))
 DOUBTS = "doubts.json"
@@ -110,11 +111,13 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "quiet": outcome.quiet,
         "unclear": outcome.unclear,
         "closed": outcome.closed,
+        "early": outcome.early,
         "failed": guards.failed_urls(given["observations"]),
         "nothing": without_date(open_ones),
         "unproven": sorted({item["event"] for item in open_ones if item["reason"] == "unproven"}),
         "without_address": given["without_address"],
         "waiting": given["waiting"],
+        "missed": given.get("missed", []),
         "overdue": [event["id"] for event in calendar.events if is_overdue(event, given["looked"], today)],
         "stops": stops,
     }
@@ -148,11 +151,12 @@ def look_command(
     items = told(report)
     doubts = still_open(before, report, given, checked)
     answered = answered_doubts(doubts, items, checked)
-    done = [*report["quiet"], *report["unclear"], *report["closed"], *answered]
+    done = [*report["quiet"], *report["unclear"], *report["closed"], *report["early"], *answered]
     looked = given["looked"] | {str(number): given["today"] for number in done}
     tree.write_json(options.cache / LOOKED, looked)
     tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, checked, given["today"]))
-    tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
+    kept = {"looked": looked, "answered": answered, "missed": missed(given, waiting)}
+    tree.write_json(options.observations, given | kept)
     readable = pages_of(calendar, sources)
     fresh = health.freshness(calendar.events, given | {"looked": looked}, readable, today)
     options.report.mkdir(parents=True, exist_ok=True)
@@ -167,13 +171,31 @@ def write_outputs(outputs: dict[str, str]) -> None:
             file.writelines(f"{name}={text}\n" for name, text in outputs.items())
 
 
-def flags_of(report: dict) -> dict[str, bool]:
-    return {
-        "news": bool(report["changes"] or report["held"] or report["stops"]),
-        "stop": bool(report["stops"]),
-        "draft": bool(report["stops"]) or any(change["kind"] in TO_COMPARE for change in report["changes"]),
-        "partial": bool(report["failed"] or report["waiting"]),
+def missed(given: dict, waiting: set[int]) -> list[int]:
+    failed = {
+        item["event"] for item in given["observations"] if item["status"] == "failed" and item["reason"] not in FOR_GOOD
     }
+    return sorted(waiting & (failed | set(given["waiting"])))
+
+
+def flags_of(report: dict, changes: list[dict]) -> dict[str, bool]:
+    return {
+        "news": bool(changes),
+        "stop": bool(report["stops"]),
+        "questions": bool(report["held"]),
+        "partial": bool(report["missed"]),
+    }
+
+
+def undo_command(options: argparse.Namespace, calendar: Calendar) -> None:
+    today = today_of(options)
+    events = {event["id"]: event for event in calendar.events}
+    for number in options.events:
+        edition_now = next_edition(events[number], today)
+        if edition_now["state"] != "confirmed":
+            raise ValueError(f"{number} is not confirmed")
+        edition_now |= {"state": "expected", "checked_on": today.isoformat()}
+    print(f"{len(calendar.save())} files changed. The update asks again only when the page changes.")
 
 
 def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict[str, dict]) -> None:
@@ -182,20 +204,27 @@ def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict
     given = observations.checked(tree.read_json(options.observations), known)
     if not timedelta(0) <= today_of(options) - as_date(given["today"]) <= OLDEST:
         raise ValueError(f"the observations are of {given['today']}")
+    before = {event["id"]: copy.deepcopy(event) for event in calendar.events}
     report = settle(calendar, given, sources)
+    changes = changes_of(report["changes"], options.part) if options.part else report["changes"]
+    if options.part:
+        keep_only(calendar.events, before, report["changes"], options.part)
     calendar.save()
     names = {event["id"]: event["name_ja"] for event in calendar.events}
     options.report.mkdir(parents=True, exist_ok=True)
     tree.write_json(options.report / "report.json", report)
-    (options.report / "pull-request.md").write_text(pull_request(report, names), encoding="utf-8")
+    (options.report / "pull-request.md").write_text(pull_request(report, changes, names), encoding="utf-8")
+    (options.report / "questions.md").write_text(questions(report, names), encoding="utf-8")
     print(json.dumps({key: len(report[key]) for key in ("changes", "held", "failed", "stops")}))
-    write_outputs({name: str(flag).lower() for name, flag in flags_of(report).items()})
+    write_outputs({name: str(flag).lower() for name, flag in flags_of(report, changes).items()})
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=("look", "apply"))
+    parser.add_argument("command", choices=("look", "apply", "undo"))
+    parser.add_argument("events", nargs="*", type=int)
     parser.add_argument("--edition", choices=("open", "full"), default="open")
+    parser.add_argument("--part", choices=PARTS)
     parser.add_argument("--today")
     parser.add_argument("--within", type=int, default=NONE_MORE)
     parser.add_argument("--observations", type=Path, default=ROOT / "build/refresh/observations.json")
@@ -204,6 +233,8 @@ def main() -> None:
     options = parser.parse_args()
     calendar = Calendar(edition(options.edition).data)
     sources = tree.read_json(edition("open").data / "sources.json")
+    if options.command == "undo":
+        return undo_command(options, calendar)
     {"look": look_command, "apply": apply_command}[options.command](options, calendar, sources)
 
 

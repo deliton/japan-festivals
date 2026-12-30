@@ -4,6 +4,12 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Commit to compare with, or empty to run every check
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -13,7 +19,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  BASE_SHA: ${{ github.event.pull_request.base.sha }}
+  BASE_SHA: ${{ github.event.pull_request.base.sha || inputs.base }}
 
 jobs:
   changes:

@@ -79,10 +79,17 @@ class HealthTests(RefreshCase):
     def test_a_run_that_reads_nothing_is_an_alarm(self):
         self.listed("/broken", TAISHOSUJI, NAGATA)
         self.site.pages["/broken"] = 500
-        self.assertEqual(self.alarms("2027-07-14")[0], ["nothing_read"])
+        self.assertEqual(self.alarms("2027-07-14")[0], ["nothing_read", "not_fresh"])
         self.site.pages["/broken"] = page(("別の祭り", "7月14日（水）"))
-        self.assertEqual(self.alarms("2027-07-14"), ([], {"near": 2, "fresh": 2}))
-        self.assertEqual(self.alarms("2027-07-14"), ([], {"near": 2, "fresh": 2}))
+        self.assertEqual(self.alarms("2027-07-14"), ([], {"near": 2, "fresh": 2, "closed": 0}))
+        self.assertEqual(self.alarms("2027-07-14"), ([], {"near": 2, "fresh": 2, "closed": 0}))
+
+    def test_a_page_that_failed_was_not_read_and_one_gone_for_good_cannot_be(self):
+        self.listed("/broken", TAISHOSUJI)
+        self.listed("/gone", NAGATA)
+        self.listed("/fine", KOMAGABAYASHI)
+        self.site.pages |= {"/broken": 503, "/fine": page(("別の祭り", "7月14日（水）"))}
+        self.assertEqual(self.alarms("2027-07-14"), (["not_fresh"], {"near": 2, "fresh": 1, "closed": 1}))
 
     def test_festivals_left_behind_are_an_alarm(self):
         self.listed("/summer", TAISHOSUJI)

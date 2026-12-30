@@ -6,7 +6,12 @@ from datetime import date, timedelta
 
 WEEKDAYS = "月火水木金土日"
 REIWA = 2018
-YEAR = r"(?:(?P<{0}y>\d{{4}})年(?:\(令和[\d元]+年?\))?|令和(?P<{0}r>\d{{1,2}}|元)年(?:\(\d{{4}}年?\))?)?\s*"
+ERAS = {"令和": 2018, "R": 2018, "平成": 1988, "H": 1988, "昭和": 1925, "S": 1925}
+OLD_YEAR = re.compile(r"(平成|昭和)\s*(\d{1,2}|元)\s*年")
+SHORT_ERA = re.compile(r"(?<![A-Za-z0-9])([RHS])\s?(\d{1,2})[./年]\s?(\d{1,2})[./月]\s?(\d{1,2})日?(?![\d/.])")
+YEAR = (
+    r"(?:(?P<{0}y>\d{{4}})年(?:\((?:令和|平成|昭和)?[\d元]+年?\))?|令和(?P<{0}r>\d{{1,2}}|元)年(?:\(\d{{4}}年?\))?)?\s*"
+)
 WEEKDAY = r"\s*(?:\((?P<{0}w>[月火水木金土日])(?:曜日?)?(?:[・,、 ]?(?:祝日?|休日?|祭日?|振替休日))?\))?"
 FIRST = re.compile(YEAR.format("a") + r"(?P<am>\d{1,2})月\s*(?P<ad>\d{1,2})日" + WEEKDAY.format("a"))
 REST = re.compile(
@@ -80,7 +85,13 @@ class Found:
         self.loose |= years
 
 
+def western(era: str, year: str) -> int:
+    return ERAS[era] + (1 if year == "元" else int(year))
+
+
 def spelled(line: str) -> str:
+    line = SHORT_ERA.sub(lambda found: f"{western(found[1], found[2])}年{found[3]}月{found[4]}日", line)
+    line = OLD_YEAR.sub(lambda found: f"{western(found[1], found[2])}年", line)
     for pattern, written in SPELLINGS:
         line = pattern.sub(written, line)
     return line
@@ -104,6 +115,12 @@ def day(year: int, month: str, number: str, weekday: str | None) -> date | None:
     except ValueError:
         return None
     return found if weekday is None or WEEKDAYS[found.weekday()] == weekday else None
+
+
+def day_written(text: str) -> date | None:
+    found = FIRST.search(spelled(text))
+    year = year_of(found["ay"], found["ar"]) if found else None
+    return day(year, found["am"], found["ad"], found["aw"]) if year else None
 
 
 def weekday_year(found: re.Match, today: date) -> int | None:

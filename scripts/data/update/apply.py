@@ -2,16 +2,19 @@ from __future__ import annotations
 
 from collections import defaultdict
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 
 import rules
 
-from update.calendar import as_date, next_edition
+from update.calendar import as_date, first_day, last_day, month_start, next_edition
 
 FAR = 45
+BESIDE_THE_MONTH = timedelta(days=15)
 MORE_DAYS = 2
 RECENT = 7
 FOR_GOOD = {"not_a_page", "too_large", "robots", "http_404", "http_410", "not_https", "moved", "unknown_charset"}
+WORDS = {"cancelled", "postponed", "changed"}
+EARLY = timedelta(days=90)
 VAGUE = {"several_dates", "mentioned"}
 WEAK_BASIS = {"registry", "none", "last_known_date"}
 
@@ -23,6 +26,7 @@ class Outcome:
     quiet: list[int] = field(default_factory=list)
     unclear: list[int] = field(default_factory=list)
     closed: list[int] = field(default_factory=list)
+    early: list[int] = field(default_factory=list)
 
 
 def spans_of(observations: list[dict]) -> set[tuple[str, str]]:
@@ -38,7 +42,8 @@ def is_far(edition: dict, start: str) -> bool:
         return abs((as_date(start) - as_date(edition["start"])).days) > FAR
     if not edition["month"]:
         return False
-    return as_date(start).month != edition["month"] or as_date(start).year != edition["year"]
+    earliest, latest = month_start(edition) - BESIDE_THE_MONTH, last_day(edition) + BESIDE_THE_MONTH
+    return not earliest <= as_date(start) <= latest or as_date(start).year != edition["year"]
 
 
 def date_doubt(event: dict, edition: dict, days: tuple[str, str], today: date) -> str:
@@ -69,6 +74,11 @@ def notice_doubt(seen: list[dict], official: list[dict]) -> str:
     return "" if any(item["status"] == "cancelled" for item in official) else "not_official"
 
 
+def moved_unofficially(edition: dict, days: tuple[str, str], official: list[dict]) -> str:
+    is_moved = edition["start"] and days != (edition["start"], edition["end"])
+    return "not_official" if is_moved and not official else ""
+
+
 def doubt(event: dict, edition: dict, seen: list[dict], today: date) -> str:
     official = [item for item in seen if item["official"]]
     if is_known_as_off(edition, seen):
@@ -80,9 +90,7 @@ def doubt(event: dict, edition: dict, seen: list[dict], today: date) -> str:
     if len(spans_of(seen)) > 1:
         return "pages_disagree"
     [days] = spans_of(seen)
-    if not official and days != (edition["start"], edition["end"]):
-        return "not_official"
-    return date_doubt(event, edition, days, today)
+    return moved_unofficially(edition, days, official) or date_doubt(event, edition, days, today)
 
 
 def learn(event: dict, edition: dict) -> None:
@@ -111,30 +119,52 @@ def confirm(event: dict, edition: dict, start: str, end: str) -> str:
     return kind
 
 
+def list_date(event: dict, edition: dict, start: str, end: str) -> str:
+    edition |= {"start": start, "end": end, "month": as_date(start).month, "state": "expected"}
+    if event["basis"] in WEAK_BASIS:
+        event["basis"], event["stability"] = "independent_list", "unchecked"
+    return "listed"
+
+
 def change(event: dict, edition: dict, item: dict) -> str:
     if item["status"] == "cancelled" and edition["state"] != "cancelled":
         edition["state"] = "cancelled"
         return "cancelled"
     if item["status"] == "found" and is_news(edition, item):
         return confirm(event, edition, item["start"], item["end"])
+    if item["status"] == "found" and edition["state"] == "month_only":
+        return list_date(event, edition, item["start"], item["end"])
     return ""
 
 
-def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: Outcome) -> bool:
-    item = next((item for item in seen if item["official"]), seen[0])
-    noted = {
+def by_trust(row: dict) -> tuple[bool, bool]:
+    return not row["official"], not row.get("only", False)
+
+
+def noted(event: dict, edition: dict, seen: list[dict], item: dict) -> dict:
+    return {
         "event": event["id"],
         "url": item["url"],
         "before": dict(edition),
-        "seen": [list(span) for span in sorted(spans_of(seen))],
+        "seen": [list(span) for span in sorted({(row["start"], row["end"]) for row in seen if row["start"]})],
         "pages": {row["url"]: row["digest"] for row in seen},
     }
-    reason = doubt(event, edition, seen, today)
-    if reason:
-        outcome.held.append(noted | {"reason": reason})
+
+
+def settle(event: dict, edition: dict, seen: list[dict], today: date, outcome: Outcome) -> bool:
+    item = min(seen, key=by_trust)
+    facts, reason = noted(event, edition, seen, item), doubt(event, edition, seen, today)
+    if reason in WORDS and first_day(edition) - today > EARLY:
+        outcome.early.append(event["id"])
         return False
-    if kind := change(event, edition, item):
-        outcome.changes.append(noted | {"kind": kind, "after": edition})
+    if reason:
+        outcome.held.append(facts | {"reason": reason})
+        return False
+    kind = change(event, edition, item)
+    if kind == "confirmed" and not item.get("only"):
+        kind = "among_others"
+    if kind:
+        outcome.changes.append(facts | {"kind": kind, "after": edition})
     return True
 
 

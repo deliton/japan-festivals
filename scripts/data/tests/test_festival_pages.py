@@ -34,6 +34,17 @@ class SpellingTests(unittest.TestCase):
             spans = dates_in(line, {2027}, TODAY).spans
             self.assertEqual([(str(span.start), str(span.end)) for span in spans], [(start, end)], line)
 
+    def test_years_of_the_eras(self):
+        for line, day in (
+            ("平成22年4月4日(日)", "2010-04-04"),
+            ("昭和62年8月1日", "1987-08-01"),
+            ("平成元年8月1日", "1989-08-01"),
+            ("平成22年(2010年)4月4日(日)", "2010-04-04"),
+            ("R9.8.1(日)", "2027-08-01"),
+            ("H22.4.4", "2010-04-04"),
+        ):
+            self.assertEqual([str(span.start) for span in dates_in(line, {2027}, TODAY).spans], [day], line)
+
     def test_a_day_without_a_year_is_sure_only_beside_the_same_day_with_one(self):
         self.assertFalse(dates_in("8月1日 開催 2027年8月1日(日)", set(), TODAY).is_unsure)
         self.assertTrue(dates_in("8月7日 開催 2027年8月1日(日)", set(), TODAY).is_unsure)
@@ -64,6 +75,27 @@ class TitleTests(unittest.TestCase):
         page = "<h1>西宮神社 十日戎</h1><p>開催日：2027年8月1日(日)</p>"
         self.assertEqual(reading(page, "西宮神社の十日戎", "西宮神社"), ("found", "2027-08-01", ""))
         self.assertEqual(reading(page, "例大祭", "西宮神社"), ("not_found", None, "name"))
+
+
+class ProofTests(unittest.TestCase):
+    def only(self, *lines: str) -> tuple[str, bool]:
+        result = told(f"<title>{FAIR}</title><h1>{FAIR}</h1>" + "".join(f"<p>{line}</p>" for line in lines))
+        return result.status, result.is_only
+
+    def test_the_page_of_an_old_edition_with_a_new_footer(self):
+        old = "<h2>日時</h2><h3>平成22年8月1日（日） 正午より</h3>"
+        self.assertEqual(
+            self.only("更新日2020年5月29日 更新", old, "町の人口（2027年7月1日現在）"), ("not_found", False)
+        )
+
+    def test_only_the_year_or_a_fresh_page_confirms(self):
+        for lines, only in (
+            (("日時：2027年8月1日（日）",), True),
+            (("掲載日：2027年6月25日", "日時：8月1日（日）"), True),
+            (("掲載日：2026年6月25日", "日時：8月1日（日）"), False),
+            (("町の人口（2027年7月1日現在）", "日時：8月1日（日）"), False),
+        ):
+            self.assertEqual(self.only(*lines), ("found", only), lines)
 
 
 class LabelTests(unittest.TestCase):

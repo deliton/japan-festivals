@@ -29,6 +29,8 @@ def is_fine(item: object, known: dict[int, set[str]]) -> bool:
         return False
     if item.get("event") not in known or item.get("url") not in known[item["event"]]:
         return False
+    if not isinstance(item.get("only", False), bool):
+        return False
     return has_days(item) and all(item.get(name) == "" or is_word(item.get(name)) for name in ("reason", "digest"))
 
 
@@ -47,6 +49,7 @@ def checked(given: dict, known: dict[int, set[str]]) -> dict:
         "looked": {key: day for key, day in given.get("looked", {}).items() if key.isdigit() and is_day(day)},
         "without_address": known_only(given.get("without_address", []), known),
         "waiting": known_only(given.get("waiting", []), known),
+        "missed": known_only(given.get("missed", []), known),
         "answered": known_only(given.get("answered", []), known),
         "observations": given["observations"],
     }

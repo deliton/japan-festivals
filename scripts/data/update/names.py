@@ -79,9 +79,17 @@ def is_alike(ours: str, theirs: str) -> bool:
     return alike >= max(LONG_NAME, ALIKE * len(ours))
 
 
+def first_part(line: str) -> str:
+    return re.sub(r"\s", "", TITLE_END.split(EDITION.sub(" ", line).strip())[0])
+
+
+def is_same_title(title: str, line: str) -> bool:
+    stems = [FESTIVAL_END.sub("", text) for text in (first_part(line), re.sub(r"\s", "", title))]
+    return stems[0] == stems[1]
+
+
 def is_title(title: str, line: str) -> bool:
-    first = re.sub(r"\s", "", TITLE_END.split(EDITION.sub(" ", line).strip())[0])
-    whole = re.sub(r"\s", "", title)
+    first, whole = first_part(line), re.sub(r"\s", "", title)
     long_words = [word for word in title.split() if len(word) >= LONG_NAME and not is_common(word)]
     if first == whole or any(word in first for word in long_words):
         return True

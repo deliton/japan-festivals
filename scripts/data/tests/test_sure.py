@@ -36,6 +36,26 @@ class SureTests(RefreshCase):
         self.site.pages["/guide"] = page(("大正筋縁日", "7月31日（土）中止または延期"))
         self.assertEqual(self.held("2027-07-19"), {TAISHOSUJI: "cancelled"})
 
+    def test_what_an_unofficial_page_said_waits_while_it_cannot_be_read(self):
+        event = next(event for event in self.calendar.events if event["id"] == TAISHOSUJI)
+        event["occurrences"][0] |= {"start": None, "end": None, "state": "month_only"}
+        self.listed("/guide", TAISHOSUJI, source="guide")
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = page(("駒林神社 夏祭り", "7月14日（水）"))
+        given = page(("大正筋縁日", "7月31日（土）"))
+        for day, answer, missed in (
+            ("2027-07-05", given, []),
+            ("2027-07-06", 503, [TAISHOSUJI]),
+            ("2027-07-07", 503, [TAISHOSUJI]),
+            ("2027-07-08", given, []),
+            ("2027-07-09", 404, []),
+        ):
+            self.site.pages["/guide"] = answer
+            looked = self.look(day)
+            self.assertEqual(looked["missed"], missed, day)
+            self.assertIn(TAISHOSUJI, {item["event"] for item in looked["observations"]}, day)
+        self.assertNotIn(TAISHOSUJI, {item["event"] for item in self.look("2027-07-10")["observations"]})
+
     def dates(self, *lines: str, title: str = "大正筋縁日") -> dict[int, str]:
         self.site.pages["/summer"] = f"<title>{title}</title><h1>{title}</h1>" + "".join(
             f"<p>{line}</p>" for line in lines

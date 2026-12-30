@@ -4,6 +4,7 @@ import argparse
 import copy
 import json
 import os
+from collections.abc import Set as AbstractSet
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -80,13 +81,15 @@ def kept_doubts(doubts: dict[str, dict], items: list[dict], checked: dict[int, s
     return doubts | asked
 
 
+def failed_events(given: dict, but: AbstractSet[str] = frozenset()) -> set[int]:
+    return {item["event"] for item in given["observations"] if item["status"] == "failed" and item["reason"] not in but}
+
+
 def still_open(doubts: dict[str, dict], report: dict, given: dict, checked: dict[int, str]) -> dict[str, dict]:
-    broken = {item["event"] for item in given["observations"] if item["status"] == "failed"}
-    settled = {
-        str(number)
-        for number in report["quiet"]
-        if number not in broken or not is_answered(doubts.get(str(number), {}), number, checked)
-    }
+    broken, to_read_again = failed_events(given), failed_events(given, FOR_GOOD)
+    answered = {int(number) for number, doubt in doubts.items() if is_answered(doubt, int(number), checked)}
+    kept = to_read_again | (broken & answered)
+    settled = {str(number) for number in report["quiet"] if number not in kept}
     return {number: doubt for number, doubt in doubts.items() if number not in settled}
 
 
@@ -172,10 +175,7 @@ def write_outputs(outputs: dict[str, str]) -> None:
 
 
 def missed(given: dict, waiting: set[int]) -> list[int]:
-    failed = {
-        item["event"] for item in given["observations"] if item["status"] == "failed" and item["reason"] not in FOR_GOOD
-    }
-    return sorted(waiting & (failed | set(given["waiting"])))
+    return sorted(waiting & (failed_events(given, FOR_GOOD) | set(given["waiting"])))
 
 
 def flags_of(report: dict, changes: list[dict]) -> dict[str, bool]:

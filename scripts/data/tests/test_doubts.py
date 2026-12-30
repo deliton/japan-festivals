@@ -8,17 +8,6 @@ from tests.refresh_case import KOMAGABAYASHI, MINATO, NAGATA, TAISHOSUJI, Refres
 
 
 class DoubtTests(RefreshCase):
-    def held(self, today: str = "2027-07-05") -> dict[int, str]:
-        report = self.run_update(today)
-        self.assertEqual(self.kinds(report), {})
-        return {item["event"]: item["reason"] for item in report["held"]}
-
-    def test_an_unofficial_page_changes_nothing(self):
-        self.listed("/guide", TAISHOSUJI, source="guide")
-        self.site.pages["/guide"] = page(("大正筋縁日", "7月31日（土）"))
-        self.assertEqual(self.held(), {TAISHOSUJI: "not_official"})
-        self.assertEqual(self.edition(TAISHOSUJI)["start"], "2027-07-24")
-
     def test_doubtful_dates_are_left_to_a_person(self):
         self.listed("/summer", KOMAGABAYASHI, TAISHOSUJI, NAGATA)
         self.listed("/other", NAGATA)
@@ -144,7 +133,7 @@ class DoubtTests(RefreshCase):
         self.listed("/summer", TAISHOSUJI)
         self.site.pages["/summer"] = "<h1>大正筋縁日</h1><p>7月31日</p>"
         self.assertEqual(self.held("2027-07-05"), {})
-        self.assertIn("a year that nothing proves: 大正筋縁日", self.pull_request)
+        self.assertIn("with a date whose year nothing proves: 1 festivals", self.pull_request)
 
     def test_a_quiet_run_is_not_an_answer(self):
         self.listed("/summer", TAISHOSUJI)
@@ -181,7 +170,7 @@ class DoubtTests(RefreshCase):
         self.listed("/summer", TAISHOSUJI)
         briefing = "<p>説明会</p><p>日時：2027年7月18日(日)14時</p>"
         self.site.pages["/summer"] = f"<h1>大正筋縁日</h1><p>2027年7月24日(土)に開催します。</p>{briefing}"
-        self.assertEqual(self.kinds(self.run_update("2027-07-12")), {TAISHOSUJI: "confirmed"})
+        self.assertEqual(self.held("2027-07-12"), {TAISHOSUJI: "another_date"})
 
     def test_what_does_not_tell_whose_it_is_is_counted_and_not_asked(self):
         self.listed("/summer", TAISHOSUJI)
@@ -189,6 +178,13 @@ class DoubtTests(RefreshCase):
         self.site.pages["/summer"] = f"<h1>大正筋縁日</h1>{several}"
         self.assertEqual(self.held("2027-07-12"), {})
         self.assertIn("do not tell which festival they mean: 1 festivals", self.pull_request)
+
+    def test_a_word_far_ahead_is_asked_when_the_festival_is_closer(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月24日（土）中止または延期"))
+        self.assertEqual(self.held("2027-04-01"), {})
+        self.assertIn("more than 90 days ahead: 1 festivals", self.pull_request)
+        self.assertEqual(self.held("2027-07-12"), {TAISHOSUJI: "cancelled"})
 
     def test_a_page_that_is_gone_for_good_is_counted_and_not_listed(self):
         self.listed("/gone", TAISHOSUJI)

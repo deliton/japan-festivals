@@ -7,14 +7,14 @@ from datetime import date, timedelta
 from itertools import chain, takewhile
 
 from update.dates import FIRST, Found, Span, dates_in, spelled, years_in
-from update.heard import ALONE, DATED, Spots, notices, strongest, without_others_paused
+from update.heard import ALONE, Spots, notices, strongest, without_others_paused
 from update.layout import STAMP, date_over, side_of_dates
 from update.names import Around, is_common, is_title, places_of
 from update.notices import is_called_off, without_harmless
 from update.text import Line
+from update.years import LIVING_MEMORY, years_of, years_surely
 
 BELOW = 12
-LIVING_MEMORY = 6
 LONGEST = timedelta(days=200)
 BULLET = r"[\s●■◆○◎・【\[<(〇◇□▼\d.]*"
 WHEN = re.compile(
@@ -37,11 +37,7 @@ class Reading:
     reason: str = ""
     seen: frozenset[Span] = frozenset()
     digest: str = ""
-
-
-def years_of(lines: list[Line], oldest: int = 0) -> set[int]:
-    named = [line.text for line in lines if line.kind in {"title", "heading"} or DATED.search(line.text[:60])]
-    return {year for text in named for year in years_in(text) if year >= oldest}
+    is_only: bool = False
 
 
 def below(lines: list[Line], at: int) -> list[Line]:
@@ -230,6 +226,26 @@ def dates_beside(lines: list[Line], blocks: Spots, parts: list[list[Line]], toda
     return replace(labelled, others=beside.others | beside.spans) if labelled.spans else beside
 
 
+def is_only_date(span: Span, scope: list[Line], own: list[Line], on_page: set[int], today: date) -> bool:
+    found = found_in(scope, on_page, today)
+    others = {
+        other for other in found.spans if other.end >= today and not span.start <= other.start <= other.end <= span.end
+    }
+    return (
+        span in found.spans
+        and not others
+        and not replace(found, spans={span}, unsure=False).is_unsure
+        and not found_in(own, on_page, today).unsure
+    )
+
+
+def with_only(dated: Reading, lines: list[Line], own: list[Line], is_page: bool, today: date) -> Reading:
+    if dated.status != "found" or dated.reason == "above":
+        return dated
+    on_page = years_surely(lines, today)
+    return replace(dated, is_only=is_only_date(dated.span, lines if is_page else own, own, on_page, today))
+
+
 def read(lines: list[Line], keys: list[str], year: int, today: date, around: Around | None = None) -> Reading:
     blocks = named(lines, keys) or named_around(lines, around)
     if not blocks:
@@ -243,6 +259,7 @@ def read(lines: list[Line], keys: list[str], year: int, today: date, around: Aro
     heard = notices(without_others_paused(lines, keys, blocks), blocks, own, year, is_page)
     if is_long_gone(dated, year):
         heard = [line for line in heard if years_in(line.text)]
+    dated = with_only(dated, lines, own, is_page, today)
     is_off = called_off(lines, blocks, year, set(dated.seen))
     return with_notices(dated, heard, strongest(heard, own, is_page, keys), is_off, facts)
 

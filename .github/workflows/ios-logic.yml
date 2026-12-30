@@ -8,6 +8,7 @@ on:
       - scripts/data/**
       - data/**
       - .github/workflows/ios-logic.yml
+  workflow_dispatch:
 
 permissions:
   contents: read

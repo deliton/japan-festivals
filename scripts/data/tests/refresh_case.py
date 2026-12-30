@@ -48,7 +48,7 @@ HOSHI, IKEDA, MYOSENJI, CHORAKU = 1204, 1207, 1213, 1214
 
 def page(*rows: tuple[str, str], year: int = 2027) -> str:
     cells = "".join(f"<tr><td>{name}</td><td>{when}</td></tr>" for name, when in rows)
-    return f"<h1>夏祭り</h1><p>{year}年7月1日現在</p><table>{cells}</table>"
+    return f"<h1>夏祭り</h1><p>{year}年7月1日更新</p><table>{cells}</table>"
 
 
 class RefreshCase(unittest.TestCase):
@@ -82,6 +82,7 @@ class RefreshCase(unittest.TestCase):
             today=today,
             within=1000 if everything else refresh.NONE_MORE,
             edition="open",
+            part=None,
             cache=self.root / "cache",
             observations=self.root / "observations.json",
             report=self.root / "report",
@@ -97,7 +98,13 @@ class RefreshCase(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             refresh.apply_command(self.options, Calendar(self.data), SOURCES)
         self.pull_request = (self.root / "report" / "pull-request.md").read_text("utf-8")
+        self.questions = (self.root / "report" / "questions.md").read_text("utf-8")
         return tree.read_json(self.root / "report" / "report.json")
 
     def kinds(self, report: dict) -> dict[int, str]:
         return {change["event"]: change["kind"] for change in report["changes"] if change["kind"] != "next_year"}
+
+    def held(self, today: str = "2027-07-05") -> dict[int, str]:
+        report = self.run_update(today)
+        self.assertEqual(self.kinds(report), {})
+        return {item["event"]: item["reason"] for item in report["held"]}

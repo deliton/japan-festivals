@@ -124,7 +124,7 @@ export const BASIS_TEXT: Record<string, Record<Lang, string>> = {
   shrine: { ja: "神社の年間行事", en: "The shrine's own yearly calendar" },
   ward_office: { ja: "区役所の案内", en: "The ward office's page" },
   two_sources: { ja: "二つの情報源が一致", en: "Two sources agree" },
-  independent_list: { ja: "個人がまとめた祭り一覧", en: "A festival list kept by an individual" },
+  independent_list: { ja: "主催者ではない案内ページ", en: "A page that is not the organiser's" },
   past_dates: { ja: "過去の開催日からの推定", en: "Worked out from past dates" },
   registry: { ja: "神社庁の登録情報のみ", en: "Only the shrine registry entry" },
   last_known_date: { ja: "直近の開催日のみ", en: "Only the last known date" },

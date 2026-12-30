@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 bot="41898282+github-actions[bot]@users.noreply.github.com"
 body=build/refresh/pull-request.md
-title="Festival dates of $(TZ=Asia/Tokyo date +%F)"
+title="$HEADLINE, $(TZ=Asia/Tokyo date +%F)"
 
 if [[ -n "$(git status --porcelain -- . ':!data/catalog')" ]]; then
     echo "::error::The update may only change data/catalog." >&2
@@ -23,15 +23,11 @@ fi
 number="$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository \
     --jq 'map(select(.isCrossRepository | not))[0].number // empty')"
 
-if [[ "$NEWS" != "true" || -z "$(git status --porcelain)" ]]; then
+if [[ "$NEWS" != "true" ]]; then
     if [[ -n "$number" && "$PARTIAL" == "true" ]]; then
-        echo "::warning::Some pages were not read, so the open pull request stays as it is."
+        echo "::warning::A page behind the open pull request was not read, so it stays as it is."
     elif [[ -n "$number" ]]; then
-        gh pr close "$number" --delete-branch --comment "This run read every page that was due and found nothing to change."
-    fi
-    if [[ "$NEWS" == "true" ]]; then
-        echo "::error::Nothing to change by itself, and something is left for a person. See the summary of this run." >&2
-        exit 1
+        gh pr close "$number" --delete-branch --comment "This run found nothing of this kind to change."
     fi
     exit 0
 fi
@@ -48,9 +44,11 @@ if [[ -z "$number" ]]; then
     if [[ "$DRAFT" == "true" ]]; then
         options+=(--draft)
     fi
-    gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$body" "${options[@]}"
+    address="$(gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$body" "${options[@]}")"
+    number="${address##*/}"
 elif [[ "$DRAFT" == "true" ]]; then
     gh pr ready "$number" --undo
 else
     gh pr ready "$number"
 fi
+echo "number=$number" >> "$GITHUB_OUTPUT"

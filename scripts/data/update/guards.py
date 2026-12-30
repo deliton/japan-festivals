@@ -22,12 +22,12 @@ def same_date_moves(changes: list[dict]) -> int:
 
 def reasons_to_stop(observations: list[dict], changes: list[dict]) -> list[str]:
     asked, failed = {item["url"] for item in observations}, failed_urls(observations)
-    checked = len({item["event"] for item in observations})
+    answered = len({item["event"] for item in observations if item["status"] not in {"failed", "not_found"}})
     kinds = Counter(change["kind"] for change in changes)
     limits = {
         "many_failures": len(failed) >= FEWEST_FAILURES and len(failed) > FAILED_SHARE * len(asked),
-        "many_moved": kinds["moved"] + kinds["dated"] > max(MOST_MOVED, MOVED_SHARE * checked),
-        "many_cancelled": kinds["cancelled"] > max(MOST_CANCELLED, CANCELLED_SHARE * checked),
+        "many_moved": kinds["moved"] + kinds["dated"] > max(MOST_MOVED, MOVED_SHARE * answered),
+        "many_cancelled": kinds["cancelled"] > max(MOST_CANCELLED, CANCELLED_SHARE * answered),
         "same_date": same_date_moves(changes) >= SAME_DATE,
     }
     return [name for name, reached in limits.items() if reached]

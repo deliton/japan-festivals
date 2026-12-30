@@ -48,12 +48,20 @@ def addresses(event: dict, links: dict[int, list[tuple[str, str]]], readable: se
 
 def beside_ours(reading: Reading, edition: dict) -> Reading:
     ours = Span(as_date(edition["start"]), as_date(edition["end"])) if edition["start"] else None
-    is_dated = reading.status == "found" or reading.reason == "several_dates"
-    if is_dated and ours in reading.seen:
-        return replace(reading, status="found", span=ours, reason="")
-    if reading.status == "found" and reading.reason == "above":
-        return replace(reading, status="unclear", span=None, reason="several_dates")
-    return reading
+    is_there = ours in reading.seen
+    if reading.reason == "several_dates":
+        return replace(reading, status="found", span=ours, reason="") if is_there else reading
+    if reading.status != "found":
+        return reading
+    if reading.reason == "above":
+        return given_above(reading, ours)
+    return replace(reading, status="unclear", reason="another_date") if is_there and reading.span != ours else reading
+
+
+def given_above(reading: Reading, ours: Span | None) -> Reading:
+    if reading.span == ours:
+        return replace(reading, reason="")
+    return replace(reading, status="unclear", span=None, reason="several_dates")
 
 
 def observation(event: dict, place: str, url: str, lines: list[Line], today: date) -> dict:
@@ -69,11 +77,12 @@ def observation(event: dict, place: str, url: str, lines: list[Line], today: dat
         "end": reading.span.end.isoformat() if reading.span else None,
         "reason": reading.reason,
         "digest": reading.digest,
+        "only": reading.is_only,
     }
 
 
 def failure(event: dict, url: str, reason: str, today: date) -> dict:
-    empty = {"status": "failed", "start": None, "end": None, "reason": reason, "digest": ""}
+    empty = {"status": "failed", "start": None, "end": None, "reason": reason, "digest": "", "only": False}
     return {"event": event["id"], "url": url, "year": next_edition(event, today)["year"]} | empty
 
 

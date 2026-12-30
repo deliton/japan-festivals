@@ -12,6 +12,9 @@ on:
 
 permissions: {}
 
+env:
+  MERGE_CONFIRMED: "true"
+
 concurrency:
   group: festival-dates-${{ github.ref }}
   cancel-in-progress: false
@@ -60,17 +63,34 @@ jobs:
     needs: look
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - part: confirmed
+            title: Festival dates confirmed by their official page
+          - part: review
+            title: Festival dates to compare with their page
+          - part: following
+            title: Next editions of festivals that are over
     permissions:
+      actions: write
+      checks: read
       contents: write
+      issues: write
       pull-requests: write
+      statuses: read
     env:
-      BRANCH: feature/festival-dates
+      BRANCH: feature/festival-dates-${{ matrix.part }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+          ref: main
       - name: Python 3.12
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
@@ -81,29 +101,49 @@ jobs:
           name: observations
           path: build/refresh
       - id: apply
-        run: python3 scripts/data/refresh.py apply
+        env:
+          PART: ${{ matrix.part }}
+        run: python3 scripts/data/refresh.py apply "--part=$PART"
       - run: tee -a "$GITHUB_STEP_SUMMARY" < build/refresh/pull-request.md
       - run: npm run test:data
       - run: npm run data:build
+      - name: The description has every section
+        run: PR_BODY="$(cat build/refresh/pull-request.md)" PR_BRANCH="$BRANCH" python3 scripts/quality/pr_meta.py
       - name: Open, renew or close the pull request
+        id: propose
         env:
-          GH_TOKEN: ${{ github.token }}
+          HEADLINE: ${{ matrix.title }}
           NEWS: ${{ steps.apply.outputs.news }}
-          DRAFT: ${{ steps.apply.outputs.draft }}
+          DRAFT: ${{ steps.apply.outputs.stop }}
           PARTIAL: ${{ steps.apply.outputs.partial }}
         run: scripts/data/propose.sh
+      - name: Renew or close the list of questions
+        if: matrix.part == 'review'
+        env:
+          QUESTIONS: ${{ steps.apply.outputs.questions }}
+          PARTIAL: ${{ steps.apply.outputs.partial }}
+        run: scripts/data/ask.sh
       - name: A change that looks wrong waits for a person
         if: steps.apply.outputs.stop == 'true'
         run: |
           echo "::error::The update looks wrong. The pull request is a draft, look at it before merging."
           exit 1
+      - name: Check the pull request, and merge what an official page confirmed
+        if: steps.propose.outputs.number != ''
+        env:
+          NUMBER: ${{ steps.propose.outputs.number }}
+          MERGE: ${{ matrix.part == 'confirmed' && env.MERGE_CONFIRMED }}
+        run: scripts/data/check_and_merge.sh
 
   healthy:
-    name: The reading reached what it had to
+    name: The reading reached what it had to, and nothing waits
     needs: [look, propose]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
     steps:
       - name: Nothing was left unread
         env:
@@ -114,3 +154,13 @@ jobs:
             echo "::error::${ALARMS:-The pages were not read.}"
             exit 1
           fi
+      - name: Checkout 7.0.1
+        if: always()
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: No pull request waits for too long
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/data/waiting.sh

@@ -177,11 +177,44 @@ class DoubtTests(RefreshCase):
         self.site.pages["/summer"] = f"<h1>大正筋縁日</h1>{moved}"
         self.assertEqual(self.held("2027-07-12"), {TAISHOSUJI: "changed"})
 
-    def test_a_label_does_not_win_over_the_date_we_expect(self):
+    def test_the_date_we_expect_counts_beside_a_label_with_another(self):
         self.listed("/summer", TAISHOSUJI)
         briefing = "<p>説明会</p><p>日時：2027年7月18日(日)14時</p>"
         self.site.pages["/summer"] = f"<h1>大正筋縁日</h1><p>2027年7月24日(土)に開催します。</p>{briefing}"
-        self.assertEqual(self.held("2027-07-12"), {TAISHOSUJI: "several_dates"})
+        self.assertEqual(self.kinds(self.run_update("2027-07-12")), {TAISHOSUJI: "confirmed"})
+
+    def test_what_does_not_tell_whose_it_is_is_counted_and_not_asked(self):
+        self.listed("/summer", TAISHOSUJI)
+        several = "<p>日時：2027年7月17日(土)</p><p>日時：2027年7月31日(土)</p>"
+        self.site.pages["/summer"] = f"<h1>大正筋縁日</h1>{several}"
+        self.assertEqual(self.held("2027-07-12"), {})
+        self.assertIn("do not tell which festival they mean: 1 festivals", self.pull_request)
+
+    def test_a_page_that_is_gone_for_good_is_counted_and_not_listed(self):
+        self.listed("/gone", TAISHOSUJI)
+        self.assertEqual(self.held("2027-07-12"), {})
+        self.assertIn("With a page that this reader cannot open", self.pull_request)
+        self.assertNotIn("Not read (http_404)", self.pull_request)
+
+    def test_a_festival_known_as_cancelled_is_not_asked_again(self):
+        self.listed("/summer", TAISHOSUJI)
+        event = next(event for event in self.calendar.events if event["id"] == TAISHOSUJI)
+        event["occurrences"][0]["state"] = "cancelled"
+        self.calendar.save()
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月24日（土）中止または延期"))
+        self.assertEqual(self.held("2027-07-12"), {})
+
+    def test_the_day_of_the_last_look_is_written_once_a_week(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = page(("大正筋縁日", "7月24日（土）"))
+        for today, written in (
+            ("2027-07-10", "2027-07-10"),
+            ("2027-07-13", "2027-07-10"),
+            ("2027-07-17", "2027-07-17"),
+        ):
+            self.run_update(today)
+            self.assertEqual(self.edition(TAISHOSUJI)["checked_on"], written)
+        self.assertEqual(self.site.sent["/summer"], 3)
 
     def test_an_official_page_that_failed_keeps_the_festival_due(self):
         self.listed("/broken", TAISHOSUJI)

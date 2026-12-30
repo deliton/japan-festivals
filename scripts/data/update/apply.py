@@ -10,6 +10,9 @@ from update.calendar import as_date, next_edition
 
 FAR = 45
 MORE_DAYS = 2
+RECENT = 7
+FOR_GOOD = {"not_a_page", "too_large", "robots", "http_404", "http_410", "not_https", "moved", "unknown_charset"}
+VAGUE = {"several_dates", "mentioned"}
 WEAK_BASIS = {"registry", "none", "last_known_date"}
 
 
@@ -18,6 +21,8 @@ class Outcome:
     changes: list[dict] = field(default_factory=list)
     held: list[dict] = field(default_factory=list)
     quiet: list[int] = field(default_factory=list)
+    unclear: list[int] = field(default_factory=list)
+    closed: list[int] = field(default_factory=list)
 
 
 def spans_of(observations: list[dict]) -> set[tuple[str, str]]:
@@ -51,6 +56,10 @@ def date_doubt(event: dict, edition: dict, days: tuple[str, str], today: date) -
     return "" if days == ours else next((name for name, true in reasons.items() if true), "")
 
 
+def is_known_as_off(edition: dict, seen: list[dict]) -> bool:
+    return edition["state"] == "cancelled" and all("cancelled" in (item["status"], item["reason"]) for item in seen)
+
+
 def notice_doubt(seen: list[dict], official: list[dict]) -> str:
     unsure = next((item for item in seen if item["status"] == "unclear"), None)
     if unsure:
@@ -62,6 +71,8 @@ def notice_doubt(seen: list[dict], official: list[dict]) -> str:
 
 def doubt(event: dict, edition: dict, seen: list[dict], today: date) -> str:
     official = [item for item in seen if item["official"]]
+    if is_known_as_off(edition, seen):
+        return ""
     if any(item["status"] != "found" for item in seen):
         return notice_doubt(seen, official)
     if edition["state"] == "cancelled":
@@ -139,20 +150,41 @@ def mark(event: dict, edition: dict, urls: set[str], today: date) -> None:
             source["checked_on"] = today.isoformat()
 
 
+def is_closed(reached: list[dict]) -> bool:
+    return any(item["status"] == "failed" for item in reached) and all(
+        item["status"] != "failed" or item["reason"] in FOR_GOOD for item in reached
+    )
+
+
 def is_complete(reached: list[dict]) -> bool:
     failed = [item for item in reached if item["status"] == "failed"]
     return len(failed) < len(reached) and not any(item["official"] for item in failed)
 
 
+def note(event: dict, edition: dict, reached: list[dict], today: date, is_quiet: bool) -> None:
+    if not is_quiet or (today - as_date(edition["checked_on"])).days >= RECENT:
+        mark(event, edition, {item["url"] for item in reached if item["status"] != "failed"}, today)
+
+
+def told_and_clear(reached: list[dict]) -> tuple[list[dict], list[dict]]:
+    told = [item for item in reached if item["status"] not in {"failed", "not_found"}]
+    return told, [item for item in told if item["reason"] not in VAGUE]
+
+
 def judge(event: dict, reached: list[dict], today: date, outcome: Outcome) -> None:
     edition = next_edition(event, today)
-    seen = [item for item in reached if item["status"] not in {"failed", "not_found"}]
-    before = len(outcome.changes)
-    if (seen and not settle(event, edition, seen, today, outcome)) or not is_complete(reached):
+    told, seen = told_and_clear(reached)
+    if told and not seen:
+        outcome.unclear.append(event["id"])
         return
-    mark(event, edition, {item["url"] for item in reached if item["status"] != "failed"}, today)
-    if len(outcome.changes) == before:
-        outcome.quiet.append(event["id"])
+    if not seen and is_closed(reached):
+        outcome.closed.append(event["id"])
+    before = len(outcome.changes)
+    is_settled = not seen or settle(event, edition, seen, today, outcome)
+    if is_settled and is_complete(reached):
+        is_quiet = len(outcome.changes) == before
+        note(event, edition, reached, today, is_quiet)
+        outcome.quiet.extend([event["id"]] * is_quiet)
 
 
 def apply(events: list[dict], observations: list[dict], official: set[str], today: date) -> Outcome:

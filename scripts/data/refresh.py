@@ -9,10 +9,10 @@ from pathlib import Path
 
 import tree
 from editions import ROOT, edition
-from update import guards, observations
-from update.apply import apply
+from update import guards, health, observations
+from update.apply import RECENT, apply
 from update.calendar import Calendar, as_date, next_edition
-from update.due import is_overdue
+from update.due import days_ahead, is_overdue
 from update.following import add_following
 from update.look import LOOKED, addresses, links_of, look, readable_sources
 from update.pages import Pages
@@ -21,6 +21,7 @@ from update.report import TO_COMPARE, pull_request
 JAPAN = timezone(timedelta(hours=9))
 DOUBTS = "doubts.json"
 OLDEST = timedelta(days=2)
+NONE_MORE = -1000
 
 
 def official_urls(calendar: Calendar, sources: dict[str, dict]) -> set[str]:
@@ -32,9 +33,9 @@ def official_urls(calendar: Calendar, sources: dict[str, dict]) -> set[str]:
 
 def remember(calendar: Calendar, looked: dict[str, str], today: date) -> None:
     for event in calendar.events:
-        edition_now, day = next_edition(event, today), looked.get(str(event["id"]), "")
-        if edition_now and edition_now["checked_on"] < day <= today.isoformat():
-            edition_now["checked_on"] = day
+        edition_now, day = next_edition(event, today), as_date(looked.get(str(event["id"]), "0001-01-01"))
+        if edition_now and day <= today and (day - as_date(edition_now["checked_on"])).days >= RECENT:
+            edition_now["checked_on"] = day.isoformat()
 
 
 def told(report: dict) -> list[dict]:
@@ -107,6 +108,8 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "changes": [*outcome.changes, *added],
         "held": outcome.held,
         "quiet": outcome.quiet,
+        "unclear": outcome.unclear,
+        "closed": outcome.closed,
         "failed": guards.failed_urls(given["observations"]),
         "nothing": without_date(open_ones),
         "unproven": sorted({item["event"] for item in open_ones if item["reason"] == "unproven"}),
@@ -115,6 +118,16 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
         "overdue": [event["id"] for event in calendar.events if is_overdue(event, given["looked"], today)],
         "stops": stops,
     }
+
+
+def pages_of(calendar: Calendar, sources: dict[str, dict]) -> dict[int, list[str]]:
+    links, readable = links_of(calendar.data), readable_sources(sources)
+    return {event["id"]: addresses(event, links, readable) for event in calendar.events}
+
+
+def within(events: list[dict], today: date, days: int) -> set[int]:
+    coming = ((event["id"], next_edition(event, today)) for event in events)
+    return {number for number, edition_now in coming if edition_now and days_ahead(edition_now, today) < days}
 
 
 def today_of(options: argparse.Namespace) -> date:
@@ -129,17 +142,29 @@ def look_command(
     add_following(calendar.events, today)
     checked, before = checked_days(Calendar(calendar.data), today), tree.read_json(options.cache / DOUBTS, {})
     waiting = {int(number) for number, doubt in before.items() if not is_answered(doubt, int(number), checked)}
-    also = {event["id"] for event in calendar.events} if options.everything else waiting
+    also = waiting | within(calendar.events, today, options.within)
     given = look(calendar, sources, pages, today, also) | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     items = told(report)
     doubts = still_open(before, report, given, checked)
     answered = answered_doubts(doubts, items, checked)
-    looked = given["looked"] | {str(number): given["today"] for number in [*report["quiet"], *answered]}
+    done = [*report["quiet"], *report["unclear"], *report["closed"], *answered]
+    looked = given["looked"] | {str(number): given["today"] for number in done}
     tree.write_json(options.cache / LOOKED, looked)
     tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, checked, given["today"]))
     tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
+    readable = pages_of(calendar, sources)
+    fresh = health.freshness(calendar.events, given | {"looked": looked}, readable, today)
+    options.report.mkdir(parents=True, exist_ok=True)
+    (options.report / "reading.md").write_text(health.told(given, fresh), encoding="utf-8")
+    write_outputs({"alarms": " ".join(health.ALARMS[name] for name in health.alarms(given, fresh))})
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
+
+
+def write_outputs(outputs: dict[str, str]) -> None:
+    if path := os.environ.get("GITHUB_OUTPUT"):
+        with Path(path).open("a", encoding="utf-8") as file:
+            file.writelines(f"{name}={text}\n" for name, text in outputs.items())
 
 
 def flags_of(report: dict) -> dict[str, bool]:
@@ -163,11 +188,8 @@ def apply_command(options: argparse.Namespace, calendar: Calendar, sources: dict
     options.report.mkdir(parents=True, exist_ok=True)
     tree.write_json(options.report / "report.json", report)
     (options.report / "pull-request.md").write_text(pull_request(report, names), encoding="utf-8")
-    outputs = "".join(f"{name}={str(flag).lower()}\n" for name, flag in flags_of(report).items())
     print(json.dumps({key: len(report[key]) for key in ("changes", "held", "failed", "stops")}))
-    if path := os.environ.get("GITHUB_OUTPUT"):
-        with Path(path).open("a", encoding="utf-8") as file:
-            file.write(outputs)
+    write_outputs({name: str(flag).lower() for name, flag in flags_of(report).items()})
 
 
 def main() -> None:
@@ -175,7 +197,7 @@ def main() -> None:
     parser.add_argument("command", choices=("look", "apply"))
     parser.add_argument("--edition", choices=("open", "full"), default="open")
     parser.add_argument("--today")
-    parser.add_argument("--everything", action="store_true")
+    parser.add_argument("--within", type=int, default=NONE_MORE)
     parser.add_argument("--observations", type=Path, default=ROOT / "build/refresh/observations.json")
     parser.add_argument("--cache", type=Path, default=ROOT / "build/refresh/cache")
     parser.add_argument("--report", type=Path, default=ROOT / "build/refresh")

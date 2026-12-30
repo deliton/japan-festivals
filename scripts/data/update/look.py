@@ -108,6 +108,10 @@ def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date
     wanted = [(event, addresses(event, links, readable)) for event in due_now(calendar, looked, today, also)]
     gathered = gather(pages, [url for _, urls in wanted for url in urls], open_pages(calendar, sources))
     names, seen, waiting = calendar.place_names, [], []
+    from update.diagnose import diagnose
+    trusted = {u for e in calendar.events for i in e["sources"] if sources[i["source"]].get("official") for u in [i["url"]]}
+    pages.cache.parent.mkdir(parents=True, exist_ok=True)
+    diagnose(wanted, gathered, names, today, trusted, pages.cache.parent / "diag.jsonl")
     for event, urls in wanted:
         if gathered.has(urls):
             seen += observe(event, names.get(event["place"], ""), urls, gathered, today)

@@ -48,6 +48,7 @@ jobs:
           cat build/refresh/reading.md >> $GITHUB_STEP_SUMMARY
           which pdftotext gs mutool qpdf tesseract || true
           gzip -9c build/refresh/observations.json | base64 -w 6000 | sed 's/^/OBS /'
+          gzip -9c build/refresh/diag.jsonl | base64 -w 6000 | sed 's/^/DIAG /'
       - name: Hand over what was read, upload-artifact 7.0.2
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:

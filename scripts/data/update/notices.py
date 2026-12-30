@@ -8,7 +8,7 @@ DOING = r"(?:され|せ|しており|いたしており|し|いたし|致し|で
 NOT_HELD = rf"(?:開催|実施)(?:の?予定)?(?:は|を|が)?{DOING}?(?:ない|ません|ず(?!れ))"
 MENTION = {
     "cancelled": re.compile(
-        rf"中止|見送|休止|取り?や?止?め|とりやめ|見合わ?せ|キャンセル(?!料|待|ポリシー|規定|・払[^。]*(?:でき|不可|かね)|は?(?:でき|不可))|断念|自粛|お休み(?!処|所)|行いません|行わ(?:ない|ず|れ(?:ない|ません|ず))|(?i:cancel)|{NOT_HELD}"
+        rf"中止|見送|休止|取り?や?止?め|とりやめ|見合わ?せ|(?<![・、/])キャンセル(?!料|待|ポリシー|規定|・払[^。]*(?:でき|不可|かね)|は?(?:でき|不可))|断念|自粛|お休み(?!処|所)|行いません|行わ(?:ない|ず|れ(?:ない|ません|ず))|(?i:cancel)|{NOT_HELD}"
     ),
     "postponed": re.compile(r"延期|順延"),
     "changed": re.compile(r"変更|振り?替え?(?!休日|輸送)|繰り?(?:上|下)げ"),
@@ -24,14 +24,19 @@ HARMLESS = re.compile(
     rf"{WEATHER}{IF}?(?:等|など)?(?:は|には|も)?[、,]?{STOPS}(?!{DONE}|のお|[をが]決)"
     rf"|{WEATHER}{IF}\|{STOPS}(?!{DONE}|のお|[をが]決)"
     rf"|{WEATHER}[^。|※]{{0,12}}?{IF}(?:は|には)?[、,]?[^。|※]{{0,12}}?{STOPS}(?!{DECIDED})"
-    rf"|{ON_THE_SITE}"
+    rf"|{ON_THE_SITE}|^変更$|開催[/・](?:中止|延期)|変更されている場合"
+    rf"|{STOPS}(?!{DECIDED})[^。|]{{0,16}}(?:場合|可能性|こと|恐れ|おそれ)(?:が|も)(?:あ|ござ|御座)"
     r"|(?:販売|受付|募集)[はをの]?(?:行わ(?:ない|ず)|行いません|休止|中止)"
     rf"|{STOPS}(?:の|となる|する)場合(?:は|に|、)"
-    rf"|{STOPS}(?:(?:・|や|または|又は|もしくは|及び){STOPS}){{0,3}}(?:と|に|を)?(?:する|なる|なり|される|させていただく)(?:場合|こと|可能性)(?:が|も)(?:あ|ござ)"
+    rf"|{STOPS}(?:(?:・|、|や|または|又は|もしくは|及び){STOPS}){{0,3}}(?:と|に|を)?(?:する|なる|なり|される|させていただく)(?:場合|こと|可能性)(?:が|も)(?:あ|ござ)"
 )
 PAUSED = re.compile(r"(?P<name>[^\s、。|()]{3,40})\s*[ー(【\[-]\s*(?:現在)?\s*休止中\s*[ー)】\]-]")
 OURS = re.compile(r"年|今|本|第\d+回")
 FESTIVAL = re.compile(r"祭|まつり|踊|おどり|花火|音頭|獅子|太鼓|だんじり|神事|神社|寺|宮")
+SETTLED = re.compile(
+    rf"変更[前後]|(?:中止|延期|順延|休止|変更)(?:{DONE}|とさせ|[がをに]?決|のお知らせ)|見送(?:り|る|ら)|取り?や?止|とりやめ|見合わ?せ|断念|自粛"
+    rf"|(?:本年|今年)度?[^。]{{0,20}}(?:行いません|行われ(?:ない|ません|ず)|{NOT_HELD})"
+)
 OPEN, CLOSE = r"[【\[(<《]", r"[】\])>》]"
 SIGN = rf"{OPEN}\s*(?:開催)?中止\s*{CLOSE}"
 SIGN_BEFORE = re.compile(rf"{SIGN}\s*$")
@@ -58,6 +63,10 @@ def without_harmless(text: str) -> str:
 def mentioned(texts: list[str]) -> str:
     left = [without_harmless(re.sub(r"\s+", "", text)) for text in texts]
     return next((kind for kind, pattern in MENTION.items() if any(pattern.search(text) for text in left)), "")
+
+
+def is_decided(text: str) -> bool:
+    return bool(SETTLED.search(without_harmless(re.sub(r"\s+", "", text))))
 
 
 def is_called_off(text: str, blocks: list[tuple[int, int]]) -> bool:

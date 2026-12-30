@@ -115,7 +115,7 @@ class OtherDateTests(unittest.TestCase):
         ):
             self.assertEqual(reading(f"<h1>港の花火大会</h1><p>{text}</p>")[0], "unclear", text)
         both = reading("<h1>2027年 港の花火大会</h1><p>7/24(土)・25(日)</p>")
-        self.assertEqual(both[0], "unclear")
+        self.assertEqual(both, ("found", "2027-07-24", "2027-07-25"))
 
     def test_last_year_beside_this_year(self):
         page = "<h1>港の花火大会</h1><p>2027年8月1日(日)</p><p>前回 2026年8月2日(日)</p>"
@@ -125,10 +125,18 @@ class OtherDateTests(unittest.TestCase):
         page = "<h1>港の花火大会</h1><p>日時：２０２７年１０月３０日（土）～１１月３日（水・祝）</p>"
         self.assertEqual(reading(page), ("found", "2027-10-30", "2027-11-03"))
 
-    def test_a_date_above_the_title_is_a_question(self):
-        page = """<p>2027年8月1日(日)</p><h3>港の花火大会</h3><p>港公園</p>
-        <p>2027年8月8日(日)</p><h3>浜の盆踊り</h3>"""
-        self.assertEqual(reading(page)[0], "unclear")
+    def test_the_side_on_which_a_list_writes_its_dates(self):
+        first, second = "<p>2027年8月1日(日)</p>", "<p>2027年8月8日(日)</p>"
+        ours, other = "<h3>港の花火大会</h3><p>港公園</p>", "<h3>浜の盆踊り</h3><p>浜公園</p>"
+        for page, day in (
+            (f"{first}{ours}{second}{other}", "2027-08-01"),
+            (f"{first}{other}{second}{ours}", "2027-08-08"),
+            (f"{ours}{first}{other}{second}", "2027-08-01"),
+            (f"{other}{first}{ours}{second}", "2027-08-08"),
+        ):
+            self.assertEqual(reading(page), ("found", day, day), page)
+        self.assertEqual(reading(f"{first}{other}{second}{ours}{first}")[0], "unclear")
+        self.assertEqual(reading(f"{first}<h3>港の花火大会</h3>{second}")[0], "unclear")
 
     def test_a_list_without_closing_marks(self):
         page = "<ul><li>西まつり大会<li>港の花火大会</ul><p>2027年7月31日(土) 休館します</p>"

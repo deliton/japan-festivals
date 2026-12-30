@@ -18,9 +18,11 @@ AGENT = "japan-festivals-dates"
 TIMEOUT = 20
 ADDRESS = "%/:=&?~#+!$,;'@()*[]"
 PAUSE = 1.0
+LONGEST_PAUSE = 10.0
 MOST_BYTES = 3_000_000
 NOT_MODIFIED = 304
 GONE = {404, 410}
+OTHER_FILES = (".pdf", ".jpg", ".jpeg", ".png", ".doc", ".docx", ".xls", ".xlsx")
 HTML = {"text/html", "application/xhtml+xml"}
 ALIASES = {"x-sjis": "cp932", "shift_jis": "cp932", "windows-31j": "cp932", "x-euc-jp": "euc_jp"}
 CHARSET = re.compile(rb"<meta[^>]+charset=[\"']?([\w-]+)", re.IGNORECASE)
@@ -58,6 +60,7 @@ class Pages:
     sleep: Callable[[float], None] = time.sleep
     robots: dict[str, RobotFileParser | None] = field(default_factory=dict)
     last: dict[str, float] = field(default_factory=dict)
+    pauses: dict[str, float] = field(default_factory=dict)
 
     def __post_init__(self):
         self.opener = build_opener(SameHost())
@@ -65,7 +68,8 @@ class Pages:
 
     def ask(self, url: str, extra: dict[str, str] | None = None) -> tuple[bytes, Message]:
         host = urlsplit(url).netloc
-        wait = self.last.get(host, -self.pause) + self.pause - self.clock()
+        pause = self.pauses.get(host, self.pause)
+        wait = self.last.get(host, -pause) + pause - self.clock()
         if wait > 0:
             self.sleep(wait)
         self.last[host] = self.clock()
@@ -85,6 +89,8 @@ class Pages:
             try:
                 content, _ = self.ask(f"{site}/robots.txt")
                 parser.parse(content.decode("utf-8", errors="replace").splitlines())
+                asked = float(parser.crawl_delay(AGENT) or 0)
+                self.pauses[urlsplit(url).netloc] = max(self.pause, min(asked, LONGEST_PAUSE))
             except HTTPError as error:
                 parser = self.robots_after(error, parser)
             except (URLError, OSError, HTTPException, UnicodeError, PageError):
@@ -123,6 +129,8 @@ class Pages:
     def read(self, url: str, may_keep: bool = False) -> str:
         if urlsplit(url).scheme not in self.schemes:
             raise PageError("not_https")
+        if urlsplit(url).path.lower().endswith(OTHER_FILES):
+            raise PageError("not_a_page")
         rules = self.rules_of(url)
         if rules is None:
             raise PageError("robots_unreadable")

@@ -3,25 +3,31 @@ from __future__ import annotations
 import hashlib
 import re
 from dataclasses import dataclass, replace
-from datetime import date
-from itertools import takewhile
+from datetime import date, timedelta
+from itertools import chain, takewhile
 
 from update.dates import FIRST, Found, Span, dates_in, spelled, years_in
-from update.names import places_of
-from update.notices import is_called_off, mentioned, without_harmless, without_paused
+from update.heard import ALONE, DATED, Spots, notices, strongest, without_others_paused
+from update.layout import STAMP, date_over, side_of_dates
+from update.names import Around, is_common, is_title, places_of
+from update.notices import is_called_off, without_harmless
 from update.text import Line
 
 BELOW = 12
-ALONE = {"row", "item", "title"}
+LIVING_MEMORY = 6
+LONGEST = timedelta(days=200)
 BULLET = r"[\s●■◆○◎・【\[<(〇◇□▼\d.]*"
 WHEN = re.compile(
-    BULLET + r"(?:開催日時?|日時|開催日程|日程|期日|会期|開催期間|実施日時?|とき|日にち)(?=[\s:】\]>)|・、/及と\d令]|$)"
+    BULLET
+    + r"(?:開催日時?|日\s?時|開催日程|日程|期日|会期|(?:開催|実施|点灯|点灯期)?期間|開催時期|実施日時?|祭典日時?|例祭日"
+    r"|打ち?上げ日時?|月日|と\s?き|日にち)(?=[\s:】\]>)|・、/及と\d令]|$)"
 )
 ABOUT = re.compile(BULLET + r"(?:(?:開催|実施|イベント)?概要|詳細|基本情報|(?:開催|イベント)情報)[】\]>)]?")
 NAMED = re.compile(BULLET + r"(?:名称|行事名|祭り名|祭礼名|イベント名|催事名|催し名|大会名)(?=[\s:】\]>|]|$)")
-NOW = re.compile(r"本年|今年|今回")
-FOR_ALL = re.compile(r"す?べて|全て|全行事|^(?:備考|お知らせ|注意?)")
-DATED = re.compile(r"現在|時点|更新|掲載|公開")
+OF_THE_FESTIVAL = re.compile(BULLET + r"開催(?:日時?|期間)")
+ELSEWHERE = re.compile(
+    r"関連|おすすめ|オススメ|その他|周辺|(?:ほか|他)の|新着|近く|ピックアップ|ランキング|最近|一覧|前回|昨年"
+)
 
 
 @dataclass(frozen=True)
@@ -33,9 +39,9 @@ class Reading:
     digest: str = ""
 
 
-def years_of(lines: list[Line]) -> set[int]:
+def years_of(lines: list[Line], oldest: int = 0) -> set[int]:
     named = [line.text for line in lines if line.kind in {"title", "heading"} or DATED.search(line.text[:60])]
-    return {year for text in named for year in years_in(text)}
+    return {year for text in named for year in years_in(text) if year >= oldest}
 
 
 def below(lines: list[Line], at: int) -> list[Line]:
@@ -80,23 +86,33 @@ def passage(lines: list[Line], at: int, spots: list[tuple[int, int]]) -> list[Li
 
 
 def says_when(text: str) -> bool:
-    return bool(WHEN.match(text) or FIRST.match(spelled(text)))
+    return bool(WHEN.match(text) or (FIRST.match(spelled(text)) and not STAMP.fullmatch(text)))
 
 
 def date_above(lines: list[Line], at: int, on_page: set[int], today: date) -> bool:
     if at == 0 or lines[at].kind in ALONE or lines[at - 1].kind != "text":
         return False
     found = dates_in(lines[at - 1].text, on_page, today)
-    return bool(found.spans) or found.unsure
+    return bool(found.spans) or found.is_unsure
+
+
+def is_label(line: Line) -> bool:
+    label = WHEN.match(line.text)
+    return bool(label) and (line.kind == "heading" or not line.text[label.end() :].strip(" :】]>)"))
+
+
+def with_labels(part: list[Line]) -> list[tuple[str, Line]]:
+    labelled = []
+    for line, before in zip(part, [None, *part], strict=False):
+        if WHEN.match(line.text):
+            labelled.append((line.text, line))
+        elif before and is_label(before):
+            labelled.append((before.text, line))
+    return labelled
 
 
 def when_lines(part: list[Line]) -> list[Line]:
-    labelled = []
-    for line, before in zip(part, [None, *part], strict=False):
-        after_label = before and before.kind == "heading" and WHEN.match(before.text)
-        if WHEN.match(line.text) or after_label:
-            labelled.append(line)
-    return labelled
+    return [line for _, line in with_labels(part)]
 
 
 def found_in(lines: list[Line], on_page: set[int], today: date) -> Found:
@@ -109,13 +125,13 @@ def found_in(lines: list[Line], on_page: set[int], today: date) -> Found:
 def dates_of(part: list[Line], on_page: set[int], today: date) -> Found:
     is_one_row = part[0].kind == "row" and all(goes_on(line) for line in part[1:])
     own = found_in(part if is_one_row else part[:1], on_page, today)
-    if own.spans or own.unsure:
+    if own.spans or own.is_unsure:
         return own
     labelled = found_in(when_lines(part), on_page, today)
     everything = found_in(part, on_page, today)
-    if len(labelled.spans) == 1 and not labelled.unsure:
+    if len(labelled.spans) == 1 and not labelled.is_unsure:
         return replace(labelled, others=frozenset(everything.spans))
-    return labelled if labelled.spans or labelled.unsure else everything
+    return labelled if labelled.spans or labelled.is_unsure else everything
 
 
 def called_off(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int, dated: set[Span]) -> bool:
@@ -128,86 +144,117 @@ def called_off(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year
 
 
 def why_nothing(found: Found, dated: bool) -> str:
-    if found.unsure and not found.loose:
+    if found.is_unsure and not found.loose:
         return "unproven"
     return "other_year" if dated or found.loose else "date"
+
+
+def goes_on_later(ours: Span, spans: set[Span]) -> bool:
+    return any(ours.start < span.start < ours.start + LONGEST for span in spans)
 
 
 def dated_reading(found: Found, year: int) -> Reading:
     fitting = [span for span in found.spans if span.start.year == year]
     seen = frozenset(found.spans) | found.others
-    if len(fitting) == 1 and not found.unsure:
-        return Reading("found", fitting[0], "", seen)
+    if len(fitting) == 1 and not found.is_unsure and not goes_on_later(fitting[0], found.spans):
+        return Reading("found", fitting[0], "above" if found.is_above else "", seen)
     if fitting or year in found.loose:
         return Reading("unclear", None, "several_dates", seen)
     return Reading("not_found", None, why_nothing(found, bool(seen)), seen)
 
 
-def of_year(text: str, year: int) -> bool:
-    years = years_in(text)
-    return not years or max(years) >= year - 1 or bool(DATED.search(text) or NOW.search(text))
+def named(lines: list[Line], keys: list[str] | tuple[str, ...]) -> Spots:
+    return {at: spots for at, line in enumerate(lines) if (spots := places_of(list(keys), line.text))}
 
 
-def says_something(text: str, year: int) -> bool:
-    return of_year(text, year) and bool(mentioned([text]))
+def is_top(line: Line) -> bool:
+    return line.kind == "title" or (line.kind == "heading" and line.level == 1)
 
 
-def without_others_paused(lines: list[Line], keys: list[str], ours: dict[int, list[tuple[int, int]]]) -> list[Line]:
-    heard, paused = [], 0
-    for at, line in enumerate(lines):
-        text = line.text if at in ours else without_paused(line.text, keys)
-        if at in ours or (line.kind == "heading" and (not paused or line.level <= paused)):
-            paused = line.level if text != line.text else 0
-        heard.append(replace(line, text=text.replace("休止", "") if paused else text))
-    return heard
+def on_top(lines: list[Line], around: Around) -> Spots:
+    tops = {at: line.text for at, line in enumerate(lines) if is_top(line)}
+    return {at: [(0, len(text))] for at, text in tops.items() if is_title(around.title, text)}
 
 
-def is_about_another(line: Line) -> bool:
-    if FOR_ALL.search(line.text):
-        return False
-    if line.kind == "row":
-        return " | " in line.text
-    return line.kind == "item" and bool(FIRST.search(spelled(line.text)))
+def named_around(lines: list[Line], around: Around | None) -> Spots:
+    if not around or not around.own:
+        return {}
+    if tops := on_top(lines, around):
+        return tops
+    is_vague = all(is_common(word) for word in around.own)
+    where = [line for line in lines if is_top(line)] if is_vague else lines
+    return named(lines, around.own) if named(where, [around.place]) else {}
 
 
-def said(lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int) -> list[str]:
-    in_list = all(lines[at].kind in ALONE for at in blocks)
-    ours = [line for at, spots in blocks.items() for line in passage(lines, at, spots)]
-    heard = [line for line in lines if line in ours or not (in_list and is_about_another(line))]
-    return [line.text for line in heard if says_something(line.text, year)]
+def main_labels(lines: list[Line], start: int) -> list[tuple[str, Line]]:
+    ends = (
+        at for at, line in enumerate(lines) if at > start and line.kind == "heading" and ELSEWHERE.search(line.text)
+    )
+    return with_labels(lines[start : next(ends, None)])
 
 
-def named(lines: list[Line], keys: list[str]) -> dict[int, list[tuple[int, int]]]:
-    return {at: spots for at, line in enumerate(lines) if (spots := places_of(keys, line.text))}
+def surest(labels: list[tuple[str, Line]]) -> list[tuple[str, Line]]:
+    return [pair for pair in labels if OF_THE_FESTIVAL.match(pair[0])]
 
 
-def read(lines: list[Line], keys: list[str], year: int, today: date) -> Reading:
-    blocks = named(lines, keys)
+def on_the_page(lines: list[Line], start: int, today: date, year: int) -> Found:
+    labels, on_page = main_labels(lines, start), years_of(lines, today.year - LIVING_MEMORY)
+    everywhere = with_labels(lines)
+    for chosen in (surest(labels), labels, surest(everywhere)):
+        found = found_in([line for _, line in chosen], on_page, today)
+        if len({span for span in found.spans if span.start.year == year}) == 1 and not found.is_unsure:
+            return found
+    return Found()
+
+
+def in_parts(lines: list[Line], blocks: Spots, parts: list[list[Line]], today: date) -> Found:
+    on_page, found = years_of(lines, today.year - LIVING_MEMORY), Found()
+    for at, part in zip(blocks, parts, strict=True):
+        is_heading = lines[at].kind == "heading"
+        side = side_of_dates(lines, at) if is_heading else "below"
+        own = dates_of([part[0], *date_over(lines, at)] if side == "above" else part, on_page, today)
+        if not side or (not is_heading and date_above(lines, at, on_page, today)):
+            found.doubt({span.start.year for span in own.spans})
+        if side:
+            found.add(own)
+        found.is_above = found.is_above or side == "above"
+    return found
+
+
+def dates_beside(lines: list[Line], blocks: Spots, parts: list[list[Line]], today: date, year: int) -> Found:
+    beside = in_parts(lines, blocks, parts, today)
+    if not any(is_top(lines[at]) for at in blocks):
+        return beside
+    start = next((at for at in blocks if lines[at].kind == "heading"), 0)
+    labelled = on_the_page(lines, start, today, year)
+    return replace(labelled, others=beside.others | beside.spans) if labelled.spans else beside
+
+
+def read(lines: list[Line], keys: list[str], year: int, today: date, around: Around | None = None) -> Reading:
+    blocks = named(lines, keys) or named_around(lines, around)
     if not blocks:
         return Reading("not_found", reason="name")
-    on_page, found = years_of(lines), Found()
     parts = [passage(lines, at, spots) for at, spots in blocks.items()]
-    for at, part in zip(blocks, parts, strict=True):
-        found.add(dates_of(part, on_page, today))
-        found.unsure = found.unsure or date_above(lines, at, on_page, today)
-    dated = dated_reading(found, year)
-    facts = [lines[at].text for at in blocks] + sorted(map(str, [*dated.seen, *found.loose, found.unsure]))
-    return with_notices(dated, without_others_paused(lines, keys, blocks), blocks, year, facts)
+    is_page = any(is_top(lines[at]) for at in blocks)
+    found = dates_beside(lines, blocks, parts, today, year)
+    dated, texts = dated_reading(found, year), [lines[at].text for at in blocks]
+    facts = [*texts, *sorted(map(str, [*dated.seen, *found.loose, found.is_unsure]))]
+    own = list(chain.from_iterable(parts))
+    heard = notices(without_others_paused(lines, keys, blocks), blocks, own, year, is_page)
+    if is_long_gone(dated, year):
+        heard = [line for line in heard if years_in(line.text)]
+    is_off = called_off(lines, blocks, year, set(dated.seen))
+    return with_notices(dated, heard, strongest(heard, own, is_page, keys), is_off, facts)
 
 
 def is_long_gone(dated: Reading, year: int) -> bool:
     return bool(dated.seen) and max(span.end.year for span in dated.seen) < year - 1
 
 
-def with_notices(
-    dated: Reading, lines: list[Line], blocks: dict[int, list[tuple[int, int]]], year: int, facts: list[str]
-) -> Reading:
-    heard = said(lines, blocks, year)
-    if is_long_gone(dated, year):
-        heard = [text for text in heard if years_in(text)]
-    digest = hashlib.sha256("\n".join([*facts, *heard]).encode()).hexdigest()[:12]
-    if called_off(lines, blocks, year, set(dated.seen)):
-        return Reading("cancelled", dated.span, "", dated.seen, digest)
+def with_notices(dated: Reading, heard: list[Line], word: str, is_off: bool, facts: list[str]) -> Reading:
+    digest = hashlib.sha256("\n".join([*facts, *(line.text for line in heard)]).encode()).hexdigest()[:12]
+    if is_off:
+        return Reading("cancelled", dated.span, "", dated.seen, digest=digest)
     if heard:
-        return Reading("unclear", dated.span, mentioned(heard), dated.seen, digest)
+        return Reading("unclear", dated.span, word, dated.seen, digest=digest)
     return replace(dated, digest=digest)

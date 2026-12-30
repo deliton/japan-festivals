@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import threading
 from collections import Counter
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -11,6 +12,7 @@ class Site:
     pages: dict[str, str | int] = field(default_factory=dict)
     sent: Counter = field(default_factory=Counter)
     unchanged: Counter = field(default_factory=Counter)
+    before: Callable[[str], object] = lambda _: None
 
     def __enter__(self) -> Site:
         site = self
@@ -35,6 +37,7 @@ class Site:
         return f"{self.address}{path}"
 
     def answer(self, request: BaseHTTPRequestHandler) -> None:
+        self.before(request.path)
         page = self.pages.get(request.path, 404)
         tag = f'"{hash(page)}"'
         if isinstance(page, str) and request.headers.get("If-None-Match") == tag:

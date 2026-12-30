@@ -2,29 +2,29 @@ name: Festival dates
 
 on:
   schedule:
-    - cron: "17 6 * * 1,4"
+    - cron: "17 6 * * *"
       timezone: "Asia/Tokyo"
   workflow_dispatch:
     inputs:
-      everything:
-        description: Read every page, not only the ones that are due, for up to 30 minutes
-        type: boolean
-        default: false
+      within:
+        description: Also read the pages of every festival of the next days, due or not. How many days?
+        type: number
 
 permissions: {}
 
 concurrency:
-  group: festival-dates
+  group: festival-dates-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   look:
     name: Read the pages that are due
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 90
     permissions:
       contents: read
+    outputs:
+      alarms: ${{ steps.read.outputs.alarms }}
     steps:
       - name: Checkout 7.0.1
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -41,9 +41,12 @@ jobs:
           key: festival-pages-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: festival-pages-
       - name: Read the pages
+        id: read
         env:
-          EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
-        run: python3 scripts/data/refresh.py look ${EVERYTHING:+"$EVERYTHING"}
+          WITHIN: ${{ inputs.within }}
+        run: |
+          python3 scripts/data/refresh.py look ${WITHIN:+"--within=$WITHIN"}
+          cat build/refresh/reading.md >> "$GITHUB_STEP_SUMMARY"
       - name: Hand over what was read, upload-artifact 7.0.2
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -55,6 +58,7 @@ jobs:
   propose:
     name: Open the pull request
     needs: look
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
@@ -93,3 +97,20 @@ jobs:
         run: |
           echo "::error::The update looks wrong. The pull request is a draft, look at it before merging."
           exit 1
+
+  healthy:
+    name: The reading reached what it had to
+    needs: [look, propose]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Nothing was left unread
+        env:
+          ALARMS: ${{ needs.look.outputs.alarms }}
+          LOOKED: ${{ needs.look.result }}
+        run: |
+          if [[ "$LOOKED" != "success" || -n "$ALARMS" ]]; then
+            echo "::error::${ALARMS:-The pages were not read.}"
+            exit 1
+          fi

@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from collections import Counter
 
+from update.apply import FOR_GOOD
+
 STOPS = {
     "many_failures": "Many pages could not be read.",
     "many_moved": "Many dates moved at once.",
@@ -87,7 +89,9 @@ def person_lines(report: dict, names: dict[int, str]) -> list[str]:
 
 
 def open_lines(report: dict, names: dict[int, str]) -> list[str]:
-    failed = [f"- Not read ({reason}): {url}" for url, reason in sorted(report["failed"].items())]
+    failed = [
+        f"- Not read ({reason}): {url}" for url, reason in sorted(report["failed"].items()) if reason not in FOR_GOOD
+    ]
     late = [f"- Close, and not checked for over 30 days: {names[number]} ({number})" for number in report["overdue"]]
     late += [
         f"- Has a date on its page, with a year that nothing proves: {names[number]} ({number})"
@@ -95,6 +99,8 @@ def open_lines(report: dict, names: dict[int, str]) -> list[str]:
     ]
     counts = {
         "Read, with no date of this edition on the page": len(report["nothing"]),
+        "Read, with words or dates that do not tell which festival they mean": len(report["unclear"]),
+        "With a page that this reader cannot open (gone, a PDF, closed by robots.txt)": len(report["closed"]),
         "Due, with no page that may be read here": len(report["without_address"]),
         "Due, left for the next run because the time was up": len(report["waiting"]),
     }

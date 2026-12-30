@@ -67,6 +67,11 @@ class SureTests(RefreshCase):
             shutil.rmtree(self.data)
             shutil.copytree(self.saved, self.data)
 
+    def test_a_name_that_is_only_alike_waits_for_a_person(self):
+        self.listed("/summer", TAISHOSUJI)
+        self.site.pages["/summer"] = "<h1>新大正筋縁日</h1><p>開催日：2027年7月24日（土）</p>"
+        self.assertEqual(self.kinds(self.run_update("2027-07-12")), {TAISHOSUJI: "among_others"})
+
     def test_a_page_that_gives_another_day_never_confirms_ours(self):
         self.listed("/summer", TAISHOSUJI)
         for lines in (

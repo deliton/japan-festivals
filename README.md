@@ -162,8 +162,8 @@ Light copies of the photos with an open licence are in [public/photos](public/ph
 
 The result is up to three pull requests, each renewed by every run until it is merged, and closed when nothing of its kind is left:
 
-- **Confirmed by their official page** (`feature/festival-dates-confirmed`): the page gives the day we already expected. It must be the only coming date on the page or in the part about the festival, with its year written, or with the weekday that fits on a page updated in the last 120 days. The run merges it by itself.
-- **To compare with their page** (`feature/festival-dates-review`): days that changed or are now known, our day among other dates, and cancellations. It waits for a person.
+- **Confirmed by their official page** (`feature/festival-dates-confirmed`): the page gives the day we already expected. It must be the only coming date on the page or in the part about the festival, with its year written, or with the weekday that fits on a page updated in the last 120 days. The page must also give the name as we write it, on a line or as its whole title; a title that is only alike waits for a person. The run merges it by itself.
+- **To compare with their page** (`feature/festival-dates-review`): days that changed or are now known, our day among other dates or on the page of a festival with a name like ours, and cancellations. It waits for a person.
 - **Next editions** (`feature/festival-dates-following`): the next year of a festival that is over, from its rule, and the days of the last look. It waits for a person.
 
 Each lists every change with the page it came from and what could not be read. GitHub holds the checks of a pull request opened by a workflow until somebody presses a button, but not the ones a workflow starts by hand, so the run starts them on the branch and waits. It merges only the commit whose checks passed, only when `main` is still the one they ran on, and never after a stop. `MERGE_CONFIRMED: "false"` in the workflow switches the merging off. When two of them change the same town, merge one and let the next run renew the other.

@@ -27,7 +27,7 @@ REASONS = {
 }
 KINDS = {
     "confirmed": "date announced as expected",
-    "among_others": "expected day, among other dates of its page",
+    "among_others": "expected day, with other dates or another form of the name on its page",
     "dated": "day now known",
     "listed": "day given by a page that is not the organiser's",
     "moved": "date changed",

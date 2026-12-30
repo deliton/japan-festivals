@@ -9,7 +9,7 @@ from itertools import chain, takewhile
 from update.dates import FIRST, Found, Span, dates_in, spelled, years_in
 from update.heard import ALONE, Spots, notices, strongest, without_others_paused
 from update.layout import STAMP, date_over, side_of_dates
-from update.names import Around, is_common, is_title, places_of
+from update.names import Around, is_common, is_same_title, is_title, places_of
 from update.notices import is_called_off, without_harmless
 from update.text import Line
 from update.years import LIVING_MEMORY, years_of, years_surely
@@ -182,6 +182,12 @@ def named_around(lines: list[Line], around: Around | None) -> Spots:
     return named(lines, around.own) if named(where, [around.place]) else {}
 
 
+def has_our_name(lines: list[Line], keys: list[str], around: Around | None) -> bool:
+    if named(lines, keys):
+        return True
+    return bool(around) and any(is_top(line) and is_same_title(around.title, line.text) for line in lines)
+
+
 def main_labels(lines: list[Line], start: int) -> list[tuple[str, Line]]:
     ends = (
         at for at, line in enumerate(lines) if at > start and line.kind == "heading" and ELSEWHERE.search(line.text)
@@ -259,7 +265,8 @@ def read(lines: list[Line], keys: list[str], year: int, today: date, around: Aro
     heard = notices(without_others_paused(lines, keys, blocks), blocks, own, year, is_page)
     if is_long_gone(dated, year):
         heard = [line for line in heard if years_in(line.text)]
-    dated = with_only(dated, lines, own, is_page, today)
+    if has_our_name(lines, keys, around):
+        dated = with_only(dated, lines, own, is_page, today)
     is_off = called_off(lines, blocks, year, set(dated.seen))
     return with_notices(dated, heard, strongest(heard, own, is_page, keys), is_off, facts)
 

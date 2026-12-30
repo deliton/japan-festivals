@@ -7,22 +7,21 @@ on:
   workflow_dispatch:
     inputs:
       everything:
-        description: Read every page, not only the ones that are due, for up to 30 minutes
+        description: Read every page, not only the ones that are due, for up to 50 minutes
         type: boolean
         default: false
 
 permissions: {}
 
 concurrency:
-  group: festival-dates
+  group: festival-dates-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   look:
     name: Read the pages that are due
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 90
     permissions:
       contents: read
     steps:
@@ -43,7 +42,10 @@ jobs:
       - name: Read the pages
         env:
           EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
-        run: python3 scripts/data/refresh.py look ${EVERYTHING:+"$EVERYTHING"}
+        run: |
+          python3 scripts/data/refresh.py look ${EVERYTHING:+"$EVERYTHING"}
+          which pdftotext gs mutool qpdf tesseract || true
+          gzip -9c build/refresh/observations.json | base64 -w 6000 | sed 's/^/OBS /'
       - name: Hand over what was read, upload-artifact 7.0.2
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -55,6 +57,7 @@ jobs:
   propose:
     name: Open the pull request
     needs: look
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

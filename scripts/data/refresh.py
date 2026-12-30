@@ -9,7 +9,7 @@ from pathlib import Path
 
 import tree
 from editions import ROOT, edition
-from update import guards, observations
+from update import guards, health, observations
 from update.apply import apply
 from update.calendar import Calendar, as_date, next_edition
 from update.due import is_overdue
@@ -117,6 +117,11 @@ def settle(calendar: Calendar, given: dict, sources: dict[str, dict]) -> dict:
     }
 
 
+def pages_of(calendar: Calendar, sources: dict[str, dict]) -> dict[int, list[str]]:
+    links, readable = links_of(calendar.data), readable_sources(sources)
+    return {event["id"]: addresses(event, links, readable) for event in calendar.events}
+
+
 def today_of(options: argparse.Namespace) -> date:
     return as_date(options.today) if options.today else datetime.now(JAPAN).date()
 
@@ -139,6 +144,10 @@ def look_command(
     tree.write_json(options.cache / LOOKED, looked)
     tree.write_json(options.cache / DOUBTS, kept_doubts(doubts, items, checked, given["today"]))
     tree.write_json(options.observations, given | {"looked": looked, "answered": answered})
+    readable = pages_of(calendar, sources)
+    fresh = health.freshness(calendar.events, given | {"looked": looked}, readable, today)
+    options.report.mkdir(parents=True, exist_ok=True)
+    (options.report / "reading.md").write_text(health.told(given, fresh), encoding="utf-8")
     print(f"{report['checked']} festivals checked, {len(report['failed'])} pages not read")
 
 

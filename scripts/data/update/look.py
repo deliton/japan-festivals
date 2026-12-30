@@ -1,21 +1,23 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field, replace
+from dataclasses import replace
 from datetime import date
 from pathlib import Path
 
+import tiers
 import tree
 
 from update.calendar import Calendar, as_date, first_day, next_edition
 from update.dates import Span
 from update.due import is_due
+from update.gather import Gathered, gather
 from update.names import keys_of
-from update.pages import PageError, Pages
+from update.pages import Pages
 from update.read import Reading, read
-from update.text import Line, lines_of
+from update.text import Line
 
 LOOKED = "looked.json"
-MOST_SECONDS = 1800
+WEEK = 7
 READABLE = {"open", "facts_only"}
 
 
@@ -73,58 +75,42 @@ def failure(event: dict, url: str, reason: str, today: date) -> dict:
     return {"event": event["id"], "url": url, "year": next_edition(event, today)["year"]} | empty
 
 
-@dataclass
-class Reader:
-    pages: Pages
-    names: dict[int, str]
-    today: date
-    may_keep: set[str]
-    read_once: dict[str, list[Line] | str] = field(default_factory=dict)
-
-    def lines(self, url: str) -> list[Line] | str:
-        if url not in self.read_once:
-            try:
-                self.read_once[url] = lines_of(self.pages.read(url, url in self.may_keep))
-            except PageError as error:
-                self.read_once[url] = str(error)
-            except (ValueError, ArithmeticError, RecursionError):
-                self.read_once[url] = "odd_page"
-        return self.read_once[url]
-
-    def observe(self, event: dict, urls: list[str]) -> list[dict]:
-        found = [(url, self.lines(url)) for url in urls]
-        place = self.names.get(event["place"], "")
-        return [
-            failure(event, url, lines, self.today)
-            if isinstance(lines, str)
-            else observation(event, place, url, lines, self.today)
-            for url, lines in found
-        ]
+def observe(event: dict, place: str, urls: list[str], gathered: Gathered, today: date) -> list[dict]:
+    found = [(url, gathered.pages[url]) for url in urls]
+    return [
+        failure(event, url, lines, today)
+        if isinstance(lines, str)
+        else observation(event, place, url, lines, today)
+        for url, lines in found
+    ]
 
 
-def closeness(event: dict, today: date) -> date:
-    return first_day(next_edition(event, today))
+def ranked_events(data: Path) -> set[int]:
+    return {int(number) for number, evidence in tiers.read((data,))["festivals"].items() if tiers.tier_of(evidence)}
 
 
-def due_now(events: list[dict], looked: dict[str, str], today: date, also: set[int]) -> list[dict]:
-    coming = [event for event in events if next_edition(event, today)]
-    return [event for event in coming if event["id"] in also or is_due(event, looked, today)]
+def turn(event: dict, today: date, ranked: set[int]) -> tuple[int, bool, date]:
+    day = first_day(next_edition(event, today))
+    return (day - today).days // WEEK, event["id"] not in ranked, day
+
+
+def due_now(calendar: Calendar, looked: dict[str, str], today: date, also: set[int]) -> list[dict]:
+    ranked = ranked_events(calendar.data)
+    coming = [event for event in calendar.events if next_edition(event, today)]
+    due = [event for event in coming if event["id"] in also or is_due(event, looked, today, ranked)]
+    return sorted(due, key=lambda event: turn(event, today, ranked))
 
 
 def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date, also: set[int]) -> dict:
     links = links_of(calendar.data)
     readable = readable_sources(sources)
     looked = tree.read_json(pages.cache / LOOKED, {})
-    due = due_now(calendar.events, looked, today, also)
-    wanted = [
-        (event, addresses(event, links, readable)) for event in sorted(due, key=lambda row: closeness(row, today))
-    ]
-    reader = Reader(pages, calendar.place_names, today, open_pages(calendar, sources))
-    end = pages.clock() + MOST_SECONDS
-    seen, waiting = [], []
+    wanted = [(event, addresses(event, links, readable)) for event in due_now(calendar, looked, today, also)]
+    gathered = gather(pages, [url for _, urls in wanted for url in urls], open_pages(calendar, sources))
+    names, seen, waiting = calendar.place_names, [], []
     for event, urls in wanted:
-        if pages.clock() < end:
-            seen += reader.observe(event, urls)
+        if gathered.has(urls):
+            seen += observe(event, names.get(event["place"], ""), urls, gathered, today)
         else:
             waiting.append(event["id"])
     return {
@@ -132,5 +118,6 @@ def look(calendar: Calendar, sources: dict[str, dict], pages: Pages, today: date
         "looked": looked,
         "without_address": [event["id"] for event, urls in wanted if not urls],
         "waiting": waiting,
+        "reading": {"pages": len(gathered.pages), "sites": gathered.sites, "seconds": gathered.seconds},
         "observations": seen,
     }

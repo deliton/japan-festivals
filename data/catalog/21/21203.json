@@ -3460,17 +3460,17 @@
    "rule": "F:2:3",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-03",
      "end": "2027-02-03",
      "month": 2,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -3478,7 +3478,7 @@
     {
      "source": "hida-takayama-tourism",
      "url": "https://www.hidatakayama.or.jp/event/detail_2099.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-30"
     }
    ]
   },

@@ -2169,18 +2169,18 @@
    "motif": "general",
    "rule": "M:1",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-01-16",
      "end": "2027-01-16",
      "month": 1,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-27"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -2188,7 +2188,7 @@
     {
      "source": "chiba-tourism",
      "url": "https://maruchiba.jp/event/detail_16205.html",
-     "checked_on": "2026-12-27"
+     "checked_on": "2026-12-30"
     }
    ]
   },

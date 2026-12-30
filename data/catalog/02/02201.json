@@ -904,18 +904,18 @@
    "motif": "general",
    "rule": "M:2",
    "every_years": 1,
-   "basis": "independent_list",
-   "stability": "unchecked",
+   "basis": "announcement",
+   "stability": "announced",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-06",
      "end": "2027-02-07",
      "month": 2,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -923,7 +923,7 @@
     {
      "source": "aomori-tourism",
      "url": "https://aomori-tourism.com/event/detail_9720.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "aomori-tourism",

@@ -491,17 +491,17 @@
    "rule": "SATSUN:2:2",
    "every_years": 1,
    "basis": "independent_list",
-   "stability": "unchecked",
+   "stability": "matched_recent_year",
    "occurrences": [
     {
      "year": 2027,
      "start": "2027-02-13",
      "end": "2027-02-14",
      "month": 2,
-     "state": "expected",
+     "state": "confirmed",
      "alternative_start": null,
      "alternative_end": null,
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-30"
     }
    ],
    "past": [],
@@ -509,7 +509,7 @@
     {
      "source": "yuzawa-city",
      "url": "https://www.city-yuzawa.jp/site/yuzawatrip/686.html",
-     "checked_on": "2026-12-25"
+     "checked_on": "2026-12-30"
     },
     {
      "source": "akita-fan",

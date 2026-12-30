@@ -38,3 +38,21 @@ jobs:
         env:
           WANTED: ${{ inputs.everything && '--everything' || '--since=1 day ago' }}
         run: python3 scripts/search/indexnow.py "$WANTED"
+
+  dates:
+    name: The festival pages were read in the last two days
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Checkout 7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Look for the daily run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/data/ran.sh

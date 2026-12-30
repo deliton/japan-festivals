@@ -11,7 +11,7 @@
   "kobe-matsuri": {"official": true, "match": "kobe-matsuri.com", "name_ja": "神戸まつり", "name_en": "Kobe Festival", "terms": "unstated", "use": "facts_only", "attribution": null},
   "walkerplus": {"match": "walkerplus.com", "name_ja": "ウォーカープラス", "name_en": "Walkerplus", "terms": "reserved", "use": "not_allowed", "attribution": null},
   "jorudan": {"match": "jorudan.co.jp", "name_ja": "ジョルダン", "name_en": "Jorudan", "terms": "reserved", "use": "not_allowed", "attribution": null},
-  "wikipedia": {"match": "wikipedia.org", "name_ja": "ウィキペディア", "name_en": "Wikipedia", "terms": "CC-BY-SA-4.0", "use": "open", "attribution": "Wikipedia"},
+  "wikipedia": {"announces": false, "match": "wikipedia.org", "name_ja": "ウィキペディア", "name_en": "Wikipedia", "terms": "CC-BY-SA-4.0", "use": "open", "attribution": "Wikipedia"},
   "osaka-city": {"official": true, "match": "www.city.osaka.lg.jp", "name_ja": "大阪市ホームページ", "name_en": "City of Osaka website", "terms": "CC-BY-4.0", "use": "open", "attribution": "大阪市ホームページ（大阪市）を加工して作成"},
   "sakai-city": {"official": true, "match": "www.city.sakai.lg.jp", "name_ja": "堺市ホームページ", "name_en": "City of Sakai website", "terms": "reserved", "use": "facts_only", "attribution": null},
   "kishiwada-city": {"official": true, "match": "city.kishiwada.lg.jp", "name_ja": "岸和田市ホームページ", "name_en": "City of Kishiwada website", "terms": "reserved", "use": "facts_only", "attribution": null, "photos": {"pages": "https://www.city.kishiwada.lg.jp/site/photo-bank/", "files": "https://www.city.kishiwada.lg.jp/uploaded/image/", "credit": "写真提供：岸和田市", "accepted_on": "2026-12-25"}},

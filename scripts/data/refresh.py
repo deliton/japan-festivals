@@ -12,7 +12,7 @@ from editions import ROOT, edition
 from update import guards, health, observations
 from update.apply import apply
 from update.calendar import Calendar, as_date, next_edition
-from update.due import is_overdue
+from update.due import days_ahead, is_overdue
 from update.following import add_following
 from update.look import LOOKED, addresses, links_of, look, readable_sources
 from update.pages import Pages
@@ -21,6 +21,7 @@ from update.report import TO_COMPARE, pull_request
 JAPAN = timezone(timedelta(hours=9))
 DOUBTS = "doubts.json"
 OLDEST = timedelta(days=2)
+NONE_MORE = -1000
 
 
 def official_urls(calendar: Calendar, sources: dict[str, dict]) -> set[str]:
@@ -122,6 +123,11 @@ def pages_of(calendar: Calendar, sources: dict[str, dict]) -> dict[int, list[str
     return {event["id"]: addresses(event, links, readable) for event in calendar.events}
 
 
+def within(events: list[dict], today: date, days: int) -> set[int]:
+    coming = ((event["id"], next_edition(event, today)) for event in events)
+    return {number for number, edition_now in coming if edition_now and days_ahead(edition_now, today) < days}
+
+
 def today_of(options: argparse.Namespace) -> date:
     return as_date(options.today) if options.today else datetime.now(JAPAN).date()
 
@@ -134,7 +140,7 @@ def look_command(
     add_following(calendar.events, today)
     checked, before = checked_days(Calendar(calendar.data), today), tree.read_json(options.cache / DOUBTS, {})
     waiting = {int(number) for number, doubt in before.items() if not is_answered(doubt, int(number), checked)}
-    also = {event["id"] for event in calendar.events} if options.everything else waiting
+    also = waiting | within(calendar.events, today, options.within)
     given = look(calendar, sources, pages, today, also) | {"answered": []}
     report = settle(Calendar(calendar.data), given, sources)
     items = told(report)
@@ -184,7 +190,7 @@ def main() -> None:
     parser.add_argument("command", choices=("look", "apply"))
     parser.add_argument("--edition", choices=("open", "full"), default="open")
     parser.add_argument("--today")
-    parser.add_argument("--everything", action="store_true")
+    parser.add_argument("--within", type=int, default=NONE_MORE)
     parser.add_argument("--observations", type=Path, default=ROOT / "build/refresh/observations.json")
     parser.add_argument("--cache", type=Path, default=ROOT / "build/refresh/cache")
     parser.add_argument("--report", type=Path, default=ROOT / "build/refresh")

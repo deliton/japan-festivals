@@ -80,7 +80,7 @@ class RefreshCase(unittest.TestCase):
     def look(self, today: str, everything: bool = False) -> dict:
         options = argparse.Namespace(
             today=today,
-            everything=everything,
+            within=1000 if everything else refresh.NONE_MORE,
             edition="open",
             cache=self.root / "cache",
             observations=self.root / "observations.json",

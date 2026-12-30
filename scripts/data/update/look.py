@@ -22,7 +22,7 @@ READABLE = {"open", "facts_only"}
 
 
 def readable_sources(sources: dict[str, dict]) -> set[str]:
-    return {name for name, source in sources.items() if source["use"] in READABLE}
+    return {name for name, source in sources.items() if source["use"] in READABLE and source.get("announces", True)}
 
 
 def open_pages(calendar: Calendar, sources: dict[str, dict]) -> set[str]:

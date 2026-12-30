@@ -6,10 +6,9 @@ on:
       timezone: "Asia/Tokyo"
   workflow_dispatch:
     inputs:
-      everything:
-        description: Read every page, not only the ones that are due, for up to 50 minutes
-        type: boolean
-        default: false
+      within:
+        description: Also read the pages of every festival of the next days, due or not. How many days?
+        type: number
 
 permissions: {}
 
@@ -41,9 +40,9 @@ jobs:
           restore-keys: festival-pages-
       - name: Read the pages
         env:
-          EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
+          WITHIN: ${{ inputs.within }}
         run: |
-          python3 scripts/data/refresh.py look ${EVERYTHING:+"$EVERYTHING"}
+          python3 scripts/data/refresh.py look ${WITHIN:+"--within=$WITHIN"}
           cat build/refresh/reading.md
           cat build/refresh/reading.md >> $GITHUB_STEP_SUMMARY
           which pdftotext gs mutool qpdf tesseract || true

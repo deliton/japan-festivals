@@ -124,7 +124,7 @@ class AfterProposingTests(unittest.TestCase):
         self.answer("issues", [{"number": 3, "title": "Something else"}, {"number": 4, "title": title}])
         for questions, partial, call in (
             ("true", "false", "issue edit 4"),
-            ("false", "true", "repos/me/festivals/issues"),
+            ("false", "true", "issue edit 4"),
             ("false", "false", "issue close 4"),
         ):
             self.assertEqual(self.run_script("ask.sh", QUESTIONS=questions, PARTIAL=partial), 0)

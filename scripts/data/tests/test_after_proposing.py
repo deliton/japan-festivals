@@ -116,6 +116,14 @@ class AfterProposingTests(unittest.TestCase):
             self.assertEqual(self.run_script("waiting.sh"), status, self.told)
         self.assertIn("Pull request 7 has waited for more than 7 days", self.told)
 
+    def test_a_daily_run_that_did_not_start_is_told(self):
+        for days, status in ((1, 0), (3, 1)):
+            self.answer("run-list-dates.yml", [{"createdAt": f"{datetime.now(UTC) - timedelta(days=days):%FT%TZ}"}])
+            self.assertEqual(self.run_script("ran.sh"), status, self.told)
+        self.answer("run-list-dates.yml", [])
+        self.assertEqual(self.run_script("ran.sh"), 1)
+        self.assertIn("last read on no day", self.told)
+
     def test_one_list_of_questions_is_opened_renewed_and_closed(self):
         title = "Festival dates: questions for a person"
         self.answer("issues", [{"number": 3, "title": "Something else"}])

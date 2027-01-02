@@ -15,6 +15,7 @@ const db = openDatabase(SAMPLE);
 const TARUMI = { lat: 34.63, lon: 135.054 };
 const today = "2027-01-01";
 const all = { today, limit: 100 } as const;
+const pointOf = (wanted: string) => must(shared.places.find(({ name }) => name === wanted));
 const ids = (events: EventSummary[]) => events.map((event) => event.occurrence_id).toSorted((a, b) => a - b);
 
 describe("ranking by place and date", () => {
@@ -84,7 +85,6 @@ describe("the order shared with the app", () => {
     start_date: start,
     end_date: end,
   }));
-  const pointOf = (wanted: string) => must(shared.places.find(({ name }) => name === wanted));
 
   it.each(shared.cases)("on $today from $places", ({ today: day, places, best, date, days }) => {
     const points = places.map(pointOf);
@@ -109,8 +109,10 @@ describe("ranking of what is far away in time", () => {
   });
 
   it("keeps famous festivals ahead of small ones of the same week", () => {
-    const at = (tier: Tier) => score({ ...on("2027-01-09"), tier, state: "expected" }, "2027-01-02", [30]);
-    expect([at(3), at(2), at(1), at(0)]).toEqual([at(0), at(1), at(2), at(3)].toSorted((a, b) => b - a));
+    const week = { ...on("2027-01-09"), state: "expected" } as const;
+    const scores = ([0, 1, 2, 3] as const).map((tier) => score({ ...week, tier }, "2027-01-02", [30]));
+    expect(scores).toEqual(scores.toSorted((a, b) => a - b));
+    expect(new Set(scores).size).toBe(4);
   });
 });
 

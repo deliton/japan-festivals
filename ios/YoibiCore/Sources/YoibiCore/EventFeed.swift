@@ -68,12 +68,12 @@ public struct EventFeed: Sendable {
         return next.values.sorted { $0.id < $1.id }
     }
 
-    private static func precedes(_ left: RankedEvent, _ right: RankedEvent, by sort: EventOrder, from day: Day) -> Bool {
+    private static func precedes(_ left: RankedEvent, _ right: RankedEvent, by sort: EventOrder, from: Day) -> Bool {
         switch sort {
         case .best: break
         case .date:
-            let first = left.event.listPlace(from: day)
-            let second = right.event.listPlace(from: day)
+            let first = left.event.listPlace(from: from)
+            let second = right.event.listPlace(from: from)
             if first != second { return first < second }
         case .distance:
             let near = left.nearest?.kilometres ?? .infinity

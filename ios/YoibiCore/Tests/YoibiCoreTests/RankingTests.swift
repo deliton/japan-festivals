@@ -12,9 +12,10 @@ struct RankingTests {
         for item in shared.cases {
             let today = try #require(Day(item.today))
             let places = try shared.saved(item.places)
+            let events = shared.events.map(\.summary)
             let feed = { (sort: EventOrder) -> [RankedEvent] in
                 EventFeed.make(
-                    events: shared.events.map(\.summary), filter: EventFilter(), places: places, today: today, sort: sort
+                    events: events, filter: EventFilter(), places: places, today: today, sort: sort
                 ).items.compactMap { if case .event(let ranked) = $0 { ranked } else { nil } }
             }
             let best = feed(.best)

@@ -16,7 +16,7 @@ public struct RankedEvent: Identifiable, Hashable, Sendable {
 public struct Ranking: Sendable {
     private static let doubling = 14.0
     private static let otherPlace = 4.0
-    private static let unknownKilometres = 500.0
+    private static let unknownDistance = 500.0
     private static let mostLeft = 14.0
     private static let noDay = 365.0
     private static let last = -1000.0
@@ -55,7 +55,7 @@ public struct Ranking: Sendable {
 
     private func distance(to event: EventSummary, _ size: FestivalSize) -> Double {
         places.map { place in
-            let kilometres = event.place.coordinate.map { place.coordinate.kilometres(to: $0) } ?? Self.unknownKilometres
+            let kilometres = event.place.coordinate.map { place.coordinate.kilometres(to: $0) } ?? Self.unknownDistance
             return Self.doubling * log2(1 + kilometres / size.reach) + (place.slot == .home ? 0 : Self.otherPlace)
         }.min() ?? 0
     }

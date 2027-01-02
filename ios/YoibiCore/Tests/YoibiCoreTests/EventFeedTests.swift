@@ -74,8 +74,10 @@ struct EventFeedTests {
         let soon = Fixture.event(1, start: "2028-07-02", state: .confirmed)
         let later = Fixture.event(2, start: "2028-07-20", state: .confirmed)
         let running = Fixture.event(3, start: "2028-06-10", end: "2028-07-10", state: .confirmed)
-        #expect(feed([later, running, soon], period).items.map(\.id) == ["event-1", "event-3", "event-2"])
-        #expect(feed([later, running, soon], period, sort: .date).items.map(\.id) == ["event-1", "event-3", "event-2"])
+        for sort in [EventOrder.best, .date] {
+            let items = feed([later, running, soon], period, sort: sort).items
+            #expect(items.map(\.id) == ["event-1", "event-3", "event-2"])
+        }
     }
 
     @Test func aQuietWeekNamesTheNextEvent() {

@@ -6,7 +6,7 @@ import { isLang, todayInJapan } from "@/lib/dates";
 import { daysAhead } from "@/lib/edition";
 import { loadEvent } from "../../../_data/event-page";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 interface Address {
   lang: string;

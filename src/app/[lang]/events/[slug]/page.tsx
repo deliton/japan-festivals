@@ -23,9 +23,7 @@ import { eventName } from "@/lib/text";
 import { areaSteps } from "../../../_data/areas";
 import { loadEvent, sameDaysNearby } from "../../../_data/event-page";
 
-export const revalidate = 3600;
-
-export const generateStaticParams = () => [];
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/events/[slug]">): Promise<Metadata> {
   const { lang, slug } = await params;

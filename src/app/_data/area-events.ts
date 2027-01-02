@@ -3,7 +3,7 @@ import { fillCells } from "@/components/event/fill";
 import type { CardEvent } from "@/components/event/types";
 import { all, database, first } from "@/lib/db";
 import { listEvents } from "@/lib/queries";
-import { score } from "@/lib/ranking";
+import { listDay, score } from "@/lib/ranking";
 import type { EventSummary, State } from "@/lib/types";
 import { areaFilters } from "./area-filters";
 
@@ -16,9 +16,6 @@ export function dataYear(today: string): number {
   ]);
   return row?.year ?? wanted;
 }
-
-const sortDay = ({ start_date, year, month }: EventSummary): string =>
-  start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
 
 export const eventsIn = cache((code: string): EventSummary[] =>
   listEvents(database(), areaFilters(code), ALL).items.map((event) => ({
@@ -38,15 +35,14 @@ export function onlyInOtherYears<Listed extends Pick<EventSummary, "id" | "year"
 export function isAhead(event: EventSummary, today: string): boolean {
   if (event.state === "cancelled") return false;
   if (event.end_date) return event.end_date >= today;
-  return event.month !== null && sortDay(event) >= today;
+  return event.month !== null && listDay(event, today) >= today;
 }
 
 export function nextCards(events: readonly EventSummary[], today: string, order: "date" | "best"): CardEvent[] {
   const ahead = events.filter((event) => isAhead(event, today));
-  if (order === "date") return fillCells(ahead);
   const ranked = ahead
-    .map((event) => ({ event, value: score(event, today, []) }))
-    .toSorted((a, b) => b.value - a.value);
+    .map((event) => ({ event, day: order === "date" ? listDay(event, today) : "", value: score(event, today, []) }))
+    .toSorted((a, b) => a.day.localeCompare(b.day) || b.value - a.value);
   return fillCells(ranked.map(({ event }) => event));
 }
 

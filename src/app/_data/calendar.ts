@@ -4,7 +4,7 @@ import { isDate } from "@/lib/dates";
 import { database } from "@/lib/db";
 import { type Filters, listEvents } from "@/lib/queries";
 import { rankOf } from "@/lib/rank";
-import { score } from "@/lib/ranking";
+import { distancesTo, score } from "@/lib/ranking";
 import { type State, STATES } from "@/lib/types";
 import { type Chosen, type SearchParams, single } from "./calendar-scope";
 import { everySpan } from "./days";
@@ -47,7 +47,7 @@ function eventRows(filters: Filters, { scope, tier }: Shown, day: string): Ranke
   const ranked = inside
     .map((event) => {
       const km = nearest(event, points);
-      return { event, km, value: score(event, day, km === null ? [] : [km]) };
+      return { event, km, value: score(event, day, distancesTo(event, points)) };
     })
     .toSorted((a, b) => b.value - a.value || a.event.id - b.event.id);
   const { shown, rest } = rowsToShow(ranked, scope, ROWS);

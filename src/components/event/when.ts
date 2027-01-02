@@ -21,6 +21,17 @@ export function shortWhen(event: Dated, lang: Lang, today: string): string {
   return lang === "ja" ? `${text}ごろ` : `Around ${text}`;
 }
 
+export const hasBegun = ({ start_date, end_date }: Dated, today: string): boolean =>
+  start_date !== null && end_date !== null && start_date < today && today <= end_date;
+
+export function nextWhen(event: Dated, lang: Lang, today: string): string {
+  if (!hasBegun(event, today)) return shortWhen(event, lang, today);
+  const until = withoutYear(rangeText(event.end_date ?? "", event.end_date ?? "", lang), lang);
+  const unsure = event.state === "uncertain";
+  if (lang === "ja") return `${until}${unsure ? "ごろ" : ""}まで`;
+  return `Until ${unsure ? "around " : ""}${until}`;
+}
+
 export const thisWeekend = (today: string): Days => weekendsAt(today).now;
 
 interface SoonWords {

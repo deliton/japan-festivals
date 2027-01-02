@@ -1,34 +1,63 @@
-import { daysBetween } from "./dates";
-import type { EventSummary, Rank, Scale, State } from "./types";
+import { addDays, daysBetween } from "./dates";
+import { isOver } from "./edition";
+import { distanceKm, type Point } from "./geo";
+import type { Dated, EventSummary, Rank, Scale, State } from "./types";
 
-const REACH_KM: Record<Scale, number> = { neighbourhood: 8, regional: 25, national: 200 };
-const FAME: Record<Scale, number> = { neighbourhood: 6, regional: 12, national: 20 };
-const RANK_REACH_KM: Record<Rank, number> = { 1: 40, 2: 80, 3: 200 };
-const RANK_FAME: Record<Rank, number> = { 1: 20, 2: 30, 3: 40 };
-const CERTAINTY: Record<State, number> = {
-  confirmed: 1,
-  expected: 0.75,
-  uncertain: 0.4,
-  month_only: 0.15,
-  cancelled: 0,
+interface Size {
+  days: number;
+  reachKm: number;
+}
+
+const SCALE: Record<Scale, Size> = {
+  neighbourhood: { days: 45, reachKm: 5 },
+  regional: { days: 34, reachKm: 12 },
+  national: { days: 28, reachKm: 30 },
 };
-const HOME_WEIGHT = 1;
-const OTHER_WEIGHT = 0.8;
+const RANK: Record<Rank, Size> = {
+  1: { days: 22, reachKm: 20 },
+  2: { days: 10, reachKm: 40 },
+  3: { days: 0, reachKm: 60 },
+};
+const DOUBT: Record<State, number> = { confirmed: 0, expected: 3, uncertain: 10, month_only: 14, cancelled: 0 };
+const DOUBLING = 14;
+const OTHER_PLACE = 4;
+const UNKNOWN_KM = 500;
+const MOST_LEFT = 14;
+const NO_DAY = 365;
+const LAST = -1000;
 
 export type Rankable = Pick<EventSummary, "state" | "scale" | "tier" | "start_date" | "end_date" | "month" | "year">;
 
-const lastDay = ({ end_date, year, month }: Rankable) =>
-  end_date ?? `${year}-${String(month ?? 12).padStart(2, "0")}-31`;
+export const distancesTo = ({ lat, lon }: Pick<EventSummary, "lat" | "lon">, places: readonly Point[]): number[] =>
+  places.map((place) => (lat === null || lon === null ? UNKNOWN_KM : distanceKm(place, { lat, lon })));
 
-export function score(event: Rankable, today: string, distances: number[]): number {
-  if (event.state === "cancelled") return 0;
-  const reach = event.tier ? RANK_REACH_KM[event.tier] : REACH_KM[event.scale];
-  const fame = event.tier ? RANK_FAME[event.tier] : FAME[event.scale];
-  const day = event.start_date ?? (event.month ? `${event.year}-${String(event.month).padStart(2, "0")}-15` : null);
-  const soon = day && lastDay(event) >= today ? 0.5 ** (Math.max(0, daysBetween(today, day)) / 14) : 0;
-  const near = Math.max(
-    0,
-    ...distances.map((km, index) => (index === 0 ? HOME_WEIGHT : OTHER_WEIGHT) * 0.5 ** (km / reach)),
-  );
-  return 35 * soon + 35 * near + fame + 10 * CERTAINTY[event.state];
+function monthEnd(year: number, month: number): string {
+  const next = month === 12 ? `${year + 1}-01` : `${year}-${String(month + 1).padStart(2, "0")}`;
+  return addDays(`${next}-01`, -1);
 }
+
+function waitOf(event: Rankable, today: string): number {
+  const { start_date: start, end_date: end, year, month } = event;
+  if (isOver(event, today)) return NO_DAY;
+  if (start && end)
+    return start >= today ? daysBetween(today, start) : Math.min(MOST_LEFT, daysBetween(today, end) / 2);
+  return month === null ? NO_DAY : Math.max(0, daysBetween(today, monthEnd(year, month)));
+}
+
+export function score(event: Rankable, today: string, distances: readonly number[]): number {
+  if (event.state === "cancelled") return LAST;
+  const { days, reachKm } = event.tier ? RANK[event.tier] : SCALE[event.scale];
+  const ways = distances.map((km, index) => DOUBLING * Math.log2(1 + km / reachKm) + (index === 0 ? 0 : OTHER_PLACE));
+  const far = ways.length > 0 ? Math.min(...ways) : 0;
+  return -(waitOf(event, today) + days + far + DOUBT[event.state]);
+}
+
+export function listDay({ start_date, end_date, year, month }: Dated, today: string): string {
+  if (start_date && end_date) return start_date >= today ? start_date : end_date;
+  return `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
+}
+
+export const byListDay =
+  (today: string) =>
+  (a: Dated, b: Dated): number =>
+    listDay(a, today).localeCompare(listDay(b, today));

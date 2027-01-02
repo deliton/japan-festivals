@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { hasCountdown, shortWhen, soonText } from "@/components/event/when";
+import { hasCountdown, nextWhen, shortWhen, soonText } from "@/components/event/when";
 import type { State } from "@/lib/types";
 
 const TODAY = "2027-10-06";
@@ -40,5 +40,15 @@ describe("the date of a card", () => {
     expect(shortWhen(dated("2027-10-02", "2027-10-06"), "en", TODAY)).toBe("Sat, Oct 2 – Wed, Oct 6");
     expect(shortWhen(dated("2027-10-05", "2027-10-05"), "ja", TODAY)).toBe("2027年10月5日(火)");
     expect(shortWhen(dated("2027-10-05", "2027-10-05"), "ja", "2027-10-05")).toBe("10月5日(火)");
+  });
+
+  it("says until when once a festival has begun", () => {
+    const run = dated("2027-09-25", "2027-10-11");
+    expect(nextWhen(run, "ja", "2027-10-06")).toBe("10月11日(月)まで");
+    expect(nextWhen(run, "en", "2027-10-06")).toBe("Until Mon, Oct 11");
+    expect(nextWhen({ ...run, state: "uncertain" }, "ja", "2027-10-06")).toBe("10月11日(月)ごろまで");
+    expect(nextWhen({ ...run, state: "uncertain" }, "en", "2027-10-06")).toBe("Until around Mon, Oct 11");
+    expect(nextWhen(run, "ja", "2027-09-25")).toBe("9月25日(土)〜10月11日(月)");
+    expect(nextWhen(run, "ja", "2027-10-12")).toBe(shortWhen(run, "ja", "2027-10-12"));
   });
 });

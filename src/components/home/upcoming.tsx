@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { Lang } from "@/lib/dates";
+import { type Lang, todayInJapan } from "@/lib/dates";
+import { byListDay } from "@/lib/ranking";
 import { useTodaySince } from "../event/today";
 import type { CardEvent } from "../event/types";
 import { isInJapan, nearParameter, type Origin, useOrigins, useVisit } from "../places/store";
@@ -19,7 +20,7 @@ async function loadNear(near: string): Promise<CardEvent[]> {
   );
   if (!answer.ok) throw new Error(`events answered ${answer.status}`);
   const { items } = (await answer.json()) as { items: CardEvent[] };
-  return items.toSorted((a, b) => (a.start_date ?? "").localeCompare(b.start_date ?? ""));
+  return items.toSorted(byListDay(todayInJapan()));
 }
 
 const NO_ORIGINS: readonly Origin[] = [];

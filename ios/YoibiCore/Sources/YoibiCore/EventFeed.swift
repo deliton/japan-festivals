@@ -34,11 +34,13 @@ public struct EventFeed: Sendable {
     public static func make(
         events: [EventSummary], filter: EventFilter, places: [SavedPlace], today: Day, sort: EventOrder
     ) -> EventFeed {
-        let ranking = Ranking(today: today, places: places)
+        let period = filter.period.days(from: today)
+        let first = max(today, period?.lowerBound ?? today)
+        let ranking = Ranking(today: first, places: places)
         let ranked = upcoming(events, filter: filter, places: places, today: today).map { ranking.rank($0) }
-        let sorted = ranked.sorted { precedes($0, $1, by: sort) }
-        let isSingleDay = filter.period.days(from: today).map { $0.lowerBound == $0.upperBound } ?? false
-        let folded = sort == .distance || isSingleDay ? sorted.map(FeedItem.event) : fold(sorted, today: today)
+        let sorted = ranked.sorted { precedes($0, $1, by: sort, from: first) }
+        let isSingleDay = period.map { $0.lowerBound == $0.upperBound } ?? false
+        let folded = sort == .distance || isSingleDay ? sorted.map(FeedItem.event) : fold(sorted, from: first)
         return EventFeed(
             items: withAdverts(folded),
             isQuietWeek: filter.isDefault && !places.isEmpty && isQuiet(ranked, today: today)
@@ -66,10 +68,13 @@ public struct EventFeed: Sendable {
         return next.values.sorted { $0.id < $1.id }
     }
 
-    private static func precedes(_ left: RankedEvent, _ right: RankedEvent, by sort: EventOrder) -> Bool {
+    private static func precedes(_ left: RankedEvent, _ right: RankedEvent, by sort: EventOrder, from day: Day) -> Bool {
         switch sort {
         case .best: break
-        case .date: if left.event.sortDay != right.event.sortDay { return left.event.sortDay < right.event.sortDay }
+        case .date:
+            let first = left.event.listPlace(from: day)
+            let second = right.event.listPlace(from: day)
+            if first != second { return first < second }
         case .distance:
             let near = left.nearest?.kilometres ?? .infinity
             let far = right.nearest?.kilometres ?? .infinity
@@ -78,12 +83,10 @@ public struct EventFeed: Sendable {
         return left.score != right.score ? left.score > right.score : left.id < right.id
     }
 
-    private static func fold(_ events: [RankedEvent], today: Day) -> [FeedItem] {
+    private static func fold(_ events: [RankedEvent], from first: Day) -> [FeedItem] {
         func foldDay(_ ranked: RankedEvent) -> Day? {
-            guard ranked.event.rank == nil, ranked.event.scale == .neighbourhood, let start = ranked.event.start else {
-                return nil
-            }
-            return max(start, today)
+            guard ranked.event.rank == nil, ranked.event.scale == .neighbourhood else { return nil }
+            return ranked.event.listDay(from: first)
         }
         var totals: [Day: Int] = [:]
         for day in events.compactMap(foldDay) { totals[day, default: 0] += 1 }
@@ -135,7 +138,7 @@ public struct EventFeed: Sendable {
         let ranking = Ranking(today: today, places: places)
         let dated = upcoming(events, on: today).filter { $0.start != nil }.map { ranking.rank($0) }
         let near = dated.filter { ($0.nearest?.kilometres ?? .infinity) <= Double(EventFilter.defaultRadius) }
-        return near.min { precedes($0, $1, by: .date) }
+        return near.min { precedes($0, $1, by: .date, from: today) }
     }
 }
 
@@ -144,5 +147,14 @@ extension EventSummary {
         if let start { return start }
         if let yearMonth { return yearMonth.last + 1 }
         return Day(year: year, month: 12, day: 31) + 1
+    }
+
+    func listDay(from today: Day) -> Day? {
+        guard let start, let end else { return nil }
+        return start >= today ? start : end
+    }
+
+    fileprivate func listPlace(from today: Day) -> Int {
+        listDay(from: today).map { 2 * $0.number } ?? 2 * sortDay.number - 1
     }
 }

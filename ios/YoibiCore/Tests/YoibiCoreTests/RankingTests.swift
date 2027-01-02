@@ -1,3 +1,4 @@
+import Foundation
 import Testing
 
 @testable import YoibiCore
@@ -5,22 +6,31 @@ import Testing
 struct RankingTests {
     private let ranking = Ranking(today: Fixture.today, places: Fixture.places)
 
-    @Test func matchesTheWorkedExampleOfTheBrief() {
-        let regional = Fixture.event(1, start: "2027-10-10", at: Fixture.coordinate(6, southOf: Fixture.home)) {
-            $0.scale = .regional
+    @Test func agreesWithTheSharedCases() throws {
+        let shared = try SharedOrder.read()
+        #expect(!shared.cases.isEmpty)
+        for item in shared.cases {
+            let today = try #require(Day(item.today))
+            let places = try shared.saved(item.places)
+            let feed = { (sort: EventOrder) -> [RankedEvent] in
+                EventFeed.make(
+                    events: shared.events.map(\.summary), filter: EventFilter(), places: places, today: today, sort: sort
+                ).items.compactMap { if case .event(let ranked) = $0 { ranked } else { nil } }
+            }
+            let best = feed(.best)
+            #expect(best.map(\.id) == item.best, "\(item.today) \(item.places)")
+            #expect(feed(.date).map(\.id) == item.date, "\(item.today) \(item.places)")
+            #expect(zip(best, item.days).allSatisfy { abs($0.score + $1) < 0.5 })
         }
-        let near = Fixture.event(2, start: "2027-10-08", at: Fixture.coordinate(1, southOf: Fixture.home))
-        let uncertain = Fixture.event(3, state: .uncertain, at: Fixture.coordinate(1.7, southOf: Fixture.home))
-        let monthOnly = Fixture.event(
-            4, start: nil, state: .monthOnly, at: Fixture.coordinate(2, southOf: Fixture.second)
-        ) {
-            $0.scale = .regional
-            $0.month = 10
-        }
-        #expect(abs(ranking.score(regional) - 76.5) < 0.3)
-        #expect(abs(ranking.score(near) - 75.8) < 0.3)
-        #expect(abs(ranking.score(uncertain) - 68.9) < 0.3)
-        #expect(abs(ranking.score(monthOnly) - 61.3) < 0.3)
+    }
+
+    @Test func goldOfTenMonthsFromNowWaitsForItsTime() {
+        let nearHome = Fixture.coordinate(1, southOf: Fixture.home)
+        let gold = Fixture.event(1, start: "2028-08-05", state: .confirmed, at: nearHome) { $0.rank = .gold }
+        let small = Fixture.event(
+            2, start: "2028-02-05", state: .uncertain, at: Coordinate(latitude: 43.06, longitude: 141.35)
+        )
+        #expect(ranking.score(small) > ranking.score(gold))
     }
 
     @Test func aRankCountsAsNearFromFarther() {
@@ -29,12 +39,12 @@ struct RankingTests {
             ranking.score(Fixture.event(1, at: coordinate) { $0.rank = rank })
         }
         #expect(scores == scores.sorted())
-        #expect(scores[1] > scores[0] + 13)
-        #expect(scores[3] > scores[0] + 34)
+        #expect(Set(scores).count == scores.count)
     }
 
     @Test func cancelledIsNeverRanked() {
-        #expect(ranking.score(Fixture.event(1, state: .cancelled)) == 0)
+        let farAway = Fixture.event(2, start: "2029-10-09", state: .uncertain)
+        #expect(ranking.score(Fixture.event(1, state: .cancelled)) < ranking.score(farAway))
     }
 
     @Test func findsTheNearestPlace() throws {
@@ -43,5 +53,61 @@ struct RankingTests {
         #expect(nearest.place == Fixture.second)
         #expect(abs(nearest.kilometres - 2) < 0.05)
         #expect(ranking.rank(Fixture.event(2)).nearest == nil)
+    }
+}
+
+private struct SharedOrder: Decodable {
+    struct Place: Decodable {
+        let name: String
+        let lat: Double
+        let lon: Double
+    }
+
+    struct Festival: Decodable {
+        let id: Int
+        let scale: EventScale
+        let rank: Int
+        let state: DateState
+        let start: String?
+        let end: String?
+        let year: Int
+        let month: Int
+        let lat: Double?
+        let lon: Double?
+
+        var summary: EventSummary {
+            let coordinate = lat.flatMap { lat in lon.map { Coordinate(latitude: lat, longitude: $0) } }
+            return Fixture.event(id, start: start, state: state, at: coordinate) {
+                $0.end = end
+                $0.scale = scale
+                $0.rank = Rank(rawValue: rank)
+                $0.year = year
+                $0.month = month
+            }
+        }
+    }
+
+    struct Case: Decodable {
+        let today: String
+        let places: [String]
+        let best: [Int]
+        let date: [Int]
+        let days: [Double]
+    }
+
+    let places: [Place]
+    let events: [Festival]
+    let cases: [Case]
+
+    static func read() throws -> SharedOrder {
+        let file = Fixture.repository.appendingPathComponent("data/ranking-cases.json")
+        return try JSONDecoder().decode(SharedOrder.self, from: Data(contentsOf: file))
+    }
+
+    func saved(_ names: [String]) throws -> [SavedPlace] {
+        try zip(PlaceSlot.allCases, names).map { slot, name in
+            let place = try #require(places.first { $0.name == name })
+            return SavedPlace(slot: slot, name: name, latitude: place.lat, longitude: place.lon)
+        }
     }
 }

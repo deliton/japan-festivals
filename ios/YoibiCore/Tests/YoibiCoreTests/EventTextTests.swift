@@ -20,6 +20,21 @@ struct EventTextTests {
         #expect(english.when(month) == "November")
     }
 
+    @Test func saysUntilWhenOnceAFestivalHasBegun() {
+        let running = Fixture.event(1, start: "2027-09-25", end: "2027-10-11")
+        #expect(japanese.nextWhen(running) == "10月11日(月)まで")
+        #expect(english.nextWhen(running) == "Until Mon, Oct 11")
+        let around = Fixture.event(2, start: "2027-09-25", end: "2027-10-11", state: .uncertain)
+        #expect(japanese.nextWhen(around) == "10月11日(月)ごろまで")
+        #expect(english.nextWhen(around) == "Until around Mon, Oct 11")
+        for start in ["2027-10-05", "2027-10-06"] {
+            let ahead = Fixture.event(3, start: start, end: "2027-10-11")
+            #expect(japanese.nextWhen(ahead) == japanese.when(ahead))
+        }
+        let over = Fixture.event(4, start: "2027-09-25", end: "2027-10-04")
+        #expect(japanese.nextWhen(over) == japanese.when(over))
+    }
+
     @Test func saysWhyAnEventIsThere() {
         let ranking = Ranking(today: Fixture.today, places: Fixture.places)
         func reasons(_ event: EventSummary) -> [String?] { [japanese, english].map { $0.reason(ranking.rank(event)) } }

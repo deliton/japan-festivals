@@ -62,6 +62,22 @@ struct EventFeedTests {
         #expect(feed(events, sort: .date).items.map(\.id) == ["event-2", "event-1", "event-3"])
     }
 
+    @Test func whatHasBegunStandsAtItsLastDay() {
+        let running = Fixture.event(1, start: "2027-08-20", end: "2027-10-20")
+        let events = [running, near(2, "2027-10-07"), near(3, "2027-10-31")]
+        #expect(feed(events, sort: .date).items.map(\.id) == ["event-2", "event-1", "event-3"])
+    }
+
+    @Test func aChosenPeriodIsRankedFromItsFirstDay() {
+        let days = Day(year: 2028, month: 7, day: 1)...Day(year: 2028, month: 7, day: 31)
+        let period = EventFilter(period: .range(days.lowerBound, days.upperBound))
+        let soon = Fixture.event(1, start: "2028-07-02", state: .confirmed)
+        let later = Fixture.event(2, start: "2028-07-20", state: .confirmed)
+        let running = Fixture.event(3, start: "2028-06-10", end: "2028-07-10", state: .confirmed)
+        #expect(feed([later, running, soon], period).items.map(\.id) == ["event-1", "event-3", "event-2"])
+        #expect(feed([later, running, soon], period, sort: .date).items.map(\.id) == ["event-1", "event-3", "event-2"])
+    }
+
     @Test func aQuietWeekNamesTheNextEvent() {
         let events = [near(1, "2027-11-09"), near(2, "2027-11-20"), near(3, "2027-10-06", kilometres: 90)]
         #expect(feed(events).isQuietWeek)

@@ -6,7 +6,7 @@ import { Distance } from "../event/distance";
 import { StateBadge } from "../event/state-badge";
 import type { CardEvent } from "../event/types";
 import { TypeIcon } from "../event/type-icon";
-import { shortWhen, soonText } from "../event/when";
+import { hasBegun, nextWhen, soonText } from "../event/when";
 import { BigDate, dateParts } from "../landing/big-date";
 import type { Origin } from "../places/store";
 import styles from "./upcoming.module.css";
@@ -27,7 +27,7 @@ export function DateRow({ event, lang, today, origins }: Props) {
   return (
     <li>
       <Link href={eventPath(event, lang)} prefetch={false}>
-        <BigDate parts={dateParts(event, lang)} />
+        <BigDate parts={dateParts(hasBegun(event, today) ? { ...event, start_date: event.end_date } : event, lang)} />
         <span className={styles.name}>
           <strong>{name}</strong>
           {name !== original && <span lang="ja">{original}</span>}
@@ -38,7 +38,7 @@ export function DateRow({ event, lang, today, origins }: Props) {
           </span>
         </span>
         <span className={styles.when}>
-          {shortWhen(event, lang, today)}
+          {nextWhen(event, lang, today)}
           {soon && <b>{soon}</b>}
         </span>
         <StateBadge state={event.state} lang={lang} />

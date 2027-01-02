@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
+import shared from "../data/ranking-cases.json";
 import { openDatabase } from "@/lib/db";
+import { isOver } from "@/lib/edition";
 import { distanceKm } from "@/lib/geo";
 import { must } from "@/lib/must";
 import { listEvents } from "@/lib/queries";
-import { rankEvents } from "@/lib/ranked";
-import { score } from "@/lib/ranking";
-import type { EventSummary } from "@/lib/types";
+import { inOrder, rankEvents } from "@/lib/ranked";
+import { listDay, score } from "@/lib/ranking";
+import type { EventSummary, Scale, State, Tier } from "@/lib/types";
 import { makeVersions } from "./versions";
 import { SAMPLE } from "./expectations";
 
@@ -52,7 +54,7 @@ describe("ranking by place and date", () => {
       start_date: today,
       end_date: today,
     } as const;
-    expect(score(event, today, [0]) - score(event, today, [1000, 0])).toBeCloseTo(7);
+    expect(score(event, today, [0]) - score(event, today, [1000, 0])).toBeCloseTo(4);
   });
 });
 
@@ -69,23 +71,56 @@ describe("ranking of crowded days", () => {
     const first = rankEvents(crowded, {}, { today, sort: "best", fold: true, limit: 1 });
     expect(first).toMatchObject({ total: 26, next: 1, folded: [] });
   });
+});
 
-  it("scores the worked example of the design brief", () => {
-    const base = {
-      tier: 0,
-      scale: "neighbourhood",
-      state: "expected",
-      month: 10,
-      year: 2027,
-      end_date: "2027-10-10",
-    } as EventSummary;
-    const at = (change: Partial<EventSummary>, km: number) => score({ ...base, ...change }, "2027-10-05", [km]);
-    expect(at({ start_date: "2027-10-10", scale: "regional" }, 6)).toBeCloseTo(76.5, 0);
-    expect(at({ start_date: "2027-10-08" }, 1)).toBeCloseTo(75.8, 1);
-    expect(at({ start_date: "2027-10-09", state: "uncertain" }, 2)).toBeCloseTo(68.1, 0);
-    expect(at({ start_date: "2027-10-09", state: "cancelled" }, 0)).toBe(0);
-    expect(score({ ...base, start_date: "2027-10-09", tier: 3 }, "2027-10-05", [999, 187])).toBeCloseTo(90.9, 0);
-    expect(at({ start_date: "2027-10-09", tier: 2 }, 40)).toBeGreaterThan(at({ start_date: "2027-10-09" }, 1));
+describe("the order shared with the app", () => {
+  const rows = shared.events.map(({ id, rank, start, end, ...event }) => ({
+    ...event,
+    id,
+    occurrence_id: id,
+    tier: rank as Tier,
+    scale: event.scale as Scale,
+    state: event.state as State,
+    start_date: start,
+    end_date: end,
+  }));
+  const pointOf = (wanted: string) => must(shared.places.find(({ name }) => name === wanted));
+
+  it.each(shared.cases)("on $today from $places", ({ today: day, places, best, date, days }) => {
+    const points = places.map(pointOf);
+    const ahead = rows.filter((event) => event.state !== "cancelled" && !isOver(event, day));
+    const ranked = inOrder(ahead, points, day, "best");
+    expect(ranked.map(({ row }) => row.id)).toEqual(best);
+    ranked.forEach(({ value }, index) => {
+      expect(value).toBeCloseTo(-must(days[index]), 0);
+    });
+    expect(inOrder(ahead, points, day, "date").map(({ row }) => row.id)).toEqual(date);
+  });
+});
+
+describe("ranking of what is far away in time", () => {
+  const event = { scale: "national", month: null, year: 2027 } as const;
+  const on = (start_date: string) => ({ ...event, start_date, end_date: start_date });
+
+  it("never puts gold ten months away above anything of the next four months", () => {
+    const gold = score({ ...on("2027-11-02"), tier: 3, state: "confirmed" }, "2027-01-02", [0]);
+    const least = { tier: 0, scale: "neighbourhood", state: "uncertain" } as const;
+    expect(score({ ...on("2027-05-02"), ...least }, "2027-01-02", [2000])).toBeGreaterThan(gold);
+  });
+
+  it("keeps famous festivals ahead of small ones of the same week", () => {
+    const at = (tier: Tier) => score({ ...on("2027-01-09"), tier, state: "expected" }, "2027-01-02", [30]);
+    expect([at(3), at(2), at(1), at(0)]).toEqual([at(0), at(1), at(2), at(3)].toSorted((a, b) => b - a));
+  });
+});
+
+describe("the day a festival stands at in the list", () => {
+  const run = { start_date: "2026-11-20", end_date: "2027-03-14", month: 11, year: 2026, state: "confirmed" } as const;
+
+  it("is the first day, and the last one once it has begun", () => {
+    expect(listDay(run, "2026-11-20")).toBe("2026-11-20");
+    expect(listDay(run, "2027-01-02")).toBe("2027-03-14");
+    expect(listDay({ ...run, start_date: null, end_date: null }, "2026-11-02")).toBe("2026-11-99");
   });
 });
 
@@ -100,8 +135,8 @@ describe("ranking of what is over", () => {
       start_date: "2027-10-09",
       end_date: "2027-10-10",
     } as const;
-    expect(score(event, "2027-10-10", []) - score(event, "2027-10-11", [])).toBeCloseTo(35);
+    expect(score(event, "2027-10-10", []) - score(event, "2027-10-11", [])).toBeCloseTo(365);
     const month = { ...event, start_date: null, end_date: null };
-    expect(score(month, "2027-10-31", []) - score(month, "2027-11-01", [])).toBeCloseTo(35);
+    expect(score(month, "2027-10-31", []) - score(month, "2027-11-01", [])).toBeCloseTo(365);
   });
 });

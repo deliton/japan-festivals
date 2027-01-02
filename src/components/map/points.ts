@@ -1,4 +1,4 @@
-import { shortWhen } from "@/components/event/when";
+import { nextWhen } from "@/components/event/when";
 import type { CardEvent } from "@/components/event/types";
 import type { Lang } from "@/lib/dates";
 import { eventName, placeText } from "@/lib/text";
@@ -51,7 +51,7 @@ export function mapEvent(event: CardEvent, lang: Lang, today: string): MapEvent 
     name,
     slug: event[`slug_${lang}`],
     ...(name !== original && { original }),
-    when: shortWhen(event, lang, today),
+    when: nextWhen(event, lang, today),
     place: placeText(event, lang),
     type: event.type,
     state: event.state,

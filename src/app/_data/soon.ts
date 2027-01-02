@@ -7,6 +7,7 @@ import { addDays, todayInJapan } from "@/lib/dates";
 import { all, database } from "@/lib/db";
 import { countEvents, type Filters } from "@/lib/queries";
 import { rankEvents } from "@/lib/ranked";
+import { byListDay } from "@/lib/ranking";
 import type { State } from "@/lib/types";
 import { areaFilters, areasAround, kindOf } from "./area-filters";
 import type { Area } from "./area-tree";
@@ -43,14 +44,12 @@ const statesIn = (days: Days, code: string | null): StateCount[] =>
     events: countEvents(database(), { ...days, ...areaFilters(code), states: [state], undated: false }),
   })).filter(({ events }) => events > 0);
 
-const startOf = ({ start_date }: CardEvent): string => start_date ?? "";
-
 function rowsIn(days: Days, code: string | null): { total: number; events: CardEvent[] } {
   const most = code === null ? MOST_ROWS_IN_JAPAN : MOST_ROWS;
   const byDate = found({ ...days, states: DATED }, code, "date", most);
   if (byDate.total <= most) return byDate;
   const { events } = found({ ...days, states: HELD }, code, "best", most);
-  return { total: byDate.total, events: events.toSorted((a, b) => startOf(a).localeCompare(startOf(b))) };
+  return { total: byDate.total, events: events.toSorted(byListDay(days.from)) };
 }
 
 export interface Soon extends Turns {

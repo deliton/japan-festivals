@@ -71,6 +71,12 @@ public struct EventText: Sendable {
         return self.month(month)
     }
 
+    public func nextWhen(_ event: some Dated) -> String {
+        guard let start = event.start, let end = event.end, start < today, today <= end else { return when(event) }
+        guard event.state == .uncertain else { return language("\(day(end))まで", "Until \(day(end))") }
+        return language("\(day(end))ごろまで", "Until around \(day(end))")
+    }
+
     public func range(_ start: Day, _ end: Day) -> String {
         if start == end { return day(start) }
         if language == .english { return "\(day(start)) – \(day(end))" }

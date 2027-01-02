@@ -63,7 +63,7 @@ struct WhenText: View {
     let today: Day
 
     var body: some View {
-        Text(EventText(language: language, today: today).when(event))
+        Text(EventText(language: language, today: today).nextWhen(event))
             .font(.subheadline.weight(.bold))
             .strikethrough(event.state == .cancelled)
             .foregroundStyle(event.state == .cancelled ? Color.cancelled : Color.ink)

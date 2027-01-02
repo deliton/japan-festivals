@@ -1,6 +1,5 @@
 const CSS = "https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New";
 const SOURCE = /src: url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\) format\('(?:truetype|opentype|woff)'\)/;
-const MONTH = 2_592_000;
 const PATIENCE = 6000;
 
 type Weight = 700 | 900;
@@ -13,7 +12,7 @@ export interface ShareFont {
 }
 
 async function ask(url: string): Promise<Response> {
-  const answer = await fetch(url, { signal: AbortSignal.timeout(PATIENCE), next: { revalidate: MONTH } });
+  const answer = await fetch(url, { signal: AbortSignal.timeout(PATIENCE) });
   if (!answer.ok) throw new Error(`${answer.status} from ${new URL(url).hostname}`);
   return answer;
 }

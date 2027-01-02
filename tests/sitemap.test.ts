@@ -40,6 +40,17 @@ it.each(["ja", "en"] as const)("names every page of the site once in %s, in the 
   expect(new Set(addresses).size).toBe(addresses.length);
 });
 
+it.each(["Googlebot", "Claude-SearchBot", "OAI-SearchBot", "ClaudeBot", "GPTBot"])(
+  "names no page that robots.txt closes to %s",
+  async (name) => {
+    const { closedTo } = await import("./robots-rules");
+    const isClosed = closedTo(name);
+    const addresses = [...addressesOf("ja"), ...addressesOf("en")].map((address) => address.slice(SITE.length));
+    expect(addresses.length).toBeGreaterThan(80_000);
+    expect(addresses.filter(isClosed)).toEqual([]);
+  },
+);
+
 it("names every part in the index that robots.txt gives", async () => {
   const [{ default: robots }, { GET }] = await Promise.all([
     import("@/app/robots"),

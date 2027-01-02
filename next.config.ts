@@ -26,6 +26,11 @@ const config: NextConfig = {
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
+        source: "/:lang(ja|en)/events/:slug",
+        missing: [{ type: "header", key: "rsc" }],
+        headers: [{ key: "Vercel-CDN-Cache-Control", value: "max-age=3600" }],
+      },
+      {
         source: "/photos/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800" }],
       },

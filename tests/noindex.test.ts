@@ -1,6 +1,6 @@
 import { afterEach, expect, it, vi } from "vitest";
 import config from "../next.config";
-import robots from "../src/app/robots";
+import { closedTo } from "./robots-rules";
 
 afterEach(() => {
   vi.unstubAllEnvs();
@@ -22,5 +22,5 @@ it.each([undefined, ""])("lets search engines in when the variable is %o", async
 });
 
 it("leaves the pages open in robots.txt, so that crawlers can read the header", () => {
-  expect(robots().rules).toEqual({ userAgent: "*", allow: "/", disallow: ["/api/", "/data/"] });
+  expect(["/", "/ja", "/en/list"].filter(closedTo("Googlebot"))).toEqual([]);
 });

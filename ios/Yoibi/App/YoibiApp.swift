@@ -6,6 +6,8 @@ struct YoibiApp: App {
     @State private var model = AppModel()
     @Environment(\.scenePhase) private var scenePhase
 
+    private let newDay = NotificationCenter.default.publisher(for: .NSCalendarDayChanged).receive(on: RunLoop.main)
+
     init() {
         TabBarLook.apply()
     }
@@ -20,6 +22,9 @@ struct YoibiApp: App {
                 .task { await model.start() }
                 .onChange(of: scenePhase) { _, phase in
                     guard phase == .active else { return }
+                    Task { await model.becomeActive() }
+                }
+                .onReceive(newDay) { _ in
                     Task { await model.becomeActive() }
                 }
         }

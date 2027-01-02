@@ -14,6 +14,13 @@ public struct RankedEvent: Identifiable, Hashable, Sendable {
 }
 
 public struct Ranking: Sendable {
+    private static let doubling = 14.0
+    private static let otherPlace = 4.0
+    private static let unknownDistance = 500.0
+    private static let mostLeft = 14.0
+    private static let noDay = 365.0
+    private static let last = -1000.0
+
     public let today: Day
     public let places: [SavedPlace]
 
@@ -33,51 +40,47 @@ public struct Ranking: Sendable {
     }
 
     public func score(_ event: EventSummary) -> Double {
-        guard event.state != .cancelled else { return 0 }
-        return 35 * soon(event) + 35 * near(event) + fame(event) + 10 * certainty(event)
+        guard event.state != .cancelled else { return Self.last }
+        let size = event.rank?.size ?? event.scale.size
+        return -(wait(event) + size.days + distance(to: event, size) + doubt(event))
     }
 
-    private func soon(_ event: EventSummary) -> Double {
-        let day = event.start ?? event.yearMonth.map { Day(year: $0.year, month: $0.month, day: 15) }
-        guard let day, !event.isOver(on: today) else { return 0 }
-        return pow(0.5, Double(max(0, day - today)) / 14)
+    private func wait(_ event: EventSummary) -> Double {
+        if event.isOver(on: today) { return Self.noDay }
+        if let start = event.start, let end = event.end {
+            return start >= today ? Double(start - today) : min(Self.mostLeft, Double(end - today) / 2)
+        }
+        return event.yearMonth.map { Double(max(0, $0.last - today)) } ?? Self.noDay
     }
 
-    private func near(_ event: EventSummary) -> Double {
-        guard let coordinate = event.place.coordinate else { return 0 }
-        let reach = event.rank?.reach ?? event.scale.reach
-        return places.map { place in
-            pow(0.5, place.coordinate.kilometres(to: coordinate) / reach) * (place.slot == .home ? 1 : 0.8)
-        }.max() ?? 0
+    private func distance(to event: EventSummary, _ size: FestivalSize) -> Double {
+        places.map { place in
+            let kilometres = event.place.coordinate.map { place.coordinate.kilometres(to: $0) } ?? Self.unknownDistance
+            return Self.doubling * log2(1 + kilometres / size.reach) + (place.slot == .home ? 0 : Self.otherPlace)
+        }.min() ?? 0
     }
 
-    private func fame(_ event: EventSummary) -> Double { event.rank?.fame ?? event.scale.fame }
-
-    private func certainty(_ event: EventSummary) -> Double {
+    private func doubt(_ event: EventSummary) -> Double {
         switch event.state {
-        case .confirmed: 1
-        case .expected: 0.75
-        case .uncertain: 0.4
-        case .monthOnly: 0.15
-        case .cancelled: 0
+        case .confirmed, .cancelled: 0
+        case .expected: 3
+        case .uncertain: 10
+        case .monthOnly: 14
         }
     }
 }
 
-extension EventScale {
-    fileprivate var reach: Double {
-        switch self {
-        case .national: 200
-        case .regional: 25
-        case .neighbourhood: 8
-        }
-    }
+struct FestivalSize {
+    let days: Double
+    let reach: Double
+}
 
-    fileprivate var fame: Double {
+extension EventScale {
+    fileprivate var size: FestivalSize {
         switch self {
-        case .national: 20
-        case .regional: 12
-        case .neighbourhood: 6
+        case .national: FestivalSize(days: 28, reach: 30)
+        case .regional: FestivalSize(days: 34, reach: 12)
+        case .neighbourhood: FestivalSize(days: 45, reach: 5)
         }
     }
 }

@@ -14,7 +14,7 @@ import { Reason } from "./reason";
 import { StateBadge } from "./state-badge";
 import { TypeIcon } from "./type-icon";
 import type { CardEvent } from "./types";
-import { hasCountdown, shortWhen } from "./when";
+import { hasCountdown, nextWhen } from "./when";
 
 export interface OriginPlace {
   slot: number;
@@ -121,7 +121,7 @@ export function EventCard({ event, lang, today, origins = [], withReason = false
         <div className={styles.text}>
           <RankBadge tier={event.tier} lang={lang} />
           <Name event={event} lang={lang} />
-          <span className={styles.when}>{shortWhen(event, lang, today)}</span>
+          <span className={styles.when}>{nextWhen(event, lang, today)}</span>
           <StateBadge state={event.state} lang={lang} />
           <div className={styles.where}>
             <span>{placeText(event, lang)}</span>

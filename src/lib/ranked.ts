@@ -1,9 +1,9 @@
 import type { DatabaseSync } from "node:sqlite";
 import { clauseOf, type Filters, SUMMARY } from "./clauses";
 import { all } from "./db";
-import { distanceKm, type Point } from "./geo";
+import type { Point } from "./geo";
 import { must } from "./must";
-import { type Rankable, score } from "./ranking";
+import { distancesTo, listDay, type Rankable, score } from "./ranking";
 import type { EventSummary, NearSummary } from "./types";
 
 type Sort = "date" | "best" | "distance";
@@ -40,40 +40,44 @@ interface Placed {
   row: Candidate;
   km: number | null;
   index: number | null;
+  day: string;
   value: number;
 }
 
 const SHOWN_PER_DAY = 3;
 
-const dateKey = ({ start_date, year, month }: Candidate) =>
-  start_date ?? `${year}-${String(month ?? 99).padStart(2, "0")}-99`;
-const byDate = (a: Placed, b: Placed) =>
-  dateKey(a.row) < dateKey(b.row) ? -1 : dateKey(a.row) > dateKey(b.row) ? 1 : b.row.tier - a.row.tier;
+const byValue = (a: Placed, b: Placed) => b.value - a.value;
+const byDate = (a: Placed, b: Placed) => (a.day < b.day ? -1 : a.day > b.day ? 1 : byValue(a, b));
 
 const ORDER: Record<Sort, (a: Placed, b: Placed) => number> = {
   date: byDate,
-  best: (a, b) => b.value - a.value,
-  distance: (a, b) => (a.km ?? Infinity) - (b.km ?? Infinity) || byDate(a, b),
+  best: byValue,
+  distance: (a, b) => (a.km ?? Infinity) - (b.km ?? Infinity) || byValue(a, b),
 };
 
-function placed(row: Candidate, places: Point[], today: string, sort: Sort): Placed {
-  const { lat, lon } = row;
-  const distances = lat === null || lon === null ? [] : places.map((place) => distanceKm(place, { lat, lon }));
-  const km = distances.length > 0 ? Math.min(...distances) : null;
+function placed(row: Candidate, places: Point[], today: string): Placed {
+  const distances = distancesTo(row, places);
+  const km = distances.length > 0 && row.lat !== null && row.lon !== null ? Math.min(...distances) : null;
   return {
     row,
     km,
     index: km === null ? null : distances.indexOf(km),
-    value: sort === "best" ? score(row, today, distances) : 0,
+    day: listDay(row, today),
+    value: score(row, today, distances),
   };
 }
 
+export const inOrder = (rows: Candidate[], places: Point[], today: string, sort: Sort): Placed[] =>
+  rows
+    .map((row) => placed(row, places, today))
+    .toSorted((a, b) => ORDER[sort](a, b) || a.row.occurrence_id - b.row.occurrence_id);
+
 function foldDays(rows: Placed[]): { kept: Placed[]; folded: Folded[] } {
   const days = new Map<string, { shown: number; after: number; total: number }>();
-  const kept = rows.filter(({ row }) => {
+  const kept = rows.filter(({ row, day: date }) => {
     if (row.scale !== "neighbourhood" || row.tier || !row.start_date) return true;
-    const day = days.get(row.start_date) ?? { shown: 0, after: row.occurrence_id, total: 0 };
-    days.set(row.start_date, day);
+    const day = days.get(date) ?? { shown: 0, after: row.occurrence_id, total: 0 };
+    days.set(date, day);
     if (day.shown === SHOWN_PER_DAY) {
       day.total += 1;
       return false;
@@ -111,10 +115,7 @@ export function rankEvents(
      FROM occurrence JOIN event ON event.id = event_id JOIN place ON place.id = place_id WHERE ${sql.join(" AND ")}`,
     values,
   );
-  const places = filters.near?.places ?? [];
-  const rows = candidates
-    .map((row) => placed(row, places, today, sort))
-    .toSorted((a, b) => ORDER[sort](a, b) || a.row.occurrence_id - b.row.occurrence_id);
+  const rows = inOrder(candidates, filters.near?.places ?? [], today, sort);
   const { kept, folded } = fold ? foldDays(rows) : { kept: rows, folded: [] };
   const page = kept.slice(offset, offset + limit);
   const shown = new Set(page.map(({ row }) => row.occurrence_id));

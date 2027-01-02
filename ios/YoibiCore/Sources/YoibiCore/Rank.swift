@@ -23,19 +23,11 @@ public enum Rank: Int, Codable, Sendable, CaseIterable, Comparable {
         }
     }
 
-    var reach: Double {
+    var size: FestivalSize {
         switch self {
-        case .bronze: 40
-        case .silver: 80
-        case .gold: 200
-        }
-    }
-
-    var fame: Double {
-        switch self {
-        case .bronze: 20
-        case .silver: 30
-        case .gold: 40
+        case .bronze: FestivalSize(days: 22, reach: 20)
+        case .silver: FestivalSize(days: 10, reach: 40)
+        case .gold: FestivalSize(days: 0, reach: 60)
         }
     }
 }

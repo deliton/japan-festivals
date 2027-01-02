@@ -8,6 +8,10 @@ list-offline|light|large|4|-screen list -offline YES
 list-checking|light|large|4|-screen list -checking YES
 list-no-places|light|large|4|-screen list -places none
 list-quiet|light|large|4|-screen list -today 2027-03-01
+list-january|light|large|4|-screen list -today 2027-01-02
+list-january-below|light|large|4|-screen list -today 2027-01-02 -scroll 900
+list-january-dates|light|large|4|-screen list -today 2027-01-02 -yoibi.sort <226461746522>
+list-january-english|light|large|4|-screen list -today 2027-01-09 -places none -yoibi.sort <226461746522> -scroll 2400 -yoibiLanguage en
 list-silver|light|large|4|-screen list -rank 2
 list-gold-english|dark|large|4|-screen list -rank 3 -yoibiLanguage en
 list-no-result|light|large|4|-screen list -today 2027-10-05 -chips fireworks,weekend,nearby

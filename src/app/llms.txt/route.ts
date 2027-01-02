@@ -17,7 +17,10 @@ const line = ({ name_en, name_ja, path }: Pick<Area, "name_en" | "name_ja" | "pa
   `- ${name_en} (${name_ja}): ${[...soonLinks(path), `whole year ${links(path)}`].join("; ")}`;
 
 export function GET() {
-  const [wide, areas] = [regions(), coveredPrefectures()].map((list) => list.map(line).join("\n"));
+  const wide = regions().map(line).join("\n");
+  const areas = coveredPrefectures()
+    .map((area) => `${line(area)}; every festival in one text ${links(`${area.path}/festivals.txt`)}`)
+    .join("\n");
   const text = `# ${SITE.en.fullName} (${SITE.ja.fullName})
 
 > ${SITE.en.summary}

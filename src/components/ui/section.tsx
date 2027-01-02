@@ -13,7 +13,11 @@ export function Section({ title, more, children }: Props) {
     <section className={ui.section}>
       <div className={ui.sectionHead}>
         <h2>{title}</h2>
-        {more && <Link href={more.href}>{more.label}</Link>}
+        {more && (
+          <Link href={more.href} prefetch={false}>
+            {more.label}
+          </Link>
+        )}
       </div>
       {children}
     </section>

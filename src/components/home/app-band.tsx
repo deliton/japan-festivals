@@ -15,7 +15,9 @@ export function AppBand({ lang, today }: { lang: Lang; today: string }) {
       <div className={styles.bandText}>
         <h2>{words.appTitle}</h2>
         <p>{words.appText}</p>
-        <Link href={`/${lang}/app`}>{words.appMore}</Link>
+        <Link href={`/${lang}/app`} prefetch={false}>
+          {words.appMore}
+        </Link>
       </div>
       <Phone screen="calendar" lang={lang} />
     </section>

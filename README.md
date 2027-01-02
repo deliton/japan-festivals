@@ -82,7 +82,7 @@ A push is not built when it changes only what the site never reads: `scripts/dat
 
 Pages that count days are made again on the first visit after an hour, and never served more than two hours old, whether or not something is published. The browser counts the days on the home page and in the list again.
 
-The page of a festival and its share picture are made for each visit and not stored, because there are some 90,000 of them and a crawler opens most of them once. The network keeps the page for an hour and the picture for a day.
+The page of a festival and its share picture are made for each visit and not stored, because there are some 90,000 of them and a crawler opens most of them once. The network keeps the page for an hour and the picture for a day. The pages of the towns and wards work the same way: stored with every version of the site, they took 1.1 GB each time.
 
 ## API
 
@@ -133,9 +133,9 @@ The first sentences answer the question by themselves: how many festivals, the m
 
 Search engines get a page only while these days or the next ones have something to read: one festival with a day for a prefecture, three for a city. Where the days are empty, the page says so, says that some festivals may be missing, and names the next one, and the next one with an announced or expected date.
 
-`/llms.txt` lists these pages for every prefecture, and `/robots.txt` gives one address, `/sitemap-index.xml`, that names every part of the sitemap.
+`/llms.txt` lists these pages for every prefecture, with the address of one text that holds all its festivals, such as `/ja/areas/osaka/festivals.txt`, and `/robots.txt` gives one address, `/sitemap-index.xml`, that names every part of the sitemap.
 
-`/robots.txt` opens every page of the sitemap to search engines and AI assistants. It closes the addresses with filters of the calendar, the list and the map, because their combinations have no end, and the forms of each festival. `ChatGPT-User`, `Claude-User` and `Perplexity-User` open a page when a person asks, so the filters are open to them. `ClaudeBot` and `GPTBot`, which collect texts to train models, are asked to wait five seconds between pages, and `AhrefsBot` is asked to stay out.
+`/robots.txt` opens every page of the sitemap to search engines and AI assistants. It closes the addresses with filters of the calendar, the list and the map, because their combinations have no end, and the forms of each festival. `ChatGPT-User`, `Claude-User` and `Perplexity-User` open a page when a person asks, so the filters are open to them. `ClaudeBot` and `GPTBot`, which collect texts to train models, read the festivals of a prefecture as one text instead of page by page: 94 addresses instead of some 90,000. Search and the answers of ChatGPT and Claude use other names (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`), which get every page. `AhrefsBot` is asked to stay out. The `routes` of `vercel.json` refuse the same addresses to these three, because a refused request is not charged.
 
 ## Date states
 

@@ -1,17 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLang } from "@/lib/dates";
-import { coveredCities, findArea } from "../../../../_data/areas";
+import { findArea } from "../../../../_data/areas";
 import { AreaView, areaMetadata } from "../../area-view";
 
-export const revalidate = 3600;
-
-export function generateStaticParams() {
-  return coveredCities().map(({ path }) => {
-    const [, , prefecture = "", city = ""] = path.split("/");
-    return { prefecture, city };
-  });
-}
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[prefecture]/[city]">): Promise<Metadata> {
   const { lang, ...slugs } = await params;

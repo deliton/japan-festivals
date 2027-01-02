@@ -40,7 +40,7 @@ it.each(["ja", "en"] as const)("names every page of the site once in %s, in the 
   expect(new Set(addresses).size).toBe(addresses.length);
 });
 
-it.each(["Googlebot", "Claude-SearchBot", "OAI-SearchBot", "ClaudeBot", "GPTBot"])(
+it.each(["Googlebot", "Claude-SearchBot", "OAI-SearchBot", "bingbot", "PerplexityBot"])(
   "names no page that robots.txt closes to %s",
   async (name) => {
     const { closedTo } = await import("./robots-rules");

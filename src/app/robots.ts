@@ -7,6 +7,7 @@ const FILTERED = ["calendar?", "calendar/*?", "list?", "list/count", "map?"];
 const FORMS = ["report?", "photos/send?", "organisers?"];
 const ASKED_BY_PEOPLE = ["ChatGPT-User", "Claude-User", "Perplexity-User"];
 const TRAINING = ["ClaudeBot", "GPTBot"];
+const READ_AS_ONE_TEXT = ["events/", "map/points"];
 const SECONDS_BETWEEN_PAGES = 5;
 
 const inBothLanguages = (paths: readonly string[]): string[] =>
@@ -20,7 +21,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: ASKED_BY_PEOPLE, disallow: DATA },
       {
         userAgent: TRAINING,
-        disallow: [...closed, ...inBothLanguages(["map/points"])],
+        disallow: [...closed, ...inBothLanguages(READ_AS_ONE_TEXT)],
         crawlDelay: SECONDS_BETWEEN_PAGES,
       },
       { userAgent: "AhrefsBot", disallow: "/" },

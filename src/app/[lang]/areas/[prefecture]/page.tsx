@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[pre
   const { events, year } = load(prefecture);
   const name = localName(prefecture, lang);
   const covered = events.length > 0;
-  return pageMetadata(
+  const metadata = pageMetadata(
     lang,
     `/areas/${slug}`,
     {
@@ -71,6 +71,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/areas/[pre
     },
     covered,
   );
+  const types = { "text/plain": `/${lang}/areas/${slug}/festivals.txt` };
+  return { ...metadata, alternates: { ...metadata.alternates, types } };
 }
 
 function Covered({ prefecture, lang }: { prefecture: PrefectureAreas; lang: Lang }) {

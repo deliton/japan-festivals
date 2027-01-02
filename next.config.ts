@@ -9,6 +9,12 @@ function toTheSite() {
   return [{ source: "/:path*", has, destination: `${new URL(site).origin}/:path*`, permanent: true }];
 }
 
+const MADE_FOR_EACH_VISIT = [
+  "/:lang(ja|en)/events/:slug",
+  "/:lang(ja|en)/areas/:prefecture/:city((?!this-week|festivals|opengraph)[^/]+)",
+  "/:lang(ja|en)/areas/:prefecture/:city/:ward((?!this-week)[^/]+)",
+];
+
 const config: NextConfig = {
   poweredByHeader: false,
   htmlLimitedBots: /.*/,
@@ -25,11 +31,11 @@ const config: NextConfig = {
         source: "/data/:file(.*\\.gz)",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
-      {
-        source: "/:lang(ja|en)/events/:slug",
-        missing: [{ type: "header", key: "rsc" }],
+      ...MADE_FOR_EACH_VISIT.map((source) => ({
+        source,
+        missing: [{ type: "header" as const, key: "rsc" }],
         headers: [{ key: "Vercel-CDN-Cache-Control", value: "max-age=3600" }],
-      },
+      })),
       {
         source: "/photos/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800" }],

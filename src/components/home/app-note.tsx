@@ -9,7 +9,7 @@ export function AppNote({ lang }: { lang: Lang }) {
   return (
     <section className={styles.app}>
       <h2>{words.app}</h2>
-      <Link href={`/${lang}/app`} className={ui.secondary}>
+      <Link href={`/${lang}/app`} className={ui.secondary} prefetch={false}>
         {words.appMore}
       </Link>
     </section>

@@ -29,7 +29,7 @@ const COMBINATIONS = [
 
 const openTo = (name: string, addresses: readonly string[]) => addresses.filter((address) => !closedTo(name)(address));
 
-it.each(["Googlebot", "bingbot", "Claude-SearchBot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "GPTBot"])(
+it.each(["Googlebot", "bingbot", "Claude-SearchBot", "OAI-SearchBot", "PerplexityBot"])(
   "gives %s every page and none of the combinations of filters",
   (name) => {
     expect(openTo(name, PAGES)).toEqual(PAGES);
@@ -42,10 +42,12 @@ it.each(["ChatGPT-User", "Claude-User", "Perplexity-User"])("lets %s open what a
   expect(openTo(name, ["/api/v1/events", "/data/open.sqlite.gz"])).toEqual([]);
 });
 
-it("slows down the crawlers that train models, and keeps the file of the map from them", () => {
+it("gives the crawlers that train models the festivals of a prefecture as one text, not page by page", () => {
   for (const name of ["ClaudeBot", "GPTBot"]) {
     expect(delayOf(name)).toBe(5);
-    expect(openTo(name, ["/ja/map/points?period=all"])).toEqual([]);
+    expect(openTo(name, PAGES)).toEqual(PAGES.filter((page) => !page.includes("/events/")));
+    expect(openTo(name, ["/ja/map/points?period=all", ...COMBINATIONS])).toEqual([]);
+    expect(openTo(name, ["/ja/areas/hyogo/festivals.txt"])).toHaveLength(1);
   }
   expect(delayOf("Claude-SearchBot")).toBeUndefined();
   expect(openTo("Googlebot", ["/ja/map/points?period=all"])).toHaveLength(1);

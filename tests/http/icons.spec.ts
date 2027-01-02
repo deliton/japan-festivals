@@ -12,7 +12,7 @@ it("gives every page the icons of the site, also a page that does not exist", as
   for (const path of ["/ja", "/en/areas", "/nowhere"]) {
     const page = await html(path);
     const icons = Array.from(page.matchAll(/<link rel="(?:apple-touch-)?icon" href="([^"]+)"[^>]*sizes="(\d+)x\d+"/g));
-    expect(icons.map(([, , side]) => Number(side))).toEqual([48, 96, 192, 180]);
+    expect(icons.map(([, , side]) => Number(side))).toEqual([192, 180]);
     expect(page).toContain('<link rel="manifest" href="/manifest.webmanifest"/>');
     for (const [, address = "", side] of icons) {
       const { type, body } = await bytes(address);

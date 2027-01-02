@@ -22,7 +22,9 @@ export function Nearby({ event, areaHref, others, lang, today }: Props) {
   if (others.length === 0) {
     return (
       <p className={styles.onward}>
-        <Link href={href}>{words.areaEvents(area)}</Link>
+        <Link href={href} prefetch={false}>
+          {words.areaEvents(area)}
+        </Link>
       </p>
     );
   }
